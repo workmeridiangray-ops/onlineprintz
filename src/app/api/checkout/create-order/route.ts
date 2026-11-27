@@ -1,7 +1,9 @@
 import { NextResponse } from "next/server";
+import crypto from "crypto";
 import { priceOrder } from "@/lib/order";
 import { sanitizeCart, validateCustomer, type Customer } from "@/lib/checkout-schema";
 import { razorpayEnabled, razorpayKeyId, rzp } from "@/lib/server/razorpay";
+import { createOrder } from "@/lib/server/orders";
 
 export async function POST(req: Request) {
   const body = await req.json().catch(() => null);
@@ -15,19 +17,24 @@ export async function POST(req: Request) {
   const totals = priceOrder(cart, customer.state);
   if (!totals.valid) return NextResponse.json({ error: totals.lines.find((l) => l.error)?.error ?? "Cart has an invalid item" }, { status: 400 });
 
-  const receipt = `OPZ-${Date.now().toString(36).toUpperCase()}`;
+  const number = `OPZ-${crypto.randomBytes(3).toString("hex").toUpperCase()}${Date.now().toString(36).slice(-3).toUpperCase()}`;
   const amountPaise = Math.round(totals.total * 100);
 
-  if (!razorpayEnabled) {
-    return NextResponse.json({ mode: "demo", receipt, amount: amountPaise, totals });
+  let razorpayOrderId: string | undefined;
+  if (razorpayEnabled) {
+    const rz = await rzp().orders.create({ amount: amountPaise, currency: "INR", receipt: number, notes: { order: number, phone: customer.phone } });
+    razorpayOrderId = rz.id;
   }
 
-  const order = await rzp().orders.create({
-    amount: amountPaise,
-    currency: "INR",
-    receipt,
-    notes: { customer: customer.name.slice(0, 200), phone: customer.phone, pincode: customer.pincode, items: String(cart.length) },
-  });
+  // Saved before payment so the webhook can mark it paid even if the customer closes the tab.
+  await createOrder({ number, cart, customer, totals, razorpayOrderId });
 
-  return NextResponse.json({ mode: "razorpay", keyId: razorpayKeyId, orderId: order.id, receipt, amount: amountPaise, totals });
+  return NextResponse.json({
+    mode: razorpayEnabled ? "razorpay" : "demo",
+    keyId: razorpayEnabled ? razorpayKeyId : undefined,
+    orderId: razorpayOrderId,
+    receipt: number,
+    amount: amountPaise,
+    totals,
+  });
 }

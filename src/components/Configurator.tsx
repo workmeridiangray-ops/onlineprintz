@@ -6,12 +6,30 @@ import { defaultSelection } from "@/lib/catalog";
 import { useCart } from "@/lib/cart";
 import { inr, quote } from "@/lib/pricing";
 import type { Product, Selection } from "@/lib/types";
+import { uploadArtwork } from "@/lib/upload-client";
 
 export function Configurator({ product }: { product: Product }) {
   const [sel, setSel] = useState<Selection>(() => defaultSelection(product));
   const [qtyText, setQtyText] = useState(String(sel.quantity));
   const [pagesText, setPagesText] = useState(String(sel.pages ?? ""));
-  const [artwork, setArtwork] = useState<string | undefined>();
+  const [artwork, setArtwork] = useState<{ name: string; key: string } | undefined>();
+  const [uploading, setUploading] = useState<number | null>(null);
+  const [uploadError, setUploadError] = useState<string | null>(null);
+
+  async function onFile(file: File | undefined) {
+    if (!file) return;
+    setUploadError(null);
+    setAdded(false);
+    setUploading(0);
+    try {
+      const key = await uploadArtwork(file, setUploading);
+      setArtwork({ name: file.name, key });
+    } catch (e) {
+      setUploadError(e instanceof Error ? e.message : "Upload failed");
+    } finally {
+      setUploading(null);
+    }
+  }
   const [showBreakdown, setShowBreakdown] = useState(false);
   const [added, setAdded] = useState(false);
   const { add } = useCart();
@@ -124,14 +142,27 @@ export function Configurator({ product }: { product: Product }) {
 
         <div>
           <span className="label">Artwork</span>
-          <label className="flex cursor-pointer items-center gap-4 rounded-xl border-2 border-dashed border-line bg-white px-5 py-5 transition hover:border-electric/60">
-            <span className="brand-gradient grid h-10 w-10 shrink-0 place-items-center rounded-lg text-lg text-white">↑</span>
-            <span className="text-sm">
-              <span className="block font-semibold">{artwork ?? "Upload your design"}</span>
-              <span className="text-muted">PDF, AI, CDR, PSD, PNG or JPG · 300 DPI · 3 mm bleed. You can also send it after ordering.</span>
+          <label
+            className={`flex cursor-pointer items-center gap-4 rounded-xl border-2 border-dashed bg-white px-5 py-5 transition hover:border-electric/60 ${artwork ? "border-emerald-400" : "border-line"}`}
+          >
+            <span className={`grid h-10 w-10 shrink-0 place-items-center rounded-lg text-lg text-white ${artwork ? "bg-emerald-500" : "brand-gradient"}`}>{artwork ? "✓" : "↑"}</span>
+            <span className="min-w-0 flex-1 text-sm">
+              <span className="block truncate font-semibold">
+                {uploading !== null ? `Uploading… ${uploading}%` : artwork ? artwork.name : "Upload your design"}
+              </span>
+              {uploading !== null ? (
+                <span className="mt-2 block h-1.5 overflow-hidden rounded-full bg-line">
+                  <span className="block h-full bg-electric transition-all" style={{ width: `${uploading}%` }} />
+                </span>
+              ) : (
+                <span className="text-muted">
+                  {artwork ? "Uploaded. Click to replace." : "PDF, AI, CDR, PSD, EPS, PNG or JPG · up to 200 MB · 300 DPI · 3 mm bleed. You can also upload after ordering."}
+                </span>
+              )}
             </span>
-            <input type="file" className="sr-only" accept=".pdf,.ai,.cdr,.psd,.png,.jpg,.jpeg,.eps" onChange={(e) => setArtwork(e.target.files?.[0]?.name)} />
+            <input type="file" className="sr-only" accept=".pdf,.ai,.cdr,.psd,.png,.jpg,.jpeg,.eps,.tif,.tiff,.zip" disabled={uploading !== null} onChange={(e) => onFile(e.target.files?.[0])} />
           </label>
+          {uploadError && <p className="mt-2 text-sm text-red-600">{uploadError}</p>}
         </div>
       </div>
 
@@ -176,9 +207,9 @@ export function Configurator({ product }: { product: Product }) {
             <button
               type="button"
               className="btn-primary w-full !py-3.5 !text-base"
-              disabled={!q.ok}
+              disabled={!q.ok || uploading !== null}
               onClick={() => {
-                add({ ...sel, artworkName: artwork });
+                add({ ...sel, artworkName: artwork?.name, fileKey: artwork?.key });
                 setAdded(true);
               }}
             >

@@ -1,15 +1,19 @@
 import { NextResponse } from "next/server";
 import { verifyWebhookSignature } from "@/lib/server/razorpay";
+import { markPaid } from "@/lib/server/orders";
 
-// Configure in Razorpay Dashboard → Webhooks → https://<your-domain>/api/razorpay/webhook
-// Events: payment.captured, payment.failed, refund.processed. Set RAZORPAY_WEBHOOK_SECRET.
+// Razorpay Dashboard → Webhooks → https://<your-domain>/api/razorpay/webhook
+// Events: payment.captured, order.paid. Set RAZORPAY_WEBHOOK_SECRET.
+// Backstop for customers who pay but close the tab before the browser confirms.
 export async function POST(req: Request) {
   const raw = await req.text();
   const sig = req.headers.get("x-razorpay-signature") ?? "";
   if (!verifyWebhookSignature(raw, sig)) return NextResponse.json({ error: "bad signature" }, { status: 400 });
 
   const event = JSON.parse(raw);
-  // TODO (Phase 2): update order status in the database by event.payload.payment.entity.order_id
-  console.log("razorpay webhook", event.event, event.payload?.payment?.entity?.order_id);
+  const payment = event.payload?.payment?.entity;
+  if ((event.event === "payment.captured" || event.event === "order.paid") && payment?.order_id) {
+    await markPaid({ razorpayOrderId: payment.order_id }, payment.id ?? null);
+  }
   return NextResponse.json({ ok: true });
 }

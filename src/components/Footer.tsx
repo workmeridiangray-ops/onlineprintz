@@ -26,6 +26,7 @@ export function Footer() {
         <div>
           <h4 className="mb-4 text-sm font-semibold">Help</h4>
           <ul className="space-y-2 text-sm text-white/70">
+            <li><Link href="/track" className="hover:text-ocean">Track your order</Link></li>
             <li><Link href="/#how" className="hover:text-ocean">How ordering works</Link></li>
             <li><Link href="/#faq" className="hover:text-ocean">Artwork guidelines</Link></li>
             <li><Link href="/#faq" className="hover:text-ocean">Shipping & delivery</Link></li>

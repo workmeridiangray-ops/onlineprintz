@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { inr } from "@/lib/pricing";
 import type { OrderTotals } from "@/lib/order";
 
-type Last = { receipt: string; demo: boolean; totals: OrderTotals; customer: { name: string; email: string }; etd?: number };
+type Last = { receipt: string; token: string; demo: boolean; totals: OrderTotals; customer: { name: string; email: string }; etd?: number };
 
 export default function SuccessPage() {
   const [o, setO] = useState<Last | null>(null);
@@ -40,7 +40,10 @@ export default function SuccessPage() {
           </div>
         </>
       )}
-      <Link href="/products" className="btn-primary mt-10">Continue shopping</Link>
+      <div className="mt-10 flex flex-wrap justify-center gap-3">
+        {o && <Link href={`/track/${o.receipt}?t=${o.token}`} className="btn-primary">Track order & upload files</Link>}
+        <Link href="/products" className="btn-ghost">Continue shopping</Link>
+      </div>
     </div>
   );
 }

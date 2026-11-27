@@ -14,7 +14,7 @@ export function Header() {
       <div className="bg-navy text-[12px] text-white/80">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-2">
           <span className="truncate">Free shipping above ₹999 · GST invoice on every order</span>
-          <span className="hidden sm:block">Pan-India delivery</span>
+          <Link href="/track" className="hidden hover:text-ocean sm:block">Track your order →</Link>
         </div>
       </div>
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-5 py-4">

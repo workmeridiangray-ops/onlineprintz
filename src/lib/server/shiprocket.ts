@@ -89,3 +89,11 @@ export async function createShipment(input: ShipmentInput) {
     }),
   });
 }
+
+/** Ask Shiprocket to pick the recommended courier and issue an AWB for a created shipment. */
+export async function assignAwb(shipmentId: string | number) {
+  const data = await call("/courier/assign/awb", { method: "POST", body: JSON.stringify({ shipment_id: shipmentId }) });
+  const r = data?.response?.data;
+  if (!r?.awb_code) throw new Error(data?.message ?? "Courier assignment failed — assign it in the Shiprocket panel");
+  return { awb: String(r.awb_code), courier: String(r.courier_name ?? ""), trackingUrl: `https://shiprocket.co/tracking/${r.awb_code}` };
+}

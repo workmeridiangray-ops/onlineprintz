@@ -3,7 +3,7 @@ import { gstFor, shippingFor, type TaxLine } from "./gst";
 import { quote } from "./pricing";
 import type { Selection } from "./types";
 
-export type CartLine = Selection & { id: string; artworkName?: string };
+export type CartLine = Selection & { id: string; artworkName?: string; fileKey?: string };
 
 export type PricedLine = CartLine & { name: string; unitPrice: number; subtotal: number; gstRate: number; hsn: string; weightG: number; error?: string };
 

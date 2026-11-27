@@ -49,8 +49,8 @@ export default function CheckoutPage() {
     setShip(r.ok ? d : { available: false, error: d.error });
   }
 
-  function finish(receipt: string, demo: boolean) {
-    sessionStorage.setItem("op_last_order", JSON.stringify({ receipt, demo, totals, customer: { name: c.name, email: c.email }, etd: ship?.etdDays }));
+  function finish(receipt: string, demo: boolean, token: string) {
+    sessionStorage.setItem("op_last_order", JSON.stringify({ receipt, token, demo, totals, customer: { name: c.name, email: c.email }, etd: ship?.etdDays }));
     clear();
     router.push(`/order/success?ref=${receipt}`);
   }
@@ -68,9 +68,10 @@ export default function CheckoutPage() {
       if (!res.ok) throw new Error(data.error ?? "Could not start payment");
 
       if (data.mode === "demo") {
-        const vr = await fetch("/api/checkout/verify", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ cart: lines, customer: c, receipt: data.receipt }) });
-        if (!vr.ok) throw new Error((await vr.json()).error);
-        return finish(data.receipt, true);
+        const vr = await fetch("/api/checkout/verify", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ receipt: data.receipt }) });
+        const vd = await vr.json();
+        if (!vr.ok) throw new Error(vd.error);
+        return finish(data.receipt, true, vd.token);
       }
 
       if (!(await loadRazorpay()) || !window.Razorpay) throw new Error("Couldn't load the payment window. Check your connection.");
@@ -89,7 +90,7 @@ export default function CheckoutPage() {
           const vr = await fetch("/api/checkout/verify", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ ...resp, cart: lines, customer: c, receipt: data.receipt }),
+            body: JSON.stringify({ ...resp, receipt: data.receipt }),
           });
           const vd = await vr.json();
           if (!vr.ok) {
@@ -97,7 +98,7 @@ export default function CheckoutPage() {
             setBusy(false);
             return;
           }
-          finish(data.receipt, false);
+          finish(data.receipt, false, vd.token);
         },
       });
       rz.on("payment.failed", () => {

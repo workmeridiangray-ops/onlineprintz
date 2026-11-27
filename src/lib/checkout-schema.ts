@@ -34,6 +34,7 @@ export function sanitizeCart(raw: unknown): CartLine[] | null {
     quantity: Number(l?.quantity),
     pages: l?.pages === undefined ? undefined : Number(l.pages),
     artworkName: l?.artworkName ? String(l.artworkName).slice(0, 200) : undefined,
+    fileKey: typeof l?.fileKey === "string" && /^artwork\/[\w\-./]+$/.test(l.fileKey) && !l.fileKey.includes("..") ? l.fileKey : undefined,
   }));
 }
 

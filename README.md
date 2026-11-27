@@ -33,13 +33,34 @@ Prices are always recomputed on the server — the browser's price is display-on
 4. Add Razorpay keys (test first), set the webhook to `/api/razorpay/webhook`.
 5. Add a Shiprocket API user + pickup pincode.
 
-## Phase 2 (next)
+## Phase 2 — order operations (built)
 
-- Database for orders/customers (Cloudflare D1) + artwork upload to R2
-- Admin dashboard: orders, file approval, pricing editor, reports
-- GST PDF invoice + order emails (Brevo)
-- Customer accounts and reorder
-- Nightly archive of fulfilled order files to Google Drive
+| Area | Where |
+| --- | --- |
+| Database: customers, orders, items, activity log, gap-free GST invoice counter | `src/lib/server/schema.ts`, `db.ts`, `orders.ts` |
+| Orders saved before payment; marked paid by checkout **and** Razorpay webhook (idempotent) | `src/app/api/checkout/*`, `api/razorpay/webhook` |
+| Artwork upload straight to Cloudflare R2 (up to 200 MB, progress bar), at configure time or after ordering | `src/lib/server/storage.ts`, `src/lib/upload-client.ts` |
+| Customer tracking page: status, upload/replace files, see rejection reasons, download invoice | `/track`, `/track/[number]?t=…` |
+| Admin: `/admin` — orders by stage, search, file download, approve/reject with reason, print → AWB → dispatch → delivered, internal notes, cancel | `src/app/admin`, `src/app/api/admin` |
+| GST tax invoice PDF (invoice no. `OPZ/2026-27/00001`, HSN, CGST/SGST or IGST, buyer GSTIN) | `src/lib/server/invoice.ts` |
+| Emails via Brevo: confirmed (with invoice), file rejected, printing, shipped, delivered, cancelled | `src/lib/server/email.ts` |
+| Shiprocket: one-click booking + AWB assignment from the admin order page | `src/lib/server/shiprocket.ts` |
+
+**Guards:** files must all be approved before "Send to print"; AWB required before "Dispatched"; files lock once printing starts; demo checkout and local uploads are refused in production unless explicitly allowed.
+
+### Setup for production
+1. **Turso** (database): `turso db create onlineprintz` → set `DATABASE_URL` + `DATABASE_AUTH_TOKEN`. Tables are created automatically on first request.
+2. **R2** (artwork): create bucket, an API token with Object Read & Write, and a CORS rule allowing `PUT` from your domain:
+   `[{"AllowedOrigins":["https://onlineprintz.in"],"AllowedMethods":["PUT"],"AllowedHeaders":["Content-Type"],"MaxAgeSeconds":3600}]`
+3. **Seller details** for the invoice (`SELLER_*`), **admin password + session secret**.
+4. Razorpay keys + webhook (`payment.captured`, `order.paid`), Shiprocket API user, Brevo API key with a verified sender.
+
+## Phase 3 (next)
+- Pricing editor in admin (rates in DB instead of `catalog.ts`)
+- Customer accounts, saved addresses, one-click reorder
+- Nightly archive of delivered-order files (90+ days) from R2 to Google Drive
+- WhatsApp order updates (reuse the existing bot)
+- Staff logins with roles; refunds from admin via Razorpay API
 
 ## Deploy (₹0 to start)
 
