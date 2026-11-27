@@ -21,9 +21,20 @@ export const db = drizzle(client, { schema });
 
 /** Await before any query. Creates tables on first use. */
 export function ready() {
-  g.__opReady ??= client.executeMultiple(schema.SCHEMA_SQL);
+  g.__opReady ??= (async () => {
+    await client.executeMultiple(schema.SCHEMA_SQL);
+    for (const m of schema.MIGRATIONS) {
+      try {
+        await client.execute(m);
+      } catch (e) {
+        if (!String(e).includes("duplicate column")) throw e;
+      }
+    }
+  })();
   return g.__opReady;
 }
+
+export { client as rawClient };
 
 /** Atomic sequence for gap-free invoice numbers (GST requires consecutive invoice serials). */
 export async function nextCounter(name: string) {

@@ -78,6 +78,33 @@ export type Product = {
   /** Visual style key for the generated product art. */
   art: "card" | "sticker" | "flyer" | "book" | "box" | "banner" | "letter" | "calendar";
   featured?: boolean;
+  /** Hidden from the store when false. */
+  active?: boolean;
+  /** Storage keys of product photos, first = main image. */
+  images?: string[];
+};
+
+export type Category = { id: string; name: string; blurb: string; image?: string };
+
+/** Business settings the storefront needs (safe to send to the browser). */
+export type PublicSettings = {
+  storeName: string;
+  storeState: string;
+  email: string;
+  phone: string;
+  city: string;
+  freeShippingAbove: number;
+  flatShipping: number;
+};
+
+export type Coupon = {
+  code: string;
+  type: "percent" | "flat";
+  value: number;
+  minSubtotal: number;
+  maxDiscount: number | null;
+  description?: string;
+  perCustomerOnce?: boolean;
 };
 
 export type Selection = {

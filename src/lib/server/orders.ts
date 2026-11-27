@@ -2,7 +2,9 @@ import "server-only";
 import crypto from "crypto";
 import { and, desc, eq, inArray, like, or, sql } from "drizzle-orm";
 import { db, nextCounter, ready } from "./db";
-import { customers, orderEvents, orderItems, orders, type FileStatus, type OrderStatus, STATUS_LABEL } from "./schema";
+import { coupons, customers, orderEvents, orderItems, orders, type FileStatus, type OrderStatus, STATUS_LABEL } from "./schema";
+import { getSettings } from "./store";
+import type { Product } from "@/lib/types";
 import type { Customer } from "@/lib/checkout-schema";
 import type { CartLine, OrderTotals } from "@/lib/order";
 import { describeSelection } from "@/lib/catalog";
@@ -24,6 +26,7 @@ export async function createOrder(input: {
   cart: CartLine[];
   customer: Customer;
   totals: OrderTotals;
+  products: Product[];
   razorpayOrderId?: string;
 }) {
   await ready();
@@ -57,6 +60,8 @@ export async function createOrder(input: {
       taxTotal: input.totals.taxTotal,
       total: input.totals.total,
       weightKg: input.totals.weightKg,
+      couponCode: input.totals.couponCode,
+      discount: input.totals.discount,
       razorpayOrderId: input.razorpayOrderId ?? null,
       createdAt: now(),
     })
@@ -70,7 +75,7 @@ export async function createOrder(input: {
         slug: l.slug,
         name: l.name,
         optionsJson: JSON.stringify(l.options),
-        summary: describeSelection(l),
+        summary: describeSelection(l, input.products),
         quantity: l.quantity,
         pages: l.pages ?? null,
         unitPrice: l.unitPrice,
@@ -102,7 +107,8 @@ export async function markPaid(where: { number?: string; razorpayOrderId?: strin
 
   const fy = financialYear(now());
   const seq = await nextCounter(`invoice-${fy}`);
-  const invoiceNumber = `OPZ/${fy}/${String(seq).padStart(5, "0")}`;
+  const prefix = (await getSettings()).invoicePrefix || "OPZ";
+  const invoiceNumber = `${prefix}/${fy}/${String(seq).padStart(5, "0")}`;
   const [updated] = await db
     .update(orders)
     .set({ status: "file_check", paidAt: now(), razorpayPaymentId: paymentId, invoiceNumber })
@@ -110,6 +116,7 @@ export async function markPaid(where: { number?: string; razorpayOrderId?: strin
     .returning();
   if (!updated) return o; // lost a race with the webhook — the other call did the work
 
+  if (o.couponCode) await db.update(coupons).set({ usedCount: sql`${coupons.usedCount} + 1` }).where(eq(coupons.code, o.couponCode));
   await logEvent(o.id, "payment", paymentId ? `Payment received (${paymentId})` : "Payment received (demo mode)", "system");
   await logEvent(o.id, "status", "Moved to file check", "system");
   const full = await getOrder(o.number);
@@ -211,6 +218,30 @@ export async function setShipment(number: string, patch: { shiprocketOrderId?: s
   await db.update(orders).set(patch).where(eq(orders.id, o.id));
   await logEvent(o.id, "shipment", `Shipment updated${patch.awb ? ` — AWB ${patch.awb}` : ""}${patch.courier ? ` via ${patch.courier}` : ""}`, "admin");
   return (await getOrder(number))!;
+}
+
+/** Has this email already used the coupon on a paid order? (for one-per-customer codes) */
+export async function customerUsedCoupon(email: string, code: string) {
+  await ready();
+  const r = await db
+    .select({ id: orders.id })
+    .from(orders)
+    .where(and(eq(orders.email, email.trim().toLowerCase()), eq(orders.couponCode, code), sql`${orders.status} NOT IN ('pending_payment','cancelled')`))
+    .limit(1);
+  return r.length > 0;
+}
+
+export async function ordersForEmail(email: string) {
+  await ready();
+  const rows = await db
+    .select()
+    .from(orders)
+    .where(and(eq(orders.email, email.trim().toLowerCase()), sql`${orders.status} != 'pending_payment'`))
+    .orderBy(desc(orders.id))
+    .limit(50);
+  const ids = rows.map((r) => r.id);
+  const items = ids.length ? await db.select().from(orderItems).where(inArray(orderItems.orderId, ids)) : [];
+  return rows.map((r) => ({ ...r, items: items.filter((i) => i.orderId === r.id) }));
 }
 
 export async function addNote(number: string, message: string) {

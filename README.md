@@ -55,12 +55,26 @@ Prices are always recomputed on the server — the browser's price is display-on
 3. **Seller details** for the invoice (`SELLER_*`), **admin password + session secret**.
 4. Razorpay keys + webhook (`payment.captured`, `order.paid`), Shiprocket API user, Brevo API key with a verified sender.
 
-## Phase 3 (next)
-- Pricing editor in admin (rates in DB instead of `catalog.ts`)
-- Customer accounts, saved addresses, one-click reorder
+## Phase 3 — back office (built)
+
+| Area | Where |
+| --- | --- |
+| **Products & pricing editor** — options, size × paper rate table, per-unit add-ons, page-band rates, colour/paper/binding add-ons, bulk-discount tiers, MOQ, HSN/GST, live price preview, validation that blocks bad prices | `/admin/products` |
+| Product photos (upload, reorder, main image) + categories (rename, reorder, add) | `/admin/products` |
+| Catalog lives in the database (seeded from `src/lib/catalog.ts` on first run) | `src/lib/server/store.ts` |
+| **Settings**: legal name, address, GSTIN (checked against the state), shipping fees, invoice prefix, integration status | `/admin/settings` |
+| **Coupons**: % or ₹ off, minimum order, cap, dates, usage limit, once per customer; GST charged on the discounted value | `/admin/coupons` |
+| **Bulk quote + contact forms** with file attachment, spam protection, team email alert; admin inbox with status, notes, WhatsApp link | `/quote`, `/contact`, `/admin/enquiries` |
+| **Customer accounts**: email-code sign-in (no password), order history, invoices, one-click reorder, checkout prefill | `/account` |
+| **Reports**: monthly sales, GST collected (CGST/SGST/IGST), daily chart, top products, sales by state, **GST register CSV** for the accountant / Tally | `/admin/reports` |
+| New products matching onlineprintingz: Document Printing, Thesis & Project Binding, A0–A2 Plan Printing | catalog |
+
+## Phase 4 (next)
+- Rate sheet import from Excel
 - Nightly archive of delivered-order files (90+ days) from R2 to Google Drive
 - WhatsApp order updates (reuse the existing bot)
-- Staff logins with roles; refunds from admin via Razorpay API
+- Staff logins with roles (production / accounts); refunds from admin via Razorpay
+- Blog / SEO pages, sitemap
 
 ## Deploy (₹0 to start)
 

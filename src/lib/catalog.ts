@@ -1,4 +1,4 @@
-import type { Product, QtyTier } from "./types";
+import type { Category, Product, QtyTier } from "./types";
 
 // NOTE: All rupee rates below are STARTER PLACEHOLDERS modelled on typical Indian online-print pricing.
 // Replace them with the business's real rate sheet before launch. HSN codes and GST rates must be
@@ -29,17 +29,19 @@ const sides = {
   ],
 };
 
-export const CATEGORIES = [
+// Seed data: copied into the database on first run, then edited from /admin/products.
+export const SEED_CATEGORIES: Category[] = [
   { id: "business-cards", name: "Business Cards", blurb: "Standard, premium and textured cards" },
   { id: "stickers-labels", name: "Stickers & Labels", blurb: "Die-cut, round, sheet and product labels" },
   { id: "marketing", name: "Marketing Materials", blurb: "Flyers, brochures and posters" },
   { id: "stationery", name: "Business Stationery", blurb: "Letterheads, envelopes, bill books" },
   { id: "books", name: "Books & Binding", blurb: "Perfect binding, booklets, thesis" },
+  { id: "documents", name: "Document & Plan Printing", blurb: "Per-page printing, thesis binding, A0–A2 plans" },
   { id: "packaging", name: "Packaging", blurb: "Custom product and gift boxes" },
   { id: "signage", name: "Flex & Signage", blurb: "Banners, standees, vinyl" },
-] as const;
+];
 
-export const PRODUCTS: Product[] = [
+export const SEED_PRODUCTS: Product[] = [
   {
     slug: "standard-business-cards",
     name: "Standard Business Cards",
@@ -644,10 +646,180 @@ export const PRODUCTS: Product[] = [
       qtyTiers: smallRunTiers,
     },
   },
-];
 
-export const getProduct = (slug: string) => PRODUCTS.find((p) => p.slug === slug);
-export const categoryName = (id: string) => CATEGORIES.find((c) => c.id === id)?.name ?? id;
+  {
+    slug: "document-printing",
+    name: "Document Printing",
+    category: "documents",
+    tagline: "Reports, notes and manuals — black & white or colour, per page",
+    description:
+      "Upload your PDF and we print it on crisp 75 GSM copier paper. Choose single or double side, colour only where you need it, and add stapling or spiral binding.",
+    hsn: "4911",
+    gstRate: 18,
+    moq: 1,
+    qtyPresets: [1, 2, 5, 10, 25],
+    dispatchDays: "1–2 working days",
+    weightPerUnitG: 120,
+    art: "letter",
+    options: [
+      {
+        id: "size",
+        label: "Paper size",
+        choices: [
+          { id: "a4", label: "A4" },
+          { id: "a3", label: "A3" },
+        ],
+      },
+      {
+        id: "color",
+        label: "Print",
+        choices: [
+          { id: "bw", label: "Black & white" },
+          { id: "color", label: "Colour" },
+        ],
+      },
+      {
+        id: "paper",
+        label: "Paper",
+        choices: [
+          { id: "copier75", label: "75 GSM Copier" },
+          { id: "bond100", label: "100 GSM Bond", hint: "Thicker, premium feel" },
+        ],
+      },
+      {
+        id: "binding",
+        label: "Finishing",
+        choices: [
+          { id: "loose", label: "Loose sheets" },
+          { id: "staple", label: "Corner stapled" },
+          { id: "spiral", label: "Spiral binding" },
+        ],
+      },
+    ],
+    pricing: {
+      model: "book",
+      minPages: 1,
+      maxPages: 1000,
+      bwRates: {
+        a4: [
+          { minPages: 1, maxPages: 100, rate: 1.5 },
+          { minPages: 101, maxPages: 1000, rate: 1.2 },
+        ],
+        a3: [
+          { minPages: 1, maxPages: 100, rate: 3 },
+          { minPages: 101, maxPages: 1000, rate: 2.5 },
+        ],
+      },
+      colorAddon: { a4: 6.5, a3: 13 },
+      paperAddon: { copier75: 0, bond100: 0.6 },
+      binding: { a4: { loose: 0, staple: 2, spiral: 35 }, a3: { loose: 0, staple: 3, spiral: 60 } },
+      copyTiers: smallRunTiers,
+    },
+  },
+  {
+    slug: "thesis-binding",
+    name: "Thesis & Project Binding",
+    category: "documents",
+    tagline: "University-ready hard bound and spiral thesis copies",
+    description:
+      "Printed and bound to university format with gold or silver foil lettering on the hard cover. Spiral and soft-bound options for drafts and project reports.",
+    hsn: "4911",
+    gstRate: 18,
+    moq: 1,
+    qtyPresets: [1, 2, 3, 5, 10],
+    dispatchDays: "2–3 working days",
+    weightPerUnitG: 450,
+    art: "book",
+    featured: true,
+    options: [
+      { id: "size", label: "Size", choices: [{ id: "a4", label: "A4" }] },
+      {
+        id: "color",
+        label: "Inner pages",
+        choices: [
+          { id: "bw", label: "Black & white" },
+          { id: "color", label: "Full colour" },
+        ],
+      },
+      {
+        id: "paper",
+        label: "Paper",
+        choices: [
+          { id: "bond80", label: "80 GSM Bond" },
+          { id: "bond100", label: "100 GSM Executive bond" },
+        ],
+      },
+      {
+        id: "binding",
+        label: "Binding",
+        choices: [
+          { id: "hard_gold", label: "Hard bound, gold foil" },
+          { id: "hard_silver", label: "Hard bound, silver foil" },
+          { id: "soft", label: "Soft bound" },
+          { id: "spiral", label: "Spiral with clear cover" },
+        ],
+      },
+    ],
+    pricing: {
+      model: "book",
+      minPages: 20,
+      maxPages: 600,
+      bwRates: { a4: [{ minPages: 1, maxPages: 600, rate: 1.5 }] },
+      colorAddon: { a4: 6.5 },
+      paperAddon: { bond80: 0, bond100: 0.4 },
+      binding: { a4: { hard_gold: 350, hard_silver: 350, soft: 90, spiral: 45 } },
+      copyTiers: smallRunTiers,
+    },
+  },
+  {
+    slug: "plan-printing",
+    name: "A0–A2 Plan Printing",
+    category: "documents",
+    tagline: "Architectural and engineering drawings, sharp to the last line",
+    description:
+      "Large-format plotting for CAD drawings, site plans and layouts on bond or tracing paper. Line drawings and full-colour renders.",
+    hsn: "4911",
+    gstRate: 18,
+    moq: 1,
+    qtyPresets: [1, 5, 10, 25, 50],
+    dispatchDays: "1–2 working days",
+    weightPerUnitG: 60,
+    art: "flyer",
+    options: [
+      {
+        id: "size",
+        label: "Sheet size",
+        choices: [
+          { id: "a0", label: "A0", hint: "841 × 1189 mm" },
+          { id: "a1", label: "A1", hint: "594 × 841 mm" },
+          { id: "a2", label: "A2", hint: "420 × 594 mm" },
+        ],
+      },
+      {
+        id: "paper",
+        label: "Media",
+        choices: [
+          { id: "bond", label: "80 GSM Plotter bond" },
+          { id: "tracing", label: "Tracing paper" },
+        ],
+      },
+      {
+        id: "print",
+        label: "Print type",
+        choices: [
+          { id: "line", label: "Line drawing" },
+          { id: "color", label: "Colour / image render" },
+        ],
+      },
+    ],
+    pricing: {
+      model: "unit",
+      base: { a0: { bond: 60, tracing: 110 }, a1: { bond: 35, tracing: 65 }, a2: { bond: 20, tracing: 38 } },
+      addons: { print: { line: 0, color: 90 } },
+      qtyTiers: smallRunTiers,
+    },
+  },
+];
 
 /** Default selection = first choice in every group + first qty preset (and 100 pages for books). */
 export function defaultSelection(p: Product) {
@@ -660,8 +832,8 @@ export function defaultSelection(p: Product) {
 }
 
 /** Human-readable summary of a configured line, e.g. "Standard · 350 GSM Matt · Both sides". */
-export function describeSelection(sel: { slug: string; options: Record<string, string>; pages?: number }) {
-  const p = getProduct(sel.slug);
+export function describeSelection(sel: { slug: string; options: Record<string, string>; pages?: number }, products: Product[]) {
+  const p = products.find((x) => x.slug === sel.slug);
   if (!p) return "";
   const parts = p.options.map((g) => g.choices.find((c) => c.id === sel.options[g.id])?.label).filter(Boolean) as string[];
   if (p.pricing.model === "book" && sel.pages) parts.push(`${sel.pages} pages`);

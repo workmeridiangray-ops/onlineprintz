@@ -60,6 +60,8 @@ export const orders = sqliteTable(
     taxTotal: real("tax_total").notNull(),
     total: real("total").notNull(),
     weightKg: real("weight_kg").notNull(),
+    couponCode: text("coupon_code"),
+    discount: real("discount").notNull().default(0),
     razorpayOrderId: text("razorpay_order_id"),
     razorpayPaymentId: text("razorpay_payment_id"),
     invoiceNumber: text("invoice_number"),
@@ -101,6 +103,69 @@ export const orderEvents = sqliteTable("order_events", {
   createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
 });
 
+export const settings = sqliteTable("settings", {
+  key: text("key").primaryKey(),
+  value: text("value").notNull(), // JSON
+});
+
+export const categories = sqliteTable("categories", {
+  id: text("id").primaryKey(),
+  name: text("name").notNull(),
+  blurb: text("blurb").notNull(),
+  image: text("image"),
+  sortOrder: integer("sort_order").notNull(),
+});
+
+export const products = sqliteTable("products", {
+  slug: text("slug").primaryKey(),
+  category: text("category").notNull(),
+  data: text("data").notNull(), // full Product JSON (options, pricing, images…)
+  active: integer("active", { mode: "boolean" }).notNull(),
+  sortOrder: integer("sort_order").notNull(),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).notNull(),
+});
+
+export const coupons = sqliteTable("coupons", {
+  code: text("code").primaryKey(),
+  type: text("type").$type<"percent" | "flat">().notNull(),
+  value: real("value").notNull(),
+  minSubtotal: real("min_subtotal").notNull().default(0),
+  maxDiscount: real("max_discount"),
+  description: text("description"),
+  startsAt: integer("starts_at", { mode: "timestamp" }),
+  endsAt: integer("ends_at", { mode: "timestamp" }),
+  usageLimit: integer("usage_limit"),
+  usedCount: integer("used_count").notNull().default(0),
+  perCustomerOnce: integer("per_customer_once", { mode: "boolean" }).notNull().default(false),
+  active: integer("active", { mode: "boolean" }).notNull(),
+  createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
+});
+
+export const ENQUIRY_STATUSES = ["new", "quoted", "won", "closed"] as const;
+export const enquiries = sqliteTable("enquiries", {
+  id: integer("id").primaryKey({ autoIncrement: true }),
+  type: text("type").$type<"quote" | "contact">().notNull(),
+  name: text("name").notNull(),
+  email: text("email").notNull(),
+  phone: text("phone").notNull(),
+  company: text("company"),
+  product: text("product"),
+  quantity: text("quantity"),
+  message: text("message").notNull(),
+  fileKey: text("file_key"),
+  fileName: text("file_name"),
+  status: text("status").$type<(typeof ENQUIRY_STATUSES)[number]>().notNull(),
+  notes: text("notes"),
+  createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
+});
+
+export const loginCodes = sqliteTable("login_codes", {
+  email: text("email").primaryKey(),
+  codeHash: text("code_hash").notNull(),
+  expiresAt: integer("expires_at", { mode: "timestamp" }).notNull(),
+  attempts: integer("attempts").notNull().default(0),
+});
+
 export const counters = sqliteTable("counters", {
   name: text("name").primaryKey(),
   value: integer("value").notNull(),
@@ -109,7 +174,7 @@ export const counters = sqliteTable("counters", {
 // Plain SQL kept in step with the tables above; run once per process (CREATE IF NOT EXISTS is idempotent).
 export const SCHEMA_SQL = `
 CREATE TABLE IF NOT EXISTS customers (id INTEGER PRIMARY KEY AUTOINCREMENT, email TEXT NOT NULL UNIQUE, name TEXT NOT NULL, phone TEXT NOT NULL, company TEXT, gstin TEXT, created_at INTEGER NOT NULL);
-CREATE TABLE IF NOT EXISTS orders (id INTEGER PRIMARY KEY AUTOINCREMENT, number TEXT NOT NULL UNIQUE, access_token TEXT NOT NULL, customer_id INTEGER NOT NULL, status TEXT NOT NULL, name TEXT NOT NULL, email TEXT NOT NULL, phone TEXT NOT NULL, company TEXT, gstin TEXT, address TEXT NOT NULL, city TEXT NOT NULL, state TEXT NOT NULL, pincode TEXT NOT NULL, subtotal REAL NOT NULL, shipping REAL NOT NULL, tax_json TEXT NOT NULL, tax_total REAL NOT NULL, total REAL NOT NULL, weight_kg REAL NOT NULL, razorpay_order_id TEXT, razorpay_payment_id TEXT, invoice_number TEXT, shiprocket_order_id TEXT, awb TEXT, courier TEXT, tracking_url TEXT, created_at INTEGER NOT NULL, paid_at INTEGER);
+CREATE TABLE IF NOT EXISTS orders (id INTEGER PRIMARY KEY AUTOINCREMENT, number TEXT NOT NULL UNIQUE, access_token TEXT NOT NULL, customer_id INTEGER NOT NULL, status TEXT NOT NULL, name TEXT NOT NULL, email TEXT NOT NULL, phone TEXT NOT NULL, company TEXT, gstin TEXT, address TEXT NOT NULL, city TEXT NOT NULL, state TEXT NOT NULL, pincode TEXT NOT NULL, subtotal REAL NOT NULL, shipping REAL NOT NULL, tax_json TEXT NOT NULL, tax_total REAL NOT NULL, total REAL NOT NULL, weight_kg REAL NOT NULL, coupon_code TEXT, discount REAL NOT NULL DEFAULT 0, razorpay_order_id TEXT, razorpay_payment_id TEXT, invoice_number TEXT, shiprocket_order_id TEXT, awb TEXT, courier TEXT, tracking_url TEXT, created_at INTEGER NOT NULL, paid_at INTEGER);
 CREATE INDEX IF NOT EXISTS orders_status_idx ON orders(status);
 CREATE INDEX IF NOT EXISTS orders_rzp_idx ON orders(razorpay_order_id);
 CREATE TABLE IF NOT EXISTS order_items (id INTEGER PRIMARY KEY AUTOINCREMENT, order_id INTEGER NOT NULL, slug TEXT NOT NULL, name TEXT NOT NULL, options_json TEXT NOT NULL, summary TEXT NOT NULL, quantity INTEGER NOT NULL, pages INTEGER, unit_price REAL NOT NULL, subtotal REAL NOT NULL, hsn TEXT NOT NULL, gst_rate REAL NOT NULL, file_key TEXT, file_name TEXT, file_status TEXT NOT NULL, file_note TEXT);
@@ -117,4 +182,16 @@ CREATE INDEX IF NOT EXISTS order_items_order_idx ON order_items(order_id);
 CREATE TABLE IF NOT EXISTS order_events (id INTEGER PRIMARY KEY AUTOINCREMENT, order_id INTEGER NOT NULL, type TEXT NOT NULL, message TEXT NOT NULL, actor TEXT NOT NULL, created_at INTEGER NOT NULL);
 CREATE INDEX IF NOT EXISTS order_events_order_idx ON order_events(order_id);
 CREATE TABLE IF NOT EXISTS counters (name TEXT PRIMARY KEY, value INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS categories (id TEXT PRIMARY KEY, name TEXT NOT NULL, blurb TEXT NOT NULL, image TEXT, sort_order INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS products (slug TEXT PRIMARY KEY, category TEXT NOT NULL, data TEXT NOT NULL, active INTEGER NOT NULL, sort_order INTEGER NOT NULL, updated_at INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS coupons (code TEXT PRIMARY KEY, type TEXT NOT NULL, value REAL NOT NULL, min_subtotal REAL NOT NULL DEFAULT 0, max_discount REAL, description TEXT, starts_at INTEGER, ends_at INTEGER, usage_limit INTEGER, used_count INTEGER NOT NULL DEFAULT 0, per_customer_once INTEGER NOT NULL DEFAULT 0, active INTEGER NOT NULL, created_at INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS enquiries (id INTEGER PRIMARY KEY AUTOINCREMENT, type TEXT NOT NULL, name TEXT NOT NULL, email TEXT NOT NULL, phone TEXT NOT NULL, company TEXT, product TEXT, quantity TEXT, message TEXT NOT NULL, file_key TEXT, file_name TEXT, status TEXT NOT NULL, notes TEXT, created_at INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS login_codes (email TEXT PRIMARY KEY, code_hash TEXT NOT NULL, expires_at INTEGER NOT NULL, attempts INTEGER NOT NULL DEFAULT 0);
 `;
+
+/** Column additions for databases created by an earlier version. Each is tried once; "duplicate column" is ignored. */
+export const MIGRATIONS = [
+  "ALTER TABLE orders ADD COLUMN coupon_code TEXT",
+  "ALTER TABLE orders ADD COLUMN discount REAL NOT NULL DEFAULT 0",
+];

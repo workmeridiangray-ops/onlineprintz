@@ -87,3 +87,36 @@ export async function sendOrderEmail(kind: Kind, o: FullOrder, extra?: Record<st
   if (!res.ok) throw new Error(`Brevo ${res.status}: ${await res.text()}`);
   return res.json();
 }
+
+/** Plain notification to the team inbox (new quote requests, contact messages). */
+export async function notifyTeam(subject: string, html: string) {
+  const to = process.env.TEAM_NOTIFY_EMAIL || process.env.MAIL_FROM_EMAIL;
+  if (!API_KEY || !to) {
+    console.log(`[email:demo] to=team subject="${subject}"`);
+    return { demo: true };
+  }
+  const res = await fetch("https://api.brevo.com/v3/smtp/email", {
+    method: "POST",
+    headers: { "api-key": API_KEY, "Content-Type": "application/json", accept: "application/json" },
+    body: JSON.stringify({ sender: { email: FROM_EMAIL, name: FROM_NAME }, to: [{ email: to }], subject, htmlContent: html }),
+  });
+  if (!res.ok) throw new Error(`Brevo ${res.status}`);
+  return res.json();
+}
+
+/** One-time sign-in code for customer accounts. */
+export async function sendLoginCode(email: string, code: string) {
+  const subject = `${code} is your Online Printz sign-in code`;
+  if (!API_KEY) {
+    console.log(`[email:demo] to=${email} subject="${subject}"`);
+    return { demo: true };
+  }
+  const html = `<div style="font-family:Arial,sans-serif;color:#071B3A;max-width:480px;margin:auto;padding:24px"><h2 style="margin:0 0 8px">Your sign-in code</h2><p style="font-size:32px;letter-spacing:8px;font-weight:bold;margin:16px 0;color:#087FF5">${code}</p><p style="color:#5B6B82">Valid for 10 minutes. If you didn't request this, you can ignore this email.</p></div>`;
+  const res = await fetch("https://api.brevo.com/v3/smtp/email", {
+    method: "POST",
+    headers: { "api-key": API_KEY, "Content-Type": "application/json", accept: "application/json" },
+    body: JSON.stringify({ sender: { email: FROM_EMAIL, name: FROM_NAME }, to: [{ email }], subject, htmlContent: html }),
+  });
+  if (!res.ok) throw new Error(`Brevo ${res.status}`);
+  return res.json();
+}

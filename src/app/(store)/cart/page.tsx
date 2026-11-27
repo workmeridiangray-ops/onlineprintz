@@ -3,15 +3,17 @@
 import Link from "next/link";
 import { useMemo } from "react";
 import { useCart } from "@/lib/cart";
-import { describeSelection, getProduct } from "@/lib/catalog";
+import { describeSelection } from "@/lib/catalog";
+import { useStore } from "@/lib/store-context";
 import { priceOrder } from "@/lib/order";
 import { inr } from "@/lib/pricing";
-import { ProductArt } from "@/components/ProductArt";
+import { ProductVisual } from "@/components/ProductVisual";
 import { OrderSummary } from "@/components/OrderSummary";
 
 export default function CartPage() {
-  const { lines, remove, ready } = useCart();
-  const totals = useMemo(() => priceOrder(lines), [lines]);
+  const { lines, remove, ready, coupon } = useCart();
+  const { products, settings } = useStore();
+  const totals = useMemo(() => priceOrder(lines, settings.storeState, { products, settings, coupon }), [lines, products, settings, coupon]);
 
   if (!ready) return <div className="mx-auto max-w-7xl px-5 py-16" />;
 
@@ -30,17 +32,17 @@ export default function CartPage() {
       <div className="mt-8 grid gap-8 lg:grid-cols-[1fr_380px]">
         <ul className="space-y-4">
           {totals.lines.map((l) => {
-            const p = getProduct(l.slug);
+            const p = products.find((x) => x.slug === l.slug);
             return (
               <li key={l.id} className="card flex gap-5 p-4">
                 <div className="h-24 w-32 shrink-0 overflow-hidden rounded-xl bg-ice">
-                  {p && <ProductArt art={p.art} slug={`cart-${l.id}`} />}
+                  {p && <ProductVisual product={p} />}
                 </div>
                 <div className="flex-1">
                   <div className="flex items-start justify-between gap-4">
                     <div>
                       <Link href={`/products/${l.slug}`} className="font-semibold hover:text-electric">{l.name}</Link>
-                      <p className="mt-1 text-sm text-muted">{describeSelection(l)}</p>
+                      <p className="mt-1 text-sm text-muted">{describeSelection(l, products)}</p>
                     </div>
                     <div className="text-right font-bold">{inr(l.subtotal)}</div>
                   </div>
@@ -62,7 +64,7 @@ export default function CartPage() {
             <Link href="/checkout" className={`btn-primary w-full !py-3.5 ${totals.valid ? "" : "pointer-events-none opacity-50"}`}>
               Proceed to checkout
             </Link>
-            <p className="mt-3 text-center text-xs text-muted">GST shown for delivery within the store&apos;s state. Final split is set by your delivery address.</p>
+            <p className="mt-3 text-center text-xs text-muted">GST shown for delivery within {settings.city}&apos;s state. The final split is set by your delivery address.</p>
           </OrderSummary>
         </div>
       </div>

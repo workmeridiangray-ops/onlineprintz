@@ -5,14 +5,7 @@ import { PDFDocument, StandardFonts, rgb, type PDFFont, type PDFPage } from "pdf
 import type { FullOrder } from "./orders";
 import { stateName } from "@/lib/checkout-schema";
 
-// Seller details come from env so the invoice matches the GST registration exactly.
-const SELLER = {
-  name: process.env.SELLER_LEGAL_NAME || "Online Printz",
-  address: process.env.SELLER_ADDRESS || "Address not set — add SELLER_ADDRESS",
-  gstin: process.env.SELLER_GSTIN || "GSTIN not set",
-  email: process.env.SELLER_EMAIL || "support@onlineprintz.in",
-  state: process.env.NEXT_PUBLIC_STORE_STATE || "MH",
-};
+import { getSettings } from "./store";
 
 const NAVY = rgb(7 / 255, 27 / 255, 58 / 255);
 const BLUE = rgb(8 / 255, 127 / 255, 245 / 255);
@@ -39,6 +32,15 @@ function wrap(text: string, font: PDFFont, size: number, width: number) {
 }
 
 export async function renderInvoice(o: FullOrder) {
+  // Seller details come from admin Settings so the invoice matches the GST registration exactly.
+  const st = await getSettings();
+  const SELLER = {
+    name: st.legalName,
+    address: [st.address, st.city, `${stateName(st.state)}${st.pincode ? " - " + st.pincode : ""}`].filter(Boolean).join(", "),
+    gstin: st.gstin || "GSTIN pending registration",
+    email: [st.email, st.phone].filter(Boolean).join(" - "),
+    state: st.state,
+  };
   const pdf = await PDFDocument.create();
   pdf.setTitle(`Tax Invoice ${o.invoiceNumber}`);
   const page: PDFPage = pdf.addPage([595.28, 841.89]); // A4
@@ -149,7 +151,8 @@ export async function renderInvoice(o: FullOrder) {
   y -= 6;
   const taxes: { label: string; amount: number }[] = JSON.parse(o.taxJson);
   const rows: [string, string, boolean][] = [
-    ["Taxable value", money(o.subtotal + o.shipping), false],
+    ...(o.discount ? ([["Item total", money(o.subtotal), false], [`Discount${o.couponCode ? ` (${o.couponCode})` : ""}`, `- ${money(o.discount)}`, false]] as [string, string, boolean][]) : []),
+    ["Taxable value", money(o.subtotal - o.discount + o.shipping), false],
     ...taxes.map((t) => [t.label, money(t.amount), false] as [string, string, boolean]),
     ["Total (incl. GST)", money(o.total), true],
   ];

@@ -3,7 +3,13 @@ import { NextResponse } from "next/server";
 import { checkPassword, endSession, isAdmin, startSession } from "@/lib/server/admin-auth";
 import { addNote, getOrder, setItemFile, setShipment, setStatus } from "@/lib/server/orders";
 import { ORDER_STATUSES, type OrderStatus } from "@/lib/server/schema";
-import { downloadUrl, localPath } from "@/lib/server/storage";
+import { downloadUrl, localPath, newKey, uploadUrl, validateImage } from "@/lib/server/storage";
+import { loadCatalog, saveCategories, saveProduct, saveSettings, DEFAULT_SETTINGS, type BusinessSettings } from "@/lib/server/store";
+import { validateProduct } from "@/lib/server/validate-product";
+import { saveCoupon, setCouponActive, updateEnquiry } from "@/lib/server/admin-data";
+import { gstReportCsv } from "@/lib/server/reports";
+import { GST_STATE_CODES, INDIAN_STATES } from "@/lib/gst";
+import type { Category, Product } from "@/lib/types";
 import { assignAwb, createShipment, shiprocketEnabled } from "@/lib/server/shiprocket";
 import { stateName } from "@/lib/checkout-schema";
 
@@ -23,6 +29,65 @@ export async function POST(req: Request, { params }: { params: Promise<{ action:
   if (parts[0] === "logout") {
     await endSession();
     return NextResponse.json({ ok: true });
+  }
+
+  try {
+    switch (parts.join("/")) {
+      case "media/sign": {
+        const name = String(body.name ?? "");
+        const err = validateImage(name, Number(body.size));
+        if (err) return bad(err);
+        const key = newKey(name, "media");
+        const type = String(body.type || "image/jpeg");
+        return NextResponse.json({ key, url: await uploadUrl(key, type), contentType: type });
+      }
+      case "products/save": {
+        const prod = body.product as Product;
+        const cat = await loadCatalog();
+        const err = validateProduct(prod, cat.categories);
+        if (err) return bad(err);
+        const exists = cat.products.some((x) => x.slug === prod.slug);
+        if (body.isNew && exists) return bad("A product with this URL already exists");
+        if (!body.isNew && !exists) return bad("Product not found", 404);
+        // Only media keys we issued may be attached as images.
+        prod.images = (prod.images ?? []).filter((k) => typeof k === "string" && /^media\/[\w\-./]+$/.test(k) && !k.includes("..")).slice(0, 12);
+        await saveProduct(prod, { isNew: !!body.isNew });
+        return NextResponse.json({ ok: true });
+      }
+      case "categories/save": {
+        const list = (body.categories as Category[]) ?? [];
+        if (!list.length || list.some((c) => !/^[a-z0-9-]+$/.test(c.id) || !c.name?.trim())) return bad("Each category needs a name");
+        await saveCategories(list.map((c) => ({ id: c.id, name: c.name.trim().slice(0, 60), blurb: String(c.blurb ?? "").slice(0, 140), image: c.image })));
+        return NextResponse.json({ ok: true });
+      }
+      case "settings/save": {
+        const s = { ...DEFAULT_SETTINGS, ...(body.settings as BusinessSettings) };
+        s.gstin = String(s.gstin ?? "").toUpperCase().trim();
+        if (s.gstin) {
+          if (!/^\d{2}[A-Z]{5}\d{4}[A-Z][1-9A-Z]Z[0-9A-Z]$/.test(s.gstin)) return bad("GSTIN format looks wrong (15 characters, e.g. 19ABCDE1234F1Z5)");
+          const st = GST_STATE_CODES[s.gstin.slice(0, 2)];
+          if (st && st !== s.state) return bad(`This GSTIN is registered in ${INDIAN_STATES.find((x) => x.code === st)?.name}. Set the business state to match.`);
+        }
+        if (!INDIAN_STATES.some((x) => x.code === s.state)) return bad("Choose the business state");
+        if (!s.legalName?.trim() || !s.storeName?.trim()) return bad("Business name is required");
+        s.freeShippingAbove = Math.max(0, Number(s.freeShippingAbove) || 0);
+        s.flatShipping = Math.max(0, Number(s.flatShipping) || 0);
+        s.invoicePrefix = String(s.invoicePrefix || "OPZ").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 6) || "OPZ";
+        await saveSettings(s);
+        return NextResponse.json({ ok: true });
+      }
+      case "coupons/save":
+        await saveCoupon(body.coupon, !!body.isNew);
+        return NextResponse.json({ ok: true });
+      case "coupons/toggle":
+        await setCouponActive(String(body.code), !!body.active);
+        return NextResponse.json({ ok: true });
+      case "enquiries/update":
+        await updateEnquiry(Number(body.id), { status: body.status, notes: body.notes });
+        return NextResponse.json({ ok: true });
+    }
+  } catch (e) {
+    return bad(e instanceof Error ? e.message : "Action failed", 400);
   }
 
   if (parts[0] !== "orders" || parts.length !== 3) return bad("Unknown action", 404);
@@ -93,6 +158,23 @@ export async function POST(req: Request, { params }: { params: Promise<{ action:
 export async function GET(_req: Request, { params }: { params: Promise<{ action: string[] }> }) {
   const parts = (await params).action;
   if (!(await isAdmin())) return bad("Not signed in", 401);
+  if (parts[0] === "reports" && parts[1] === "gst.csv") {
+    const month = new URL(_req.url).searchParams.get("month") ?? new Date().toISOString().slice(0, 7);
+    if (!/^\d{4}-\d{2}$/.test(month)) return bad("Bad month");
+    const csv = await gstReportCsv(month);
+    return new NextResponse(csv, { headers: { "Content-Type": "text/csv; charset=utf-8", "Content-Disposition": `attachment; filename="gst-register-${month}.csv"` } });
+  }
+  if (parts[0] === "enquiry-file" && parts[1]) {
+    const { getEnquiry } = await import("@/lib/server/admin-data");
+    const e = await getEnquiry(Number(parts[1]));
+    if (!e?.fileKey) return bad("File not found", 404);
+    const name = e.fileName || "attachment";
+    const url = await downloadUrl(e.fileKey, name);
+    if (url) return NextResponse.redirect(url);
+    const p = localPath(e.fileKey);
+    if (!fs.existsSync(p)) return bad("File missing", 404);
+    return new NextResponse(fs.readFileSync(p), { headers: { "Content-Disposition": `attachment; filename="${name.replace(/"/g, "")}"` } });
+  }
   if (parts[0] === "files" && parts.length === 3) {
     const o = await getOrder(parts[1]);
     const item = o?.items.find((i) => i.id === Number(parts[2]));

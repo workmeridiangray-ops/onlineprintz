@@ -8,7 +8,7 @@ export async function PUT(req: Request) {
   const key = u.searchParams.get("key") ?? "";
   const exp = Number(u.searchParams.get("exp"));
   const sig = u.searchParams.get("sig") ?? "";
-  if (!key.startsWith("artwork/") || !checkLocalSignature(key, exp, sig)) return NextResponse.json({ error: "Upload link expired" }, { status: 403 });
+  if (!(key.startsWith("artwork/") || key.startsWith("media/")) || !checkLocalSignature(key, exp, sig)) return NextResponse.json({ error: "Upload link expired" }, { status: 403 });
   const body = await req.arrayBuffer();
   if (body.byteLength > MAX_BYTES) return NextResponse.json({ error: "File too large" }, { status: 413 });
   await writeLocal(key, body);

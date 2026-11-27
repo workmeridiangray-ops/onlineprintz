@@ -1,115 +1,170 @@
 import Image from "next/image";
 import Link from "next/link";
-import { CATEGORIES, PRODUCTS } from "@/lib/catalog";
+import { storeCatalog } from "@/lib/server/store";
 import { ProductCard } from "@/components/ProductCard";
 import { ProductArt } from "@/components/ProductArt";
-
-const categoryArt: Record<string, (typeof PRODUCTS)[number]["art"]> = {
-  "business-cards": "card",
-  "stickers-labels": "sticker",
-  marketing: "flyer",
-  stationery: "letter",
-  books: "book",
-  packaging: "box",
-  signage: "banner",
-};
+import { ProductVisual } from "@/components/ProductVisual";
+import { mediaUrl } from "@/lib/media";
+import { IconFileCheck, IconReceipt, IconShield, IconTruck } from "@/components/Icons";
+import type { Product } from "@/lib/types";
 
 const faqs = [
-  ["What file formats do you accept?", "Print-ready PDF is best. We also accept AI, CDR, PSD, PNG and JPG at 300 DPI with 3 mm bleed. Our team checks every file before printing and contacts you if anything needs fixing."],
+  ["What file formats do you accept?", "Print-ready PDF is best. We also accept AI, CDR, PSD, EPS, TIFF, PNG and JPG at 300 DPI with 3 mm bleed. Every file is checked by our team before printing — if anything needs fixing, we tell you exactly what."],
   ["How is the price calculated?", "You see the exact price as you choose size, paper, finish and quantity. Bigger quantities unlock bulk discounts automatically. Prices exclude GST, which is added at checkout and shown on your invoice."],
-  ["How long does delivery take?", "Each product shows its dispatch time. After dispatch, metro cities usually receive orders in 2–4 days and the rest of India in 4–7 days via our courier partners."],
-  ["Will I get a GST invoice?", "Yes. Every order gets a GST invoice with HSN codes. Add your GSTIN at checkout to claim input tax credit."],
+  ["How long does delivery take?", "Each product shows its dispatch time. After dispatch, metro cities usually receive orders in 2–4 days and the rest of India in 4–7 days."],
+  ["Will I get a GST invoice?", "Yes. Every order gets a GST tax invoice with HSN codes. Add your GSTIN at checkout to claim input tax credit."],
+  ["Can I get a quote for a large or custom job?", "Yes — for bulk runs, special sizes, finishes or packaging, send us a quote request and we'll reply within one working day."],
   ["What if something is printed wrong?", "If there's a printing or finishing defect on our side, we reprint or refund. Report it within 7 days of delivery with a photo."],
 ];
 
-export default function Home() {
-  const featured = PRODUCTS.filter((p) => p.featured);
+export default async function Home() {
+  const { products, categories, settings } = await storeCatalog();
+  const featured = products.filter((p) => p.featured).slice(0, 6);
+  const firstOf = (cat: string) => products.find((p) => p.category === cat) as Product | undefined;
+  const cards = products.find((p) => p.slug === "standard-business-cards");
+
   return (
     <>
       {/* Hero */}
-      <section className="relative overflow-hidden bg-navy text-white">
-        <div className="pointer-events-none absolute -right-40 -top-40 h-[520px] w-[520px] rounded-full bg-electric/30 blur-[120px]" />
-        <div className="pointer-events-none absolute -bottom-52 left-10 h-[420px] w-[420px] rounded-full bg-ocean/20 blur-[120px]" />
-        <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 py-20 md:grid-cols-[1.1fr_0.9fr] md:py-28">
+      <section className="grain relative overflow-hidden bg-navy text-white">
+        <div className="pointer-events-none absolute -right-40 -top-48 h-[560px] w-[560px] rounded-full bg-electric/35 blur-[130px]" />
+        <div className="pointer-events-none absolute -bottom-56 left-0 h-[440px] w-[440px] rounded-full bg-ocean/20 blur-[130px]" />
+        <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-5 py-20 md:grid-cols-[1.1fr_0.9fr] md:py-28">
           <div>
             <p className="tracking-brand text-[11px] font-semibold text-ocean">PREMIUM PRINTING. MADE EASY.</p>
-            <h1 className="mt-5 text-4xl font-extrabold leading-[1.05] tracking-tight md:text-6xl">
+            <h1 className="mt-6 text-[2.6rem] font-extrabold leading-[1.04] tracking-tight md:text-[4.2rem]">
               Print that makes your brand look <span className="text-gradient">sharp.</span>
             </h1>
-            <p className="mt-6 max-w-xl text-lg text-white/70">
-              Business cards, stickers, packaging, books and banners. Pick your options, see your exact price instantly, and get it delivered anywhere in India.
+            <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/70">
+              Business cards, stickers, packaging, books and banners. Choose your options, see the exact price instantly, and we&apos;ll print and deliver it anywhere in India.
             </p>
-            <div className="mt-9 flex flex-wrap gap-3">
+            <div className="mt-10 flex flex-wrap gap-3">
               <Link href="/products" className="btn-primary !px-7 !py-3.5 !text-base">Start an order</Link>
-              <Link href="/products/standard-business-cards" className="inline-flex items-center rounded-xl border border-white/20 px-7 py-3.5 font-semibold text-white transition hover:border-ocean hover:text-ocean">
-                Business cards from ₹189
+              <Link href="/quote" className="inline-flex items-center rounded-xl border border-white/20 px-7 py-3.5 font-semibold text-white transition hover:border-ocean hover:text-ocean">
+                Get a bulk quote
               </Link>
             </div>
-            <dl className="mt-12 grid max-w-lg grid-cols-3 gap-6 border-t border-white/10 pt-8">
-              {[["Instant", "pricing"], ["GST", "invoice"], ["Pan-India", "delivery"]].map(([a, b]) => (
+            <dl className="mt-14 grid max-w-lg grid-cols-3 gap-6 border-t border-white/10 pt-8">
+              {[["Instant", "transparent pricing"], ["Hand-checked", "every file"], ["Pan-India", "tracked delivery"]].map(([a, b]) => (
                 <div key={a}>
-                  <dt className="text-xl font-bold">{a}</dt>
-                  <dd className="text-sm text-white/60">{b}</dd>
+                  <dt className="text-lg font-bold">{a}</dt>
+                  <dd className="text-[13px] text-white/55">{b}</dd>
                 </div>
               ))}
             </dl>
           </div>
-          <div className="relative mx-auto aspect-square w-full max-w-[460px]">
-            <div className="absolute inset-6 rounded-[40px] bg-gradient-to-br from-white/10 to-white/0 ring-1 ring-white/10" />
-            <Image src="/brand/app-icon.png" alt="Online Printz" width={270} height={262} className="absolute left-1/2 top-1/2 w-[58%] -translate-x-1/2 -translate-y-1/2 drop-shadow-[0_30px_60px_rgba(8,127,245,0.45)]" priority />
-            <div className="absolute -left-2 top-8 w-40 rotate-[-8deg] rounded-2xl bg-white p-2 shadow-2xl">
-              <ProductArt art="card" slug="hero-card" />
+          <div className="relative mx-auto aspect-square w-full max-w-[470px]">
+            <div className="absolute inset-6 rounded-[44px] bg-gradient-to-br from-white/12 to-white/0 ring-1 ring-white/10" />
+            <Image src="/brand/app-icon.png" alt="Online Printz" width={270} height={262} className="absolute left-1/2 top-1/2 w-[56%] -translate-x-1/2 -translate-y-1/2 drop-shadow-[0_30px_60px_rgba(8,127,245,0.5)]" priority />
+            <div className="absolute -left-3 top-8 w-44 rotate-[-8deg] overflow-hidden rounded-2xl bg-white p-1.5 shadow-2xl">
+              <div className="aspect-[16/11] overflow-hidden rounded-xl">{cards ? <ProductVisual product={cards} priority /> : <ProductArt art="card" slug="hero-card" />}</div>
             </div>
-            <div className="absolute -right-2 bottom-6 w-40 rotate-[6deg] rounded-2xl bg-white p-2 shadow-2xl">
-              <ProductArt art="box" slug="hero-box" />
+            <div className="absolute -right-3 bottom-6 w-44 rotate-[6deg] overflow-hidden rounded-2xl bg-white p-1.5 shadow-2xl">
+              <div className="aspect-[16/11] overflow-hidden rounded-xl studio"><ProductArt art="box" slug="hero-box" /></div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Trust strip */}
+      <section className="relative z-10 mx-auto -mt-10 max-w-7xl px-5">
+        <div className="card grid divide-y divide-line/70 sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
+          {[
+            [IconFileCheck, "Free file check", "A specialist reviews every file before it prints"],
+            [IconReceipt, "GST invoice", "HSN-coded tax invoice for input credit"],
+            [IconShield, "Secure payments", "UPI, cards & netbanking via Razorpay"],
+            [IconTruck, "Tracked delivery", `Free above ₹${settings.freeShippingAbove.toLocaleString("en-IN")}, pan-India`],
+          ].map(([Icon, t, d]) => {
+            const I = Icon as typeof IconShield;
+            return (
+              <div key={t as string} className="flex items-start gap-4 p-6">
+                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-electric/8 text-electric ring-1 ring-electric/15"><I /></span>
+                <div>
+                  <div className="text-sm font-bold">{t as string}</div>
+                  <div className="mt-0.5 text-[13px] leading-snug text-muted">{d as string}</div>
+                </div>
+              </div>
+            );
+          })}
         </div>
       </section>
 
       {/* Categories */}
-      <section className="mx-auto max-w-7xl px-5 pt-20">
-        <div className="flex items-end justify-between">
+      <section className="mx-auto max-w-7xl px-5 pt-24">
+        <div className="flex items-end justify-between gap-6">
           <div>
-            <p className="tracking-brand text-[11px] font-semibold text-electric">SHOP BY CATEGORY</p>
-            <h2 className="mt-2 text-3xl font-extrabold tracking-tight">Everything your business prints</h2>
+            <p className="eyebrow">Shop by category</p>
+            <h2 className="mt-3 text-3xl font-extrabold tracking-tight md:text-4xl">Everything your business prints</h2>
           </div>
-          <Link href="/products" className="hidden text-sm font-semibold text-electric sm:block">View all →</Link>
+          <Link href="/products" className="hidden text-sm font-semibold text-electric sm:block">View all products →</Link>
         </div>
-        <div className="mt-8 grid grid-cols-2 gap-4 md:grid-cols-4 lg:grid-cols-7">
-          {CATEGORIES.map((c) => (
-            <Link key={c.id} href={`/products?category=${c.id}`} className="card group p-3 text-center transition hover:border-electric/50">
-              <div className="aspect-square rounded-xl bg-ice">
-                <ProductArt art={categoryArt[c.id]} slug={`cat-${c.id}`} />
-              </div>
-              <div className="mt-3 text-sm font-semibold group-hover:text-electric">{c.name}</div>
-            </Link>
-          ))}
+        <div className="mt-10 grid grid-cols-2 gap-4 md:grid-cols-4">
+          {categories.map((c) => {
+            const p = firstOf(c.id);
+            return (
+              <Link key={c.id} href={`/products?category=${c.id}`} className="card group overflow-hidden transition hover:-translate-y-0.5 hover:border-electric/40">
+                <div className="relative m-2 aspect-[4/3] overflow-hidden rounded-xl">
+                  {c.image ? (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img src={mediaUrl(c.image)} alt={c.name} className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
+                  ) : p ? (
+                    <ProductVisual product={p} className="transition duration-500 group-hover:scale-[1.03]" />
+                  ) : null}
+                </div>
+                <div className="px-4 pb-4 pt-2">
+                  <div className="font-semibold group-hover:text-electric">{c.name}</div>
+                  <div className="mt-0.5 text-[12.5px] text-muted">{c.blurb}</div>
+                </div>
+              </Link>
+            );
+          })}
         </div>
       </section>
 
-      {/* Featured */}
-      <section className="mx-auto max-w-7xl px-5 pt-20">
-        <p className="tracking-brand text-[11px] font-semibold text-electric">BESTSELLERS</p>
-        <h2 className="mt-2 text-3xl font-extrabold tracking-tight">Most ordered this month</h2>
-        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {featured.map((p) => (
-            <ProductCard key={p.slug} product={p} />
-          ))}
+      {/* Bestsellers */}
+      {featured.length > 0 && (
+        <section className="mx-auto max-w-7xl px-5 pt-24">
+          <p className="eyebrow">Bestsellers</p>
+          <h2 className="mt-3 text-3xl font-extrabold tracking-tight md:text-4xl">Most ordered by businesses</h2>
+          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {featured.map((p) => <ProductCard key={p.slug} product={p} />)}
+          </div>
+        </section>
+      )}
+
+      {/* B2B band */}
+      <section className="mx-auto max-w-7xl px-5 pt-24">
+        <div className="grain relative overflow-hidden rounded-3xl bg-navy px-8 py-14 text-white md:px-14">
+          <div className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-electric/40 blur-[100px]" />
+          <div className="relative grid items-center gap-10 md:grid-cols-[1.3fr_1fr]">
+            <div>
+              <p className="tracking-brand text-[11px] font-semibold text-ocean">FOR TEAMS & BRANDS</p>
+              <h2 className="mt-4 text-3xl font-extrabold tracking-tight md:text-4xl">Large runs, custom sizes, special finishes.</h2>
+              <p className="mt-4 max-w-lg text-white/70">
+                Packaging for a product launch, 10,000 flyers, foil-stamped cards or a catalogue — send us the brief and get a tailored quote within one working day.
+              </p>
+            </div>
+            <div className="flex flex-col gap-3 md:items-end">
+              <Link href="/quote" className="btn-primary !px-8 !py-4 !text-base">Request a quote</Link>
+              <span className="text-sm text-white/55">Replies within 1 working day</span>
+            </div>
+          </div>
         </div>
       </section>
 
       {/* How it works */}
       <section id="how" className="mx-auto max-w-7xl px-5 pt-24">
-        <div className="card grid gap-10 overflow-hidden p-8 md:grid-cols-3 md:p-12">
+        <p className="eyebrow text-center">How it works</p>
+        <h2 className="mt-3 text-center text-3xl font-extrabold tracking-tight md:text-4xl">From idea to doorstep in three steps</h2>
+        <div className="mt-12 grid gap-5 md:grid-cols-3">
           {[
             ["01", "Configure & see your price", "Pick size, paper, finish and quantity. The price updates live, with bulk discounts applied automatically."],
-            ["02", "Upload artwork & pay", "Upload your print-ready file and pay securely by UPI, card or netbanking through Razorpay."],
-            ["03", "We print & ship", "Our team checks your file, prints it, and ships it with live tracking to your door."],
+            ["02", "Upload artwork & pay", "Upload your print-ready file and pay securely by UPI, card or netbanking."],
+            ["03", "We check, print & ship", "A specialist checks your file, we print it, and you get live tracking to your door."],
           ].map(([n, t, d]) => (
-            <div key={n}>
-              <div className="brand-gradient grid h-12 w-12 place-items-center rounded-xl text-sm font-bold text-white">{n}</div>
-              <h3 className="mt-5 text-lg font-bold">{t}</h3>
+            <div key={n} className="card p-8">
+              <div className="brand-gradient grid h-12 w-12 place-items-center rounded-xl text-sm font-bold text-white shadow-[0_10px_24px_-10px_rgba(8,127,245,0.7)]">{n}</div>
+              <h3 className="mt-6 text-lg font-bold">{t}</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted">{d}</p>
             </div>
           ))}
@@ -118,13 +173,14 @@ export default function Home() {
 
       {/* FAQ */}
       <section id="faq" className="mx-auto max-w-3xl px-5 pt-24">
-        <h2 className="text-center text-3xl font-extrabold tracking-tight">Questions, answered</h2>
-        <div className="mt-8 divide-y divide-line rounded-2xl border border-line bg-white">
+        <p className="eyebrow text-center">FAQ</p>
+        <h2 className="mt-3 text-center text-3xl font-extrabold tracking-tight md:text-4xl">Questions, answered</h2>
+        <div className="card mt-10 divide-y divide-line/70">
           {faqs.map(([q, a]) => (
-            <details key={q} className="group p-5">
-              <summary className="flex cursor-pointer list-none items-center justify-between font-semibold">
+            <details key={q} className="group p-6">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-6 font-semibold">
                 {q}
-                <span className="text-electric transition group-open:rotate-45">+</span>
+                <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full border border-line text-electric transition group-open:rotate-45">+</span>
               </summary>
               <p className="mt-3 text-sm leading-relaxed text-muted">{a}</p>
             </details>

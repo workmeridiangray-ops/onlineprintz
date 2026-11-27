@@ -2,10 +2,11 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useCart } from "@/lib/cart";
 import { describeSelection } from "@/lib/catalog";
-import { INDIAN_STATES, STORE_STATE } from "@/lib/gst";
+import { INDIAN_STATES } from "@/lib/gst";
+import { useStore } from "@/lib/store-context";
 import { priceOrder } from "@/lib/order";
 import { inr } from "@/lib/pricing";
 import { validateCustomer, type Customer } from "@/lib/checkout-schema";
@@ -31,13 +32,22 @@ function loadRazorpay() {
 type Ship = { available: boolean; etdDays?: number; courier?: string; demo?: boolean; error?: string } | null;
 
 export default function CheckoutPage() {
-  const { lines, ready, clear } = useCart();
+  const { lines, ready, clear, coupon } = useCart();
+  const { products, settings } = useStore();
   const router = useRouter();
-  const [c, setC] = useState<Customer>({ name: "", email: "", phone: "", company: "", gstin: "", address: "", city: "", state: STORE_STATE, pincode: "" });
+  const [c, setC] = useState<Customer>({ name: "", email: "", phone: "", company: "", gstin: "", address: "", city: "", state: settings.storeState, pincode: "" });
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [ship, setShip] = useState<Ship>(null);
-  const totals = useMemo(() => priceOrder(lines, c.state), [lines, c.state]);
+  const totals = useMemo(() => priceOrder(lines, c.state, { products, settings, coupon }), [lines, c.state, products, settings, coupon]);
+
+  // Signed-in customers: prefill from their last order.
+  useEffect(() => {
+    fetch("/api/account/me")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => d?.profile && setC((v) => ({ ...v, ...Object.fromEntries(Object.entries(d.profile).filter(([, x]) => x)) })))
+      .catch(() => {});
+  }, []);
 
   const set = (k: keyof Customer) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) =>
     setC((v) => ({ ...v, [k]: e.target.value }));
@@ -63,7 +73,7 @@ export default function CheckoutPage() {
     setError(null);
     setBusy(true);
     try {
-      const res = await fetch("/api/checkout/create-order", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ cart: lines, customer: c }) });
+      const res = await fetch("/api/checkout/create-order", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ cart: lines, customer: c, coupon: coupon?.code }) });
       const data = await res.json();
       if (!res.ok) throw new Error(data.error ?? "Could not start payment");
 
@@ -180,7 +190,7 @@ export default function CheckoutPage() {
                 <li key={l.id} className="flex justify-between gap-4 py-3 text-sm">
                   <div>
                     <div className="font-semibold">{l.name} × {l.quantity.toLocaleString("en-IN")}</div>
-                    <div className="text-muted">{describeSelection(l)}</div>
+                    <div className="text-muted">{describeSelection(l, products)}</div>
                   </div>
                   <div className="font-semibold">{inr(l.subtotal)}</div>
                 </li>
@@ -190,7 +200,7 @@ export default function CheckoutPage() {
         </div>
 
         <div className="lg:sticky lg:top-32 lg:self-start">
-          <OrderSummary totals={totals}>
+          <OrderSummary totals={totals} couponInput={!busy}>
             {error && <p className="mb-3 rounded-lg bg-red-50 px-3 py-2 text-sm text-red-700">{error}</p>}
             <button type="submit" className="btn-primary w-full !py-3.5 !text-base" disabled={busy || !totals.valid}>
               {busy ? "Processing…" : `Pay ${inr(totals.total)}`}

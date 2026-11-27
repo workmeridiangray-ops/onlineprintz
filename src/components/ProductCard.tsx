@@ -2,27 +2,34 @@ import Link from "next/link";
 import { defaultSelection } from "@/lib/catalog";
 import { inr, quote } from "@/lib/pricing";
 import type { Product } from "@/lib/types";
-import { ProductArt } from "./ProductArt";
+import { ProductVisual } from "./ProductVisual";
 
 export function ProductCard({ product }: { product: Product }) {
   const q = quote(product, defaultSelection(product));
   const from = q.ok ? q.subtotal : null;
+  const unit = product.pricing.model === "book" ? (product.moq === 1 ? "copy" : "copies") : "pcs";
   return (
-    <Link href={`/products/${product.slug}`} className="card group flex flex-col overflow-hidden transition hover:-translate-y-0.5 hover:border-electric/40 hover:shadow-[0_18px_40px_-20px_rgba(7,27,58,0.35)]">
-      <div className="aspect-[16/11] bg-gradient-to-br from-ice to-[#e8f1fc]">
-        <ProductArt art={product.art} slug={product.slug} />
+    <Link
+      href={`/products/${product.slug}`}
+      className="card group flex flex-col overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-electric/30 hover:shadow-[0_24px_48px_-24px_rgba(7,27,58,0.35)]"
+    >
+      <div className="relative m-2 aspect-[16/11] overflow-hidden rounded-xl">
+        <ProductVisual product={product} className="transition duration-500 group-hover:scale-[1.03]" />
+        {product.featured && (
+          <span className="absolute left-3 top-3 rounded-full bg-navy/90 px-2.5 py-1 text-[10.5px] font-semibold tracking-wide text-white backdrop-blur">
+            Bestseller
+          </span>
+        )}
       </div>
-      <div className="flex flex-1 flex-col p-5">
-        <h3 className="font-semibold">{product.name}</h3>
-        <p className="mt-1 line-clamp-2 text-sm text-muted">{product.tagline}</p>
-        <div className="mt-auto flex items-end justify-between pt-4">
+      <div className="flex flex-1 flex-col px-5 pb-5 pt-3">
+        <h3 className="text-[15px] font-semibold tracking-tight">{product.name}</h3>
+        <p className="mt-1 line-clamp-2 text-[13px] leading-relaxed text-muted">{product.tagline}</p>
+        <div className="mt-auto flex items-end justify-between border-t border-line/70 pt-4">
           <div>
-            <div className="text-[11px] uppercase tracking-wider text-muted">
-              {product.moq} {product.pricing.model === "book" ? (product.moq === 1 ? "copy" : "copies") : "pcs"} from
-            </div>
-            <div className="text-lg font-bold text-navy">{from !== null ? inr(from) : "—"}</div>
+            <div className="text-[10.5px] font-medium uppercase tracking-wider text-muted">{product.moq} {unit} from</div>
+            <div className="text-lg font-extrabold tracking-tight text-navy">{from !== null ? inr(from) : "—"}</div>
           </div>
-          <span className="text-sm font-semibold text-electric transition group-hover:translate-x-0.5">Configure →</span>
+          <span className="grid h-9 w-9 place-items-center rounded-full border border-line text-electric transition group-hover:border-electric group-hover:bg-electric group-hover:text-white">→</span>
         </div>
       </div>
     </Link>

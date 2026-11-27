@@ -29,10 +29,19 @@ export function validateFile(name: string, size: number): string | null {
   return null;
 }
 
-export function newKey(name: string) {
+export const IMAGE_EXT = ["jpg", "jpeg", "png", "webp", "avif"];
+
+export function validateImage(name: string, size: number): string | null {
+  const ext = name.split(".").pop()?.toLowerCase() ?? "";
+  if (!IMAGE_EXT.includes(ext)) return "Use JPG, PNG, WebP or AVIF images";
+  if (!size || size > 15 * 1024 * 1024) return "Images must be under 15 MB";
+  return null;
+}
+
+export function newKey(name: string, prefix: "artwork" | "media" = "artwork") {
   const ext = name.split(".").pop()!.toLowerCase();
   const d = new Date();
-  return `artwork/${d.getFullYear()}/${String(d.getMonth() + 1).padStart(2, "0")}/${crypto.randomBytes(12).toString("hex")}.${ext}`;
+  return `${prefix}/${d.getFullYear()}/${String(d.getMonth() + 1).padStart(2, "0")}/${crypto.randomBytes(12).toString("hex")}.${ext}`;
 }
 
 const sign = (key: string, exp: number) => crypto.createHmac("sha256", SECRET).update(`${key}|${exp}`).digest("hex");
@@ -49,6 +58,20 @@ export function checkLocalSignature(key: string, exp: number, sig: string) {
   const a = Buffer.from(sign(key, exp));
   const b = Buffer.from(sig);
   return a.length === b.length && crypto.timingSafeEqual(a, b);
+}
+
+/** Reads an object (used for public media in dev / without a public R2 domain). */
+export async function readObject(key: string): Promise<Uint8Array | null> {
+  if (s3) {
+    try {
+      const r = await s3.send(new GetObjectCommand({ Bucket: bucket, Key: key }));
+      return r.Body ? await r.Body.transformToByteArray() : null;
+    } catch {
+      return null;
+    }
+  }
+  const p = localPath(key);
+  return fs.existsSync(p) ? new Uint8Array(await fs.promises.readFile(p)) : null;
 }
 
 export function localPath(key: string) {
