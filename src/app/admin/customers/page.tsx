@@ -2,7 +2,6 @@ import { redirect } from "next/navigation";
 import { isAdmin } from "@/lib/server/admin-auth";
 import { listCustomers } from "@/lib/server/orders";
 import { inr } from "@/lib/pricing";
-import { AdminBar } from "@/components/admin/AdminBar";
 
 export const dynamic = "force-dynamic";
 
@@ -13,7 +12,6 @@ export default async function CustomersPage({ searchParams }: { searchParams: Pr
 
   return (
     <>
-      <AdminBar />
       <div className="mx-auto max-w-7xl px-5 py-8">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <h1 className="text-2xl font-extrabold tracking-tight">Customers</h1>

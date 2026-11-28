@@ -3,7 +3,6 @@ import { redirect } from "next/navigation";
 import { isAdmin } from "@/lib/server/admin-auth";
 import { listArtworkIssues } from "@/lib/server/orders";
 import { STATUS_LABEL } from "@/lib/server/schema";
-import { AdminBar } from "@/components/admin/AdminBar";
 
 export const dynamic = "force-dynamic";
 
@@ -16,7 +15,6 @@ export default async function ArtworkTrackerPage() {
 
   return (
     <>
-      <AdminBar />
       <div className="mx-auto max-w-7xl px-5 py-8">
         <h1 className="text-2xl font-extrabold tracking-tight">Artwork tracker</h1>
         <p className="mt-1 text-sm text-muted">{rows.length} line{rows.length === 1 ? "" : "s"} waiting on artwork, across every open order.</p>

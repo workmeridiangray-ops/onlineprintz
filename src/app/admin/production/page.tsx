@@ -3,7 +3,6 @@ import { redirect } from "next/navigation";
 import { isAdmin } from "@/lib/server/admin-auth";
 import { productionSheet } from "@/lib/server/orders";
 import { STATUS_LABEL } from "@/lib/server/schema";
-import { AdminBar } from "@/components/admin/AdminBar";
 import { PrintButton } from "@/components/admin/PrintButton";
 
 export const dynamic = "force-dynamic";
@@ -19,7 +18,6 @@ export default async function ProductionSheetPage() {
 
   return (
     <>
-      <AdminBar />
       <div className="mx-auto max-w-7xl px-5 py-8 print:px-0 print:py-0">
         <div className="flex items-center justify-between print:hidden">
           <div>

@@ -4,7 +4,6 @@ import { listAbandonedCarts } from "@/lib/server/abandoned-carts";
 import { loadCatalog } from "@/lib/server/store";
 import { describeSelection } from "@/lib/catalog";
 import { inr } from "@/lib/pricing";
-import { AdminBar } from "@/components/admin/AdminBar";
 import { ResendReminderButton } from "@/components/admin/AbandonedCartActions";
 
 export const dynamic = "force-dynamic";
@@ -19,7 +18,6 @@ export default async function AbandonedCartsPage() {
 
   return (
     <>
-      <AdminBar />
       <div className="mx-auto max-w-7xl px-5 py-8">
         <h1 className="text-2xl font-extrabold tracking-tight">Abandoned carts</h1>
         <p className="mt-1 text-sm text-muted">{rows.length} unpaid cart{rows.length === 1 ? "" : "s"} with a known email, most recent first.</p>

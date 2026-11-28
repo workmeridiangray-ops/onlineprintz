@@ -1,7 +1,6 @@
 import { redirect } from "next/navigation";
 import { isAdmin } from "@/lib/server/admin-auth";
 import { getSettings } from "@/lib/server/store";
-import { AdminBar } from "@/components/admin/AdminBar";
 import { SettingsForm } from "@/components/admin/SettingsForm";
 import { razorpayEnabled } from "@/lib/server/razorpay";
 import { shiprocketEnabled } from "@/lib/server/shiprocket";
@@ -25,7 +24,6 @@ export default async function AdminSettings({ searchParams }: { searchParams: Pr
   ] as const;
   return (
     <>
-      <AdminBar />
       <div className="mx-auto max-w-5xl px-5 py-8">
         <h1 className="text-2xl font-extrabold tracking-tight">Settings</h1>
         <p className="mt-1 text-sm text-muted">Business details print on every GST invoice. The state decides CGST + SGST vs IGST.</p>

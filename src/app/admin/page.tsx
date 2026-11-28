@@ -4,7 +4,6 @@ import { isAdmin } from "@/lib/server/admin-auth";
 import { dashboardStats, listOrders } from "@/lib/server/orders";
 import { STATUS_LABEL } from "@/lib/server/schema";
 import { inr } from "@/lib/pricing";
-import { AdminBar } from "@/components/admin/AdminBar";
 import { STATUS_CLS } from "@/components/admin/status";
 
 export const dynamic = "force-dynamic";
@@ -26,7 +25,6 @@ export default async function AdminHome({ searchParams }: { searchParams: Promis
 
   return (
     <>
-      <AdminBar />
       <div className="mx-auto max-w-7xl px-5 py-8">
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {[

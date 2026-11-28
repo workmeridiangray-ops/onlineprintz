@@ -2,7 +2,6 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { isAdmin } from "@/lib/server/admin-auth";
 import { listEnquiries, listMessages } from "@/lib/server/admin-data";
-import { AdminBar } from "@/components/admin/AdminBar";
 import { PageHead } from "@/components/admin/ui";
 import { EnquiryCard } from "@/components/admin/EnquiryCard";
 
@@ -17,7 +16,6 @@ export default async function AdminEnquiries({ searchParams }: { searchParams: P
   const threads = await Promise.all(rows.map((e) => listMessages(e.id)));
   return (
     <>
-      <AdminBar />
       <div className="mx-auto max-w-5xl px-5 py-8">
         <PageHead title="Enquiries" sub="Bulk quote requests and contact messages from the website" />
         <div className="mt-6 flex gap-1.5">

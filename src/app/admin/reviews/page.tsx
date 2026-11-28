@@ -1,7 +1,6 @@
 import { redirect } from "next/navigation";
 import { isAdmin } from "@/lib/server/admin-auth";
 import { listReviews } from "@/lib/server/reviews";
-import { AdminBar } from "@/components/admin/AdminBar";
 import { ReviewActions } from "@/components/admin/ReviewActions";
 
 export const dynamic = "force-dynamic";
@@ -16,7 +15,6 @@ export default async function ReviewsPage() {
 
   return (
     <>
-      <AdminBar />
       <div className="mx-auto max-w-5xl px-5 py-8">
         <h1 className="text-2xl font-extrabold tracking-tight">Reviews</h1>
         <p className="mt-1 text-sm text-muted">Nothing shows on a product page until you approve it here.</p>

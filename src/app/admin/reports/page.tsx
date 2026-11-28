@@ -3,7 +3,6 @@ import { redirect } from "next/navigation";
 import { isAdmin } from "@/lib/server/admin-auth";
 import { marginReport, monthReport } from "@/lib/server/reports";
 import { inr } from "@/lib/pricing";
-import { AdminBar } from "@/components/admin/AdminBar";
 import { PageHead } from "@/components/admin/ui";
 
 export const dynamic = "force-dynamic";
@@ -28,7 +27,6 @@ export default async function Reports({ searchParams }: { searchParams: Promise<
 
   return (
     <>
-      <AdminBar />
       <div className="mx-auto max-w-7xl px-5 py-8">
         <PageHead title="Reports" sub="Paid orders only, by payment date (IST)">
           <div className="flex items-center gap-2">

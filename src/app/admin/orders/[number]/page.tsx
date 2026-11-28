@@ -6,7 +6,6 @@ import { STATUS_LABEL } from "@/lib/server/schema";
 import { shiprocketEnabled } from "@/lib/server/shiprocket";
 import { stateName } from "@/lib/checkout-schema";
 import { inr } from "@/lib/pricing";
-import { AdminBar } from "@/components/admin/AdminBar";
 import { STATUS_CLS } from "@/components/admin/status";
 import { FileReview, NoteForm, ShipmentForm, StatusActions } from "@/components/admin/OrderActions";
 
@@ -29,7 +28,6 @@ export default async function AdminOrder({ params }: { params: Promise<{ number:
 
   return (
     <>
-      <AdminBar />
       <div className="mx-auto max-w-7xl px-5 py-8">
         <Link href="/admin" className="text-sm font-semibold text-electric">← All orders</Link>
         <div className="mt-3 flex flex-wrap items-center gap-4">

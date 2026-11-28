@@ -2,7 +2,6 @@ import { redirect } from "next/navigation";
 import { isAdmin } from "@/lib/server/admin-auth";
 import { loadCatalog } from "@/lib/server/store";
 import { optionDisplay } from "@/lib/catalog";
-import { AdminBar } from "@/components/admin/AdminBar";
 import { PageHead } from "@/components/admin/ui";
 import { MaterialLibrary } from "@/components/admin/MaterialLibrary";
 
@@ -28,7 +27,6 @@ export default async function Materials() {
   const list = [...map.values()].sort((a, b) => b.products - a.products);
   return (
     <>
-      <AdminBar />
       <div className="mx-auto max-w-6xl px-5 py-8">
         <PageHead title="Materials" sub={`${list.length} materials used across products · one photo here updates every product that offers it`} />
         <MaterialLibrary items={list} />

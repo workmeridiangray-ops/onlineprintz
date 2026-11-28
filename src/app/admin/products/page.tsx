@@ -4,7 +4,6 @@ import { isAdmin } from "@/lib/server/admin-auth";
 import { loadCatalog, readRateSheet } from "@/lib/server/store";
 import { BulkPriceTools } from "@/components/admin/BulkPriceTools";
 import { inr } from "@/lib/pricing";
-import { AdminBar } from "@/components/admin/AdminBar";
 import { PageHead } from "@/components/admin/ui";
 import { ProductVisual } from "@/components/ProductVisual";
 import { CategoryEditor } from "@/components/admin/CategoryEditor";
@@ -19,7 +18,6 @@ export default async function AdminProducts() {
 
   return (
     <>
-      <AdminBar />
       <div className="mx-auto max-w-7xl px-5 py-8">
         <PageHead title="Products & pricing" sub={`${products.length} products · edit options, rate tables, bulk discounts and photos`}>
           <div className="flex gap-2">

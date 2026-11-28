@@ -2,7 +2,6 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { isAdmin } from "@/lib/server/admin-auth";
 import { loadCatalog } from "@/lib/server/store";
-import { AdminBar } from "@/components/admin/AdminBar";
 import { ProductEditor } from "@/components/admin/ProductEditor";
 import type { Product } from "@/lib/types";
 
@@ -75,7 +74,6 @@ export default async function EditProduct({ params, searchParams }: { params: Pr
 
   return (
     <>
-      <AdminBar />
       <div className="mx-auto max-w-7xl px-5 py-8">
         <Link href="/admin/products" className="text-sm font-semibold text-electric">← All products</Link>
         <h1 className="mb-6 mt-2 text-2xl font-extrabold tracking-tight">{isNew ? `New ${model === "book" ? "per-page" : "per-piece"} product` : product.name}</h1>
