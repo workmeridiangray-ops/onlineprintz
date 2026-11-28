@@ -80,4 +80,8 @@ export const SEED_IMAGES: Record<string, string> = {
   "tri-fold-brochure": "batch4-11.jpg",
   "waterproof-healthbeauty": "batch4-12.jpg",
   "whitetape": "batch4-13.jpg",
+
+  // ── Batch 5 (Part 4 of the PrintHaus image set) ─────────────────────────────
+  "custom-logo-keychains": "batch5-01.jpg",
+  "custom-shape-magnets": "batch5-02.jpg",
 };
