@@ -93,3 +93,32 @@ export function ReorderButton({ number }: { number: string }) {
     </span>
   );
 }
+
+export function TicketThread({ id }: { id: number }) {
+  const router = useRouter();
+  const [message, setMessage] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState<string | null>(null);
+  return (
+    <div className="mt-3 flex gap-2">
+      <input className="input !py-2 text-sm" placeholder="Reply…" value={message} onChange={(e) => setMessage(e.target.value)} />
+      <button
+        className="btn-primary !py-2 text-xs"
+        disabled={busy || !message.trim()}
+        onClick={async () => {
+          setBusy(true);
+          setErr(null);
+          const r = await fetch("/api/account/ticket-reply", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ id, message }) });
+          const d = await r.json().catch(() => ({}));
+          setBusy(false);
+          if (!r.ok) return setErr(d.error ?? "Failed");
+          setMessage("");
+          router.refresh();
+        }}
+      >
+        Send
+      </button>
+      {err && <span className="ml-2 self-center text-xs text-red-600">{err}</span>}
+    </div>
+  );
+}

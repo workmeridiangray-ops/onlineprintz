@@ -20,10 +20,13 @@ type E = {
   createdAt: string;
 };
 
+type Msg = { id: number; sender: "admin" | "customer"; message: string; createdAt: string };
+
 const STATUS = ["new", "quoted", "won", "closed"];
 
-export function EnquiryCard({ e }: { e: E }) {
+export function EnquiryCard({ e, messages = [] }: { e: E; messages?: Msg[] }) {
   const [notes, setNotes] = useState(e.notes ?? "");
+  const [reply, setReply] = useState("");
   const { busy, err, run } = useAdminAction();
   const wa = `https://wa.me/91${e.phone.replace(/\D/g, "").slice(-10)}`;
   return (
@@ -54,7 +57,35 @@ export function EnquiryCard({ e }: { e: E }) {
       {(e.product || e.quantity) && <div className="mt-3 text-sm font-semibold">{e.product ?? "Custom job"}{e.quantity ? ` × ${e.quantity}` : ""}</div>}
       <p className="mt-2 whitespace-pre-wrap rounded-xl bg-ice px-4 py-3 text-sm">{e.message}</p>
       {e.fileKey && <a href={`/api/admin/enquiry-file/${e.id}`} className="mt-2 inline-block text-sm font-semibold text-electric">⬇ {e.fileName}</a>}
+
+      {messages.length > 0 && (
+        <div className="mt-3 space-y-2 border-l-2 border-ice pl-3">
+          {messages.map((m) => (
+            <div key={m.id} className={`rounded-lg px-3 py-2 text-sm ${m.sender === "admin" ? "bg-electric/10" : "bg-ice"}`}>
+              <div className="text-[10px] font-bold uppercase tracking-wide text-muted">
+                {m.sender === "admin" ? "You" : e.name} · {new Date(m.createdAt).toLocaleString("en-IN", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}
+              </div>
+              <p className="mt-0.5 whitespace-pre-wrap">{m.message}</p>
+            </div>
+          ))}
+        </div>
+      )}
       <div className="mt-3 flex gap-2">
+        <input
+          className="input !py-2 text-sm"
+          placeholder="Reply to the customer — emailed to them directly…"
+          value={reply}
+          onChange={(x) => setReply(x.target.value)}
+        />
+        <button
+          className="btn-primary !py-2 text-xs"
+          disabled={busy || !reply.trim()}
+          onClick={() => run(async () => { await adminPost("enquiries/reply", { id: e.id, message: reply }); setReply(""); })}
+        >
+          Send reply
+        </button>
+      </div>
+      <div className="mt-2 flex gap-2">
         <input className="input !py-2 text-sm" placeholder="Internal notes — quoted price, follow-up date…" value={notes} onChange={(x) => setNotes(x.target.value)} />
         <button className="btn-ghost !py-2 text-xs" disabled={busy || notes === (e.notes ?? "")} onClick={() => run(() => adminPost("enquiries/update", { id: e.id, notes }))}>Save</button>
       </div>

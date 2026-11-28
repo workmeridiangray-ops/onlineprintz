@@ -2,9 +2,10 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { customerEmail } from "@/lib/server/customer-auth";
 import { ordersForEmail } from "@/lib/server/orders";
+import { listEnquiriesForEmail, listMessages } from "@/lib/server/admin-data";
 import { STATUS_LABEL } from "@/lib/server/schema";
 import { inr } from "@/lib/pricing";
-import { AccountLogin, ReorderButton, SignOut } from "@/components/AccountClient";
+import { AccountLogin, ReorderButton, SignOut, TicketThread } from "@/components/AccountClient";
 
 export const metadata: Metadata = { title: "My account", robots: { index: false } };
 export const dynamic = "force-dynamic";
@@ -33,6 +34,8 @@ export default async function AccountPage() {
 
   const orders = await ordersForEmail(email);
   const needFiles = orders.filter((o) => ["paid", "file_check"].includes(o.status) && o.items.some((i) => i.fileStatus === "missing" || i.fileStatus === "rejected"));
+  const tickets = await listEnquiriesForEmail(email);
+  const ticketThreads = await Promise.all(tickets.map((t) => listMessages(t.id)));
 
   return (
     <div className="mx-auto max-w-5xl px-5 py-14">
@@ -78,6 +81,32 @@ export default async function AccountPage() {
               </div>
             </div>
           ))}
+        </div>
+      )}
+
+      {tickets.length > 0 && (
+        <div className="mt-12">
+          <h2 className="text-xl font-extrabold tracking-tight">Support messages</h2>
+          <div className="mt-4 space-y-4">
+            {tickets.map((t, i) => (
+              <div key={t.id} className="card p-5">
+                <div className="flex items-center justify-between gap-3">
+                  <span className="font-semibold">{t.product ?? (t.type === "quote" ? "Quote request" : "Message")}</span>
+                  <span className="rounded-full bg-ice px-2.5 py-0.5 text-xs font-semibold capitalize text-muted">{t.status}</span>
+                </div>
+                <p className="mt-2 whitespace-pre-wrap rounded-xl bg-ice px-4 py-3 text-sm">{t.message}</p>
+                {ticketThreads[i].map((m) => (
+                  <div key={m.id} className={`mt-2 rounded-lg px-3 py-2 text-sm ${m.sender === "admin" ? "bg-electric/10" : "bg-ice"}`}>
+                    <div className="text-[10px] font-bold uppercase tracking-wide text-muted">
+                      {m.sender === "admin" ? "Online Printz" : "You"} · {m.createdAt.toLocaleString("en-IN", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}
+                    </div>
+                    <p className="mt-0.5 whitespace-pre-wrap">{m.message}</p>
+                  </div>
+                ))}
+                <TicketThread id={t.id} />
+              </div>
+            ))}
+          </div>
         </div>
       )}
     </div>

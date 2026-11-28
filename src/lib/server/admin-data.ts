@@ -1,7 +1,7 @@
 import "server-only";
-import { desc, eq } from "drizzle-orm";
+import { asc, desc, eq } from "drizzle-orm";
 import { db, ready } from "./db";
-import { coupons, enquiries, ENQUIRY_STATUSES } from "./schema";
+import { coupons, enquiries, enquiryMessages, ENQUIRY_STATUSES } from "./schema";
 
 // ── Coupons ─────────────────────────────────────────────────────────
 type CouponInput = {
@@ -58,7 +58,7 @@ export type EnquiryRow = typeof enquiries.$inferSelect;
 
 export async function createEnquiry(e: Omit<EnquiryRow, "id" | "status" | "notes" | "createdAt">) {
   await ready();
-  const [row] = await db.insert(enquiries).values({ ...e, status: "new", notes: null, createdAt: new Date() }).returning();
+  const [row] = await db.insert(enquiries).values({ ...e, email: e.email.trim().toLowerCase(), status: "new", notes: null, createdAt: new Date() }).returning();
   return row;
 }
 
@@ -67,6 +67,11 @@ export async function listEnquiries(status?: string) {
   const q = db.select().from(enquiries);
   const rows = status && status !== "all" ? await q.where(eq(enquiries.status, status as EnquiryRow["status"])).orderBy(desc(enquiries.id)) : await q.orderBy(desc(enquiries.id));
   return rows.slice(0, 200);
+}
+
+export async function listEnquiriesForEmail(email: string) {
+  await ready();
+  return db.select().from(enquiries).where(eq(enquiries.email, email.trim().toLowerCase())).orderBy(desc(enquiries.id));
 }
 
 export async function getEnquiry(id: number) {
@@ -84,4 +89,17 @@ export async function updateEnquiry(id: number, patch: { status?: string; notes?
   }
   if (patch.notes !== undefined) set.notes = String(patch.notes).slice(0, 2000);
   await db.update(enquiries).set(set).where(eq(enquiries.id, id));
+}
+
+// ── Support ticket thread on an enquiry ──────────────────────────────
+export async function listMessages(enquiryId: number) {
+  await ready();
+  return db.select().from(enquiryMessages).where(eq(enquiryMessages.enquiryId, enquiryId)).orderBy(asc(enquiryMessages.id));
+}
+
+export async function addMessage(enquiryId: number, sender: "admin" | "customer", message: string) {
+  await ready();
+  const text = String(message).trim().slice(0, 4000);
+  if (!text) throw new Error("Message can't be empty");
+  await db.insert(enquiryMessages).values({ enquiryId, sender, message: text, createdAt: new Date() });
 }

@@ -104,6 +104,21 @@ export async function notifyTeam(subject: string, html: string) {
   return res.json();
 }
 
+/** A plain one-off email to an arbitrary address — used for support-ticket replies in both directions. */
+export async function sendPlain(to: string, subject: string, html: string) {
+  if (!API_KEY) {
+    console.log(`[email:demo] to=${to} subject="${subject}"`);
+    return { demo: true };
+  }
+  const res = await fetch("https://api.brevo.com/v3/smtp/email", {
+    method: "POST",
+    headers: { "api-key": API_KEY, "Content-Type": "application/json", accept: "application/json" },
+    body: JSON.stringify({ sender: { email: FROM_EMAIL, name: FROM_NAME }, to: [{ email: to }], subject, htmlContent: html }),
+  });
+  if (!res.ok) throw new Error(`Brevo ${res.status}: ${await res.text()}`);
+  return res.json();
+}
+
 /** One-time sign-in code for customer accounts. */
 export async function sendLoginCode(email: string, code: string) {
   const subject = `${code} is your Online Printz sign-in code`;

@@ -2,6 +2,8 @@ import { NextResponse } from "next/server";
 import { customerEmail, requestCode, signOutCustomer, verifyCode } from "@/lib/server/customer-auth";
 import { getOrder, ordersForEmail } from "@/lib/server/orders";
 import { loadCatalog } from "@/lib/server/store";
+import { addMessage, getEnquiry, listEnquiriesForEmail, listMessages } from "@/lib/server/admin-data";
+import { notifyTeam } from "@/lib/server/email";
 
 const bad = (error: string, status = 400) => NextResponse.json({ error }, { status });
 
@@ -42,6 +44,16 @@ export async function POST(req: Request, { params }: { params: Promise<{ action:
           }));
         if (!lines.length) return bad("These products are no longer available");
         return NextResponse.json({ lines, skipped: o.items.length - lines.length });
+      }
+      case "ticket-reply": {
+        const email = await customerEmail();
+        if (!email) return bad("Sign in first", 401);
+        const id = Number(b.id);
+        const e = await getEnquiry(id);
+        if (!e || e.email !== email) return bad("Not found", 404);
+        await addMessage(id, "customer", String(b.message ?? ""));
+        await notifyTeam(`Reply on enquiry #${id} from ${email}`, `<p>${String(b.message ?? "").replace(/</g, "&lt;")}</p>`).catch((err) => console.error("notifyTeam failed", err));
+        return NextResponse.json({ ok: true });
       }
     }
   } catch (e) {

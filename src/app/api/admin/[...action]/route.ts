@@ -7,7 +7,8 @@ import { downloadUrl, localPath, newKey, uploadUrl, validateImage } from "@/lib/
 import { applyRateSheet, loadCatalog, readRateSheet, saveCategories, saveProduct, saveSettings, DEFAULT_SETTINGS, type BusinessSettings } from "@/lib/server/store";
 import { adjustPrices } from "@/lib/adjust-prices";
 import { validateProduct } from "@/lib/server/validate-product";
-import { saveCoupon, setCouponActive, updateEnquiry } from "@/lib/server/admin-data";
+import { addMessage, getEnquiry, saveCoupon, setCouponActive, updateEnquiry } from "@/lib/server/admin-data";
+import { sendPlain } from "@/lib/server/email";
 import { gstReportCsv } from "@/lib/server/reports";
 import { runArchive } from "@/lib/server/archive";
 import { disconnect as disconnectDrive, driveStatus } from "@/lib/server/drive";
@@ -140,6 +141,19 @@ export async function POST(req: Request, { params }: { params: Promise<{ action:
       case "enquiries/update":
         await updateEnquiry(Number(body.id), { status: body.status, notes: body.notes });
         return NextResponse.json({ ok: true });
+      case "enquiries/reply": {
+        const id = Number(body.id);
+        const e = await getEnquiry(id);
+        if (!e) return bad("Enquiry not found", 404);
+        await addMessage(id, "admin", String(body.message ?? ""));
+        const html = `<div style="font-family:Arial,sans-serif;color:#071B3A;max-width:520px;margin:auto;padding:24px">
+          <p style="color:#5B6B82;margin:0 0 10px">Re: your message to Online Printz</p>
+          <p style="white-space:pre-wrap">${String(body.message ?? "").replace(/</g, "&lt;")}</p>
+          <p style="margin-top:20px;font-size:13px;color:#5B6B82">Reply to this email and we'll see it.</p>
+        </div>`;
+        await sendPlain(e.email, "Reply from Online Printz", html).catch((err) => console.error("enquiry reply email failed", err));
+        return NextResponse.json({ ok: true });
+      }
     }
   } catch (e) {
     return bad(e instanceof Error ? e.message : "Action failed", 400);

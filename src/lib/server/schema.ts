@@ -197,6 +197,15 @@ CREATE TABLE IF NOT EXISTS login_codes (email TEXT PRIMARY KEY, code_hash TEXT N
 `;
 
 /** Column additions for databases created by an earlier version. Each is tried once; "duplicate column" is ignored. */
+// Support ticket thread on an enquiry: the original message plus admin/customer replies.
+export const enquiryMessages = sqliteTable("enquiry_messages", {
+  id: integer("id").primaryKey({ autoIncrement: true }),
+  enquiryId: integer("enquiry_id").notNull(),
+  sender: text("sender").$type<"admin" | "customer">().notNull(),
+  message: text("message").notNull(),
+  createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
+});
+
 export const MIGRATIONS = [
   "ALTER TABLE orders ADD COLUMN coupon_code TEXT",
   "ALTER TABLE orders ADD COLUMN discount REAL NOT NULL DEFAULT 0",
@@ -205,4 +214,12 @@ export const MIGRATIONS = [
   "ALTER TABLE order_items ADD COLUMN drive_file_id TEXT",
   "ALTER TABLE order_items ADD COLUMN drive_link TEXT",
   "ALTER TABLE orders ADD COLUMN closed_at INTEGER",
+  `CREATE TABLE IF NOT EXISTS enquiry_messages (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    enquiry_id INTEGER NOT NULL,
+    sender TEXT NOT NULL,
+    message TEXT NOT NULL,
+    created_at INTEGER NOT NULL
+  )`,
+  "CREATE INDEX IF NOT EXISTS enquiry_messages_enquiry_id_idx ON enquiry_messages (enquiry_id)",
 ];
