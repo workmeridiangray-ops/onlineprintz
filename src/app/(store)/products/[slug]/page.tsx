@@ -5,6 +5,7 @@ import { storeCatalog } from "@/lib/server/store";
 import { Configurator } from "@/components/Configurator";
 import { ProductCard } from "@/components/ProductCard";
 import { ProductGallery } from "@/components/ProductGallery";
+import { ProductReviews } from "@/components/ProductReviews";
 import { IconFileCheck, IconReceipt, IconTruck } from "@/components/Icons";
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
@@ -54,6 +55,8 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
           </div>
         </section>
       )}
+
+      <ProductReviews slug={product.slug} />
     </div>
   );
 }

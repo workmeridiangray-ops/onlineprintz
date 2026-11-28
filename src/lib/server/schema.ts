@@ -225,6 +225,20 @@ export const abandonedCarts = sqliteTable("abandoned_carts", {
   convertedAt: integer("converted_at", { mode: "timestamp" }),
 });
 
+// Product reviews — closes the "Reviews" gap from the WooCommerce admin menu audit.
+// Anyone can submit (orderNumber is optional, used only to show a "Verified buyer" badge);
+// nothing shows on the storefront until an admin approves it.
+export const productReviews = sqliteTable("product_reviews", {
+  id: integer("id").primaryKey({ autoIncrement: true }),
+  slug: text("slug").notNull(),
+  orderNumber: text("order_number"),
+  name: text("name").notNull(),
+  rating: integer("rating").notNull(), // 1-5
+  comment: text("comment").notNull(),
+  approved: integer("approved", { mode: "boolean" }).notNull().default(false),
+  createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
+});
+
 export const MIGRATIONS = [
   "ALTER TABLE orders ADD COLUMN coupon_code TEXT",
   "ALTER TABLE orders ADD COLUMN discount REAL NOT NULL DEFAULT 0",
@@ -255,4 +269,15 @@ export const MIGRATIONS = [
   )`,
   "CREATE INDEX IF NOT EXISTS abandoned_carts_last_seen_idx ON abandoned_carts (last_seen_at)",
   "ALTER TABLE orders ADD COLUMN shiprocket_shipment_id TEXT",
+  `CREATE TABLE IF NOT EXISTS product_reviews (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    slug TEXT NOT NULL,
+    order_number TEXT,
+    name TEXT NOT NULL,
+    rating INTEGER NOT NULL,
+    comment TEXT NOT NULL,
+    approved INTEGER NOT NULL DEFAULT 0,
+    created_at INTEGER NOT NULL
+  )`,
+  "CREATE INDEX IF NOT EXISTS product_reviews_slug_idx ON product_reviews (slug)",
 ];

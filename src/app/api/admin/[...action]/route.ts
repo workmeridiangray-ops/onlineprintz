@@ -12,6 +12,7 @@ import { adjustPrices } from "@/lib/adjust-prices";
 import { validateProduct } from "@/lib/server/validate-product";
 import { addMessage, getEnquiry, saveCoupon, setCouponActive, updateEnquiry } from "@/lib/server/admin-data";
 import { remindCartNow } from "@/lib/server/abandoned-carts";
+import { deleteReview, setReviewApproved } from "@/lib/server/reviews";
 import { sendPlain } from "@/lib/server/email";
 import { gstReportCsv } from "@/lib/server/reports";
 import { runArchive } from "@/lib/server/archive";
@@ -144,6 +145,12 @@ export async function POST(req: Request, { params }: { params: Promise<{ action:
         return NextResponse.json({ ok: true });
       case "abandoned-carts/remind":
         await remindCartNow(String(body.email ?? ""));
+        return NextResponse.json({ ok: true });
+      case "reviews/approve":
+        await setReviewApproved(Number(body.id), Boolean(body.approved));
+        return NextResponse.json({ ok: true });
+      case "reviews/delete":
+        await deleteReview(Number(body.id));
         return NextResponse.json({ ok: true });
       case "orders/create-manual": {
         // Staff-placed order (phone/walk-in). Reuses the public cart pricing pipeline
