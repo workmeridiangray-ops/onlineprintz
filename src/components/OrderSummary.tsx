@@ -57,7 +57,7 @@ export function OrderSummary({ totals, children, couponInput = true }: { totals:
         </form>
       )}
       {totals.subtotal > 0 && toFree > 0 && (
-        <p className="mt-4 rounded-lg bg-ocean/10 px-3 py-2 text-xs font-medium text-navy">Add {inr(Math.ceil(toFree))} more for free shipping</p>
+        <p className="mt-4 rounded-lg bg-ice px-3 py-2 text-xs font-medium text-navy">Add {inr(Math.ceil(toFree))} more for free shipping</p>
       )}
       {children && <div className="mt-6">{children}</div>}
     </div>

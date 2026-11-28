@@ -6,7 +6,7 @@
   --color-electric: #087ff5;
   --color-electric-dark: #0567cc;
   --color-ocean: #00c2ff;
-  --color-ice: #f5f8fc;
+  --color-ice: #f6f6f7; /* neutral light grey for subtle fills — page backgrounds are pure white */
   --color-silver: #aebbcb;
   --color-line: #e3e9f1;
   --color-muted: #5b6b82;
@@ -18,7 +18,7 @@ html {
 }
 
 body {
-  background: var(--color-ice);
+  background: #ffffff;
   color: var(--color-navy);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
@@ -36,10 +36,7 @@ body {
 }
 
 .studio {
-  background:
-    radial-gradient(120% 90% at 50% 0%, #ffffff 0%, rgba(255, 255, 255, 0) 60%),
-    radial-gradient(80% 60% at 85% 100%, rgba(0, 194, 255, 0.12), transparent 70%),
-    linear-gradient(160deg, #f7faff 0%, #e6eefa 100%);
+  background: #ffffff;
 }
 
 .grain::after {
@@ -74,6 +71,13 @@ body {
 
 .input {
   @apply w-full rounded-xl border border-line bg-white px-4 py-3 text-sm text-navy outline-none transition placeholder:text-silver focus:border-electric focus:ring-4 focus:ring-electric/10;
+}
+
+.select {
+  @apply w-full cursor-pointer appearance-none rounded-xl border border-line bg-white py-3 pl-4 pr-11 text-sm font-medium text-navy outline-none transition hover:border-electric/60 focus:border-electric focus:ring-4 focus:ring-electric/10;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23071B3A' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
 }
 
 .label {

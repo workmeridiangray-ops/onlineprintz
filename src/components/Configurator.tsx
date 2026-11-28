@@ -37,9 +37,7 @@ export function Configurator({ product }: { product: Product }) {
   const q = useMemo(() => quote(product, sel), [product, sel]);
   const isBook = product.pricing.model === "book";
   const isGrid = product.pricing.model === "grid";
-  const unitWord = isBook ? "copies" : "units";
   const ladder = useMemo(() => (isGrid ? gridLadder(product, sel.options) : []), [isGrid, product, sel.options]);
-  const [showAll, setShowAll] = useState(false);
   const [note, setNote] = useState("");
 
   /** For rate-sheet products, keep the picked choice and move other options to the nearest combination that has a price. */
@@ -92,6 +90,14 @@ export function Configurator({ product }: { product: Product }) {
     if (product.pricing.model !== "unit" || groupId !== "paper") return false;
     return product.pricing.base[sel.options.size]?.[choiceId] === undefined;
   };
+  // Dropdown rows: every quantity break (grid) or quick-pick quantity (other products) with its price.
+  const qtyOptions = useMemo(() => {
+    if (isGrid) return ladder.map((r) => ({ qty: r.qty, total: r.total, unit: r.unit, save: r.save }));
+    return product.qtyPresets.map((n) => {
+      const r = quote(product, { ...sel, quantity: n });
+      return r.ok ? { qty: n, total: r.subtotal, unit: r.unitPrice, save: 0 } : { qty: n, total: null, unit: null, save: 0 };
+    });
+  }, [isGrid, ladder, product, sel]);
   const cheaperBigger = isGrid && q.ok ? ladder.find((r) => r.qty > sel.quantity && r.total <= q.subtotal + 0.01) : undefined;
   const fixedQty = isGrid && (product.pricing as { fixedQty?: boolean }).fixedQty;
 
@@ -112,7 +118,7 @@ export function Configurator({ product }: { product: Product }) {
                     disabled={off}
                     onClick={() => pick(g.id, c.id)}
                     className={`rounded-xl border px-4 py-3 text-left transition ${
-                      on ? "border-electric bg-electric/5 ring-2 ring-electric/20" : "border-line bg-white hover:border-electric/50"
+                      on ? "border-electric bg-white ring-2 ring-electric/25" : "border-line bg-white hover:border-electric/50"
                     } ${off ? "cursor-not-allowed opacity-40" : ""}`}
                   >
                     <span className={`block text-sm font-semibold ${on ? "text-electric" : ""}`}>{c.label}</span>
@@ -149,93 +155,24 @@ export function Configurator({ product }: { product: Product }) {
           </div>
         )}
 
-        {isGrid ? (
-          <div>
-            <span className="label">Quantity</span>
-            <div className="card overflow-hidden !shadow-none">
-              <table className="w-full text-sm">
-                <thead className="bg-ice text-left text-[11px] uppercase tracking-wider text-muted">
-                  <tr><th className="px-4 py-2.5">Quantity</th><th className="px-4 py-2.5 text-right">Price</th><th className="px-4 py-2.5 text-right">Per piece</th><th className="px-4 py-2.5 text-right">Saving</th></tr>
-                </thead>
-                <tbody className="divide-y divide-line/70">
-                  {(showAll ? ladder : ladder.slice(0, 7)).map((r) => {
-                    const on = r.qty === sel.quantity;
-                    return (
-                      <tr key={r.qty} onClick={() => setQty(r.qty)} className={`cursor-pointer transition ${on ? "bg-electric/8" : "hover:bg-ice/70"}`}>
-                        <td className="px-4 py-2.5">
-                          <span className={`mr-2 inline-block h-3.5 w-3.5 rounded-full border-2 align-[-2px] ${on ? "border-electric bg-electric shadow-[inset_0_0_0_2px_white]" : "border-silver"}`} />
-                          <span className={on ? "font-bold text-electric" : "font-semibold"}>{r.qty.toLocaleString("en-IN")}</span>
-                        </td>
-                        <td className="px-4 py-2.5 text-right font-semibold tabular-nums">{inr(r.total)}</td>
-                        <td className="px-4 py-2.5 text-right tabular-nums text-muted">₹{r.unit < 10 ? r.unit.toFixed(2) : r.unit.toFixed(1)}</td>
-                        <td className="px-4 py-2.5 text-right">{r.save > 0 ? <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-xs font-semibold text-emerald-700">{r.save}%</span> : <span className="text-xs text-silver">—</span>}</td>
-                      </tr>
-                    );
-                  })}
-                </tbody>
-              </table>
-              {ladder.length > 7 && (
-                <button type="button" className="w-full border-t border-line py-2.5 text-sm font-semibold text-electric hover:bg-ice/60" onClick={() => setShowAll((v) => !v)}>
-                  {showAll ? "Show fewer quantities" : `Show all ${ladder.length} quantities`}
-                </button>
-              )}
-            </div>
-            {!fixedQty && (
-              <div className="mt-3 flex items-center gap-3">
-                <span className="text-sm text-muted">Or enter a quantity</span>
-                <input
-                  aria-label="Custom quantity"
-                  type="number"
-                  inputMode="numeric"
-                  min={ladder[0]?.qty ?? 1}
-                  className="input !w-36 !py-2"
-                  value={qtyText}
-                  onChange={(e) => {
-                    setAdded(false);
-                    setQtyText(e.target.value);
-                    setSel((s) => ({ ...s, quantity: parseInt(e.target.value || "0", 10) }));
-                  }}
-                />
-              </div>
-            )}
-            {cheaperBigger && (
-              <button type="button" onClick={() => setQty(cheaperBigger.qty)} className="mt-3 w-full rounded-xl bg-ocean/10 px-4 py-2.5 text-left text-sm font-medium text-navy hover:bg-ocean/15">
-                Tip: get <b>{cheaperBigger.qty.toLocaleString("en-IN")} pcs</b> for {cheaperBigger.total < (q.ok ? q.subtotal : 0) - 0.01 ? "less" : "the same price"} — {inr(cheaperBigger.total)} →
-              </button>
-            )}
-          </div>
-        ) : (
-        <div>
-          <span className="label">Quantity ({unitWord})</span>
-          <div className="flex flex-wrap items-center gap-2">
-            {product.qtyPresets.map((n) => (
-              <button
-                key={n}
-                type="button"
-                onClick={() => setQty(n)}
-                className={`rounded-xl border px-4 py-2.5 text-sm font-semibold transition ${
-                  sel.quantity === n ? "border-navy bg-navy text-white" : "border-line bg-white hover:border-electric/50"
-                }`}
-              >
-                {n.toLocaleString("en-IN")}
-              </button>
-            ))}
-            <input
-              aria-label="Custom quantity"
-              type="number"
-              inputMode="numeric"
-              min={product.moq}
-              className="input !w-32 !py-2.5"
-              value={qtyText}
-              onChange={(e) => {
-                setAdded(false);
-                setQtyText(e.target.value);
-                setSel((s) => ({ ...s, quantity: parseInt(e.target.value || "0", 10) }));
-              }}
-            />
-          </div>
-          <p className="mt-1.5 text-xs text-muted">Minimum order: {product.moq} {unitWord}. Bulk discounts apply automatically.</p>
-        </div>
+        <QuantityPicker
+          options={qtyOptions}
+          value={sel.quantity}
+          unitWord={isBook ? "copies" : "pcs"}
+          allowCustom={!fixedQty}
+          min={isGrid ? (ladder[0]?.qty ?? 1) : product.moq}
+          customText={qtyText}
+          onPick={setQty}
+          onCustom={(t) => {
+            setAdded(false);
+            setQtyText(t);
+            setSel((s) => ({ ...s, quantity: parseInt(t || "0", 10) }));
+          }}
+        />
+        {cheaperBigger && (
+          <button type="button" onClick={() => setQty(cheaperBigger.qty)} className="-mt-3 w-full rounded-xl border border-line bg-white px-4 py-2.5 text-left text-sm text-navy transition hover:border-electric">
+            Tip: get <b>{cheaperBigger.qty.toLocaleString("en-IN")} pcs</b> for {cheaperBigger.total < (q.ok ? q.subtotal : 0) - 0.01 ? "less" : "the same price"} — {inr(cheaperBigger.total)} <span className="text-electric">→</span>
+          </button>
         )}
 
         {product.notePrompt && (
@@ -283,7 +220,7 @@ export function Configurator({ product }: { product: Product }) {
                 <div className="mt-1 text-sm text-white/70">
                   {sel.quantity.toLocaleString("en-IN")} {isBook ? "copies" : "pcs"} · {inr(q.unitPrice)} per {isBook ? "copy" : "piece"} · + GST
                 </div>
-                <div className="mt-3 inline-block rounded-full bg-ocean/15 px-3 py-1 text-xs font-semibold text-ocean">{q.tierLabel}</div>
+                <div className="mt-3 inline-block rounded-full bg-ice px-3 py-1 text-xs font-semibold text-ocean">{q.tierLabel}</div>
               </>
             ) : (
               <div className="mt-2 text-sm text-amber-300">{q.error}</div>
@@ -329,6 +266,70 @@ export function Configurator({ product }: { product: Product }) {
           </div>
         </div>
       </aside>
+    </div>
+  );
+}
+
+type QtyOption = { qty: number; total: number | null; unit: number | null; save: number };
+
+function QuantityPicker(props: {
+  options: QtyOption[];
+  value: number;
+  unitWord: string;
+  allowCustom: boolean;
+  min: number;
+  customText: string;
+  onPick: (n: number) => void;
+  onCustom: (t: string) => void;
+}) {
+  const { options, value, unitWord } = props;
+  const inList = options.some((o) => o.qty === value);
+  const [custom, setCustom] = useState(false);
+  const showInput = props.allowCustom && (custom || (!inList && value > 0));
+  const label = (o: QtyOption) =>
+    `${o.qty.toLocaleString("en-IN")} ${o.qty === 1 ? unitWord.replace(/ies$/, "y").replace(/s$/, "") : unitWord}` +
+    (o.total != null ? `  —  ${inr(o.total)}  (${inr(o.unit!)} each)` : "") +
+    (o.save > 0 ? `  ·  save ${o.save}%` : "");
+
+  return (
+    <div>
+      <label className="label" htmlFor="qty-select">Quantity</label>
+      <select
+        id="qty-select"
+        className="select"
+        value={inList ? String(value) : "custom"}
+        onChange={(e) => {
+          if (e.target.value === "custom") return setCustom(true);
+          setCustom(false);
+          props.onPick(Number(e.target.value));
+        }}
+      >
+        {options.map((o) => (
+          <option key={o.qty} value={o.qty}>{label(o)}</option>
+        ))}
+        {props.allowCustom && <option value="custom">{inList ? "Custom quantity…" : `Custom: ${value.toLocaleString("en-IN")} ${unitWord}`}</option>}
+      </select>
+      {showInput ? (
+        <div className="mt-2.5 flex items-center gap-3">
+          <input
+            aria-label="Custom quantity"
+            type="number"
+            inputMode="numeric"
+            min={props.min}
+            autoFocus={custom}
+            className="input !w-40 !py-2.5"
+            value={props.customText}
+            onChange={(e) => props.onCustom(e.target.value)}
+          />
+          <span className="text-xs text-muted">Minimum {props.min.toLocaleString("en-IN")} {unitWord}. Larger quantities get the better rate automatically.</span>
+        </div>
+      ) : (
+        props.allowCustom && (
+          <button type="button" className="mt-2 text-xs font-semibold text-electric" onClick={() => setCustom(true)}>
+            Need a different quantity?
+          </button>
+        )
+      )}
     </div>
   );
 }
