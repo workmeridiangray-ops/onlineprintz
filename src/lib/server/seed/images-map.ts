@@ -21,4 +21,22 @@ export const SEED_IMAGES: Record<string, string> = {
   "tuck-top-box": "bold-orange-cobalt-tuck-top-box.jpg",
   "wrapping-paper": "airy-fruit-and-leaf-wrapping-paper-roll.jpg",
   "wrapping-paper-hb": "airy-fruit-and-leaf-wrapping-paper-roll.jpg",
+
+  // ── Batch 2 (Parts 2 and 12 of the PrintHaus image set) ─────────────────────
+  "3d-raised-and-embossed-sticker": "raised-botanical-embossed-sticker-set.jpg",
+  "business-cards-f-and-b": "printhaus-geometric-business-cards-front-and-back.jpg",
+  "business-cards-h-and-b": "printhaus-geometric-business-cards-front-and-back.jpg",
+  "candle-labels": "botanical-candle-labels-on-unbranded-jars.jpg",
+  "custom-ribbon": "sweet-little-things-gift-ribbon.jpg",
+  "custom-roll-up-standees": "teal-roll-up-standees-two-sizes.jpg",
+  "custom-round-sticker": "botanical-round-sticker-size-guide.jpg",
+  "hang-tags": "botanical-folded-fashion-hang-tags.jpg",
+  "holographic-stickers": "rainbow-holographic-cosmic-floral-stickers.jpg",
+  "kraft-candle-labels": "botanical-kraft-candle-labels.jpg",
+  "premium-thank-you-cards": "spot-uv-botanical-thank-you-cards.jpg",
+  "rigid-envelope": "rigid-envelope-size-comparison-guide.jpg",
+  "roll-on-bottle-labels": "roll-on-bottle-labels-size-guide.jpg",
+  "spot-uv-hang-tags": "botanical-fashion-hang-tags-with-spot-uv.jpg",
+  "spot-uv-thank-you-cards": "spot-uv-botanical-thank-you-cards.jpg",
+  "standard-business-cards": "standard-business-cards-size-and-material-guide.jpg",
 };
