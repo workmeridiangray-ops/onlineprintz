@@ -297,11 +297,18 @@ export async function GET(_req: Request, { params }: { params: Promise<{ action:
   if (parts[0] === "enquiry-file" && parts[1]) {
     const { getEnquiry } = await import("@/lib/server/admin-data");
     const e = await getEnquiry(Number(parts[1]));
-    if (!e?.fileKey) return bad("File not found", 404);
-    const name = e.fileName || "attachment";
-    const url = await downloadUrl(e.fileKey, name);
+    // /enquiry-file/:id → main attachment; /enquiry-file/:id/:n → extra attachment n
+    let key = e?.fileKey ?? null;
+    let name = e?.fileName || "attachment";
+    if (parts[2] !== undefined) {
+      const extra = (e?.extraFiles ? (JSON.parse(e.extraFiles) as { key: string; name: string }[]) : [])[Number(parts[2])];
+      key = extra?.key ?? null;
+      name = extra?.name || "attachment";
+    }
+    if (!key) return bad("File not found", 404);
+    const url = await downloadUrl(key, name);
     if (url) return NextResponse.redirect(url);
-    const p = localPath(e.fileKey);
+    const p = localPath(key);
     if (!fs.existsSync(p)) return bad("File missing", 404);
     return new NextResponse(fs.readFileSync(p), { headers: { "Content-Disposition": `attachment; filename="${name.replace(/"/g, "")}"` } });
   }

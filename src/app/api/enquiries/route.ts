@@ -45,8 +45,21 @@ export async function POST(req: Request) {
       .join("\n");
     if (extra) message = `${extra}\n\n${message}`;
   }
+  const okKey = async (k: unknown) => typeof k === "string" && /^artwork\/[\w\-./]+$/.test(k) && !k.includes("..") && (await fileExists(k));
   let fileKey: string | null = null;
-  if (b?.fileKey && /^artwork\/[\w\-./]+$/.test(b.fileKey) && !b.fileKey.includes("..") && (await fileExists(b.fileKey))) fileKey = b.fileKey;
+  if (await okKey(b?.fileKey)) fileKey = b.fileKey;
+
+  // Extra labelled attachments (vendor price list, product photos…), max 5.
+  const extras: { key: string; name: string; label: string }[] = [];
+  for (const f of Array.isArray(b?.files) ? b.files.slice(0, 5) : []) {
+    if (await okKey(f?.key)) extras.push({ key: f.key, name: String(f.name ?? "attachment").slice(0, 200), label: String(f.label ?? "Attachment").slice(0, 60) });
+  }
+  if (type === "vendor") {
+    if (!fileKey) return NextResponse.json({ error: "Please upload your product catalogue" }, { status: 400 });
+    if (!b?.pricesInCatalogue && !extras.some((f) => f.label === "Price list"))
+      return NextResponse.json({ error: "Please upload your price list, or tick that prices are included in your catalogue" }, { status: 400 });
+    if (b?.pricesInCatalogue) message = `Prices: included in catalogue\n${message}`;
+  }
 
   const row = await createEnquiry({
     type,
@@ -59,6 +72,7 @@ export async function POST(req: Request) {
     message: message.slice(0, 4000),
     fileKey,
     fileName: fileKey ? String(b?.fileName ?? "attachment").slice(0, 200) : null,
+    extraFiles: extras.length ? JSON.stringify(extras) : null,
   });
   await notifyTeam(`New ${type === "quote" ? "quote request" : type === "vendor" ? "vendor application" : "message"} from ${row.name}`, `<p><b>${row.name}</b> (${row.email}, ${row.phone})${row.company ? ` — ${row.company}` : ""}</p><p>${row.product ?? ""} ${row.quantity ? `× ${row.quantity}` : ""}</p><p style="white-space:pre-wrap">${row.message.replace(/</g, "&lt;")}</p>`).catch((e) => console.error(e));
   return NextResponse.json({ ok: true, id: row.id });

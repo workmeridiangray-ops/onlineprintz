@@ -161,6 +161,8 @@ export const enquiries = sqliteTable("enquiries", {
   message: text("message").notNull(),
   fileKey: text("file_key"),
   fileName: text("file_name"),
+  /** Additional attachments (e.g. vendor price list, photos): JSON [{ key, name, label }]. */
+  extraFiles: text("extra_files"),
   status: text("status").$type<(typeof ENQUIRY_STATUSES)[number]>().notNull(),
   notes: text("notes"),
   createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
@@ -280,4 +282,5 @@ export const MIGRATIONS = [
     created_at INTEGER NOT NULL
   )`,
   "CREATE INDEX IF NOT EXISTS product_reviews_slug_idx ON product_reviews (slug)",
+  "ALTER TABLE enquiries ADD COLUMN extra_files TEXT",
 ];

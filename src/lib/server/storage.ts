@@ -17,7 +17,7 @@ const s3 = r2Enabled
   ? new S3Client({ region: "auto", endpoint: `https://${accountId}.r2.cloudflarestorage.com`, credentials: { accessKeyId: accessKeyId!, secretAccessKey: secretAccessKey! } })
   : null;
 
-export const ALLOWED_EXT = ["pdf", "ai", "cdr", "psd", "png", "jpg", "jpeg", "eps", "tif", "tiff", "zip"];
+export const ALLOWED_EXT = ["pdf", "ai", "cdr", "psd", "png", "jpg", "jpeg", "eps", "tif", "tiff", "zip", "xlsx", "xls", "csv", "doc", "docx"];
 export const MAX_BYTES = 200 * 1024 * 1024; // 200 MB
 
 const LOCAL_DIR = path.join(DATA_DIR, "uploads");
@@ -25,7 +25,7 @@ const SECRET = process.env.UPLOAD_SIGNING_SECRET || process.env.ADMIN_SESSION_SE
 
 export function validateFile(name: string, size: number): string | null {
   const ext = name.split(".").pop()?.toLowerCase() ?? "";
-  if (!ALLOWED_EXT.includes(ext)) return `File type .${ext} isn't supported. Use PDF, AI, CDR, PSD, EPS, TIFF, PNG or JPG.`;
+  if (!ALLOWED_EXT.includes(ext)) return `File type .${ext} isn't supported. Use PDF, AI, CDR, PSD, EPS, TIFF, PNG, JPG, ZIP, Excel or Word.`;
   if (!size || size > MAX_BYTES) return "Files must be under 200 MB. For larger files, upload a ZIP or contact support.";
   return null;
 }

@@ -39,6 +39,7 @@ export default function VendorsPage() {
             <li>Reliable turnaround times</li>
             <li>Competitive rates for bulk and repeat work</li>
             <li>GST registration (preferred)</li>
+            <li>A catalogue and price list, so we can review your rates</li>
           </ul>
         </div>
       </div>

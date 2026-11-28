@@ -4,6 +4,39 @@ import { useState } from "react";
 import { uploadArtwork } from "@/lib/upload-client";
 import { INDIAN_STATES } from "@/lib/gst";
 
+type Up = { key: string; name: string } | null;
+
+/** One labelled upload box. Accepts PDF, Excel, Word, images or ZIP. */
+function UploadSlot({ label, hint, required, value, onChange, onError }: { label: string; hint: string; required?: boolean; value: Up; onChange: (v: Up) => void; onError: (m: string) => void }) {
+  const [pct, setPct] = useState<number | null>(null);
+  return (
+    <div>
+      <span className="label">{label}{required ? "" : " (optional)"}</span>
+      <label className={`flex cursor-pointer items-center gap-3 rounded-xl border-2 border-dashed px-4 py-3 text-sm hover:border-electric/60 ${value ? "border-emerald-300 bg-emerald-50/50" : "border-line"}`}>
+        <span className={`grid h-8 w-8 shrink-0 place-items-center rounded-lg text-white ${value ? "bg-emerald-600" : "brand-gradient"}`}>{value ? "✓" : "↑"}</span>
+        <span className="min-w-0 truncate text-muted">{pct !== null ? `Uploading ${pct}%…` : value ? value.name : hint}</span>
+        {value && pct === null && <span className="ml-auto shrink-0 text-xs font-semibold text-electric">Change</span>}
+        <input
+          type="file"
+          className="sr-only"
+          accept=".pdf,.xlsx,.xls,.csv,.doc,.docx,.jpg,.jpeg,.png,.zip"
+          onChange={async (e) => {
+            const fl = e.target.files?.[0];
+            if (!fl) return;
+            setPct(0);
+            try {
+              onChange({ key: await uploadArtwork(fl, setPct), name: fl.name });
+            } catch (x) {
+              onError(x instanceof Error ? x.message : "Upload failed");
+            }
+            setPct(null);
+          }}
+        />
+      </label>
+    </div>
+  );
+}
+
 const BUSINESS_TYPES = ["Printer / print shop", "Manufacturer", "Packaging maker", "Wholesaler / distributor", "Designer / studio", "Other"];
 
 export function VendorForm() {
@@ -22,8 +55,10 @@ export function VendorForm() {
     message: "",
     website: "", // honeypot
   });
-  const [file, setFile] = useState<{ key: string; name: string } | null>(null);
-  const [pct, setPct] = useState<number | null>(null);
+  const [catalogue, setCatalogue] = useState<Up>(null);
+  const [priceList, setPriceList] = useState<Up>(null);
+  const [photos, setPhotos] = useState<Up>(null);
+  const [pricesInCatalogue, setPricesInCatalogue] = useState(false);
   const [err, setErr] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [done, setDone] = useState(false);
@@ -43,6 +78,8 @@ export function VendorForm() {
       className="card space-y-5 p-7"
       onSubmit={async (e) => {
         e.preventDefault();
+        if (!catalogue) return setErr("Please upload your product catalogue");
+        if (!priceList && !pricesInCatalogue) return setErr("Please upload your price list, or tick that prices are included in your catalogue");
         setBusy(true);
         setErr(null);
         const stateName = INDIAN_STATES.find((s) => s.code === f.state)?.name ?? "";
@@ -63,8 +100,13 @@ export function VendorForm() {
             gstin: f.gstin.toUpperCase(),
             website_url: f.website_url,
             website: f.website,
-            fileKey: file?.key,
-            fileName: file?.name,
+            fileKey: catalogue.key,
+            fileName: catalogue.name,
+            pricesInCatalogue,
+            files: [
+              ...(priceList ? [{ ...priceList, label: "Price list" }] : []),
+              ...(photos ? [{ ...photos, label: "Product photos" }] : []),
+            ],
           }),
         });
         const d = await r.json();
@@ -113,27 +155,23 @@ export function VendorForm() {
       </label>
       {/* Honeypot — hidden from people, filled by bots */}
       <input tabIndex={-1} autoComplete="off" className="hidden" value={f.website} onChange={set("website")} aria-hidden />
-      <label className="flex cursor-pointer items-center gap-3 rounded-xl border-2 border-dashed border-line px-4 py-3 text-sm hover:border-electric/60">
-        <span className="brand-gradient grid h-8 w-8 place-items-center rounded-lg text-white">↑</span>
-        <span className="text-muted">{pct !== null ? `Uploading ${pct}%…` : file ? file.name : "Attach your catalogue, price list or product photos (optional)"}</span>
-        <input
-          type="file"
-          className="sr-only"
-          onChange={async (e) => {
-            const fl = e.target.files?.[0];
-            if (!fl) return;
-            setPct(0);
-            try {
-              setFile({ key: await uploadArtwork(fl, setPct), name: fl.name });
-            } catch (x) {
-              setErr(x instanceof Error ? x.message : "Upload failed");
-            }
-            setPct(null);
-          }}
-        />
-      </label>
+      <div className="space-y-4 rounded-2xl bg-ice/60 p-5">
+        <div>
+          <div className="font-bold">Catalogue &amp; pricing</div>
+          <p className="mt-0.5 text-xs text-muted">We use these to compare your rates with ours and see whether a partnership works for both sides. PDF, Excel, Word, images or ZIP — up to 200 MB each.</p>
+        </div>
+        <UploadSlot label="Product catalogue" required hint="Upload your catalogue or product range" value={catalogue} onChange={setCatalogue} onError={setErr} />
+        {!pricesInCatalogue && (
+          <UploadSlot label="Price list / rate card" required hint="Upload your price list with rates by quantity" value={priceList} onChange={setPriceList} onError={setErr} />
+        )}
+        <label className="flex items-center gap-2 text-sm">
+          <input type="checkbox" checked={pricesInCatalogue} onChange={(e) => setPricesInCatalogue(e.target.checked)} />
+          My catalogue already includes prices
+        </label>
+        <UploadSlot label="Product photos or samples" hint="Photos of your finished work (ZIP for several)" value={photos} onChange={setPhotos} onError={setErr} />
+      </div>
       {err && <p className="rounded-lg bg-red-50 px-3 py-2 text-sm text-red-700">{err}</p>}
-      <button className="btn-primary w-full !py-3.5" disabled={busy || pct !== null}>{busy ? "Sending…" : "Submit application"}</button>
+      <button className="btn-primary w-full !py-3.5" disabled={busy}>{busy ? "Sending…" : "Submit application"}</button>
     </form>
   );
 }

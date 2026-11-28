@@ -56,7 +56,7 @@ export async function setCouponActive(code: string, active: boolean) {
 // ── Enquiries ───────────────────────────────────────────────────────
 export type EnquiryRow = typeof enquiries.$inferSelect;
 
-export async function createEnquiry(e: Omit<EnquiryRow, "id" | "status" | "notes" | "createdAt">) {
+export async function createEnquiry(e: Omit<EnquiryRow, "id" | "status" | "notes" | "createdAt" | "extraFiles"> & { extraFiles?: string | null }) {
   await ready();
   const [row] = await db.insert(enquiries).values({ ...e, email: e.email.trim().toLowerCase(), status: "new", notes: null, createdAt: new Date() }).returning();
   return row;

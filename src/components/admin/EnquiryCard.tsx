@@ -15,6 +15,7 @@ type E = {
   message: string;
   fileKey: string | null;
   fileName: string | null;
+  extraFiles?: string | null;
   status: string;
   notes: string | null;
   createdAt: string;
@@ -56,7 +57,18 @@ export function EnquiryCard({ e, messages = [] }: { e: E; messages?: Msg[] }) {
       </div>
       {(e.product || e.quantity) && <div className="mt-3 text-sm font-semibold">{e.type === "vendor" ? `Supplies: ${e.product ?? "—"}${e.quantity ? ` · Capacity: ${e.quantity}` : ""}` : <>{e.product ?? "Custom job"}{e.quantity ? ` × ${e.quantity}` : ""}</>}</div>}
       <p className="mt-2 whitespace-pre-wrap rounded-xl bg-ice px-4 py-3 text-sm">{e.message}</p>
-      {e.fileKey && <a href={`/api/admin/enquiry-file/${e.id}`} className="mt-2 inline-block text-sm font-semibold text-electric">⬇ {e.fileName}</a>}
+      {(e.fileKey || e.extraFiles) && (
+        <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
+          {e.fileKey && (
+            <a href={`/api/admin/enquiry-file/${e.id}`} className="text-sm font-semibold text-electric">
+              ⬇ {e.type === "vendor" ? "Catalogue: " : ""}{e.fileName}
+            </a>
+          )}
+          {(e.extraFiles ? (JSON.parse(e.extraFiles) as { name: string; label: string }[]) : []).map((f, i) => (
+            <a key={i} href={`/api/admin/enquiry-file/${e.id}/${i}`} className="text-sm font-semibold text-electric">⬇ {f.label}: {f.name}</a>
+          ))}
+        </div>
+      )}
 
       {messages.length > 0 && (
         <div className="mt-3 space-y-2 border-l-2 border-ice pl-3">
