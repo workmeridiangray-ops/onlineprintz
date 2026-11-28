@@ -286,7 +286,7 @@ export async function setItemFile(number: string, itemId: number, patch: { fileK
   return full;
 }
 
-export async function setShipment(number: string, patch: { shiprocketOrderId?: string | null; awb?: string | null; courier?: string | null; trackingUrl?: string | null }) {
+export async function setShipment(number: string, patch: { shiprocketOrderId?: string | null; shiprocketShipmentId?: string | null; awb?: string | null; courier?: string | null; trackingUrl?: string | null }) {
   const o = await getOrder(number);
   if (!o) throw new Error("Order not found");
   await db.update(orders).set(patch).where(eq(orders.id, o.id));

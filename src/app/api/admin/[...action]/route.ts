@@ -16,7 +16,7 @@ import { runArchive } from "@/lib/server/archive";
 import { disconnect as disconnectDrive, driveStatus } from "@/lib/server/drive";
 import { GST_STATE_CODES, INDIAN_STATES } from "@/lib/gst";
 import type { Category, Product } from "@/lib/types";
-import { assignAwb, createShipment, shiprocketEnabled } from "@/lib/server/shiprocket";
+import { assignAwb, createShipment, generateLabel, shiprocketEnabled } from "@/lib/server/shiprocket";
 import { stateName } from "@/lib/checkout-schema";
 
 // All admin actions in one router: /api/admin/login, /logout, /orders/:number/{file,status,shipment,note}, /files/:number/:itemId
@@ -200,7 +200,7 @@ export async function POST(req: Request, { params }: { params: Promise<{ action:
             subTotal: o.subtotal,
             weightKg: o.weightKg,
           })) as { order_id?: number; shipment_id?: number };
-          await setShipment(number, { shiprocketOrderId: created.order_id ? String(created.order_id) : null });
+          await setShipment(number, { shiprocketOrderId: created.order_id ? String(created.order_id) : null, shiprocketShipmentId: created.shipment_id ? String(created.shipment_id) : null });
           if (created.shipment_id) {
             const awb = await assignAwb(created.shipment_id);
             await setShipment(number, awb);
@@ -215,6 +215,11 @@ export async function POST(req: Request, { params }: { params: Promise<{ action:
           trackingUrl: String(body.trackingUrl ?? "").trim().slice(0, 300) || null,
         });
         return NextResponse.json({ ok: true });
+      }
+      case "label": {
+        if (!o.shiprocketShipmentId) return bad("No Shiprocket shipment on this order yet — book it with Shiprocket first");
+        const url = await generateLabel(o.shiprocketShipmentId);
+        return NextResponse.json({ ok: true, url });
       }
       case "refund": {
         if (o.status === "pending_payment") return bad("Order was never paid — nothing to refund");

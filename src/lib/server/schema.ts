@@ -66,6 +66,7 @@ export const orders = sqliteTable(
     razorpayPaymentId: text("razorpay_payment_id"),
     invoiceNumber: text("invoice_number"),
     shiprocketOrderId: text("shiprocket_order_id"),
+    shiprocketShipmentId: text("shiprocket_shipment_id"),
     awb: text("awb"),
     courier: text("courier"),
     trackingUrl: text("tracking_url"),
@@ -253,4 +254,5 @@ export const MIGRATIONS = [
     converted_at INTEGER
   )`,
   "CREATE INDEX IF NOT EXISTS abandoned_carts_last_seen_idx ON abandoned_carts (last_seen_at)",
+  "ALTER TABLE orders ADD COLUMN shiprocket_shipment_id TEXT",
 ];

@@ -102,7 +102,7 @@ export default async function AdminOrder({ params }: { params: Promise<{ number:
             {["printing", "dispatched"].includes(o.status) && (
               <section className="card p-5">
                 <h2 className="mb-4 font-bold">Shipment</h2>
-                <ShipmentForm number={o.number} shiprocket={shiprocketEnabled} awb={o.awb} courier={o.courier} trackingUrl={o.trackingUrl} />
+                <ShipmentForm number={o.number} shiprocket={shiprocketEnabled} awb={o.awb} courier={o.courier} trackingUrl={o.trackingUrl} hasShiprocketShipment={!!o.shiprocketShipmentId} />
               </section>
             )}
             <section className="card p-5 text-sm">

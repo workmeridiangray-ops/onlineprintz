@@ -111,9 +111,10 @@ export function StatusActions({ number, status, canPrint, hasAwb }: { number: st
   );
 }
 
-export function ShipmentForm({ number, shiprocket, awb, courier, trackingUrl }: { number: string; shiprocket: boolean; awb?: string | null; courier?: string | null; trackingUrl?: string | null }) {
+export function ShipmentForm({ number, shiprocket, awb, courier, trackingUrl, hasShiprocketShipment }: { number: string; shiprocket: boolean; awb?: string | null; courier?: string | null; trackingUrl?: string | null; hasShiprocketShipment?: boolean }) {
   const { busy, err, run } = useAction();
   const [f, setF] = useState({ awb: awb ?? "", courier: courier ?? "", trackingUrl: trackingUrl ?? "" });
+  const [labelErr, setLabelErr] = useState<string | null>(null);
   return (
     <div className="space-y-3">
       {shiprocket && !awb && (
@@ -121,6 +122,26 @@ export function ShipmentForm({ number, shiprocket, awb, courier, trackingUrl }: 
           {busy ? "Booking…" : "Book with Shiprocket"}
         </button>
       )}
+      {hasShiprocketShipment && awb && (
+        <button
+          className="btn-ghost w-full"
+          disabled={busy}
+          onClick={async () => {
+            setLabelErr(null);
+            try {
+              const r = await fetch(`/api/admin/orders/${number}/label`, { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" });
+              const d = await r.json();
+              if (!r.ok) throw new Error(d.error ?? "Failed");
+              window.open(d.url, "_blank");
+            } catch (e) {
+              setLabelErr(e instanceof Error ? e.message : "Failed");
+            }
+          }}
+        >
+          Print shipping label
+        </button>
+      )}
+      {labelErr && <p className="text-xs text-red-600">{labelErr}</p>}
       <div className="grid gap-2">
         <input className="input !py-2" placeholder="AWB / tracking number" value={f.awb} onChange={(e) => setF({ ...f, awb: e.target.value })} />
         <input className="input !py-2" placeholder="Courier (e.g. Delhivery)" value={f.courier} onChange={(e) => setF({ ...f, courier: e.target.value })} />

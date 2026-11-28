@@ -90,6 +90,14 @@ export async function createShipment(input: ShipmentInput) {
   });
 }
 
+/** Asks Shiprocket to generate the shipping label PDF for an AWB-assigned shipment, returning its URL. */
+export async function generateLabel(shipmentId: string | number) {
+  const data = await call("/courier/generate/label", { method: "POST", body: JSON.stringify({ shipment_id: [Number(shipmentId)] }) });
+  const url = data?.label_url;
+  if (!url) throw new Error(data?.message ?? "Label generation failed — assign a courier/AWB first");
+  return String(url);
+}
+
 /** Ask Shiprocket to pick the recommended courier and issue an AWB for a created shipment. */
 export async function assignAwb(shipmentId: string | number) {
   const data = await call("/courier/assign/awb", { method: "POST", body: JSON.stringify({ shipment_id: shipmentId }) });
