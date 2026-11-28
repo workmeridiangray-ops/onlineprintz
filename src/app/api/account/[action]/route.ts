@@ -35,8 +35,10 @@ export async function POST(req: Request, { params }: { params: Promise<{ action:
             options: JSON.parse(i.optionsJson),
             quantity: i.quantity,
             pages: i.pages ?? undefined,
-            fileKey: i.fileStatus === "approved" ? i.fileKey ?? undefined : undefined,
-            artworkName: i.fileStatus === "approved" ? i.fileName ?? undefined : undefined,
+            // Reuse the approved file unless it has already moved to the Drive archive.
+            fileKey: i.fileStatus === "approved" && !i.archivedAt ? i.fileKey ?? undefined : undefined,
+            artworkName: i.fileStatus === "approved" && !i.archivedAt ? i.fileName ?? undefined : undefined,
+            note: i.note ?? undefined,
           }));
         if (!lines.length) return bad("These products are no longer available");
         return NextResponse.json({ lines, skipped: o.items.length - lines.length });

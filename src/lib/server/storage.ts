@@ -2,7 +2,7 @@ import "server-only";
 import crypto from "crypto";
 import fs from "fs";
 import path from "path";
-import { GetObjectCommand, PutObjectCommand, S3Client } from "@aws-sdk/client-s3";
+import { DeleteObjectCommand, GetObjectCommand, PutObjectCommand, S3Client } from "@aws-sdk/client-s3";
 import { getSignedUrl } from "@aws-sdk/s3-request-presigner";
 
 // Cloudflare R2 (S3-compatible, no egress fees). Without R2 env vars, files go to ./data/uploads (dev only).
@@ -72,6 +72,15 @@ export async function readObject(key: string): Promise<Uint8Array | null> {
   }
   const p = localPath(key);
   return fs.existsSync(p) ? new Uint8Array(await fs.promises.readFile(p)) : null;
+}
+
+export async function deleteObject(key: string) {
+  if (s3) {
+    await s3.send(new DeleteObjectCommand({ Bucket: bucket, Key: key }));
+    return;
+  }
+  const p = localPath(key);
+  if (fs.existsSync(p)) await fs.promises.unlink(p);
 }
 
 export function localPath(key: string) {

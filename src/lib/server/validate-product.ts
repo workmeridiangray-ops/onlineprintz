@@ -3,7 +3,7 @@ import { defaultSelection } from "@/lib/catalog";
 import { quote } from "@/lib/pricing";
 import type { Category, Product } from "@/lib/types";
 
-const REQUIRED = { unit: ["size", "paper"], book: ["size", "color", "paper", "binding"] } as const;
+const REQUIRED = { unit: ["size", "paper"], book: ["size", "color", "paper", "binding"], grid: ["size"] } as const;
 const num = (v: unknown) => typeof v === "number" && Number.isFinite(v) && v >= 0;
 
 /** Rejects malformed products before they reach the store (bad prices must never go live). */
@@ -18,13 +18,27 @@ export function validateProduct(p: Product, categories: Category[]): string | nu
   if (!Array.isArray(p.qtyPresets) || !p.qtyPresets.length || !p.qtyPresets.every((n) => Number.isInteger(n) && n > 0)) return "Add at least one quick-pick quantity";
   if (!num(p.weightPerUnitG)) return "Weight must be a number";
   const model = p.pricing?.model;
-  if (model !== "unit" && model !== "book") return "Unknown pricing model";
+  if (model !== "unit" && model !== "book" && model !== "grid") return "Unknown pricing model";
   for (const id of REQUIRED[model]) if (!p.options.some((g) => g.id === id)) return `Missing the "${id}" option group`;
   for (const g of p.options) {
     if (!g.label?.trim()) return "Every option group needs a name";
     if (!g.choices.length) return `"${g.label}" needs at least one choice`;
     if (g.choices.some((c) => !c.label?.trim())) return `Every choice in "${g.label}" needs a name`;
     if (new Set(g.choices.map((c) => c.id)).size !== g.choices.length) return `Duplicate choices in "${g.label}"`;
+  }
+  if (p.pricing.model === "grid") {
+    const g = p.pricing;
+    if (!g.breaks.length || g.breaks.some((b, i) => !Number.isInteger(b) || b < 1 || (i && b <= g.breaks[i - 1]))) return "Quantity breaks must be whole numbers in increasing order";
+    const sizeIds = new Set(p.options.find((o) => o.id === "size")!.choices.map((c) => c.id));
+    for (const [size, combos] of Object.entries(g.totals)) {
+      if (!sizeIds.has(size)) return `Prices reference a size that no longer exists (${size})`;
+      for (const row of Object.values(combos)) {
+        if (row.length !== g.breaks.length) return "Every price row needs one value per quantity break";
+        if (row.some((v) => v !== null && !(num(v) && v > 0))) return "Prices must be greater than 0 (leave empty if not offered)";
+      }
+    }
+    const q = quote(p, defaultSelection(p));
+    return q.ok ? null : `The default options can't be priced: ${q.error}`;
   }
   const tiers = model === "unit" ? p.pricing.qtyTiers : (p.pricing as Extract<Product["pricing"], { model: "book" }>).copyTiers;
   if (!tiers?.length || tiers.some((t) => !Number.isInteger(t.minQty) || t.minQty < 1 || !(t.multiplier > 0 && t.multiplier <= 1)))

@@ -16,11 +16,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const { products, categories } = await storeCatalog();
+  const { products, summaries, categories } = await storeCatalog();
   const product = products.find((p) => p.slug === slug);
   if (!product) notFound();
   const cat = categories.find((c) => c.id === product.category);
-  const related = products.filter((p) => p.category === product.category && p.slug !== product.slug).slice(0, 3);
+  const related = summaries.filter((p) => p.category === product.category && p.slug !== product.slug).slice(0, 3);
 
   return (
     <div className="mx-auto max-w-7xl px-5 py-10">

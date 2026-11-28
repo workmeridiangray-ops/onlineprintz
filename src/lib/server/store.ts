@@ -1,10 +1,14 @@
 import "server-only";
+import fs from "fs";
+import path from "path";
+import zlib from "zlib";
 import { asc, eq, sql } from "drizzle-orm";
 import { db, ready } from "./db";
 import { categories, coupons, products, settings } from "./schema";
-import { SEED_CATEGORIES, SEED_PRODUCTS } from "@/lib/catalog";
+import { SEED_CATEGORIES, SEED_PRODUCTS, defaultSelection } from "@/lib/catalog";
+import { quote } from "@/lib/pricing";
 import { DEFAULT_STORE_STATE } from "@/lib/gst";
-import type { Category, Coupon, Product, PublicSettings } from "@/lib/types";
+import type { Category, Coupon, Product, ProductSummary, PublicSettings } from "@/lib/types";
 
 // ── Business settings ───────────────────────────────────────────────
 export type BusinessSettings = {
@@ -20,6 +24,8 @@ export type BusinessSettings = {
   freeShippingAbove: number;
   flatShipping: number;
   invoicePrefix: string;
+  /** Days after an order is delivered/cancelled before its artwork moves to Google Drive. */
+  archiveAfterDays: number;
 };
 
 export const DEFAULT_SETTINGS: BusinessSettings = {
@@ -30,11 +36,12 @@ export const DEFAULT_SETTINGS: BusinessSettings = {
   state: DEFAULT_STORE_STATE,
   pincode: "",
   gstin: "",
-  email: "support@onlineprintz.in",
+  email: "support@onlineprintz.com",
   phone: "",
   freeShippingAbove: 999,
   flatShipping: 79,
   invoicePrefix: "OPZ",
+  archiveAfterDays: 30,
 };
 
 export async function getSettings(): Promise<BusinessSettings> {
@@ -61,7 +68,7 @@ export const toPublic = (s: BusinessSettings): PublicSettings => ({
 });
 
 // ── Catalog (products + categories) ─────────────────────────────────
-type CatalogData = { products: Product[]; categories: Category[]; settings: BusinessSettings };
+type CatalogData = { products: Product[]; categories: Category[]; settings: BusinessSettings; summaries: ProductSummary[] };
 const g = globalThis as unknown as { __opCatalog?: { at: number; data: CatalogData } };
 const TTL = 30_000; // other server instances pick up admin edits within 30 s
 
@@ -69,15 +76,84 @@ export function invalidateCatalog() {
   g.__opCatalog = undefined;
 }
 
+/** Services that aren't in the rate sheet (books, documents, plans) — still on starter prices. */
+const SERVICE_SLUGS = ["perfect-binding-books", "saddle-stitch-booklets", "document-printing", "thesis-binding", "plan-printing"];
+
+export type RateSheet = { categories: Category[]; products: Product[]; markup: number };
+export function readRateSheet(file = path.join(process.cwd(), "src/lib/server/seed/rate-sheet.json.gz")): RateSheet | null {
+  if (!fs.existsSync(file)) return null;
+  return JSON.parse(zlib.gunzipSync(fs.readFileSync(file)).toString());
+}
+
 async function seedIfEmpty() {
   const existing = await db.select({ slug: products.slug }).from(products).limit(1);
   if (existing.length) return;
+  const sheet = readRateSheet();
+  const services = SEED_PRODUCTS.filter((p) => SERVICE_SLUGS.includes(p.slug));
+  const cats = [...(sheet?.categories ?? SEED_CATEGORIES), ...SEED_CATEGORIES.filter((c) => c.id === "books" || c.id === "documents")];
+  const prods = sheet ? [...sheet.products, ...services] : SEED_PRODUCTS;
+  // Feature a hand-picked set of bestsellers on the home page.
+  const featured = new Set(["standard-business-cards", "custom-shape-stickers", "product-labels", "custom-paper-boxes", "premium-paper-bags", "flat-thank-you-cards", "perfect-binding-books", "thesis-binding"]);
   const now = new Date();
-  await db.insert(categories).values(SEED_CATEGORIES.map((c, i) => ({ id: c.id, name: c.name, blurb: c.blurb, image: c.image ?? null, sortOrder: i }))).onConflictDoNothing();
-  await db
-    .insert(products)
-    .values(SEED_PRODUCTS.map((p, i) => ({ slug: p.slug, category: p.category, data: JSON.stringify({ ...p, active: true }), active: true, sortOrder: i, updatedAt: now })))
-    .onConflictDoNothing();
+  await db.insert(categories).values(cats.map((c, i) => ({ id: c.id, name: c.name, blurb: c.blurb, image: c.image ?? null, sortOrder: i }))).onConflictDoNothing();
+  for (let i = 0; i < prods.length; i += 20) {
+    await db
+      .insert(products)
+      .values(prods.slice(i, i + 20).map((p, j) => {
+        const data = { ...p, active: p.active !== false, featured: p.featured || featured.has(p.slug) };
+        return { slug: p.slug, category: p.category, data: JSON.stringify(data), active: data.active, sortOrder: i + j, updatedAt: now };
+      }))
+      .onConflictDoNothing();
+  }
+}
+
+/**
+ * Applies a rate sheet to an existing catalog: updates options + prices of products imported before
+ * (matched by source id) and adds new ones hidden for review. Names, photos and descriptions edited in admin are kept.
+ */
+export async function applyRateSheet(sheet: RateSheet) {
+  await ready();
+  const rows = await db.select().from(products);
+  const bySource = new Map(rows.map((r) => [(JSON.parse(r.data) as Product).source, r]));
+  let updated = 0, added = 0;
+  const now = new Date();
+  for (const c of sheet.categories) await db.insert(categories).values({ id: c.id, name: c.name, blurb: c.blurb, sortOrder: 100 }).onConflictDoNothing();
+  for (const p of sheet.products) {
+    const ex = p.source ? bySource.get(p.source) : undefined;
+    if (ex) {
+      const cur = JSON.parse(ex.data) as Product;
+      const merged: Product = { ...cur, options: p.options, defaults: p.defaults, pricing: p.pricing, qtyPresets: p.qtyPresets, moq: p.moq, notePrompt: p.notePrompt };
+      await db.update(products).set({ data: JSON.stringify(merged), updatedAt: now }).where(eq(products.slug, ex.slug));
+      updated++;
+    } else {
+      let slug = p.slug;
+      while (rows.some((r) => r.slug === slug)) slug += "-2";
+      await db.insert(products).values({ slug, category: p.category, data: JSON.stringify({ ...p, slug, active: false }), active: false, sortOrder: 9000 + added, updatedAt: now });
+      added++;
+    }
+  }
+  invalidateCatalog();
+  return { updated, added };
+}
+
+export { adjustPrices } from "@/lib/adjust-prices";
+
+function summarize(p: Product): ProductSummary {
+  const sel = defaultSelection(p);
+  const q = quote(p, sel);
+  return {
+    slug: p.slug,
+    name: p.name,
+    category: p.category,
+    tagline: p.tagline,
+    art: p.art,
+    images: p.images,
+    featured: p.featured,
+    moq: p.moq,
+    fromPrice: q.ok ? q.subtotal : null,
+    fromQty: sel.quantity,
+    unitWord: p.pricing.model === "book" ? (sel.quantity === 1 ? "copy" : "copies") : "pcs",
+  };
 }
 
 /** Full catalog incl. inactive products (admin). */
@@ -90,20 +166,28 @@ export async function loadCatalog(): Promise<CatalogData> {
     db.select().from(categories).orderBy(asc(categories.sortOrder)),
     getSettings(),
   ]);
+  const all = prows.map((r) => ({ ...(JSON.parse(r.data) as Product), slug: r.slug, category: r.category, active: r.active }));
   const data: CatalogData = {
-    products: prows.map((r) => ({ ...(JSON.parse(r.data) as Product), slug: r.slug, category: r.category, active: r.active })),
+    products: all,
     categories: crows.map((c) => ({ id: c.id, name: c.name, blurb: c.blurb, image: c.image ?? undefined })),
     settings: s,
+    summaries: all.map(summarize),
   };
   g.__opCatalog = { at: Date.now(), data };
   return data;
 }
 
-/** What the storefront sees: active products only, public settings only. */
+/** What the storefront sees: active products only, public settings only. `summaries` is what goes to the browser. */
 export async function storeCatalog() {
   const c = await loadCatalog();
   const products = c.products.filter((p) => p.active !== false);
-  return { products, categories: c.categories.filter((cat) => products.some((p) => p.category === cat.id)), settings: toPublic(c.settings) };
+  const live = new Set(products.map((p) => p.slug));
+  return {
+    products,
+    summaries: c.summaries.filter((s) => live.has(s.slug)),
+    categories: c.categories.filter((cat) => products.some((p) => p.category === cat.id)),
+    settings: toPublic(c.settings),
+  };
 }
 
 export async function saveProduct(p: Product, opts: { isNew: boolean }) {

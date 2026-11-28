@@ -1,9 +1,9 @@
 "use client";
 
 import { createContext, useContext } from "react";
-import type { Category, Product, PublicSettings } from "./types";
+import type { Category, ProductSummary, PublicSettings } from "./types";
 
-export type StoreData = { products: Product[]; categories: Category[]; settings: PublicSettings };
+export type StoreData = { products: ProductSummary[]; categories: Category[]; settings: PublicSettings };
 
 const Ctx = createContext<StoreData | null>(null);
 

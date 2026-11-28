@@ -17,7 +17,7 @@ export function SettingsForm({ initial }: { initial: BusinessSettings }) {
       className="card space-y-6 p-6"
       onSubmit={(e) => {
         e.preventDefault();
-        run(() => adminPost("settings/save", { settings: { ...s, freeShippingAbove: Number(s.freeShippingAbove), flatShipping: Number(s.flatShipping) } }), "Settings saved");
+        run(() => adminPost("settings/save", { settings: { ...s, freeShippingAbove: Number(s.freeShippingAbove), flatShipping: Number(s.flatShipping), archiveAfterDays: Number(s.archiveAfterDays) } }), "Settings saved");
       }}
     >
       <div>
@@ -42,6 +42,7 @@ export function SettingsForm({ initial }: { initial: BusinessSettings }) {
           <Field label="Free shipping above (₹)"><input className="input" type="number" min="0" {...f("freeShippingAbove")} /></Field>
           <Field label="Flat shipping fee (₹)"><input className="input" type="number" min="0" {...f("flatShipping")} /></Field>
           <Field label="Invoice prefix" hint="e.g. OPZ → OPZ/2026-27/00001"><input className="input uppercase" maxLength={6} {...f("invoicePrefix")} /></Field>
+          <Field label="Move order files to Drive after (days)" hint="Counted from delivery or cancellation"><input className="input" type="number" min="1" max="365" {...f("archiveAfterDays")} /></Field>
         </div>
       </div>
       <div className="flex items-center gap-3">

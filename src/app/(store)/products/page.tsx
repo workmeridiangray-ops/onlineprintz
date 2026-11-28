@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: "All products" };
 
 export default async function ProductsPage({ searchParams }: { searchParams: Promise<{ category?: string }> }) {
   const { category } = await searchParams;
-  const { products, categories } = await storeCatalog();
+  const { summaries: products, categories } = await storeCatalog();
   const active = categories.find((c) => c.id === category);
   const groups = (active ? [active] : categories).map((c) => ({ ...c, items: products.filter((p) => p.category === c.id) }));
 
@@ -30,11 +30,11 @@ export default async function ProductsPage({ searchParams }: { searchParams: Pro
             {!active && (
               <div className="mb-6 flex items-baseline justify-between border-b border-line pb-3">
                 <h2 className="text-xl font-bold tracking-tight">{g.name}</h2>
-                <Link href={`/products?category=${g.id}`} className="text-sm font-semibold text-electric">View {g.items.length} →</Link>
+                <Link href={`/products?category=${g.id}`} className="text-sm font-semibold text-electric">View all {g.items.length} →</Link>
               </div>
             )}
             <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-              {g.items.map((p) => <ProductCard key={p.slug} product={p} />)}
+              {(active ? g.items : g.items.slice(0, 6)).map((p) => <ProductCard key={p.slug} product={p} />)}
             </div>
           </section>
         ) : null,

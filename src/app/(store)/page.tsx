@@ -6,7 +6,7 @@ import { ProductArt } from "@/components/ProductArt";
 import { ProductVisual } from "@/components/ProductVisual";
 import { mediaUrl } from "@/lib/media";
 import { IconFileCheck, IconReceipt, IconShield, IconTruck } from "@/components/Icons";
-import type { Product } from "@/lib/types";
+import type { ProductSummary } from "@/lib/types";
 
 const faqs = [
   ["What file formats do you accept?", "Print-ready PDF is best. We also accept AI, CDR, PSD, EPS, TIFF, PNG and JPG at 300 DPI with 3 mm bleed. Every file is checked by our team before printing — if anything needs fixing, we tell you exactly what."],
@@ -18,9 +18,9 @@ const faqs = [
 ];
 
 export default async function Home() {
-  const { products, categories, settings } = await storeCatalog();
+  const { summaries: products, categories, settings } = await storeCatalog();
   const featured = products.filter((p) => p.featured).slice(0, 6);
-  const firstOf = (cat: string) => products.find((p) => p.category === cat) as Product | undefined;
+  const firstOf = (cat: string) => products.find((p) => p.category === cat) as ProductSummary | undefined;
   const cards = products.find((p) => p.slug === "standard-business-cards");
 
   return (
@@ -36,7 +36,7 @@ export default async function Home() {
               Print that makes your brand look <span className="text-gradient">sharp.</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/70">
-              Business cards, stickers, packaging, books and banners. Choose your options, see the exact price instantly, and we&apos;ll print and deliver it anywhere in India.
+              Stickers, labels, packaging, business cards and more — {products.length}+ products. Choose your options, see the exact price instantly, and we&apos;ll print and deliver it anywhere in India.
             </p>
             <div className="mt-10 flex flex-wrap gap-3">
               <Link href="/products" className="btn-primary !px-7 !py-3.5 !text-base">Start an order</Link>

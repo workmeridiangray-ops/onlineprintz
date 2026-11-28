@@ -6,12 +6,16 @@ import { SettingsForm } from "@/components/admin/SettingsForm";
 import { razorpayEnabled } from "@/lib/server/razorpay";
 import { shiprocketEnabled } from "@/lib/server/shiprocket";
 import { r2Enabled } from "@/lib/server/storage";
+import { driveConfigured, driveStatus } from "@/lib/server/drive";
+import { lastArchiveRun } from "@/lib/server/archive";
+import { ArchiveCard } from "@/components/admin/ArchiveCard";
 
 export const dynamic = "force-dynamic";
 
-export default async function AdminSettings() {
+export default async function AdminSettings({ searchParams }: { searchParams: Promise<{ drive?: string }> }) {
   if (!(await isAdmin())) redirect("/admin/login");
-  const s = await getSettings();
+  const { drive } = await searchParams;
+  const [s, ds, last] = await Promise.all([getSettings(), driveStatus(), lastArchiveRun()]);
   const integrations = [
     ["Razorpay payments", razorpayEnabled, "RAZORPAY_KEY_ID, RAZORPAY_KEY_SECRET"],
     ["Shiprocket shipping", shiprocketEnabled, "SHIPROCKET_EMAIL, SHIPROCKET_PASSWORD, SHIPROCKET_PICKUP_PINCODE"],
@@ -27,7 +31,9 @@ export default async function AdminSettings() {
         <p className="mt-1 text-sm text-muted">Business details print on every GST invoice. The state decides CGST + SGST vs IGST.</p>
         <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_300px]">
           <SettingsForm initial={s} />
-          <aside className="card h-fit p-5">
+          <aside className="h-fit space-y-6">
+          <ArchiveCard configured={driveConfigured} connected={ds.connected} email={ds.email} days={s.archiveAfterDays} last={last} flash={drive} />
+          <div className="card p-5">
             <h2 className="font-bold">Integrations</h2>
             <ul className="mt-3 space-y-3 text-sm">
               {integrations.map(([name, on, keys]) => (
@@ -40,6 +46,7 @@ export default async function AdminSettings() {
                 </li>
               ))}
             </ul>
+          </div>
           </aside>
         </div>
       </div>

@@ -1,13 +1,10 @@
 import Link from "next/link";
-import { defaultSelection } from "@/lib/catalog";
-import { inr, quote } from "@/lib/pricing";
-import type { Product } from "@/lib/types";
+import { inr } from "@/lib/pricing";
+import type { ProductSummary } from "@/lib/types";
 import { ProductVisual } from "./ProductVisual";
 
-export function ProductCard({ product }: { product: Product }) {
-  const q = quote(product, defaultSelection(product));
-  const from = q.ok ? q.subtotal : null;
-  const unit = product.pricing.model === "book" ? (product.moq === 1 ? "copy" : "copies") : "pcs";
+export function ProductCard({ product }: { product: ProductSummary }) {
+  const from = product.fromPrice;
   return (
     <Link
       href={`/products/${product.slug}`}
@@ -26,7 +23,7 @@ export function ProductCard({ product }: { product: Product }) {
         <p className="mt-1 line-clamp-2 text-[13px] leading-relaxed text-muted">{product.tagline}</p>
         <div className="mt-auto flex items-end justify-between border-t border-line/70 pt-4">
           <div>
-            <div className="text-[10.5px] font-medium uppercase tracking-wider text-muted">{product.moq} {unit} from</div>
+            <div className="text-[10.5px] font-medium uppercase tracking-wider text-muted">{product.fromQty.toLocaleString("en-IN")} {product.unitWord} from</div>
             <div className="text-lg font-extrabold tracking-tight text-navy">{from !== null ? inr(from) : "—"}</div>
           </div>
           <span className="grid h-9 w-9 place-items-center rounded-full border border-line text-electric transition group-hover:border-electric group-hover:bg-electric group-hover:text-white">→</span>

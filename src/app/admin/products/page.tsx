@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { isAdmin } from "@/lib/server/admin-auth";
-import { loadCatalog } from "@/lib/server/store";
-import { defaultSelection } from "@/lib/catalog";
-import { inr, quote } from "@/lib/pricing";
+import { loadCatalog, readRateSheet } from "@/lib/server/store";
+import { BulkPriceTools } from "@/components/admin/BulkPriceTools";
+import { inr } from "@/lib/pricing";
 import { AdminBar } from "@/components/admin/AdminBar";
 import { PageHead } from "@/components/admin/ui";
 import { ProductVisual } from "@/components/ProductVisual";
@@ -13,7 +13,9 @@ export const dynamic = "force-dynamic";
 
 export default async function AdminProducts() {
   if (!(await isAdmin())) redirect("/admin/login");
-  const { products, categories } = await loadCatalog();
+  const { products, categories, summaries } = await loadCatalog();
+  const sheetCount = readRateSheet()?.products.length ?? null;
+  const from = new Map(summaries.map((x) => [x.slug, x]));
 
   return (
     <>
@@ -25,6 +27,7 @@ export default async function AdminProducts() {
             <Link href="/admin/products/new?model=book" className="btn-ghost !py-2.5">+ Per-page product</Link>
           </div>
         </PageHead>
+        <BulkPriceTools categories={categories} sheetCount={sheetCount} />
 
         {categories.map((c) => {
           const items = products.filter((p) => p.category === c.id);
@@ -36,7 +39,7 @@ export default async function AdminProducts() {
               ) : (
                 <div className="card divide-y divide-line/70">
                   {items.map((p) => {
-                    const q = quote(p, defaultSelection(p));
+                    const sm = from.get(p.slug);
                     return (
                       <Link key={p.slug} href={`/admin/products/${p.slug}`} className="flex items-center gap-4 px-4 py-3 transition hover:bg-ice/70">
                         <div className="h-14 w-20 shrink-0 overflow-hidden rounded-lg"><ProductVisual product={p} /></div>
@@ -47,12 +50,12 @@ export default async function AdminProducts() {
                             {p.featured && <span className="rounded bg-electric/10 px-1.5 py-0.5 text-[10px] font-semibold text-electric">Bestseller</span>}
                           </div>
                           <div className="truncate text-xs text-muted">
-                            {p.pricing.model === "book" ? "Per page" : "Per piece"} · MOQ {p.moq} · HSN {p.hsn} · GST {p.gstRate}% · {p.images?.length ?? 0} photos
+                            {p.pricing.model === "book" ? "Per page" : p.pricing.model === "grid" ? `Rate sheet · ${p.pricing.breaks.length} qty breaks` : "Per piece"} · MOQ {p.moq} · HSN {p.hsn} · GST {p.gstRate}% · {p.images?.length ?? 0} photos
                           </div>
                         </div>
                         <div className="text-right">
-                          <div className="text-sm font-bold">{q.ok ? inr(q.subtotal) : <span className="text-red-600">Pricing error</span>}</div>
-                          <div className="text-[11px] text-muted">{p.qtyPresets[0]} default</div>
+                          <div className="text-sm font-bold">{sm?.fromPrice != null ? inr(sm.fromPrice) : <span className="text-red-600">Pricing error</span>}</div>
+                          <div className="text-[11px] text-muted">{sm?.fromQty.toLocaleString("en-IN")} {sm?.unitWord}</div>
                         </div>
                       </Link>
                     );

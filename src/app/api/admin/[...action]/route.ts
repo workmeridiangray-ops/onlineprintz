@@ -4,10 +4,13 @@ import { checkPassword, endSession, isAdmin, startSession } from "@/lib/server/a
 import { addNote, getOrder, setItemFile, setShipment, setStatus } from "@/lib/server/orders";
 import { ORDER_STATUSES, type OrderStatus } from "@/lib/server/schema";
 import { downloadUrl, localPath, newKey, uploadUrl, validateImage } from "@/lib/server/storage";
-import { loadCatalog, saveCategories, saveProduct, saveSettings, DEFAULT_SETTINGS, type BusinessSettings } from "@/lib/server/store";
+import { applyRateSheet, loadCatalog, readRateSheet, saveCategories, saveProduct, saveSettings, DEFAULT_SETTINGS, type BusinessSettings } from "@/lib/server/store";
+import { adjustPrices } from "@/lib/adjust-prices";
 import { validateProduct } from "@/lib/server/validate-product";
 import { saveCoupon, setCouponActive, updateEnquiry } from "@/lib/server/admin-data";
 import { gstReportCsv } from "@/lib/server/reports";
+import { runArchive } from "@/lib/server/archive";
+import { disconnect as disconnectDrive, driveStatus } from "@/lib/server/drive";
 import { GST_STATE_CODES, INDIAN_STATES } from "@/lib/gst";
 import type { Category, Product } from "@/lib/types";
 import { assignAwb, createShipment, shiprocketEnabled } from "@/lib/server/shiprocket";
@@ -54,6 +57,19 @@ export async function POST(req: Request, { params }: { params: Promise<{ action:
         await saveProduct(prod, { isNew: !!body.isNew });
         return NextResponse.json({ ok: true });
       }
+      case "products/apply-sheet": {
+        const sheet = readRateSheet();
+        if (!sheet) return bad("No rate sheet file found in this deployment");
+        return NextResponse.json({ ok: true, ...(await applyRateSheet(sheet)) });
+      }
+      case "products/adjust-all": {
+        const pct = Number(body.pct);
+        if (!Number.isFinite(pct) || pct === 0 || pct <= -90 || pct > 300) return bad("Enter a percentage between -90 and 300");
+        const cat = await loadCatalog();
+        const targets = cat.products.filter((p) => !body.category || p.category === body.category);
+        for (const p of targets) await saveProduct(adjustPrices(p, pct), { isNew: false });
+        return NextResponse.json({ ok: true, count: targets.length });
+      }
       case "categories/save": {
         const list = (body.categories as Category[]) ?? [];
         if (!list.length || list.some((c) => !/^[a-z0-9-]+$/.test(c.id) || !c.name?.trim())) return bad("Each category needs a name");
@@ -72,10 +88,18 @@ export async function POST(req: Request, { params }: { params: Promise<{ action:
         if (!s.legalName?.trim() || !s.storeName?.trim()) return bad("Business name is required");
         s.freeShippingAbove = Math.max(0, Number(s.freeShippingAbove) || 0);
         s.flatShipping = Math.max(0, Number(s.flatShipping) || 0);
+        s.archiveAfterDays = Math.min(365, Math.max(1, Math.round(Number(s.archiveAfterDays) || 30)));
         s.invoicePrefix = String(s.invoicePrefix || "OPZ").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 6) || "OPZ";
         await saveSettings(s);
         return NextResponse.json({ ok: true });
       }
+      case "archive/run": {
+        if (!(await driveStatus()).connected) return bad("Connect Google Drive first");
+        return NextResponse.json(await runArchive({ limit: 25 }));
+      }
+      case "drive/disconnect":
+        await disconnectDrive();
+        return NextResponse.json({ ok: true });
       case "coupons/save":
         await saveCoupon(body.coupon, !!body.isNew);
         return NextResponse.json({ ok: true });
@@ -178,6 +202,7 @@ export async function GET(_req: Request, { params }: { params: Promise<{ action:
   if (parts[0] === "files" && parts.length === 3) {
     const o = await getOrder(parts[1]);
     const item = o?.items.find((i) => i.id === Number(parts[2]));
+    if (item?.archivedAt && item.driveLink) return NextResponse.redirect(item.driveLink);
     if (!item?.fileKey) return bad("File not found", 404);
     const name = item.fileName || item.fileKey.split("/").pop()!;
     const url = await downloadUrl(item.fileKey, name);

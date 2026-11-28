@@ -55,13 +55,16 @@ export default async function AdminOrder({ params }: { params: Promise<{ number:
                   </div>
                   <div className="mt-3 flex flex-wrap items-center gap-3 rounded-xl bg-ice px-4 py-3 text-sm">
                     <span className={`rounded-full px-2.5 py-1 text-xs font-semibold capitalize ${FILE_CLS[i.fileStatus]}`}>{i.fileStatus}</span>
-                    {i.fileKey ? (
+                    {i.archivedAt ? (
+                      <a className="font-semibold text-electric hover:underline" href={i.driveLink ?? "#"} target="_blank">📁 {i.fileName} — in Google Drive archive</a>
+                    ) : i.fileKey ? (
                       <a className="font-semibold text-electric hover:underline" href={`/api/admin/files/${o.number}/${i.id}`}>⬇ {i.fileName}</a>
                     ) : (
                       <span className="text-muted">Customer hasn&apos;t uploaded artwork yet</span>
                     )}
                     {i.fileNote && <span className="text-xs text-red-700">Note sent: {i.fileNote}</span>}
                   </div>
+                  {i.note && <p className="mt-2 rounded-lg bg-amber-50 px-3 py-2 text-sm text-amber-900"><b>Customer note:</b> {i.note}</p>}
                   {reviewable && i.fileStatus === "uploaded" && <FileReview number={o.number} itemId={i.id} />}
                 </div>
               ))}

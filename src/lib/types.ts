@@ -57,6 +57,21 @@ export type BookPricing = {
   pageMultiple?: number;
 };
 
+/**
+ * GRID model — exact prices from a rate sheet.
+ * totals[sizeId][comboKey][i] = total price (ex-GST) for breaks[i] units; null = not offered.
+ * comboKey = the chosen choice ids of every non-size option group, in option order, joined by "|" ("_" if none).
+ * Between breaks: unit rate of the break below × quantity, never more than the total of any larger break.
+ */
+export type GridPricing = {
+  model: "grid";
+  breaks: number[];
+  totals: Record<string, Record<string, (number | null)[]>>;
+  /** Prices were sampled at these quantities only — customers can't enter other quantities. */
+  fixedQty?: boolean;
+  setupFee?: number;
+};
+
 export type Product = {
   slug: string;
   name: string;
@@ -72,7 +87,13 @@ export type Product = {
   qtyPresets: number[];
   dispatchDays: string;
   options: OptionGroup[];
-  pricing: UnitPricing | BookPricing;
+  pricing: UnitPricing | BookPricing | GridPricing;
+  /** Pre-selected choice per option group (defaults to the first choice). */
+  defaults?: Record<string, string>;
+  /** Shows a free-text box on the product (e.g. foil colour, T-shirt size split). */
+  notePrompt?: string;
+  /** Rate-sheet product id this came from (for re-imports). */
+  source?: string;
   /** Approx shipping weight per unit in grams (for Shiprocket). */
   weightPerUnitG: number;
   /** Visual style key for the generated product art. */
@@ -112,6 +133,7 @@ export type Selection = {
   options: Record<string, string>; // groupId -> choiceId
   quantity: number; // units, or copies for books
   pages?: number; // books only
+  note?: string; // customer instructions (when the product asks for them)
 };
 
 export type Quote = {
@@ -121,3 +143,10 @@ export type Quote = {
   tierLabel: string;
   breakdown: { label: string; amount: number }[];
 } | { ok: false; error: string };
+
+/** Lightweight product info for listings and the browser (no rate tables). */
+export type ProductSummary = Pick<Product, "slug" | "name" | "category" | "tagline" | "art" | "images" | "featured" | "moq"> & {
+  fromPrice: number | null;
+  fromQty: number;
+  unitWord: string;
+};

@@ -821,12 +821,33 @@ export const SEED_PRODUCTS: Product[] = [
   },
 ];
 
-/** Default selection = first choice in every group + first qty preset (and 100 pages for books). */
+/** Default selection = the product's defaults (or first choices), first quantity preset (and 100 pages for books). */
 export function defaultSelection(p: Product) {
+  const options = Object.fromEntries(p.options.map((g) => [g.id, p.defaults?.[g.id] ?? g.choices[0].id]));
+  // Grid products: make sure the default combination actually has a price, else fall back to the first priced one.
+  if (p.pricing.model === "grid") {
+    const key = p.options.filter((g) => g.id !== "size").map((g) => options[g.id]).join("|") || "_";
+    if (!p.pricing.totals[options.size]?.[key]) {
+      const size = Object.keys(p.pricing.totals)[0];
+      const combo = Object.keys(p.pricing.totals[size] ?? {})[0];
+      if (size && combo) {
+        options.size = size;
+        const others = p.options.filter((g) => g.id !== "size");
+        if (combo !== "_") combo.split("|").forEach((cid, i) => (options[others[i].id] = cid));
+      }
+    }
+  }
+  let quantity = p.qtyPresets[0];
+  if (p.pricing.model === "grid") {
+    const key = p.options.filter((g) => g.id !== "size").map((g) => options[g.id]).join("|") || "_";
+    const row = p.pricing.totals[options.size]?.[key] ?? [];
+    const firstPriced = p.pricing.breaks.find((b, i) => row[i] != null);
+    if (firstPriced !== undefined && firstPriced > quantity) quantity = firstPriced;
+  }
   return {
     slug: p.slug,
-    options: Object.fromEntries(p.options.map((g) => [g.id, g.choices[0].id])),
-    quantity: p.qtyPresets[0],
+    options,
+    quantity,
     pages: p.pricing.model === "book" ? Math.max(p.pricing.minPages, Math.min(100, p.pricing.maxPages)) : undefined,
   };
 }

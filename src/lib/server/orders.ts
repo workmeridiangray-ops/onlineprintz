@@ -85,6 +85,7 @@ export async function createOrder(input: {
         fileKey: src?.fileKey ?? null,
         fileName: src?.artworkName ?? null,
         fileStatus: (src?.fileKey ? "uploaded" : "missing") as FileStatus,
+        note: src?.note ?? null,
       };
     }),
   );
@@ -187,7 +188,8 @@ export async function setStatus(number: string, status: OrderStatus, actor: "adm
   const o = await getOrder(number);
   if (!o) throw new Error("Order not found");
   if (o.status === status) return o;
-  await db.update(orders).set({ status }).where(eq(orders.id, o.id));
+  const closing = ["delivered", "cancelled", "refunded"].includes(status);
+  await db.update(orders).set({ status, closedAt: closing ? new Date() : null }).where(eq(orders.id, o.id));
   await logEvent(o.id, "status", `${STATUS_LABEL[o.status]} → ${STATUS_LABEL[status]}${note ? ` — ${note}` : ""}`, actor);
   const full = (await getOrder(number))!;
   if (["printing", "dispatched", "delivered", "cancelled"].includes(status))

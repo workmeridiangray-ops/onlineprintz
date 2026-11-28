@@ -51,7 +51,7 @@ Prices are always recomputed on the server — the browser's price is display-on
 ### Setup for production
 1. **Turso** (database): `turso db create onlineprintz` → set `DATABASE_URL` + `DATABASE_AUTH_TOKEN`. Tables are created automatically on first request.
 2. **R2** (artwork): create bucket, an API token with Object Read & Write, and a CORS rule allowing `PUT` from your domain:
-   `[{"AllowedOrigins":["https://onlineprintz.in"],"AllowedMethods":["PUT"],"AllowedHeaders":["Content-Type"],"MaxAgeSeconds":3600}]`
+   `[{"AllowedOrigins":["https://onlineprintz.com"],"AllowedMethods":["PUT"],"AllowedHeaders":["Content-Type"],"MaxAgeSeconds":3600}]`
 3. **Seller details** for the invoice (`SELLER_*`), **admin password + session secret**.
 4. Razorpay keys + webhook (`payment.captured`, `order.paid`), Shiprocket API user, Brevo API key with a verified sender.
 
@@ -69,11 +69,33 @@ Prices are always recomputed on the server — the browser's price is display-on
 | **Reports**: monthly sales, GST collected (CGST/SGST/IGST), daily chart, top products, sales by state, **GST register CSV** for the accountant / Tally | `/admin/reports` |
 | New products matching onlineprintingz: Document Printing, Thesis & Project Binding, A0–A2 Plan Printing | catalog |
 
-## Phase 4 (next)
-- Rate sheet import from Excel
-- Nightly archive of delivered-order files (90+ days) from R2 to Google Drive
+## Phase 4 — rate sheet, archive, brand (built)
+
+### Rate sheet (181 live products)
+- `scripts/convert_rate_sheet.py <sheet.xlsx> [--markup -5]` turns the price workbook (README / Products / Prices sheets) into
+  `src/lib/server/seed/rate-sheet.json.gz`. 197 sheet products → 181 after merging 16 identical-price duplicates.
+- Exact pricing model `grid`: size × option combination × quantity break, ex-GST. Verified: all 250,157 prices quote exactly.
+  Between breaks: the rate of the break below × quantity, never more than any larger break's total
+  (fixes 47 sheet points where a bigger quantity was cheaper — customers always get the lower price).
+- Products whose prices were only *sampled* (foam boards, signs, T-shirt…) accept the listed quantities only.
+- "Any choice, same price" options (e.g. foil colour) become an *Instructions* box on the product; notes reach the admin order page.
+- Admin: grid price editor per size/option, *adjust all prices by %* (one product, a category, or everything),
+  *Re-apply rate sheet* after deploying a new converted sheet (keeps admin-edited names, photos, descriptions).
+- Cart pricing now runs on the server (`/api/cart/price`) — rate tables never ship to the browser.
+
+### Order file archive → Google Drive (default 30 days, set in Settings)
+Daily cron (`vercel.json`) moves artwork of orders delivered/cancelled 30+ days ago from R2 to
+*Google Drive › Online Printz — Order Files › YYYY-MM › order number*, confirms the upload, then deletes it from R2.
+Admin links switch to the Drive copy. Setup: create the OAuth client (see `.env.example`), set `CRON_SECRET`,
+then **Admin › Settings › Connect Google Drive**. Uses your own Google account (works with Google One storage).
+
+### Brand
+Official logo, favicon and mark (`public/brand/`), domain onlineprintz.com.
+
+## Next
+- Real product photos (upload from the product editor)
 - WhatsApp order updates (reuse the existing bot)
-- Staff logins with roles (production / accounts); refunds from admin via Razorpay
+- Staff logins with roles; refunds from admin via Razorpay
 - Blog / SEO pages, sitemap
 
 ## Deploy (₹0 to start)

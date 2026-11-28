@@ -21,7 +21,7 @@ export function AdminBar() {
     <header className="sticky top-0 z-30 bg-navy text-white shadow-[0_8px_24px_-12px_rgba(7,27,58,0.5)]">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-5 py-3">
         <Link href="/admin" className="flex shrink-0 items-center gap-3">
-          <Image src="/brand/mark-white.png" alt="" width={30} height={26} />
+          <Image src="/brand/mark.svg" alt="" width={30} height={27} unoptimized />
           <span className="font-bold">Online Printz <span className="font-normal text-white/55">Admin</span></span>
         </Link>
         <nav className="hidden items-center gap-1 lg:flex">

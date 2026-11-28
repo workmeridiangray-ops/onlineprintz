@@ -2,15 +2,14 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import { useCart } from "@/lib/cart";
-import { describeSelection } from "@/lib/catalog";
 import { INDIAN_STATES } from "@/lib/gst";
 import { useStore } from "@/lib/store-context";
-import { priceOrder } from "@/lib/order";
+import { useCartPricing } from "@/lib/use-cart-pricing";
 import { inr } from "@/lib/pricing";
 import { validateCustomer, type Customer } from "@/lib/checkout-schema";
-import { OrderSummary } from "@/components/OrderSummary";
+import { OrderSummary, SummarySkeleton } from "@/components/OrderSummary";
 
 declare global {
   interface Window {
@@ -33,13 +32,13 @@ type Ship = { available: boolean; etdDays?: number; courier?: string; demo?: boo
 
 export default function CheckoutPage() {
   const { lines, ready, clear, coupon } = useCart();
-  const { products, settings } = useStore();
+  const { settings } = useStore();
   const router = useRouter();
   const [c, setC] = useState<Customer>({ name: "", email: "", phone: "", company: "", gstin: "", address: "", city: "", state: settings.storeState, pincode: "" });
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [ship, setShip] = useState<Ship>(null);
-  const totals = useMemo(() => priceOrder(lines, c.state, { products, settings, coupon }), [lines, c.state, products, settings, coupon]);
+  const { totals, summaries } = useCartPricing(lines, c.state, coupon?.code, ready);
 
   // Signed-in customers: prefill from their last order.
   useEffect(() => {
@@ -54,13 +53,13 @@ export default function CheckoutPage() {
 
   async function checkPincode(pin: string) {
     if (!/^[1-9]\d{5}$/.test(pin)) return setShip(null);
-    const r = await fetch(`/api/shipping/serviceability?pincode=${pin}&weight=${totals.weightKg}`);
+    const r = await fetch(`/api/shipping/serviceability?pincode=${pin}&weight=${totals?.weightKg ?? 0.5}`);
     const d = await r.json();
     setShip(r.ok ? d : { available: false, error: d.error });
   }
 
   function finish(receipt: string, demo: boolean, token: string) {
-    sessionStorage.setItem("op_last_order", JSON.stringify({ receipt, token, demo, totals, customer: { name: c.name, email: c.email }, etd: ship?.etdDays }));
+    sessionStorage.setItem("op_last_order", JSON.stringify({ receipt, token, demo, totals: totals!, customer: { name: c.name, email: c.email }, etd: ship?.etdDays }));
     clear();
     router.push(`/order/success?ref=${receipt}`);
   }
@@ -186,11 +185,12 @@ export default function CheckoutPage() {
           <section className="card p-6">
             <h2 className="text-lg font-bold">Items</h2>
             <ul className="mt-4 divide-y divide-line">
-              {totals.lines.map((l) => (
+              {(totals?.lines ?? []).map((l) => (
                 <li key={l.id} className="flex justify-between gap-4 py-3 text-sm">
                   <div>
                     <div className="font-semibold">{l.name} × {l.quantity.toLocaleString("en-IN")}</div>
-                    <div className="text-muted">{describeSelection(l, products)}</div>
+                    <div className="text-muted">{summaries[l.id]}</div>
+                    {l.note && <div className="text-xs text-muted">Note: {l.note}</div>}
                   </div>
                   <div className="font-semibold">{inr(l.subtotal)}</div>
                 </li>
@@ -200,13 +200,17 @@ export default function CheckoutPage() {
         </div>
 
         <div className="lg:sticky lg:top-32 lg:self-start">
+          {totals ? (
           <OrderSummary totals={totals} couponInput={!busy}>
             {error && <p className="mb-3 rounded-lg bg-red-50 px-3 py-2 text-sm text-red-700">{error}</p>}
-            <button type="submit" className="btn-primary w-full !py-3.5 !text-base" disabled={busy || !totals.valid}>
-              {busy ? "Processing…" : `Pay ${inr(totals.total)}`}
+            <button type="submit" className="btn-primary w-full !py-3.5 !text-base" disabled={busy || !totals?.valid}>
+              {busy ? "Processing…" : `Pay ${inr(totals!.total)}`}
             </button>
             <p className="mt-3 text-center text-xs text-muted">UPI · Cards · Netbanking · Wallets — secured by Razorpay</p>
           </OrderSummary>
+          ) : (
+            <SummarySkeleton />
+          )}
         </div>
       </form>
     </div>

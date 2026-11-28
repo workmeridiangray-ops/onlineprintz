@@ -4,7 +4,7 @@ import type { FullOrder } from "./orders";
 // Brevo transactional email — https://developers.brevo.com/reference/sendtransacemail
 // Without BREVO_API_KEY, emails are logged to the console instead of sent (demo mode).
 const API_KEY = process.env.BREVO_API_KEY;
-const FROM_EMAIL = process.env.MAIL_FROM_EMAIL || "orders@onlineprintz.in";
+const FROM_EMAIL = process.env.MAIL_FROM_EMAIL || "orders@onlineprintz.com";
 const FROM_NAME = process.env.MAIL_FROM_NAME || "Online Printz";
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, "");
 
@@ -17,7 +17,7 @@ function layout(title: string, body: string, o: FullOrder) {
   return `<!doctype html><html><body style="margin:0;background:#F5F8FC;font-family:Arial,Helvetica,sans-serif;color:#071B3A">
 <table width="100%" cellpadding="0" cellspacing="0" style="background:#F5F8FC;padding:24px 0"><tr><td align="center">
 <table width="600" cellpadding="0" cellspacing="0" style="max-width:600px;background:#fff;border-radius:14px;overflow:hidden;border:1px solid #E3E9F1">
-<tr><td style="background:#071B3A;padding:22px 28px"><img src="${SITE_URL}/brand/mark-white.png" height="28" alt="" style="vertical-align:middle"> <span style="color:#fff;font-size:18px;font-weight:bold;vertical-align:middle;margin-left:8px">Online Printz</span></td></tr>
+<tr><td style="background:#071B3A;padding:22px 28px"><img src="${SITE_URL}/brand/mark.png" height="28" alt="" style="vertical-align:middle"> <span style="color:#fff;font-size:18px;font-weight:bold;vertical-align:middle;margin-left:8px">Online Printz</span></td></tr>
 <tr><td style="padding:28px"><h1 style="margin:0 0 12px;font-size:22px">${title}</h1>${body}
 <p style="margin:24px 0 0"><a href="${track}" style="background:#087FF5;color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:bold;display:inline-block">Track order ${o.number}</a></p>
 </td></tr>

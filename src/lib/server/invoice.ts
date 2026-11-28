@@ -53,7 +53,7 @@ export async function renderInvoice(o: FullOrder) {
 
   // Header band
   page.drawRectangle({ x: 0, y: 841.89 - 90, width: W, height: 90, color: NAVY });
-  const markPath = path.join(process.cwd(), "public", "brand", "mark-white.png");
+  const markPath = path.join(process.cwd(), "public", "brand", "mark.png");
   if (fs.existsSync(markPath)) {
     const img = await pdf.embedPng(fs.readFileSync(markPath));
     page.drawImage(img, { x: M, y: 841.89 - 68, width: 46, height: 40 });

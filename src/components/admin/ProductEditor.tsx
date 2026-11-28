@@ -5,11 +5,13 @@ import { useMemo, useState } from "react";
 import { defaultSelection } from "@/lib/catalog";
 import { inr, quote } from "@/lib/pricing";
 import { mediaUrl } from "@/lib/media";
-import type { BookPricing, Category, OptionGroup, Product, QtyTier, UnitPricing } from "@/lib/types";
+import type { BookPricing, Category, GridPricing, OptionGroup, Product, QtyTier, UnitPricing } from "@/lib/types";
+import { adjustPrices } from "@/lib/adjust-prices";
+import { GridPriceEditor } from "./GridPriceEditor";
 import { ProductVisual } from "@/components/ProductVisual";
 import { Field, NumCell, adminPost, slugify } from "./ui";
 
-const REQUIRED: Record<"unit" | "book", string[]> = { unit: ["size", "paper"], book: ["size", "color", "paper", "binding"] };
+const REQUIRED: Record<"unit" | "book" | "grid", string[]> = { unit: ["size", "paper"], book: ["size", "color", "paper", "binding"], grid: ["size"] };
 const ART = ["card", "sticker", "flyer", "book", "box", "banner", "letter"] as const;
 
 type Props = { initial: Product; categories: Category[]; isNew: boolean };
@@ -66,7 +68,7 @@ export function ProductEditor({ initial, categories, isNew }: Props) {
         if (gid === "size") delete d.pricing.base[cid];
         if (gid === "paper") for (const row of Object.values(d.pricing.base)) delete row[cid];
         if (d.pricing.addons?.[gid]) delete d.pricing.addons[gid][cid];
-      } else {
+      } else if (d.pricing.model === "book") {
         if (gid === "size") {
           delete d.pricing.bwRates[cid];
           delete d.pricing.colorAddon[cid];
@@ -123,9 +125,10 @@ export function ProductEditor({ initial, categories, isNew }: Props) {
     }
   }
 
-  const tiers: QtyTier[] = model === "unit" ? unit.qtyTiers : book.copyTiers;
+  const tiers: QtyTier[] = model === "unit" ? unit.qtyTiers : model === "book" ? book.copyTiers : [];
   const setTiers = (fn: (t: QtyTier[]) => void) =>
     edit((d) => {
+      if (d.pricing.model === "grid") return;
       const t = d.pricing.model === "unit" ? d.pricing.qtyTiers : d.pricing.copyTiers;
       fn(t);
       t.sort((a, b) => a.minQty - b.minQty);
@@ -157,6 +160,9 @@ export function ProductEditor({ initial, categories, isNew }: Props) {
             </Field>
             <Field label="Dispatch time"><input className="input" value={p.dispatchDays} onChange={(e) => edit((d) => { d.dispatchDays = e.target.value; })} placeholder="2–3 working days" /></Field>
             <Field label="Shipping weight per unit (g)"><input className="input" type="number" min="1" value={p.weightPerUnitG} onChange={(e) => edit((d) => { d.weightPerUnitG = Number(e.target.value); })} /></Field>
+            <Field label="Instructions prompt (optional)" hint="Shows a text box on the product, e.g. 'Foil colour — gold, silver or rose gold'" className="md:col-span-2">
+              <input className="input" value={p.notePrompt ?? ""} onChange={(e) => edit((d) => { d.notePrompt = e.target.value || undefined; })} />
+            </Field>
             <div className="flex flex-wrap gap-6 md:col-span-2">
               <label className="flex items-center gap-2 text-sm font-medium"><input type="checkbox" className="h-4 w-4 accent-electric" checked={p.active !== false} onChange={(e) => edit((d) => { d.active = e.target.checked; })} /> Visible in store</label>
               <label className="flex items-center gap-2 text-sm font-medium"><input type="checkbox" className="h-4 w-4 accent-electric" checked={!!p.featured} onChange={(e) => edit((d) => { d.featured = e.target.checked; })} /> Bestseller (home page)</label>
@@ -208,7 +214,9 @@ export function ProductEditor({ initial, categories, isNew }: Props) {
         <section className="card p-6">
           <h2 className="font-bold">Options customers choose</h2>
           <p className="mb-5 text-xs text-muted">
-            {model === "unit"
+            {model === "grid"
+              ? "Choices come from the rate sheet — rename them freely. To add or remove choices, update the rate sheet and re-import."
+              : model === "unit"
               ? "Size × Paper sets the base price. Every other option adds a per-unit charge."
               : "Priced per page by size, with colour and paper as per-page add-ons and a per-copy binding charge."}
           </p>
@@ -218,6 +226,7 @@ export function ProductEditor({ initial, categories, isNew }: Props) {
                 key={g.id}
                 g={g}
                 required={REQUIRED[model].includes(g.id)}
+                locked={model === "grid"}
                 onLabel={(v) => edit((d) => { d.options[gi].label = v; })}
                 onChoiceLabel={(ci, v) => edit((d) => { d.options[gi].choices[ci].label = v; })}
                 onChoiceHint={(ci, v) => edit((d) => { d.options[gi].choices[ci].hint = v || undefined; })}
@@ -231,7 +240,13 @@ export function ProductEditor({ initial, categories, isNew }: Props) {
         </section>
 
         {/* Pricing */}
-        {model === "unit" ? (
+        {model === "grid" ? (
+          <GridPriceEditor
+            product={p}
+            onChange={(fn) => edit((d) => fn(d.pricing as GridPricing))}
+            onAdjust={(pct) => setP((cur) => adjustPrices(cur, pct))}
+          />
+        ) : model === "unit" ? (
           <section className="card p-6">
             <h2 className="font-bold">Base price per unit (₹)</h2>
             <p className="mb-4 text-xs text-muted">Leave a cell empty if that combination isn&apos;t offered — customers won&apos;t be able to pick it.</p>
@@ -347,6 +362,7 @@ export function ProductEditor({ initial, categories, isNew }: Props) {
         )}
 
         {/* Quantity */}
+        {model !== "grid" && (
         <section className="card p-6">
           <h2 className="font-bold">Quantity & bulk discounts</h2>
           <div className="mt-4 grid gap-4 md:grid-cols-2">
@@ -369,6 +385,7 @@ export function ProductEditor({ initial, categories, isNew }: Props) {
           </table>
           <button className="mt-2 text-xs font-semibold text-electric" onClick={() => setTiers((a) => { const last = a.at(-1)!; a.push({ minQty: last.minQty * 2, multiplier: Math.max(0.3, last.multiplier - 0.05) }); })}>+ Add tier</button>
         </section>
+        )}
       </div>
 
       {/* Sticky save + preview */}
@@ -411,6 +428,7 @@ export function ProductEditor({ initial, categories, isNew }: Props) {
 function OptionEditor(props: {
   g: OptionGroup;
   required: boolean;
+  locked?: boolean;
   onLabel: (v: string) => void;
   onChoiceLabel: (i: number, v: string) => void;
   onChoiceHint: (i: number, v: string) => void;
@@ -423,18 +441,18 @@ function OptionEditor(props: {
     <div className="rounded-xl border border-line p-4">
       <div className="flex items-center gap-3">
         <input className="input !w-56 !py-1.5 font-semibold" value={g.label} onChange={(e) => props.onLabel(e.target.value)} aria-label="Option group name" />
-        {props.required ? <span className="text-xs text-muted">Pricing axis</span> : <button className="text-xs text-red-600" onClick={props.onRemoveGroup}>Remove group</button>}
+        {props.required || props.locked ? <span className="text-xs text-muted">{props.locked ? "From rate sheet" : "Pricing axis"}</span> : <button className="text-xs text-red-600" onClick={props.onRemoveGroup}>Remove group</button>}
       </div>
       <div className="mt-3 space-y-1.5">
         {g.choices.map((c, ci) => (
           <div key={c.id} className="flex items-center gap-2">
             <input className="input !py-1.5 text-sm" value={c.label} onChange={(e) => props.onChoiceLabel(ci, e.target.value)} aria-label="Choice name" />
             <input className="input !w-48 !py-1.5 text-sm" placeholder="Note (optional)" value={c.hint ?? ""} onChange={(e) => props.onChoiceHint(ci, e.target.value)} aria-label="Choice note" />
-            <button className="px-2 text-red-500 disabled:opacity-30" disabled={g.choices.length <= 1 || (props.required && g.id === "color")} onClick={() => props.onRemove(c.id)} aria-label="Remove choice">×</button>
+            {!props.locked && <button className="px-2 text-red-500 disabled:opacity-30" disabled={g.choices.length <= 1 || (props.required && g.id === "color")} onClick={() => props.onRemove(c.id)} aria-label="Remove choice">×</button>}
           </div>
         ))}
       </div>
-      {g.id !== "color" && <AddInline placeholder={`Add ${g.label.toLowerCase()} choice`} button="+ Add" onAdd={props.onAdd} small />}
+      {g.id !== "color" && !props.locked && <AddInline placeholder={`Add ${g.label.toLowerCase()} choice`} button="+ Add" onAdd={props.onAdd} small />}
     </div>
   );
 }

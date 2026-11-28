@@ -63,3 +63,13 @@ export function OrderSummary({ totals, children, couponInput = true }: { totals:
     </div>
   );
 }
+
+export function SummarySkeleton() {
+  return (
+    <div className="card space-y-3 p-6">
+      <div className="h-5 w-32 animate-pulse rounded bg-line" />
+      {[0, 1, 2, 3].map((i) => <div key={i} className="h-4 animate-pulse rounded bg-line/70" />)}
+      <div className="h-11 animate-pulse rounded-xl bg-line" />
+    </div>
+  );
+}

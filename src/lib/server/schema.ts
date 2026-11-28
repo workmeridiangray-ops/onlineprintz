@@ -71,6 +71,8 @@ export const orders = sqliteTable(
     trackingUrl: text("tracking_url"),
     createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
     paidAt: integer("paid_at", { mode: "timestamp" }),
+    /** When the order reached delivered / cancelled / refunded — starts the 30-day file archive clock. */
+    closedAt: integer("closed_at", { mode: "timestamp" }),
   },
   (t) => [index("orders_status_idx").on(t.status), index("orders_rzp_idx").on(t.razorpayOrderId)],
 );
@@ -92,6 +94,10 @@ export const orderItems = sqliteTable("order_items", {
   fileName: text("file_name"),
   fileStatus: text("file_status").$type<FileStatus>().notNull(),
   fileNote: text("file_note"),
+  note: text("note"), // customer instructions for this line
+  archivedAt: integer("archived_at", { mode: "timestamp" }),
+  driveFileId: text("drive_file_id"),
+  driveLink: text("drive_link"),
 });
 
 export const orderEvents = sqliteTable("order_events", {
@@ -174,10 +180,10 @@ export const counters = sqliteTable("counters", {
 // Plain SQL kept in step with the tables above; run once per process (CREATE IF NOT EXISTS is idempotent).
 export const SCHEMA_SQL = `
 CREATE TABLE IF NOT EXISTS customers (id INTEGER PRIMARY KEY AUTOINCREMENT, email TEXT NOT NULL UNIQUE, name TEXT NOT NULL, phone TEXT NOT NULL, company TEXT, gstin TEXT, created_at INTEGER NOT NULL);
-CREATE TABLE IF NOT EXISTS orders (id INTEGER PRIMARY KEY AUTOINCREMENT, number TEXT NOT NULL UNIQUE, access_token TEXT NOT NULL, customer_id INTEGER NOT NULL, status TEXT NOT NULL, name TEXT NOT NULL, email TEXT NOT NULL, phone TEXT NOT NULL, company TEXT, gstin TEXT, address TEXT NOT NULL, city TEXT NOT NULL, state TEXT NOT NULL, pincode TEXT NOT NULL, subtotal REAL NOT NULL, shipping REAL NOT NULL, tax_json TEXT NOT NULL, tax_total REAL NOT NULL, total REAL NOT NULL, weight_kg REAL NOT NULL, coupon_code TEXT, discount REAL NOT NULL DEFAULT 0, razorpay_order_id TEXT, razorpay_payment_id TEXT, invoice_number TEXT, shiprocket_order_id TEXT, awb TEXT, courier TEXT, tracking_url TEXT, created_at INTEGER NOT NULL, paid_at INTEGER);
+CREATE TABLE IF NOT EXISTS orders (id INTEGER PRIMARY KEY AUTOINCREMENT, number TEXT NOT NULL UNIQUE, access_token TEXT NOT NULL, customer_id INTEGER NOT NULL, status TEXT NOT NULL, name TEXT NOT NULL, email TEXT NOT NULL, phone TEXT NOT NULL, company TEXT, gstin TEXT, address TEXT NOT NULL, city TEXT NOT NULL, state TEXT NOT NULL, pincode TEXT NOT NULL, subtotal REAL NOT NULL, shipping REAL NOT NULL, tax_json TEXT NOT NULL, tax_total REAL NOT NULL, total REAL NOT NULL, weight_kg REAL NOT NULL, coupon_code TEXT, discount REAL NOT NULL DEFAULT 0, razorpay_order_id TEXT, razorpay_payment_id TEXT, invoice_number TEXT, shiprocket_order_id TEXT, awb TEXT, courier TEXT, tracking_url TEXT, created_at INTEGER NOT NULL, paid_at INTEGER, closed_at INTEGER);
 CREATE INDEX IF NOT EXISTS orders_status_idx ON orders(status);
 CREATE INDEX IF NOT EXISTS orders_rzp_idx ON orders(razorpay_order_id);
-CREATE TABLE IF NOT EXISTS order_items (id INTEGER PRIMARY KEY AUTOINCREMENT, order_id INTEGER NOT NULL, slug TEXT NOT NULL, name TEXT NOT NULL, options_json TEXT NOT NULL, summary TEXT NOT NULL, quantity INTEGER NOT NULL, pages INTEGER, unit_price REAL NOT NULL, subtotal REAL NOT NULL, hsn TEXT NOT NULL, gst_rate REAL NOT NULL, file_key TEXT, file_name TEXT, file_status TEXT NOT NULL, file_note TEXT);
+CREATE TABLE IF NOT EXISTS order_items (id INTEGER PRIMARY KEY AUTOINCREMENT, order_id INTEGER NOT NULL, slug TEXT NOT NULL, name TEXT NOT NULL, options_json TEXT NOT NULL, summary TEXT NOT NULL, quantity INTEGER NOT NULL, pages INTEGER, unit_price REAL NOT NULL, subtotal REAL NOT NULL, hsn TEXT NOT NULL, gst_rate REAL NOT NULL, file_key TEXT, file_name TEXT, file_status TEXT NOT NULL, file_note TEXT, note TEXT, archived_at INTEGER, drive_file_id TEXT, drive_link TEXT);
 CREATE INDEX IF NOT EXISTS order_items_order_idx ON order_items(order_id);
 CREATE TABLE IF NOT EXISTS order_events (id INTEGER PRIMARY KEY AUTOINCREMENT, order_id INTEGER NOT NULL, type TEXT NOT NULL, message TEXT NOT NULL, actor TEXT NOT NULL, created_at INTEGER NOT NULL);
 CREATE INDEX IF NOT EXISTS order_events_order_idx ON order_events(order_id);
@@ -194,4 +200,9 @@ CREATE TABLE IF NOT EXISTS login_codes (email TEXT PRIMARY KEY, code_hash TEXT N
 export const MIGRATIONS = [
   "ALTER TABLE orders ADD COLUMN coupon_code TEXT",
   "ALTER TABLE orders ADD COLUMN discount REAL NOT NULL DEFAULT 0",
+  "ALTER TABLE order_items ADD COLUMN note TEXT",
+  "ALTER TABLE order_items ADD COLUMN archived_at INTEGER",
+  "ALTER TABLE order_items ADD COLUMN drive_file_id TEXT",
+  "ALTER TABLE order_items ADD COLUMN drive_link TEXT",
+  "ALTER TABLE orders ADD COLUMN closed_at INTEGER",
 ];
