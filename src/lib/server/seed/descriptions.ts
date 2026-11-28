@@ -398,4 +398,38 @@ export const PRODUCT_DESCRIPTIONS: Record<string, string> = {
     "Thesis and project reports printed and bound to university format — hard bound with gold or silver foil lettering, or soft and spiral bound for drafts and submissions.",
   "plan-printing":
     "Large-format printing for architectural, engineering and CAD drawings — sharp, accurate lines on plotter bond or tracing paper, plus full-colour renders.",
+
+  // ── Added from the full pricing sheet ───────────────────────────────────────
+  "custom-cosmeticbox":
+    "Custom cosmetic boxes sized and papered to protect and present skincare, makeup and beauty products on the shelf or in a gift set.",
+  "economical-packedf-b":
+    "Budget-friendly labels for packed food and beverage products — shape, material and quantity picked to fit your packaging line.",
+  "economical-perfume-oils":
+    "Economical labels for perfume, attar and oil bottles — a cost-effective finish for everyday product runs.",
+  "jamlabels-pfd":
+    "Jam and preserve jar labels in a range of shapes and finishes, sized for bottle and jar fronts.",
+  "packing-sleeves":
+    "Printed packing sleeves that slide over a box or product for a branded finish, with a choice of paper quality and glued edges.",
+  "paper-bags-hb":
+    "Paper carry bags for health and beauty retail — printed with your branding, sized for salons, pharmacies and skincare stores.",
+  "paper-bags-pfd":
+    "Paper carry bags for packed food and beverage retail — sturdy, printed, and sized for takeaway and grocery use.",
+  "paperbag-fashion":
+    "Paper carry bags for fashion and apparel retail — a branded finishing touch for every purchase that leaves the store.",
+  "shiny-labels-perfume":
+    "Premium shiny labels for perfume and fragrance bottles — a glossy finish that reads as high-end on the shelf.",
+  "size-price-labels":
+    "Size and price labels for retail garments and products — small, clear, and quick to apply at scale.",
+  "spicepicklelabel-pfb":
+    "Spice and pickle jar labels sized for bottle and jar fronts, with shape and material options to match your packaging.",
+  "thank-you-cards-fashion":
+    "Thank-you cards for fashion and apparel orders — a small personal touch to include with every shipment.",
+  "waterproof-healthbeauty":
+    "Water and oil-proof labels for health and beauty products that need to survive splashes, steam and handling.",
+  "whitetape":
+    "White printed packing tape with your logo or message in a single colour print — seals boxes and reinforces your brand at the same time.",
+  "wrapping-paper-hb":
+    "Custom wrapping paper for health and beauty products and gift sets, printed single or double-sided.",
+  "wrappingpaper-garment":
+    "Custom wrapping paper for garment and fashion packaging, printed single or double-sided.",
 };

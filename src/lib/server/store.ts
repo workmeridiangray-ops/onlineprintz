@@ -2,12 +2,13 @@ import "server-only";
 import fs from "fs";
 import path from "path";
 import zlib from "zlib";
-import { asc, eq, sql } from "drizzle-orm";
+import { asc, desc, eq, sql } from "drizzle-orm";
 import { db, ready } from "./db";
 import { categories, coupons, products, settings } from "./schema";
 import { SEED_CATEGORIES, SEED_PRODUCTS, defaultSelection } from "@/lib/catalog";
 import { PRODUCT_DESCRIPTIONS } from "./seed/descriptions";
 import { POD_BOOKS } from "./seed/pod-books";
+import { MISSING_GRID_PRODUCTS } from "./seed/missing-grid-products";
 import { quote } from "@/lib/pricing";
 import { DEFAULT_STORE_STATE } from "@/lib/gst";
 import type { Category, Coupon, Product, ProductSummary, PublicSettings } from "@/lib/types";
@@ -121,6 +122,18 @@ async function addNewProductsOnce() {
     await db
       .insert(products)
       .values({ slug: p.slug, category: p.category, data: JSON.stringify(data), active: true, sortOrder: near?.n ?? 0, updatedAt: new Date() })
+      .onConflictDoNothing();
+    await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: new Date().toISOString() }) }).onConflictDoNothing();
+  }
+  for (const p of MISSING_GRID_PRODUCTS) {
+    const KEY = `migration:product:${p.slug}`;
+    const [done] = await db.select().from(settings).where(eq(settings.key, KEY));
+    if (done) continue;
+    const [[max]] = [await db.select({ n: products.sortOrder }).from(products).orderBy(desc(products.sortOrder)).limit(1)];
+    const data = { ...p, description: PRODUCT_DESCRIPTIONS[p.slug] ?? p.description };
+    await db
+      .insert(products)
+      .values({ slug: p.slug, category: p.category, data: JSON.stringify(data), active: true, sortOrder: (max?.n ?? 0) + 1, updatedAt: new Date() })
       .onConflictDoNothing();
     await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: new Date().toISOString() }) }).onConflictDoNothing();
   }
