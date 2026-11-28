@@ -42,7 +42,7 @@ export default async function TrackOrder({ params, searchParams }: { params: Pro
         </div>
         {o.invoiceNumber && (
           <a href={`/api/orders/${o.number}/invoice?t=${t}`} target="_blank" className="btn-ghost">
-            Download GST invoice
+            Download invoice
           </a>
         )}
       </div>

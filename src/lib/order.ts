@@ -22,7 +22,7 @@ export type OrderTotals = {
 
 export type PricingContext = {
   products: Product[];
-  settings: Pick<PublicSettings, "storeState" | "freeShippingAbove" | "flatShipping">;
+  settings: Pick<PublicSettings, "storeState" | "freeShippingAbove" | "flatShipping" | "gstRegistered">;
   coupon?: Coupon | null;
 };
 
@@ -62,6 +62,8 @@ export function priceOrder(cart: CartLine[], buyerState: string | undefined, ctx
   if (shipping) buckets.set(18, (buckets.get(18) ?? 0) + shipping);
 
   const merged = new Map<string, number>();
+  // Not GST-registered yet → no GST may be collected.
+  if (ctx.settings.gstRegistered)
   for (const [rate, taxable] of buckets)
     for (const t of gstFor(taxable, rate, buyerState, ctx.settings.storeState)) merged.set(t.label, r2((merged.get(t.label) ?? 0) + t.amount));
   const taxes = [...merged].map(([label, amount]) => ({ label, amount }));

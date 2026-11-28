@@ -26,7 +26,7 @@ export default function TrackLookup() {
   return (
     <div className="mx-auto max-w-md px-5 py-20">
       <h1 className="text-3xl font-extrabold tracking-tight">Track your order</h1>
-      <p className="mt-2 text-muted">Check status, upload artwork and download your GST invoice.</p>
+      <p className="mt-2 text-muted">Check status, upload artwork and download your invoice.</p>
       <form onSubmit={go} className="card mt-8 space-y-4 p-6">
         <label className="block"><span className="label">Order number</span><input className="input uppercase" placeholder="OPZ-…" value={number} onChange={(e) => setNumber(e.target.value)} /></label>
         <label className="block"><span className="label">Email used at checkout</span><input className="input" type="email" value={email} onChange={(e) => setEmail(e.target.value)} /></label>

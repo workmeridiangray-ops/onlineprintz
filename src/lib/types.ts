@@ -117,6 +117,8 @@ export type Category = { id: string; name: string; blurb: string; image?: string
 export type PublicSettings = {
   storeName: string;
   storeState: string;
+  /** GST is only charged once a GSTIN is set in admin Settings. */
+  gstRegistered: boolean;
   email: string;
   phone: string;
   city: string;

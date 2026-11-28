@@ -10,9 +10,9 @@ import type { ProductSummary } from "@/lib/types";
 
 const faqs = [
   ["What file formats do you accept?", "Print-ready PDF is best. We also accept AI, CDR, PSD, EPS, TIFF, PNG and JPG at 300 DPI with 3 mm bleed. Every file is checked by our team before printing — if anything needs fixing, we tell you exactly what."],
-  ["How is the price calculated?", "You see the exact price as you choose size, paper, finish and quantity. Bigger quantities unlock bulk discounts automatically. Prices exclude GST, which is added at checkout and shown on your invoice."],
+  ["How is the price calculated?", "You see the exact price as you choose size, paper, finish and quantity. Bigger quantities unlock bulk discounts automatically. Any applicable taxes are shown clearly at checkout before you pay."],
   ["How long does delivery take?", "Each product shows its dispatch time. After dispatch, metro cities usually receive orders in 2–4 days and the rest of India in 4–7 days."],
-  ["Will I get a GST invoice?", "Yes. Every order gets a GST tax invoice with HSN codes. Add your GSTIN at checkout to claim input tax credit."],
+  ["Will I get an invoice?", "Yes. Every order comes with a downloadable invoice listing each item — available from your order page and email."],
   ["Can I get a quote for a large or custom job?", "Yes — for bulk runs, special sizes, finishes or packaging, send us a quote request and we'll reply within one working day."],
   ["What if something is printed wrong?", "If there's a printing or finishing defect on our side, we reprint or refund. Report it within 7 days of delivery with a photo."],
 ];
@@ -71,7 +71,7 @@ export default async function Home() {
         <div className="card grid divide-y divide-line/70 sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
           {[
             [IconFileCheck, "Free file check", "A specialist reviews every file before it prints"],
-            [IconReceipt, "GST invoice", "HSN-coded tax invoice for input credit"],
+            settings.gstRegistered ? [IconReceipt, "GST invoice", "HSN-coded tax invoice for input credit"] : [IconReceipt, "Invoice included", "Downloadable invoice with every order"],
             [IconShield, "Secure payments", "UPI, cards & netbanking via Razorpay"],
             [IconTruck, "Tracked delivery", `Free above ₹${settings.freeShippingAbove.toLocaleString("en-IN")}, pan-India`],
           ].map(([Icon, t, d]) => {

@@ -60,6 +60,7 @@ export async function saveSettings(s: BusinessSettings) {
 export const toPublic = (s: BusinessSettings): PublicSettings => ({
   storeName: s.storeName,
   storeState: s.state,
+  gstRegistered: Boolean(s.gstin),
   email: s.email,
   phone: s.phone,
   city: s.city,

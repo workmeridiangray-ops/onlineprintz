@@ -47,7 +47,7 @@ export function Footer({ categories, settings }: { categories: Category[]; setti
         </div>
       </div>
       <div className="relative border-t border-white/10 py-5 text-center text-xs text-white/45">
-        © {new Date().getFullYear()} {settings.storeName}. All prices exclusive of GST.
+        © {new Date().getFullYear()} {settings.storeName}.{settings.gstRegistered ? " All prices exclusive of GST." : ""}
       </div>
     </footer>
   );

@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const { products, summaries, categories } = await storeCatalog();
+  const { products, summaries, categories, settings } = await storeCatalog();
   const product = products.find((p) => p.slug === slug);
   if (!product) notFound();
   const cat = categories.find((c) => c.id === product.category);
@@ -39,7 +39,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
           <ul className="mt-6 space-y-3 text-sm">
             <li className="flex items-center gap-3"><IconFileCheck className="h-5 w-5 text-electric" /> Free file check by a print specialist</li>
             <li className="flex items-center gap-3"><IconTruck className="h-5 w-5 text-electric" /> Dispatch in {product.dispatchDays}</li>
-            <li className="flex items-center gap-3"><IconReceipt className="h-5 w-5 text-electric" /> GST invoice · HSN {product.hsn}</li>
+            <li className="flex items-center gap-3"><IconReceipt className="h-5 w-5 text-electric" /> {settings.gstRegistered ? `GST invoice · HSN ${product.hsn}` : "Invoice with every order"}</li>
           </ul>
         </div>
         <Configurator product={product} />

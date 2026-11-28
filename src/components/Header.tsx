@@ -15,7 +15,7 @@ export function Header() {
     <header className="sticky top-0 z-40 border-b border-line/70 bg-white/85 backdrop-blur-xl">
       <div className="bg-navy text-[12px] text-white/75">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-2">
-          <span className="truncate">Free shipping above ₹{settings.freeShippingAbove.toLocaleString("en-IN")} · GST invoice on every order · Printed in {settings.city}</span>
+          <span className="truncate">Free shipping above ₹{settings.freeShippingAbove.toLocaleString("en-IN")} · {settings.gstRegistered ? "GST invoice" : "Invoice"} on every order · Printed in {settings.city}</span>
           <span className="hidden shrink-0 gap-5 sm:flex">
             <Link href="/quote" className="hover:text-ocean">Bulk quote</Link>
             <Link href="/track" className="hover:text-ocean">Track order</Link>

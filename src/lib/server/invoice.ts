@@ -37,7 +37,7 @@ export async function renderInvoice(o: FullOrder) {
   const SELLER = {
     name: st.legalName,
     address: [st.address, st.city, `${stateName(st.state)}${st.pincode ? " - " + st.pincode : ""}`].filter(Boolean).join(", "),
-    gstin: st.gstin || "GSTIN pending registration",
+    gstin: st.gstin || "",
     email: [st.email, st.phone].filter(Boolean).join(" - "),
     state: st.state,
   };
@@ -48,6 +48,7 @@ export async function renderInvoice(o: FullOrder) {
   const bold = await pdf.embedFont(StandardFonts.HelveticaBold);
   const W = 595.28;
   const M = 40;
+  const taxInvoice = taxesOf(o).length > 0;
   const text = (s: string, x: number, y: number, size = 9, f = font, color = NAVY) => page.drawText(clean(s), { x, y, size, font: f, color });
   const right = (s: string, xr: number, y: number, size = 9, f = font, color = NAVY) => text(s, xr - f.widthOfTextAtSize(clean(s), size), y, size, f, color);
 
@@ -60,7 +61,7 @@ export async function renderInvoice(o: FullOrder) {
   }
   text("Online Printz", M + 56, 841.89 - 46, 18, bold, rgb(1, 1, 1));
   text("PREMIUM PRINTING. MADE EASY.", M + 56, 841.89 - 61, 7, font, rgb(0.75, 0.82, 0.92));
-  right("TAX INVOICE", W - M, 841.89 - 46, 16, bold, rgb(1, 1, 1));
+  right(taxInvoice ? "TAX INVOICE" : "INVOICE", W - M, 841.89 - 46, 16, bold, rgb(1, 1, 1));
   right(`Original for recipient`, W - M, 841.89 - 61, 8, font, rgb(0.75, 0.82, 0.92));
 
   let y = 841.89 - 120;
@@ -88,7 +89,7 @@ export async function renderInvoice(o: FullOrder) {
     text(l, M, sy, 8.5);
     sy -= 11;
   }
-  text(`GSTIN: ${SELLER.gstin}`, M, sy, 8.5, bold);
+  text(SELLER.gstin ? `GSTIN: ${SELLER.gstin}` : "Not registered under GST", M, sy, 8.5, bold);
   sy -= 11;
   text(SELLER.email, M, sy, 8.5, font, MUTED);
   y = Math.min(sy, my) - 22;
@@ -119,7 +120,7 @@ export async function renderInvoice(o: FullOrder) {
   text("HSN", cols.hsn, y, 8, bold, MUTED);
   right("Qty", cols.qty + 28, y, 8, bold, MUTED);
   right("Rate", cols.rate + 40, y, 8, bold, MUTED);
-  right("Taxable value", cols.amt, y, 8, bold, MUTED);
+  right(taxInvoice ? "Taxable value" : "Amount", cols.amt, y, 8, bold, MUTED);
   y -= 22;
   o.items.forEach((it, idx) => {
     text(String(idx + 1), cols.n + 4, y, 8.5);
@@ -132,7 +133,7 @@ export async function renderInvoice(o: FullOrder) {
     // Fixed per-line charges (setup & proofing) make qty x rate differ from the taxable value — say so.
     const fixed = Math.round((it.subtotal - it.unitPrice * it.quantity) * 100) / 100;
     const note = fixed >= 1 ? ` - incl. setup & proofing ${money(fixed)}` : "";
-    for (const l of wrap(`${it.summary} - GST ${it.gstRate}%${note}`, font, 7.5, cols.hsn - cols.desc - 10)) {
+    for (const l of wrap(`${it.summary}${taxInvoice ? ` - GST ${it.gstRate}%` : ""}${note}`, font, 7.5, cols.hsn - cols.desc - 10)) {
       text(l, cols.desc, dy, 7.5, font, MUTED);
       dy -= 9.5;
     }
@@ -152,9 +153,9 @@ export async function renderInvoice(o: FullOrder) {
   const taxes: { label: string; amount: number }[] = JSON.parse(o.taxJson);
   const rows: [string, string, boolean][] = [
     ...(o.discount ? ([["Item total", money(o.subtotal), false], [`Discount${o.couponCode ? ` (${o.couponCode})` : ""}`, `- ${money(o.discount)}`, false]] as [string, string, boolean][]) : []),
-    ["Taxable value", money(o.subtotal - o.discount + o.shipping), false],
+    [taxInvoice ? "Taxable value" : "Subtotal", money(o.subtotal - o.discount + o.shipping), false],
     ...taxes.map((t) => [t.label, money(t.amount), false] as [string, string, boolean]),
-    ["Total (incl. GST)", money(o.total), true],
+    [taxInvoice ? "Total (incl. GST)" : "Total", money(o.total), true],
   ];
   for (const [k, v, strong] of rows) {
     if (strong) {
@@ -168,8 +169,10 @@ export async function renderInvoice(o: FullOrder) {
     }
     y -= strong ? 26 : 15;
   }
-  text(`Tax type: ${o.state === SELLER.state ? "Intra-state (CGST + SGST)" : "Inter-state (IGST)"}`, M, y + 40, 8, font, MUTED);
-  text(`Reverse charge: No`, M, y + 28, 8, font, MUTED);
+  if (taxInvoice) {
+    text(`Tax type: ${o.state === SELLER.state ? "Intra-state (CGST + SGST)" : "Inter-state (IGST)"}`, M, y + 40, 8, font, MUTED);
+    text(`Reverse charge: No`, M, y + 28, 8, font, MUTED);
+  } else text("No GST charged — supplier not registered under GST.", M, y + 40, 8, font, MUTED);
 
   // Footer
   page.drawLine({ start: { x: M, y: 90 }, end: { x: W - M, y: 90 }, thickness: 0.8, color: LINE });
@@ -178,4 +181,12 @@ export async function renderInvoice(o: FullOrder) {
   text("Thank you for printing with Online Printz.", M, 60, 8, bold, BLUE);
 
   return pdf.save();
+}
+
+function taxesOf(o: FullOrder): { label: string; amount: number }[] {
+  try {
+    return JSON.parse(o.taxJson);
+  } catch {
+    return [];
+  }
 }

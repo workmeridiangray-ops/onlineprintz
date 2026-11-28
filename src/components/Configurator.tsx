@@ -5,6 +5,7 @@ import { useMemo, useState } from "react";
 import { defaultSelection, optionDisplay } from "@/lib/catalog";
 import { mediaUrl } from "@/lib/media";
 import { useCart } from "@/lib/cart";
+import { useStore } from "@/lib/store-context";
 import { gridLadder, gridRow, inr, quote } from "@/lib/pricing";
 import type { Product, Selection } from "@/lib/types";
 import { uploadArtwork } from "@/lib/upload-client";
@@ -34,6 +35,7 @@ export function Configurator({ product }: { product: Product }) {
   const [showBreakdown, setShowBreakdown] = useState(false);
   const [added, setAdded] = useState(false);
   const { add } = useCart();
+  const { settings } = useStore();
 
   const q = useMemo(() => quote(product, sel), [product, sel]);
   const isBook = product.pricing.model === "book";
@@ -253,7 +255,7 @@ export function Configurator({ product }: { product: Product }) {
               <>
                 <div className="mt-1 text-4xl font-extrabold">{inr(q.subtotal)}</div>
                 <div className="mt-1 text-sm text-white/70">
-                  {sel.quantity.toLocaleString("en-IN")} {isBook ? "copies" : "pcs"} · {inr(q.unitPrice)} per {isBook ? "copy" : "piece"} · + GST
+                  {sel.quantity.toLocaleString("en-IN")} {isBook ? "copies" : "pcs"} · {inr(q.unitPrice)} per {isBook ? "copy" : "piece"}{settings.gstRegistered ? " · + GST" : ""}
                 </div>
                 <div className="mt-3 inline-block rounded-full bg-ice px-3 py-1 text-xs font-semibold text-ocean">{q.tierLabel}</div>
               </>
@@ -280,7 +282,7 @@ export function Configurator({ product }: { product: Product }) {
             <ul className="space-y-1 text-sm text-muted">
               <li>Dispatch in {product.dispatchDays}</li>
               <li>Free file check before printing</li>
-              <li>GST invoice with HSN {product.hsn}</li>
+              <li>{settings.gstRegistered ? `GST invoice with HSN ${product.hsn}` : "Invoice with every order"}</li>
             </ul>
             <button
               type="button"

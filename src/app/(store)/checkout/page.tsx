@@ -142,7 +142,7 @@ export default function CheckoutPage() {
               <label className="block"><span className="label">Email</span><input className="input" type="email" value={c.email} onChange={set("email")} autoComplete="email" /></label>
               <label className="block"><span className="label">Mobile</span><input className="input" inputMode="tel" value={c.phone} onChange={set("phone")} autoComplete="tel" placeholder="10-digit mobile" /></label>
               <label className="block"><span className="label">Company (optional)</span><input className="input" value={c.company} onChange={set("company")} autoComplete="organization" /></label>
-              <label className="block"><span className="label">GSTIN (optional)</span><input className="input uppercase" value={c.gstin} onChange={set("gstin")} placeholder="For input tax credit" /></label>
+              <label className="block"><span className="label">GSTIN (optional)</span><input className="input uppercase" value={c.gstin} onChange={set("gstin")} placeholder="If you have one" /></label>
             </div>
           </section>
 

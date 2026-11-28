@@ -29,7 +29,7 @@ function itemsTable(o: FullOrder) {
   const rows = o.items
     .map((i) => `<tr><td style="padding:8px 0;border-bottom:1px solid #E3E9F1"><b>${i.name}</b> × ${i.quantity}<br><span style="color:#5B6B82;font-size:12px">${i.summary}</span></td><td align="right" style="padding:8px 0;border-bottom:1px solid #E3E9F1">${inr(i.subtotal)}</td></tr>`)
     .join("");
-  return `<table width="100%" style="font-size:14px;margin-top:12px">${rows}<tr><td style="padding-top:10px"><b>Total paid (incl. GST)</b></td><td align="right" style="padding-top:10px"><b>${inr(o.total)}</b></td></tr></table>`;
+  return `<table width="100%" style="font-size:14px;margin-top:12px">${rows}<tr><td style="padding-top:10px"><b>Total paid</b></td><td align="right" style="padding-top:10px"><b>${inr(o.total)}</b></td></tr></table>`;
 }
 
 function build(kind: Kind, o: FullOrder, extra?: Record<string, string>) {
@@ -42,7 +42,7 @@ function build(kind: Kind, o: FullOrder, extra?: Record<string, string>) {
         html: layout(
           `Thanks, ${first}! Your order is confirmed.`,
           `<p>We've received your payment. Our team will check your artwork before printing.${missing ? ` <b>${missing} item(s) still need artwork</b> — upload from your tracking page.` : ""}</p>${itemsTable(o)}
-           <p style="font-size:13px;color:#5B6B82">GST invoice ${o.invoiceNumber}: <a href="${SITE_URL}/api/orders/${o.number}/invoice?t=${o.accessToken}">download PDF</a></p>`,
+           <p style="font-size:13px;color:#5B6B82">Invoice ${o.invoiceNumber}: <a href="${SITE_URL}/api/orders/${o.number}/invoice?t=${o.accessToken}">download PDF</a></p>`,
           o,
         ),
       };

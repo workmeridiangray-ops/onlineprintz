@@ -64,7 +64,7 @@ export default function CartPage() {
               <Link href="/checkout" className={`btn-primary w-full !py-3.5 ${totals.valid ? "" : "pointer-events-none opacity-50"}`}>
                 Proceed to checkout
               </Link>
-              <p className="mt-3 text-center text-xs text-muted">GST shown for delivery within {settings.city}&apos;s state. The final split is set by your delivery address.</p>
+              {settings.gstRegistered && <p className="mt-3 text-center text-xs text-muted">GST shown for delivery within {settings.city}&apos;s state. The final split is set by your delivery address.</p>}
             </OrderSummary>
           ) : (
             <SummarySkeleton />
