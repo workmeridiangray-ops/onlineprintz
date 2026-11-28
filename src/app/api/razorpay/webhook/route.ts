@@ -20,7 +20,19 @@ export async function POST(req: Request) {
   if (event.event === "payment_link.paid") {
     const link = event.payload?.payment_link?.entity;
     const paymentId = event.payload?.payment?.entity?.id ?? null;
-    if (link?.reference_id) await markPaid({ number: link.reference_id }, paymentId);
+    if (link?.reference_id) {
+      const order = await markPaid({ number: link.reference_id }, paymentId);
+      // Payment Links are only used by the WhatsApp bot (browser checkout uses
+      // Razorpay Orders + Checkout.js instead) — tell the bot so it can confirm
+      // over WhatsApp, since this site has no way to reach WhatsApp's API itself.
+      if (order && process.env.WHATSAPP_BOT_ORDER_PAID_URL) {
+        fetch(process.env.WHATSAPP_BOT_ORDER_PAID_URL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", ...(process.env.WHATSAPP_BOT_WEBHOOK_SECRET ? { "x-webhook-secret": process.env.WHATSAPP_BOT_WEBHOOK_SECRET } : {}) },
+          body: JSON.stringify({ phone: order.phone, orderNumber: order.number }),
+        }).catch((e) => console.error("whatsapp bot notify failed", e));
+      }
+    }
   }
   return NextResponse.json({ ok: true });
 }

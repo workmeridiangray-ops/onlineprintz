@@ -1,7 +1,8 @@
 import fs from "fs";
 import { NextResponse } from "next/server";
 import { checkPassword, endSession, isAdmin, startSession } from "@/lib/server/admin-auth";
-import { addNote, getOrder, setItemFile, setShipment, setStatus } from "@/lib/server/orders";
+import { addNote, getOrder, refundOrder, setItemFile, setShipment, setStatus } from "@/lib/server/orders";
+import { razorpayEnabled, refundPayment } from "@/lib/server/razorpay";
 import { ORDER_STATUSES, type OrderStatus } from "@/lib/server/schema";
 import { downloadUrl, localPath, newKey, uploadUrl, validateImage } from "@/lib/server/storage";
 import { applyRateSheet, loadCatalog, readRateSheet, saveCategories, saveProduct, saveSettings, DEFAULT_SETTINGS, type BusinessSettings } from "@/lib/server/store";
@@ -209,6 +210,20 @@ export async function POST(req: Request, { params }: { params: Promise<{ action:
           courier: String(body.courier ?? "").trim().slice(0, 60) || null,
           trackingUrl: String(body.trackingUrl ?? "").trim().slice(0, 300) || null,
         });
+        return NextResponse.json({ ok: true });
+      }
+      case "refund": {
+        if (o.status === "pending_payment") return bad("Order was never paid — nothing to refund");
+        if (o.status === "refunded") return bad("Already refunded");
+        const note = String(body.note ?? "").trim().slice(0, 300);
+        if (o.razorpayPaymentId && razorpayEnabled) {
+          try {
+            await refundPayment(o.razorpayPaymentId);
+          } catch (e) {
+            return bad(`Razorpay refund failed: ${e instanceof Error ? e.message : "unknown error"} — nothing was changed`);
+          }
+        }
+        await refundOrder(number, note || (o.razorpayPaymentId ? "Refunded via Razorpay" : "Refunded (no online payment on file)"));
         return NextResponse.json({ ok: true });
       }
       case "note": {

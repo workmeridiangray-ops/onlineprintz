@@ -167,6 +167,78 @@ export async function listOrders(opts: { status?: string; q?: string; limit?: nu
   return rows.map((r) => ({ ...r, items: items.filter((i) => i.orderId === r.id) }));
 }
 
+// ── Customers (one row per buyer, aggregated from their orders) ──────────────
+export async function listCustomers(opts: { q?: string; limit?: number } = {}) {
+  await ready();
+  const conds = [];
+  if (opts.q) {
+    const q = `%${opts.q.trim()}%`;
+    conds.push(or(like(customers.name, q), like(customers.email, q), like(customers.phone, q), like(customers.company, q))!);
+  }
+  const rows = await db.select().from(customers).where(conds.length ? and(...conds) : undefined).orderBy(desc(customers.id)).limit(opts.limit ?? 200);
+  if (rows.length === 0) return [];
+  const emails = rows.map((r) => r.email);
+  const agg = await db
+    .select({
+      email: orders.email,
+      orderCount: sql<number>`count(*)`,
+      paidCount: sql<number>`sum(case when ${orders.status} != 'pending_payment' then 1 else 0 end)`,
+      totalSpend: sql<number>`coalesce(sum(case when ${orders.status} != 'pending_payment' then ${orders.total} else 0 end),0)`,
+      lastOrderAt: sql<number>`max(${orders.createdAt})`,
+    })
+    .from(orders)
+    .where(inArray(orders.email, emails))
+    .groupBy(orders.email);
+  const byEmail = Object.fromEntries(agg.map((a) => [a.email, a]));
+  return rows
+    .map((c) => ({ ...c, stats: byEmail[c.email] ?? { orderCount: 0, paidCount: 0, totalSpend: 0, lastOrderAt: null } }))
+    .sort((a, b) => (b.stats.lastOrderAt ?? 0) - (a.stats.lastOrderAt ?? 0));
+}
+
+// ── Artwork tracker — every line item across open orders that still needs a
+// file resolved (never uploaded, or uploaded but rejected at file check) ─────
+export async function listArtworkIssues() {
+  await ready();
+  const rows = await db
+    .select({ item: orderItems, order: orders })
+    .from(orderItems)
+    .innerJoin(orders, eq(orderItems.orderId, orders.id))
+    .where(and(inArray(orderItems.fileStatus, ["missing", "rejected"]), sql`${orders.status} NOT IN ('pending_payment','cancelled','refunded','delivered')`))
+    .orderBy(desc(orders.id));
+  return rows;
+}
+
+// ── Production sheet — a printable worklist of everything currently approved
+// and in production, grouped by product so the press can batch similar jobs ──
+export async function productionSheet() {
+  await ready();
+  const rows = await db
+    .select({ item: orderItems, order: orders })
+    .from(orderItems)
+    .innerJoin(orders, eq(orderItems.orderId, orders.id))
+    .where(and(inArray(orders.status, ["file_check", "printing"]), eq(orderItems.fileStatus, "approved")))
+    .orderBy(orderItems.slug, desc(orders.id));
+  const groups = new Map<string, { slug: string; name: string; rows: typeof rows }>();
+  for (const r of rows) {
+    const g = groups.get(r.item.slug) ?? { slug: r.item.slug, name: r.item.name, rows: [] };
+    g.rows.push(r);
+    groups.set(r.item.slug, g);
+  }
+  return [...groups.values()];
+}
+
+// ── Refund — marks the order refunded and logs who/why. Does not itself call
+// Razorpay (do that from the Razorpay dashboard or add a server action once a
+// refund-automation need is confirmed) — this records the business decision. ──
+export async function refundOrder(number: string, note: string, actor: "admin" | "system" = "admin") {
+  const o = await getOrder(number);
+  if (!o) throw new Error("Order not found");
+  if (o.status === "refunded") return o;
+  await db.update(orders).set({ status: "refunded", closedAt: now() }).where(eq(orders.id, o.id));
+  await logEvent(o.id, "refund", note ? `Refunded — ${note}` : "Refunded", actor);
+  return getOrder(number);
+}
+
 export async function dashboardStats() {
   await ready();
   const r = await db

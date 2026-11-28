@@ -94,6 +94,18 @@ export function StatusActions({ number, status, canPrint, hasAwb }: { number: st
           Cancel order
         </button>
       )}
+      {!["pending_payment", "refunded"].includes(status) && (
+        <button
+          className="w-full rounded-xl border border-red-200 bg-white px-4 py-2.5 text-sm font-semibold text-red-700 hover:bg-red-50"
+          disabled={busy}
+          onClick={() => {
+            const reason = prompt("Reason for the refund (shown in the order log). This refunds the full payment via Razorpay if one is on file.");
+            if (reason !== null) run(() => post(number, "refund", { note: reason }));
+          }}
+        >
+          Refund order
+        </button>
+      )}
       {err && <p className="text-sm text-red-600">{err}</p>}
     </div>
   );

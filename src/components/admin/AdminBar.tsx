@@ -6,6 +6,9 @@ import { usePathname, useRouter } from "next/navigation";
 
 const NAV = [
   ["/admin", "Orders"],
+  ["/admin/production", "Production"],
+  ["/admin/artwork", "Artwork"],
+  ["/admin/customers", "Customers"],
   ["/admin/products", "Products & pricing"],
   ["/admin/materials", "Materials"],
   ["/admin/coupons", "Coupons"],

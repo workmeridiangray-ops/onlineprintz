@@ -31,6 +31,11 @@ export async function createPaymentLink(input: { amountPaise: number; descriptio
   return link as { id: string; short_url: string };
 }
 
+/** Full refund of a captured payment, for the admin's "Refund" action on an order. */
+export async function refundPayment(paymentId: string, amountPaise?: number) {
+  return rzp().payments.refund(paymentId, amountPaise ? { amount: amountPaise } : {});
+}
+
 /** Checkout signature = HMAC_SHA256(order_id + "|" + payment_id, key_secret). */
 export function verifyPaymentSignature(orderId: string, paymentId: string, signature: string) {
   const expected = crypto.createHmac("sha256", keySecret!).update(`${orderId}|${paymentId}`).digest("hex");
