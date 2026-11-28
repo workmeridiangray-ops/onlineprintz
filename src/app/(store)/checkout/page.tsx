@@ -222,6 +222,10 @@ export default function CheckoutPage() {
               {busy ? "Processing…" : `Pay ${inr(totals!.total)}`}
             </button>
             <p className="mt-3 text-center text-xs text-muted">UPI · Cards · Netbanking · Wallets — secured by Razorpay</p>
+            <p className="mt-2 text-center text-[11px] leading-relaxed text-muted">
+              By paying you agree to our <Link href="/terms" target="_blank" className="underline hover:text-electric">Terms</Link> and{" "}
+              <Link href="/refund-policy" target="_blank" className="underline hover:text-electric">Cancellation &amp; Refund Policy</Link>. Custom-printed orders are non-refundable.
+            </p>
           </OrderSummary>
           ) : (
             <SummarySkeleton />

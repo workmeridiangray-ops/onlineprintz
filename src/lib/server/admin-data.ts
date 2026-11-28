@@ -1,5 +1,5 @@
 import "server-only";
-import { asc, desc, eq } from "drizzle-orm";
+import { and, asc, desc, eq } from "drizzle-orm";
 import { db, ready } from "./db";
 import { coupons, enquiries, enquiryMessages, ENQUIRY_STATUSES } from "./schema";
 
@@ -62,10 +62,12 @@ export async function createEnquiry(e: Omit<EnquiryRow, "id" | "status" | "notes
   return row;
 }
 
-export async function listEnquiries(status?: string) {
+export async function listEnquiries(status?: string, type?: string) {
   await ready();
-  const q = db.select().from(enquiries);
-  const rows = status && status !== "all" ? await q.where(eq(enquiries.status, status as EnquiryRow["status"])).orderBy(desc(enquiries.id)) : await q.orderBy(desc(enquiries.id));
+  const conds = [];
+  if (status && status !== "all") conds.push(eq(enquiries.status, status as EnquiryRow["status"]));
+  if (type && type !== "all") conds.push(eq(enquiries.type, type as EnquiryRow["type"]));
+  const rows = await db.select().from(enquiries).where(conds.length ? and(...conds) : undefined).orderBy(desc(enquiries.id));
   return rows.slice(0, 200);
 }
 

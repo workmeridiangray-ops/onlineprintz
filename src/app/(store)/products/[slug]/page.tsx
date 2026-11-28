@@ -6,6 +6,7 @@ import { Configurator } from "@/components/Configurator";
 import { ProductCard } from "@/components/ProductCard";
 import { ProductGallery } from "@/components/ProductGallery";
 import { ProductReviews } from "@/components/ProductReviews";
+import { ProductDetails } from "@/components/ProductDetails";
 import { IconFileCheck, IconReceipt, IconTruck } from "@/components/Icons";
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
@@ -45,6 +46,8 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
         </div>
         <Configurator product={product} />
       </div>
+
+      <ProductDetails product={product} />
 
       {related.length > 0 && (
         <section className="mt-24">

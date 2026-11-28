@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { usePathname, useRouter } from "next/navigation";
+import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useState } from "react";
 
 type Item = readonly [href: string, label: string, icon: string];
@@ -21,6 +21,7 @@ const ICONS: Record<string, React.ReactNode> = {
   users: <><circle cx="9" cy="8" r="3.2" /><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15.5 9a3 3 0 1 0 0-6M15 14.3c2.6.3 5 2.6 5 5.7" /></>,
   tag: <path d="M3 11.5V4h7.5L20 13.5 12.5 21 3 11.5zM7.5 8h.01" />,
   chat: <path d="M4 4h16v12H8l-4 4V4z" />,
+  store: <path d="M3 9l1.5-5h15L21 9M3 9v11h18V9M3 9h18M9 20v-6h6v6" />,
   chart: <path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />,
   gear: <><circle cx="12" cy="12" r="3.2" /><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1" /></>,
 };
@@ -29,7 +30,7 @@ const GROUPS: readonly Group[] = [
   ["Overview", [["/admin", "Orders", "orders"], ["/admin/orders/new", "New order", "plus"]]],
   ["Fulfillment", [["/admin/production", "Production", "press"], ["/admin/artwork", "Artwork", "file"], ["/admin/abandoned-carts", "Abandoned carts", "cart"]]],
   ["Catalog", [["/admin/products", "Products & pricing", "box"], ["/admin/materials", "Materials", "droplet"], ["/admin/reviews", "Reviews", "star"]]],
-  ["Customers & marketing", [["/admin/customers", "Customers", "users"], ["/admin/coupons", "Coupons", "tag"], ["/admin/enquiries", "Enquiries", "chat"]]],
+  ["Customers & marketing", [["/admin/customers", "Customers", "users"], ["/admin/coupons", "Coupons", "tag"], ["/admin/enquiries", "Enquiries", "chat"], ["/admin/enquiries?type=vendor&tab=all", "Vendor applications", "store"]]],
   ["Insights", [["/admin/reports", "Reports", "chart"]]],
   ["", [["/admin/settings", "Settings", "gear"]]],
 ] as const;
@@ -43,8 +44,14 @@ function Icon({ name }: { name: string }) {
 }
 
 function NavLinks({ pathname, onNavigate }: { pathname: string; onNavigate?: () => void }) {
-  const isActive = (href: string) =>
-    href === "/admin" ? pathname === "/admin" || (pathname.startsWith("/admin/orders") && !pathname.startsWith("/admin/orders/new")) : pathname.startsWith(href);
+  const params = useSearchParams();
+  const isVendorView = pathname.startsWith("/admin/enquiries") && params.get("type") === "vendor";
+  const isActive = (href: string) => {
+    if (href === "/admin") return pathname === "/admin" || (pathname.startsWith("/admin/orders") && !pathname.startsWith("/admin/orders/new"));
+    if (href.startsWith("/admin/enquiries?")) return isVendorView;
+    if (href === "/admin/enquiries") return pathname.startsWith(href) && !isVendorView;
+    return pathname.startsWith(href);
+  };
   return (
     <nav className="flex-1 space-y-5 overflow-y-auto px-3 py-5">
       {GROUPS.map(([title, items]) => (

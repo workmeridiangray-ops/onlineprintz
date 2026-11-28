@@ -1,5 +1,6 @@
 "use client";
 
+import { Suspense } from "react";
 import { usePathname } from "next/navigation";
 import { AdminSidebar } from "./AdminSidebar";
 
@@ -9,7 +10,9 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
   if (pathname === "/admin/login") return <>{children}</>;
   return (
     <div className="min-h-screen bg-ice/40">
-      <AdminSidebar />
+      <Suspense fallback={<aside className="fixed inset-y-0 left-0 hidden w-64 bg-navy lg:block print:hidden" />}>
+        <AdminSidebar />
+      </Suspense>
       <main className="min-w-0 lg:pl-64 print:pl-0">{children}</main>
     </div>
   );

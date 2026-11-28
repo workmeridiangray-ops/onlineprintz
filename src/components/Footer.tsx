@@ -30,6 +30,7 @@ export function Footer({ categories, settings }: { categories: Category[]; setti
             <li><Link href="/quote" className="hover:text-ocean">Bulk & custom quotes</Link></li>
             <li><Link href="/contact" className="hover:text-ocean">Contact us</Link></li>
             <li><Link href="/#faq" className="hover:text-ocean">Artwork guidelines</Link></li>
+            <li><Link href="/vendors" className="hover:text-ocean">Become a vendor</Link></li>
           </ul>
         </div>
         <div>
@@ -46,8 +47,16 @@ export function Footer({ categories, settings }: { categories: Category[]; setti
           </div>
         </div>
       </div>
-      <div className="relative border-t border-white/10 py-5 text-center text-xs text-white/45">
-        © {new Date().getFullYear()} {settings.storeName}.{settings.gstRegistered ? " All prices exclusive of GST." : ""}
+      <div className="relative border-t border-white/10">
+        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-5 py-5 text-xs text-white/45 md:flex-row">
+          <span>© {new Date().getFullYear()} {settings.storeName}.{settings.gstRegistered ? " All prices exclusive of GST." : ""}</span>
+          <nav className="flex flex-wrap justify-center gap-x-5 gap-y-2">
+            <Link href="/terms" className="hover:text-white">Terms &amp; Conditions</Link>
+            <Link href="/privacy" className="hover:text-white">Privacy Policy</Link>
+            <Link href="/refund-policy" className="hover:text-white">Cancellation &amp; Refund</Link>
+            <Link href="/shipping-policy" className="hover:text-white">Shipping Policy</Link>
+          </nav>
+        </div>
       </div>
     </footer>
   );

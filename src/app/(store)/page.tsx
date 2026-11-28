@@ -14,7 +14,7 @@ const faqs = [
   ["How long does delivery take?", "Each product shows its dispatch time. After dispatch, metro cities usually receive orders in 2–4 days and the rest of India in 4–7 days."],
   ["Will I get an invoice?", "Yes. Every order comes with a downloadable invoice listing each item — available from your order page and email."],
   ["Can I get a quote for a large or custom job?", "Yes — for bulk runs, special sizes, finishes or packaging, send us a quote request and we'll reply within one working day."],
-  ["What if something is printed wrong?", "If there's a printing or finishing defect on our side, we reprint or refund. Report it within 7 days of delivery with a photo."],
+  ["What if something is printed wrong?", "Email us within 7 days of delivery with your order number and photos of the issue. Our team reviews every case and decides the right fix — for example a reprint. Payments are non-refundable; see our Cancellation & Refund Policy."],
 ];
 
 export default async function Home() {

@@ -151,7 +151,7 @@ export const coupons = sqliteTable("coupons", {
 export const ENQUIRY_STATUSES = ["new", "quoted", "won", "closed"] as const;
 export const enquiries = sqliteTable("enquiries", {
   id: integer("id").primaryKey({ autoIncrement: true }),
-  type: text("type").$type<"quote" | "contact">().notNull(),
+  type: text("type").$type<"quote" | "contact" | "vendor">().notNull(),
   name: text("name").notNull(),
   email: text("email").notNull(),
   phone: text("phone").notNull(),

@@ -6,6 +6,7 @@ import { asc, eq, sql } from "drizzle-orm";
 import { db, ready } from "./db";
 import { categories, coupons, products, settings } from "./schema";
 import { SEED_CATEGORIES, SEED_PRODUCTS, defaultSelection } from "@/lib/catalog";
+import { PRODUCT_DESCRIPTIONS } from "./seed/descriptions";
 import { quote } from "@/lib/pricing";
 import { DEFAULT_STORE_STATE } from "@/lib/gst";
 import type { Category, Coupon, Product, ProductSummary, PublicSettings } from "@/lib/types";
@@ -101,11 +102,38 @@ async function seedIfEmpty() {
     await db
       .insert(products)
       .values(prods.slice(i, i + 20).map((p, j) => {
-        const data = { ...p, active: p.active !== false, featured: p.featured || featured.has(p.slug) };
+        const data = { ...p, description: PRODUCT_DESCRIPTIONS[p.slug] ?? p.description, active: p.active !== false, featured: p.featured || featured.has(p.slug) };
         return { slug: p.slug, category: p.category, data: JSON.stringify(data), active: data.active, sortOrder: i + j, updatedAt: now };
       }))
       .onConflictDoNothing();
   }
+}
+
+/**
+ * One-time upgrade: replaces the original generic seed descriptions with the hand-written
+ * per-product ones. Products whose description was edited in admin are left untouched.
+ */
+async function applyDescriptionsOnce() {
+  const KEY = "migration:descriptions-v1";
+  const [done] = await db.select().from(settings).where(eq(settings.key, KEY));
+  if (done) return;
+  const sheet = readRateSheet();
+  const original = new Map<string, string>();
+  for (const p of [...(sheet?.products ?? []), ...SEED_PRODUCTS]) {
+    original.set(p.slug, p.description);
+    if (p.source) original.set(`src:${p.source}`, p.description);
+  }
+  const rows = await db.select().from(products);
+  const now = new Date();
+  for (const r of rows) {
+    const cur = JSON.parse(r.data) as Product;
+    const next = PRODUCT_DESCRIPTIONS[r.slug];
+    if (!next || cur.description === next) continue;
+    const seedDesc = original.get(r.slug) ?? (cur.source ? original.get(`src:${cur.source}`) : undefined);
+    if (cur.description && cur.description !== seedDesc) continue; // edited by admin — keep
+    await db.update(products).set({ data: JSON.stringify({ ...cur, description: next }), updatedAt: now }).where(eq(products.slug, r.slug));
+  }
+  await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: now.toISOString() }) }).onConflictDoNothing();
 }
 
 /**
@@ -162,6 +190,7 @@ export async function loadCatalog(): Promise<CatalogData> {
   if (g.__opCatalog && Date.now() - g.__opCatalog.at < TTL) return g.__opCatalog.data;
   await ready();
   await seedIfEmpty();
+  await applyDescriptionsOnce();
   const [prows, crows, s] = await Promise.all([
     db.select().from(products).orderBy(asc(products.sortOrder), asc(products.slug)),
     db.select().from(categories).orderBy(asc(categories.sortOrder)),
