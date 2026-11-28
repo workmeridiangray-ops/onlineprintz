@@ -91,6 +91,8 @@ export type Product = {
   slug: string;
   name: string;
   category: string;
+  /** Finer-grained grouping within the category (e.g. "Health & Beauty", "Stickers by Shape"). */
+  subcategory?: string;
   tagline: string;
   description: string;
   /** HSN code printed on the GST invoice. */
@@ -165,7 +167,7 @@ export type Quote = {
 } | { ok: false; error: string };
 
 /** Lightweight product info for listings and the browser (no rate tables). */
-export type ProductSummary = Pick<Product, "slug" | "name" | "category" | "tagline" | "art" | "images" | "featured" | "moq"> & {
+export type ProductSummary = Pick<Product, "slug" | "name" | "category" | "subcategory" | "tagline" | "art" | "images" | "featured" | "moq"> & {
   fromPrice: number | null;
   fromQty: number;
   unitWord: string;

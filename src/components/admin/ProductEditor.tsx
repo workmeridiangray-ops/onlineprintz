@@ -162,6 +162,9 @@ export function ProductEditor({ initial, categories, isNew }: Props) {
                 {categories.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
               </select>
             </Field>
+            <Field label="Subcategory" hint="Finer grouping shown as a filter chip within the category, e.g. “Health & Beauty”, “Stickers by Shape”">
+              <input className="input" value={p.subcategory ?? ""} onChange={(e) => edit((d) => { d.subcategory = e.target.value || undefined; })} />
+            </Field>
             <Field label="Tagline"><input className="input" value={p.tagline} onChange={(e) => edit((d) => { d.tagline = e.target.value; })} /></Field>
             <Field label="Description" className="md:col-span-2"><textarea className="input min-h-[96px]" value={p.description} onChange={(e) => edit((d) => { d.description = e.target.value; })} /></Field>
             <Field label="HSN code"><input className="input" value={p.hsn} onChange={(e) => edit((d) => { d.hsn = e.target.value.replace(/\D/g, "").slice(0, 8); })} /></Field>

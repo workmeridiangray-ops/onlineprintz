@@ -10,6 +10,7 @@ import { PRODUCT_DESCRIPTIONS } from "./seed/descriptions";
 import { POD_BOOKS } from "./seed/pod-books";
 import { MISSING_GRID_PRODUCTS } from "./seed/missing-grid-products";
 import { SEED_IMAGES } from "./seed/images-map";
+import { CATEGORY_ASSIGNMENTS, NEW_TOP_CATEGORIES } from "./seed/category-taxonomy";
 import { putObject, newKey } from "./storage";
 import { quote } from "@/lib/pricing";
 import { DEFAULT_STORE_STATE } from "@/lib/gst";
@@ -198,6 +199,34 @@ async function applyImagesOnce() {
 }
 
 /**
+ * One-time: reconciles category + subcategory against the Kraftix source sheet (the original
+ * 197-product catalog). Only touches products with an assignment in CATEGORY_ASSIGNMENTS —
+ * products added from elsewhere (onlineprintingz merge, POD books, services) are left alone.
+ * Also makes sure the new top-level categories exist in the categories table.
+ */
+async function applyCategoryTaxonomyOnce() {
+  const KEY = "migration:categories-v1";
+  const [done] = await db.select().from(settings).where(eq(settings.key, KEY));
+  if (done) return;
+  const now = new Date();
+  await db
+    .insert(categories)
+    .values(NEW_TOP_CATEGORIES.map((c, i) => ({ id: c.id, name: c.name, blurb: c.blurb, image: null, sortOrder: 100 + i })))
+    .onConflictDoNothing();
+  const rows = await db.select().from(products);
+  for (const r of rows) {
+    const a = CATEGORY_ASSIGNMENTS[r.slug];
+    if (!a) continue;
+    const cur = JSON.parse(r.data) as Product;
+    await db
+      .update(products)
+      .set({ category: a.category, data: JSON.stringify({ ...cur, category: a.category, subcategory: a.subcategory }), updatedAt: now })
+      .where(eq(products.slug, r.slug));
+  }
+  await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: now.toISOString() }) }).onConflictDoNothing();
+}
+
+/**
  * Applies a rate sheet to an existing catalog: updates options + prices of products imported before
  * (matched by source id) and adds new ones hidden for review. Names, photos and descriptions edited in admin are kept.
  */
@@ -235,6 +264,7 @@ function summarize(p: Product): ProductSummary {
     slug: p.slug,
     name: p.name,
     category: p.category,
+    subcategory: p.subcategory,
     tagline: p.tagline,
     art: p.art,
     images: p.images,
@@ -254,6 +284,7 @@ export async function loadCatalog(): Promise<CatalogData> {
   await applyDescriptionsOnce();
   await addNewProductsOnce();
   await applyImagesOnce();
+  await applyCategoryTaxonomyOnce();
   const [prows, crows, s] = await Promise.all([
     db.select().from(products).orderBy(asc(products.sortOrder), asc(products.slug)),
     db.select().from(categories).orderBy(asc(categories.sortOrder)),

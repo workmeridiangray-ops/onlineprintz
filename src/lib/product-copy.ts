@@ -135,15 +135,21 @@ export function artworkTips(p: Product): string[] {
     "Use images at 300 DPI at the final print size so nothing looks blurry.",
     "Keep important text and logos at least 3 mm inside the edge.",
   ];
-  const isReady = p.category === "ready";
+  const isReady = p.category === "ready" || p.category === "ready-to-buy";
   if (isReady) return ["This item is supplied plain (unprinted) — no artwork is needed. Just choose the size and quantity."];
+  const sub = (p.subcategory ?? "").toLowerCase();
   switch (p.category) {
     case "stickers":
     case "labels":
+    case "stickers-labels":
       return [...base, "Add 2–3 mm of bleed around your design. For custom shapes, include the cut outline as a separate layer, or tell us and we'll create it for you.", "For clear or white-ink materials, mention which areas should be white so we can prepare the white layer."];
     case "boxes":
     case "bags":
       return [...base, "Not sure how to lay out a box or bag? Place your order with your logo and brand colours, and our team will share a dieline and a digital proof before printing."];
+    case "boxes-packaging":
+      if (/box/.test(sub) || sub === "paper bags" || /courier bags/.test(sub))
+        return [...base, "Not sure how to lay out a box or bag? Place your order with your logo and brand colours, and our team will share a dieline and a digital proof before printing."];
+      return [...base, "Add 3 mm of bleed on all sides if your design runs to the edge."];
     case "books":
     case "documents":
       return ["Upload your content as a single PDF, in page order, at the size you've chosen.", "Supply the cover as a separate file if you have one.", "Keep text at least 10 mm from the spine edge so nothing is lost in the binding."];

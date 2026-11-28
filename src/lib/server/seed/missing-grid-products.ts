@@ -5,7 +5,8 @@ export const MISSING_GRID_PRODUCTS: Product[] = [
   {
     "slug": "custom-cosmeticbox",
     "name": "Custom Cosmetic Boxes",
-    "category": "packaging",
+    "category": "shop-by-industry",
+    "subcategory": "Health & Beauty",
     "tagline": "5 sizes · from 10 pcs",
     "description": "Custom Cosmetic Boxes, priced exactly to your size, material and quantity — same catalogue as the rest of our range.",
     "hsn": "4911",
@@ -560,7 +561,8 @@ export const MISSING_GRID_PRODUCTS: Product[] = [
   {
     "slug": "economical-packedf-b",
     "name": "Economical Labels (Packed F&B)",
-    "category": "packaging",
+    "category": "shop-by-industry",
+    "subcategory": "Packed Food & Beverage",
     "tagline": "17 sizes · from 25 pcs",
     "description": "Economical Labels (Packed F&B), priced exactly to your size, material and quantity — same catalogue as the rest of our range.",
     "hsn": "4911",
@@ -4164,7 +4166,8 @@ export const MISSING_GRID_PRODUCTS: Product[] = [
   {
     "slug": "economical-perfume-oils",
     "name": "Economical Labels (Perfume)",
-    "category": "packaging",
+    "category": "shop-by-industry",
+    "subcategory": "Perfume, Attar & Oils",
     "tagline": "17 sizes · from 25 pcs",
     "description": "Economical Labels (Perfume), priced exactly to your size, material and quantity — same catalogue as the rest of our range.",
     "hsn": "4911",
@@ -7768,7 +7771,8 @@ export const MISSING_GRID_PRODUCTS: Product[] = [
   {
     "slug": "jamlabels-pfd",
     "name": "Jam Bottle Labels",
-    "category": "packaging",
+    "category": "shop-by-industry",
+    "subcategory": "Packed Food & Beverage",
     "tagline": "17 sizes · from 25 pcs",
     "description": "Jam Bottle Labels, priced exactly to your size, material and quantity — same catalogue as the rest of our range.",
     "hsn": "4911",
@@ -13423,7 +13427,8 @@ export const MISSING_GRID_PRODUCTS: Product[] = [
   {
     "slug": "packing-sleeves",
     "name": "Packing Sleeves",
-    "category": "packaging",
+    "category": "boxes-packaging",
+    "subcategory": "Personalised Packaging",
     "tagline": "6 sizes · from 25 pcs",
     "description": "Packing Sleeves, priced exactly to your size, material and quantity — same catalogue as the rest of our range.",
     "hsn": "4911",
@@ -14054,7 +14059,8 @@ export const MISSING_GRID_PRODUCTS: Product[] = [
   {
     "slug": "paper-bags-hb",
     "name": "Paper Bags (H&B)",
-    "category": "packaging",
+    "category": "shop-by-industry",
+    "subcategory": "Health & Beauty",
     "tagline": "3 sizes · from 25 pcs",
     "description": "Paper Bags (H&B), priced exactly to your size, material and quantity — same catalogue as the rest of our range.",
     "hsn": "4911",
@@ -14172,7 +14178,8 @@ export const MISSING_GRID_PRODUCTS: Product[] = [
   {
     "slug": "paper-bags-pfd",
     "name": "Paper Bags (Packed F&B)",
-    "category": "packaging",
+    "category": "shop-by-industry",
+    "subcategory": "Packed Food & Beverage",
     "tagline": "3 sizes · from 25 pcs",
     "description": "Paper Bags (Packed F&B), priced exactly to your size, material and quantity — same catalogue as the rest of our range.",
     "hsn": "4911",
@@ -14290,7 +14297,8 @@ export const MISSING_GRID_PRODUCTS: Product[] = [
   {
     "slug": "paperbag-fashion",
     "name": "Paper Bags (Fashion)",
-    "category": "packaging",
+    "category": "shop-by-industry",
+    "subcategory": "Garment & Fashion",
     "tagline": "3 sizes · from 25 pcs",
     "description": "Paper Bags (Fashion), priced exactly to your size, material and quantity — same catalogue as the rest of our range.",
     "hsn": "4911",
@@ -14408,7 +14416,8 @@ export const MISSING_GRID_PRODUCTS: Product[] = [
   {
     "slug": "shiny-labels-perfume",
     "name": "Premium Shiny Labels",
-    "category": "packaging",
+    "category": "shop-by-industry",
+    "subcategory": "Perfume, Attar & Oils",
     "tagline": "19 sizes · from 25 pcs",
     "description": "Premium Shiny Labels, priced exactly to your size, material and quantity — same catalogue as the rest of our range.",
     "hsn": "4911",
@@ -16133,6 +16142,7 @@ export const MISSING_GRID_PRODUCTS: Product[] = [
     "slug": "size-price-labels",
     "name": "Size & Price Labels",
     "category": "stickers-labels",
+    "subcategory": "Stickers by Use",
     "tagline": "17 sizes · from 25 pcs",
     "description": "Size & Price Labels, priced exactly to your size, material and quantity — same catalogue as the rest of our range.",
     "hsn": "4911",
@@ -24515,7 +24525,8 @@ export const MISSING_GRID_PRODUCTS: Product[] = [
   {
     "slug": "spicepicklelabel-pfb",
     "name": "Spice & Pickle Labels",
-    "category": "packaging",
+    "category": "shop-by-industry",
+    "subcategory": "Packed Food & Beverage",
     "tagline": "17 sizes · from 25 pcs",
     "description": "Spice & Pickle Labels, priced exactly to your size, material and quantity — same catalogue as the rest of our range.",
     "hsn": "4911",
@@ -30170,7 +30181,8 @@ export const MISSING_GRID_PRODUCTS: Product[] = [
   {
     "slug": "thank-you-cards-fashion",
     "name": "Thank You Cards (Fashion)",
-    "category": "packaging",
+    "category": "shop-by-industry",
+    "subcategory": "Garment & Fashion",
     "tagline": "5 sizes · from 25 pcs",
     "description": "Thank You Cards (Fashion), priced exactly to your size, material and quantity — same catalogue as the rest of our range.",
     "hsn": "4911",
@@ -31139,7 +31151,8 @@ export const MISSING_GRID_PRODUCTS: Product[] = [
   {
     "slug": "waterproof-healthbeauty",
     "name": "Water & Oil Proof Labels(H&B)",
-    "category": "packaging",
+    "category": "shop-by-industry",
+    "subcategory": "Health & Beauty",
     "tagline": "19 sizes · from 25 pcs",
     "description": "Water & Oil Proof Labels(H&B), priced exactly to your size, material and quantity — same catalogue as the rest of our range.",
     "hsn": "4911",
@@ -34391,7 +34404,8 @@ export const MISSING_GRID_PRODUCTS: Product[] = [
   {
     "slug": "whitetape",
     "name": "White Printed Tape",
-    "category": "packaging",
+    "category": "boxes-packaging",
+    "subcategory": "Tapes",
     "tagline": "3 sizes · from 48 pcs",
     "description": "White Printed Tape, priced exactly to your size, material and quantity — same catalogue as the rest of our range.",
     "hsn": "4911",
@@ -34676,7 +34690,8 @@ export const MISSING_GRID_PRODUCTS: Product[] = [
   {
     "slug": "wrapping-paper-hb",
     "name": "Custom Wrapping Paper (H&B)",
-    "category": "packaging",
+    "category": "shop-by-industry",
+    "subcategory": "Health & Beauty",
     "tagline": "3 sizes · from 25 pcs",
     "description": "Custom Wrapping Paper (H&B), priced exactly to your size, material and quantity — same catalogue as the rest of our range.",
     "hsn": "4911",
@@ -34896,7 +34911,8 @@ export const MISSING_GRID_PRODUCTS: Product[] = [
   {
     "slug": "wrappingpaper-garment",
     "name": "Wrapping Paper Garments",
-    "category": "packaging",
+    "category": "shop-by-industry",
+    "subcategory": "Garment & Fashion",
     "tagline": "3 sizes · from 25 pcs",
     "description": "Wrapping Paper Garments, priced exactly to your size, material and quantity — same catalogue as the rest of our range.",
     "hsn": "4911",

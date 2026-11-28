@@ -5,11 +5,17 @@ import { ProductCard } from "@/components/ProductCard";
 
 export const metadata: Metadata = { title: "All products" };
 
-export default async function ProductsPage({ searchParams }: { searchParams: Promise<{ category?: string }> }) {
-  const { category } = await searchParams;
+export default async function ProductsPage({ searchParams }: { searchParams: Promise<{ category?: string; subcategory?: string }> }) {
+  const { category, subcategory } = await searchParams;
   const { summaries: products, categories } = await storeCatalog();
   const active = categories.find((c) => c.id === category);
   const groups = (active ? [active] : categories).map((c) => ({ ...c, items: products.filter((p) => p.category === c.id) }));
+
+  // Within an active category, offer a second-level filter over its distinct subcategories.
+  const subcats = active
+    ? Array.from(new Set(products.filter((p) => p.category === active.id).map((p) => p.subcategory).filter((s): s is string => Boolean(s)))).sort()
+    : [];
+  const activeSub = active && subcategory && subcats.includes(subcategory) ? subcategory : undefined;
 
   return (
     <div className="mx-auto max-w-7xl px-5 py-14">
@@ -24,8 +30,24 @@ export default async function ProductsPage({ searchParams }: { searchParams: Pro
           </Link>
         ))}
       </div>
-      {groups.map((g) =>
-        g.items.length ? (
+      {active && subcats.length > 0 && (
+        <div className="mt-4 flex flex-wrap gap-2">
+          <Link href={`/products?category=${active.id}`} className={`rounded-full border px-3 py-1.5 text-xs font-medium transition ${!activeSub ? "border-electric bg-electric/10 text-electric" : "border-line bg-white text-muted hover:border-electric"}`}>All {active.name}</Link>
+          {subcats.map((s) => (
+            <Link key={s} href={`/products?category=${active.id}&subcategory=${encodeURIComponent(s)}`} className={`rounded-full border px-3 py-1.5 text-xs font-medium transition ${activeSub === s ? "border-electric bg-electric/10 text-electric" : "border-line bg-white text-muted hover:border-electric"}`}>
+              {s}
+            </Link>
+          ))}
+        </div>
+      )}
+      {groups.map((g) => {
+        const items = active && activeSub ? g.items.filter((p) => p.subcategory === activeSub) : g.items;
+        if (!items.length) return null;
+        // When browsing a whole category with no subcategory filter, group its grid by subcategory for easier scanning.
+        const bySub = active && !activeSub
+          ? subcats.map((s) => ({ label: s, items: items.filter((p) => p.subcategory === s) })).filter((b) => b.items.length)
+          : null;
+        return (
           <section key={g.id} className="mt-14">
             {!active && (
               <div className="mb-6 flex items-baseline justify-between border-b border-line pb-3">
@@ -33,12 +55,23 @@ export default async function ProductsPage({ searchParams }: { searchParams: Pro
                 <Link href={`/products?category=${g.id}`} className="text-sm font-semibold text-electric">View all {g.items.length} →</Link>
               </div>
             )}
-            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-              {(active ? g.items : g.items.slice(0, 6)).map((p) => <ProductCard key={p.slug} product={p} />)}
-            </div>
+            {bySub && bySub.length > 1 ? (
+              bySub.map((b) => (
+                <div key={b.label} className="mb-10">
+                  <h3 className="mb-4 text-sm font-bold uppercase tracking-wide text-muted">{b.label}</h3>
+                  <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                    {b.items.map((p) => <ProductCard key={p.slug} product={p} />)}
+                  </div>
+                </div>
+              ))
+            ) : (
+              <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                {(active ? items : items.slice(0, 6)).map((p) => <ProductCard key={p.slug} product={p} />)}
+              </div>
+            )}
           </section>
-        ) : null,
-      )}
+        );
+      })}
       <div className="card mt-16 flex flex-wrap items-center justify-between gap-4 p-7">
         <div>
           <div className="font-bold">Don&apos;t see what you need?</div>

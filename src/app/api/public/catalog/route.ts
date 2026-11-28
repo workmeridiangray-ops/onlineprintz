@@ -13,6 +13,7 @@ export async function GET() {
       slug: p.slug,
       name: p.name,
       category: p.category,
+      subcategory: p.subcategory,
       tagline: p.tagline,
       moq: p.moq,
       qtyPresets: p.qtyPresets,

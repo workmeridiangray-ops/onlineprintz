@@ -5,7 +5,7 @@ import { artworkTips, productDetails } from "@/lib/product-copy";
 /** Long-form product information, generated live from the product's own options. */
 export function ProductDetails({ product: p }: { product: Product }) {
   const d = productDetails(p);
-  const unplain = p.category !== "ready";
+  const unplain = p.category !== "ready" && p.category !== "ready-to-buy";
   const isBook = p.pricing.model === "book";
   const steps: [string, string][] = [
     [
