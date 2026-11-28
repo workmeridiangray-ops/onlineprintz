@@ -15,5 +15,12 @@ export async function POST(req: Request) {
   if ((event.event === "payment.captured" || event.event === "order.paid") && payment?.order_id) {
     await markPaid({ razorpayOrderId: payment.order_id }, payment.id ?? null);
   }
+  // WhatsApp-bot orders are paid via a Payment Link rather than the Checkout.js
+  // flow above — reference_id on the link is our order number.
+  if (event.event === "payment_link.paid") {
+    const link = event.payload?.payment_link?.entity;
+    const paymentId = event.payload?.payment?.entity?.id ?? null;
+    if (link?.reference_id) await markPaid({ number: link.reference_id }, paymentId);
+  }
   return NextResponse.json({ ok: true });
 }

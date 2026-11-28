@@ -15,6 +15,22 @@ export function rzp() {
   return client;
 }
 
+// Used by the WhatsApp ordering bot: the customer never reaches our checkout page,
+// so instead of a Razorpay Order + client-side Checkout.js signature flow, we hand
+// them a hosted Payment Link (its own URL, works inside WhatsApp) and the webhook
+// below marks the order paid when Razorpay reports it as paid.
+export async function createPaymentLink(input: { amountPaise: number; description: string; phone: string; referenceId: string }) {
+  const link = await rzp().paymentLink.create({
+    amount: input.amountPaise,
+    currency: "INR",
+    description: input.description,
+    customer: { contact: input.phone },
+    notify: { sms: true, whatsapp: false }, // the bot sends the link itself over WhatsApp
+    reference_id: input.referenceId,
+  });
+  return link as { id: string; short_url: string };
+}
+
 /** Checkout signature = HMAC_SHA256(order_id + "|" + payment_id, key_secret). */
 export function verifyPaymentSignature(orderId: string, paymentId: string, signature: string) {
   const expected = crypto.createHmac("sha256", keySecret!).update(`${orderId}|${paymentId}`).digest("hex");
