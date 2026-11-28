@@ -1,11 +1,13 @@
 import fs from "fs";
 import { NextResponse } from "next/server";
 import { checkPassword, endSession, isAdmin, startSession } from "@/lib/server/admin-auth";
-import { addNote, getOrder, refundOrder, setItemFile, setShipment, setStatus } from "@/lib/server/orders";
+import { addNote, createOrder, customerUsedCoupon, getOrder, markPaid, refundOrder, setItemFile, setShipment, setStatus } from "@/lib/server/orders";
+import { priceOrder } from "@/lib/order";
+import { sanitizeCart, validateCustomer, type Customer } from "@/lib/checkout-schema";
 import { razorpayEnabled, refundPayment } from "@/lib/server/razorpay";
 import { ORDER_STATUSES, type OrderStatus } from "@/lib/server/schema";
 import { downloadUrl, localPath, newKey, uploadUrl, validateImage } from "@/lib/server/storage";
-import { applyRateSheet, loadCatalog, readRateSheet, saveCategories, saveProduct, saveSettings, DEFAULT_SETTINGS, type BusinessSettings } from "@/lib/server/store";
+import { applyRateSheet, findUsableCoupon, loadCatalog, readRateSheet, saveCategories, saveProduct, saveSettings, toPublic, DEFAULT_SETTINGS, type BusinessSettings } from "@/lib/server/store";
 import { adjustPrices } from "@/lib/adjust-prices";
 import { validateProduct } from "@/lib/server/validate-product";
 import { addMessage, getEnquiry, saveCoupon, setCouponActive, updateEnquiry } from "@/lib/server/admin-data";
@@ -143,6 +145,34 @@ export async function POST(req: Request, { params }: { params: Promise<{ action:
       case "abandoned-carts/remind":
         await remindCartNow(String(body.email ?? ""));
         return NextResponse.json({ ok: true });
+      case "orders/create-manual": {
+        // Staff-placed order (phone/walk-in). Reuses the public cart pricing pipeline
+        // so totals, GST and stock rules are identical to the storefront, but is created
+        // by an admin and can be marked paid immediately for cash/UPI collected offline.
+        const cart = sanitizeCart(body?.cart);
+        const customer = body?.customer as Customer;
+        if (!cart) return bad("Cart is empty");
+        const err = validateCustomer(customer ?? {});
+        if (err) return bad(err);
+
+        const catalog = await loadCatalog();
+        let coupon = null;
+        if (body?.coupon) {
+          const r = await findUsableCoupon(String(body.coupon));
+          if ("error" in r) return bad(`Coupon: ${r.error}`);
+          if (r.coupon.perCustomerOnce && (await customerUsedCoupon(customer.email, r.coupon.code)))
+            return bad(`${r.coupon.code} has already been used by this customer`);
+          coupon = r.coupon;
+        }
+        const totals = priceOrder(cart, customer.state, { products: catalog.products, settings: toPublic(catalog.settings), coupon });
+        if (coupon && totals.couponError) return bad(totals.couponError);
+        if (!totals.valid) return bad(totals.lines.find((l) => l.error)?.error ?? "Cart has an invalid item");
+
+        const number = `OPZ-${Math.random().toString(36).slice(2, 7).toUpperCase()}${Date.now().toString(36).slice(-3).toUpperCase()}`;
+        await createOrder({ number, cart, customer, totals, products: catalog.products });
+        if (body?.markPaid) await markPaid({ number }, null);
+        return NextResponse.json({ ok: true, number });
+      }
       case "enquiries/update":
         await updateEnquiry(Number(body.id), { status: body.status, notes: body.notes });
         return NextResponse.json({ ok: true });

@@ -6,6 +6,7 @@ import { usePathname, useRouter } from "next/navigation";
 
 const NAV = [
   ["/admin", "Orders"],
+  ["/admin/orders/new", "New order"],
   ["/admin/production", "Production"],
   ["/admin/artwork", "Artwork"],
   ["/admin/customers", "Customers"],
@@ -21,7 +22,8 @@ const NAV = [
 export function AdminBar() {
   const router = useRouter();
   const path = usePathname();
-  const isActive = (href: string) => (href === "/admin" ? path === "/admin" || path.startsWith("/admin/orders") : path.startsWith(href));
+  const isActive = (href: string) =>
+    href === "/admin" ? path === "/admin" || (path.startsWith("/admin/orders") && !path.startsWith("/admin/orders/new")) : path.startsWith(href);
   return (
     <header className="sticky top-0 z-30 bg-navy text-white shadow-[0_8px_24px_-12px_rgba(7,27,58,0.5)]">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-5 py-3">
