@@ -173,7 +173,7 @@ async function applyDescriptionsOnce() {
  * only for products that have no photos yet (an admin-uploaded photo always wins).
  */
 async function applyImagesOnce() {
-  const KEY = "migration:images-v2";
+  const KEY = "migration:images-v3";
   const [done] = await db.select().from(settings).where(eq(settings.key, KEY));
   if (done) return;
   const now = new Date();
