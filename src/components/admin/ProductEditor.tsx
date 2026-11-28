@@ -172,6 +172,9 @@ export function ProductEditor({ initial, categories, isNew }: Props) {
             </Field>
             <Field label="Dispatch time"><input className="input" value={p.dispatchDays} onChange={(e) => edit((d) => { d.dispatchDays = e.target.value; })} placeholder="2–3 working days" /></Field>
             <Field label="Shipping weight per unit (g)"><input className="input" type="number" min="1" value={p.weightPerUnitG} onChange={(e) => edit((d) => { d.weightPerUnitG = Number(e.target.value); })} /></Field>
+            <Field label="Cost per unit (₹)" hint="What this costs you to make — material, ink, labor. Internal only, used for the Margin Report.">
+              <input className="input" type="number" min="0" step="0.01" value={p.costPerUnit ?? ""} onChange={(e) => edit((d) => { d.costPerUnit = e.target.value === "" ? undefined : Number(e.target.value); })} />
+            </Field>
             <Field label="Instructions prompt (optional)" hint="Shows a text box on the product, e.g. 'Foil colour — gold, silver or rose gold'" className="md:col-span-2">
               <input className="input" value={p.notePrompt ?? ""} onChange={(e) => edit((d) => { d.notePrompt = e.target.value || undefined; })} />
             </Field>

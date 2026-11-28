@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { isAdmin } from "@/lib/server/admin-auth";
-import { monthReport } from "@/lib/server/reports";
+import { marginReport, monthReport } from "@/lib/server/reports";
 import { inr } from "@/lib/pricing";
 import { AdminBar } from "@/components/admin/AdminBar";
 import { PageHead } from "@/components/admin/ui";
@@ -19,7 +19,7 @@ export default async function Reports({ searchParams }: { searchParams: Promise<
   const now = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 7);
   let { month = now } = await searchParams;
   if (!/^\d{4}-\d{2}$/.test(month)) month = now;
-  const r = await monthReport(month);
+  const [r, margin] = await Promise.all([monthReport(month), marginReport(month)]);
   const label = new Date(`${month}-01T00:00:00Z`).toLocaleDateString("en-IN", { month: "long", year: "numeric", timeZone: "UTC" });
   const max = Math.max(1, ...r.daily.map((d) => d.total));
   const [y, m] = month.split("-").map(Number);
@@ -92,6 +92,45 @@ export default async function Reports({ searchParams }: { searchParams: Promise<
               </tbody>
             </table>
           </div>
+        </div>
+
+        <div className="card mt-6 overflow-hidden">
+          <div className="flex flex-wrap items-center justify-between gap-2 px-5 pt-5">
+            <div>
+              <h2 className="font-bold">Margin report</h2>
+              <p className="text-xs text-muted">Revenue (ex-GST) vs. cost per unit set on each product · {margin.coveragePct}% of this month&apos;s revenue has a cost on file</p>
+            </div>
+            {margin.marginPct !== null && (
+              <div className="text-right">
+                <div className="text-2xl font-extrabold text-emerald-700">{inr(margin.totalMargin)}</div>
+                <div className="text-xs text-muted">{margin.marginPct}% margin on products with cost set</div>
+              </div>
+            )}
+          </div>
+          <table className="mt-3 w-full text-sm">
+            <thead className="bg-ice text-left text-xs uppercase tracking-wider text-muted">
+              <tr><th className="px-5 py-2">Product</th><th className="px-5 py-2 text-right">Units</th><th className="px-5 py-2 text-right">Revenue</th><th className="px-5 py-2 text-right">Cost</th><th className="px-5 py-2 text-right">Margin</th></tr>
+            </thead>
+            <tbody className="divide-y divide-line/70">
+              {margin.products.length === 0 && <tr><td colSpan={5} className="px-5 py-8 text-center text-muted">No sales this month</td></tr>}
+              {margin.products.map((p) => (
+                <tr key={p.slug}>
+                  <td className="px-5 py-2.5">
+                    <Link href={`/admin/products/${p.slug}`} className="hover:text-electric">{p.name}</Link>
+                  </td>
+                  <td className="px-5 py-2.5 text-right tabular-nums">{p.qty.toLocaleString("en-IN")}</td>
+                  <td className="px-5 py-2.5 text-right font-semibold tabular-nums">{inr(p.revenue)}</td>
+                  <td className="px-5 py-2.5 text-right tabular-nums">{p.totalCost !== null ? inr(p.totalCost) : <span className="text-amber-600">cost not set</span>}</td>
+                  <td className="px-5 py-2.5 text-right font-semibold tabular-nums">{p.margin !== null ? `${inr(p.margin)} (${p.marginPct}%)` : "—"}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          {margin.coveragePct < 100 && (
+            <p className="px-5 py-3 text-xs text-muted">
+              Set a &quot;Cost per unit&quot; on more products in <Link href="/admin/products" className="font-semibold text-electric">Products &amp; pricing</Link> to improve coverage. That&apos;s the field in each product&apos;s editor.
+            </p>
+          )}
         </div>
       </div>
     </>

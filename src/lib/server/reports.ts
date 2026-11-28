@@ -3,6 +3,7 @@ import { and, asc, gte, inArray, lt, sql } from "drizzle-orm";
 import { db, ready } from "./db";
 import { orderItems, orders } from "./schema";
 import { stateName } from "@/lib/checkout-schema";
+import { loadCatalog } from "./store";
 
 const PAID = ["file_check", "paid", "printing", "dispatched", "delivered"] as const;
 
@@ -65,6 +66,59 @@ export async function monthReport(month: string) {
     top,
     byState: [...byState].map(([code, v]) => ({ state: stateName(code), ...v })).sort((a, b) => b.total - a.total),
     daily: [...days].sort().map(([date, total]) => ({ date, total: Math.round(total) })),
+  };
+}
+
+/**
+ * Margin Report — revenue vs. what the order actually cost you to produce.
+ * Cost comes from each product's "Cost per unit" field in the product editor
+ * (admin-entered; never fabricated). A product with no cost set shows as
+ * "cost not set" rather than being silently assumed to have zero cost.
+ */
+export async function marginReport(month: string) {
+  const rows = await paidOrdersIn(month);
+  const ids = rows.map((r) => r.id);
+  const items = ids.length
+    ? await db
+        .select({ slug: orderItems.slug, name: orderItems.name, qty: sql<number>`sum(${orderItems.quantity})`, revenue: sql<number>`sum(${orderItems.subtotal})`, lines: sql<number>`count(*)` })
+        .from(orderItems)
+        .where(inArray(orderItems.orderId, ids))
+        .groupBy(orderItems.slug, orderItems.name)
+        .orderBy(sql`sum(${orderItems.subtotal}) desc`)
+    : [];
+  const { products } = await loadCatalog();
+  const costOf = new Map(products.map((p) => [p.slug, p.costPerUnit]));
+
+  const byProduct = items.map((i) => {
+    const cost = costOf.get(i.slug);
+    const hasCost = cost !== undefined && cost !== null;
+    const totalCost = hasCost ? Math.round(cost! * i.qty * 100) / 100 : null;
+    const margin = hasCost ? Math.round((i.revenue - totalCost!) * 100) / 100 : null;
+    return {
+      slug: i.slug,
+      name: i.name,
+      qty: i.qty,
+      revenue: Math.round(i.revenue * 100) / 100,
+      costPerUnit: hasCost ? cost! : null,
+      totalCost,
+      margin,
+      marginPct: margin !== null && i.revenue > 0 ? Math.round((margin / i.revenue) * 1000) / 10 : null,
+    };
+  });
+
+  const known = byProduct.filter((p) => p.margin !== null);
+  const revenue = Math.round(byProduct.reduce((s, p) => s + p.revenue, 0) * 100) / 100;
+  const knownRevenue = Math.round(known.reduce((s, p) => s + p.revenue, 0) * 100) / 100;
+  const totalCost = Math.round(known.reduce((s, p) => s + (p.totalCost ?? 0), 0) * 100) / 100;
+  const totalMargin = Math.round(known.reduce((s, p) => s + (p.margin ?? 0), 0) * 100) / 100;
+
+  return {
+    revenue,
+    totalCost,
+    totalMargin,
+    marginPct: knownRevenue > 0 ? Math.round((totalMargin / knownRevenue) * 1000) / 10 : null,
+    coveragePct: revenue > 0 ? Math.round((knownRevenue / revenue) * 100) : 0,
+    products: byProduct,
   };
 }
 

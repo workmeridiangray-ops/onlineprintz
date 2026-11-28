@@ -102,6 +102,8 @@ export type Product = {
   source?: string;
   /** Approx shipping weight per unit in grams (for Shiprocket). */
   weightPerUnitG: number;
+  /** What this unit costs you to produce (material + ink + labor), in rupees — not shown to customers. Used to compute the Margin Report. */
+  costPerUnit?: number;
   /** Visual style key for the generated product art. */
   art: "card" | "sticker" | "flyer" | "book" | "box" | "banner" | "letter" | "calendar";
   featured?: boolean;

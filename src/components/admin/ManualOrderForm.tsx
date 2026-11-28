@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { useCart } from "@/lib/cart";
 import { useCartPricing } from "@/lib/use-cart-pricing";
@@ -18,7 +17,6 @@ import { validateCustomer, type Customer } from "@/lib/checkout-schema";
  */
 export function ManualOrderForm() {
   const { lines, ready, clear, remove, coupon } = useCart();
-  const router = useRouter();
   const [c, setC] = useState<Customer>({ name: "", email: "", phone: "", company: "", gstin: "", address: "", city: "", state: DEFAULT_STORE_STATE, pincode: "" });
   const [markPaid, setMarkPaid] = useState(true);
   const [error, setError] = useState<string | null>(null);
