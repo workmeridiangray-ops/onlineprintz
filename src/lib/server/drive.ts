@@ -1,4 +1,5 @@
 import "server-only";
+import { DATA_DIR } from "./data-dir";
 import fs from "fs";
 import path from "path";
 import { eq } from "drizzle-orm";
@@ -125,7 +126,7 @@ export async function openDrive() {
 function localTestDrive() {
   return {
     async upload(pathParts: string[], fileName: string, bytes: Uint8Array) {
-      const dir = path.join(process.cwd(), "data", "drive-test", ROOT_NAME, ...pathParts);
+      const dir = path.join(DATA_DIR, "drive-test", ROOT_NAME, ...pathParts);
       await fs.promises.mkdir(dir, { recursive: true });
       await fs.promises.writeFile(path.join(dir, fileName), bytes);
       const id = `local-${Date.now().toString(36)}`;

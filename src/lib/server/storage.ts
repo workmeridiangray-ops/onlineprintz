@@ -1,4 +1,5 @@
 import "server-only";
+import { DATA_DIR } from "./data-dir";
 import crypto from "crypto";
 import fs from "fs";
 import path from "path";
@@ -19,7 +20,7 @@ const s3 = r2Enabled
 export const ALLOWED_EXT = ["pdf", "ai", "cdr", "psd", "png", "jpg", "jpeg", "eps", "tif", "tiff", "zip"];
 export const MAX_BYTES = 200 * 1024 * 1024; // 200 MB
 
-const LOCAL_DIR = path.join(process.cwd(), "data", "uploads");
+const LOCAL_DIR = path.join(DATA_DIR, "uploads");
 const SECRET = process.env.UPLOAD_SIGNING_SECRET || process.env.ADMIN_SESSION_SECRET || "dev-only-upload-secret";
 
 export function validateFile(name: string, size: number): string | null {

@@ -1,4 +1,5 @@
 import "server-only";
+import { DATA_DIR } from "./data-dir";
 import fs from "fs";
 import path from "path";
 import { createClient, type Client } from "@libsql/client";
@@ -10,7 +11,7 @@ import * as schema from "./schema";
 function makeClient(): Client {
   const url = process.env.DATABASE_URL;
   if (url) return createClient({ url, authToken: process.env.DATABASE_AUTH_TOKEN });
-  const dir = path.join(process.cwd(), "data");
+  const dir = DATA_DIR;
   fs.mkdirSync(dir, { recursive: true });
   return createClient({ url: `file:${path.join(dir, "local.db")}` });
 }
