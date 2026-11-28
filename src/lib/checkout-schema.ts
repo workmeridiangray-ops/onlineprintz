@@ -33,6 +33,7 @@ export function sanitizeCart(raw: unknown): CartLine[] | null {
     options: Object.fromEntries(Object.entries(l?.options ?? {}).map(([k, v]) => [String(k), String(v)])),
     quantity: Number(l?.quantity),
     pages: l?.pages === undefined ? undefined : Number(l.pages),
+    colorPages: l?.colorPages === undefined ? undefined : Number(l.colorPages),
     artworkName: l?.artworkName ? String(l.artworkName).slice(0, 200) : undefined,
     note: l?.note ? String(l.note).trim().slice(0, 300) || undefined : undefined,
     fileKey: typeof l?.fileKey === "string" && /^artwork\/[\w\-./]+$/.test(l.fileKey) && !l.fileKey.includes("..") ? l.fileKey : undefined,

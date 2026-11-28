@@ -388,6 +388,8 @@ export const PRODUCT_DESCRIPTIONS: Record<string, string> = {
   // ── Books & documents (services) ────────────────────────────────────────────
   "perfect-binding-books":
     "Paperback books with a glued spine and a thick laminated cover — the format used for novels, catalogues, yearbooks, manuals and self-published titles. Print from a single copy upwards, and pay for colour only on the pages that need it.",
+  "print-on-demand-books":
+    "Self-publish your book exactly the way you want it — choose the size, paper and binding, from a classic paperback to spiral, Wire-O, hard case or premium rexin. Enter your total page count and how many of those pages are in colour, and you only pay colour rates for those pages. Order a single copy to proof, or hundreds for a launch — the per-copy price on hard case and rexin binding drops from 11 copies.",
   "saddle-stitch-booklets":
     "Booklets stapled through the centre fold — the classic format for catalogues, brochures, event programmes, menus, newsletters and manuals. Page count must be a multiple of 4.",
   "document-printing":

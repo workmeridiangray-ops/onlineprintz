@@ -19,7 +19,14 @@ export function validateProduct(p: Product, categories: Category[]): string | nu
   if (!num(p.weightPerUnitG)) return "Weight must be a number";
   const model = p.pricing?.model;
   if (model !== "unit" && model !== "book" && model !== "grid") return "Unknown pricing model";
-  for (const id of REQUIRED[model]) if (!p.options.some((g) => g.id === id)) return `Missing the "${id}" option group`;
+  const mixed = p.pricing.model === "book" && p.pricing.mixedColor;
+  for (const id of REQUIRED[model]) if (!(mixed && id === "color") && !p.options.some((g) => g.id === id)) return `Missing the "${id}" option group`;
+  if (p.pricing.model === "book") {
+    for (const m of [p.pricing.bindingTiers, p.pricing.lamination])
+      for (const bySize of Object.values(m ?? {}))
+        for (const tiers of Object.values(bySize))
+          if (!Array.isArray(tiers) || !tiers.length || tiers.some((t) => !Number.isInteger(t.minQty) || t.minQty < 1 || !num(t.price))) return "Copy-based binding and cover prices must be numbers";
+  }
   for (const g of p.options) {
     if (!g.label?.trim()) return "Every option group needs a name";
     if (!g.choices.length) return `"${g.label}" needs at least one choice`;

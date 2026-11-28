@@ -78,6 +78,7 @@ export async function createOrder(input: {
         summary: describeSelection(l, input.products),
         quantity: l.quantity,
         pages: l.pages ?? null,
+        colorPages: l.colorPages ?? null,
         unitPrice: l.unitPrice,
         subtotal: l.subtotal,
         hsn: l.hsn,

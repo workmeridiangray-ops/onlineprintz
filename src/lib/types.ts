@@ -61,7 +61,16 @@ export type BookPricing = {
   maxPages: number;
   /** Page count must be a multiple of this (4 for stapled booklets). */
   pageMultiple?: number;
+  /** Customer enters total pages plus how many of them are colour (instead of an all-B&W / all-colour choice). */
+  mixedColor?: boolean;
+  /** bindingTiers[sizeId][bindingId] = per-copy binding price by copy count (overrides `binding`). */
+  bindingTiers?: Record<string, Record<string, PriceTier[]>>;
+  /** lamination[sizeId][choiceId of the "lamination" group] = per-copy cover price by copy count. */
+  lamination?: Record<string, Record<string, PriceTier[]>>;
 };
+
+/** A flat price that applies from minQty copies upwards (highest matching tier wins). */
+export type PriceTier = { minQty: number; price: number };
 
 /**
  * GRID model — exact prices from a rate sheet.
@@ -142,7 +151,8 @@ export type Selection = {
   slug: string;
   options: Record<string, string>; // groupId -> choiceId
   quantity: number; // units, or copies for books
-  pages?: number; // books only
+  pages?: number; // books only — total inner pages
+  colorPages?: number; // books with mixedColor — how many of `pages` are colour
   note?: string; // customer instructions (when the product asks for them)
 };
 

@@ -849,15 +849,17 @@ export function defaultSelection(p: Product) {
     options,
     quantity,
     pages: p.pricing.model === "book" ? Math.max(p.pricing.minPages, Math.min(100, p.pricing.maxPages)) : undefined,
+    colorPages: p.pricing.model === "book" && p.pricing.mixedColor ? 0 : undefined,
   };
 }
 
 /** Human-readable summary of a configured line, e.g. "Standard · 350 GSM Matt · Both sides". */
-export function describeSelection(sel: { slug: string; options: Record<string, string>; pages?: number }, products: Product[]) {
+export function describeSelection(sel: { slug: string; options: Record<string, string>; pages?: number; colorPages?: number }, products: Product[]) {
   const p = products.find((x) => x.slug === sel.slug);
   if (!p) return "";
   const parts = p.options.map((g) => g.choices.find((c) => c.id === sel.options[g.id])?.label).filter(Boolean) as string[];
-  if (p.pricing.model === "book" && sel.pages) parts.push(`${sel.pages} pages`);
+  if (p.pricing.model === "book" && sel.pages)
+    parts.push(p.pricing.mixedColor ? `${sel.pages} pages${sel.colorPages ? ` (${sel.colorPages} colour)` : " (all B&W)"}` : `${sel.pages} pages`);
   return parts.join(" · ");
 }
 

@@ -7,6 +7,7 @@ import { db, ready } from "./db";
 import { categories, coupons, products, settings } from "./schema";
 import { SEED_CATEGORIES, SEED_PRODUCTS, defaultSelection } from "@/lib/catalog";
 import { PRODUCT_DESCRIPTIONS } from "./seed/descriptions";
+import { POD_BOOKS } from "./seed/pod-books";
 import { quote } from "@/lib/pricing";
 import { DEFAULT_STORE_STATE } from "@/lib/gst";
 import type { Category, Coupon, Product, ProductSummary, PublicSettings } from "@/lib/types";
@@ -109,6 +110,22 @@ async function seedIfEmpty() {
   }
 }
 
+/** Adds products introduced after launch, once each (never re-added if an admin deletes them). */
+async function addNewProductsOnce() {
+  for (const p of [POD_BOOKS]) {
+    const KEY = `migration:product:${p.slug}`;
+    const [done] = await db.select().from(settings).where(eq(settings.key, KEY));
+    if (done) continue;
+    const [near] = await db.select({ n: products.sortOrder }).from(products).where(eq(products.slug, "perfect-binding-books"));
+    const data = { ...p, description: PRODUCT_DESCRIPTIONS[p.slug] ?? p.description };
+    await db
+      .insert(products)
+      .values({ slug: p.slug, category: p.category, data: JSON.stringify(data), active: true, sortOrder: near?.n ?? 0, updatedAt: new Date() })
+      .onConflictDoNothing();
+    await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: new Date().toISOString() }) }).onConflictDoNothing();
+  }
+}
+
 /**
  * One-time upgrade: replaces the original generic seed descriptions with the hand-written
  * per-product ones. Products whose description was edited in admin are left untouched.
@@ -191,6 +208,7 @@ export async function loadCatalog(): Promise<CatalogData> {
   await ready();
   await seedIfEmpty();
   await applyDescriptionsOnce();
+  await addNewProductsOnce();
   const [prows, crows, s] = await Promise.all([
     db.select().from(products).orderBy(asc(products.sortOrder), asc(products.slug)),
     db.select().from(categories).orderBy(asc(categories.sortOrder)),

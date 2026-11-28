@@ -1,4 +1,4 @@
-import type { Product, Quote, Selection, QtyTier, BookPricing, UnitPricing, GridPricing } from "./types";
+import type { Product, Quote, Selection, QtyTier, BookPricing, UnitPricing, GridPricing, PriceTier } from "./types";
 
 const round2 = (n: number) => Math.round(n * 100) / 100;
 
@@ -63,25 +63,35 @@ function quoteBook(p: BookPricing, sel: Selection): Quote {
   const pageTier = tiers?.find((t) => pages >= t.minPages && pages <= t.maxPages);
   if (!pageTier) return { ok: false, error: "No rate for this size and page count" };
 
-  const color = sel.options.color === "color";
-  const perPage =
-    pageTier.rate + (color ? p.colorAddon[size] ?? 0 : 0) + (p.paperAddon?.[sel.options.paper] ?? 0);
-  const binding = p.binding[size]?.[sel.options.binding];
-  if (binding === undefined) return { ok: false, error: "This binding isn't available in this size" };
+  const paperAdd = p.paperAddon?.[sel.options.paper] ?? 0;
+  const bwPerPage = pageTier.rate + paperAdd;
+  const colorPerPage = bwPerPage + (p.colorAddon[size] ?? 0);
+  let colorPages: number;
+  if (p.mixedColor) {
+    colorPages = sel.colorPages ?? 0;
+    if (!Number.isInteger(colorPages) || colorPages < 0 || colorPages > pages)
+      return { ok: false, error: "Colour pages must be between 0 and the total page count" };
+  } else colorPages = sel.options.color === "color" ? pages : 0;
+  const bwPages = pages - colorPages;
 
-  const perCopyRaw = round2(pages * perPage) + binding;
+  const tierPrice = (tiers?: PriceTier[]) => tiers?.filter((t) => sel.quantity >= t.minQty).sort((a, b) => b.minQty - a.minQty)[0]?.price ?? tiers?.[0]?.price;
+  const binding = p.bindingTiers?.[size]?.[sel.options.binding] ? tierPrice(p.bindingTiers[size][sel.options.binding]) : p.binding[size]?.[sel.options.binding];
+  if (binding === undefined) return { ok: false, error: "This binding isn't available in this size" };
+  const lamination = p.lamination ? tierPrice(p.lamination[size]?.[sel.options.lamination]) : 0;
+  if (lamination === undefined) return { ok: false, error: "This cover finish isn't available in this size" };
+
+  const pagesCost = round2(bwPages * bwPerPage + colorPages * colorPerPage);
+  const perCopyRaw = pagesCost + binding + lamination;
   const tier = tierFor(p.copyTiers, sel.quantity);
   const perCopy = round2(perCopyRaw * tier.multiplier);
-  return {
-    ok: true,
-    unitPrice: perCopy,
-    subtotal: round2(perCopy * sel.quantity),
-    tierLabel: tierLabel(tier),
-    breakdown: [
-      { label: `Inner pages (${pages} × ₹${perPage.toFixed(2)})`, amount: round2(pages * perPage) },
-      { label: "Cover, lamination & binding", amount: binding },
-    ],
-  };
+  const breakdown: { label: string; amount: number }[] = [];
+  if (bwPages) breakdown.push({ label: `${colorPages ? "B&W pages" : "Inner pages"} (${bwPages} × ₹${bwPerPage.toFixed(2)})`, amount: round2(bwPages * bwPerPage) });
+  if (colorPages) breakdown.push({ label: `Colour pages (${colorPages} × ₹${colorPerPage.toFixed(2)})`, amount: round2(colorPages * colorPerPage) });
+  if (p.lamination) {
+    breakdown.push({ label: "Cover & lamination", amount: lamination });
+    breakdown.push({ label: "Binding", amount: binding });
+  } else breakdown.push({ label: "Cover, lamination & binding", amount: binding });
+  return { ok: true, unitPrice: perCopy, subtotal: round2(perCopy * sel.quantity), tierLabel: tierLabel(tier), breakdown };
 }
 
 /** The combo key for a selection: chosen choice ids of every non-size group, in option order. */

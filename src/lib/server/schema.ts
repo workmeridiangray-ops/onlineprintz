@@ -87,6 +87,7 @@ export const orderItems = sqliteTable("order_items", {
   summary: text("summary").notNull(),
   quantity: integer("quantity").notNull(),
   pages: integer("pages"),
+  colorPages: integer("color_pages"),
   unitPrice: real("unit_price").notNull(),
   subtotal: real("subtotal").notNull(),
   hsn: text("hsn").notNull(),
@@ -283,4 +284,5 @@ export const MIGRATIONS = [
   )`,
   "CREATE INDEX IF NOT EXISTS product_reviews_slug_idx ON product_reviews (slug)",
   "ALTER TABLE enquiries ADD COLUMN extra_files TEXT",
+  "ALTER TABLE order_items ADD COLUMN color_pages INTEGER",
 ];

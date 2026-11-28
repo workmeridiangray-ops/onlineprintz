@@ -14,6 +14,7 @@ export function Configurator({ product }: { product: Product }) {
   const [sel, setSel] = useState<Selection>(() => defaultSelection(product));
   const [qtyText, setQtyText] = useState(String(sel.quantity));
   const [pagesText, setPagesText] = useState(String(sel.pages ?? ""));
+  const [colorText, setColorText] = useState(String(sel.colorPages ?? 0));
   const [artwork, setArtwork] = useState<{ name: string; key: string } | undefined>();
   const [uploading, setUploading] = useState<number | null>(null);
   const [uploadError, setUploadError] = useState<string | null>(null);
@@ -169,7 +170,9 @@ export function Configurator({ product }: { product: Product }) {
 
         {isBook && product.pricing.model === "book" && (
           <div>
-            <label className="label" htmlFor="pages">Number of pages (inner)</label>
+            <div className={product.pricing.mixedColor ? "grid max-w-[440px] gap-4 sm:grid-cols-2" : ""}>
+            <div>
+            <label className="label" htmlFor="pages">{product.pricing.mixedColor ? "Total inner pages" : "Number of pages (inner)"}</label>
             <input
               id="pages"
               type="number"
@@ -185,9 +188,31 @@ export function Configurator({ product }: { product: Product }) {
                 setSel((s) => ({ ...s, pages: parseInt(e.target.value || "0", 10) }));
               }}
             />
+            </div>
+            {product.pricing.mixedColor && (
+              <div>
+                <label className="label" htmlFor="colorPages">Of which colour pages</label>
+                <input
+                  id="colorPages"
+                  type="number"
+                  inputMode="numeric"
+                  className="input"
+                  min={0}
+                  max={sel.pages ?? undefined}
+                  value={colorText}
+                  onChange={(e) => {
+                    setAdded(false);
+                    setColorText(e.target.value);
+                    setSel((s) => ({ ...s, colorPages: parseInt(e.target.value || "0", 10) }));
+                  }}
+                />
+              </div>
+            )}
+            </div>
             <p className="mt-1.5 text-xs text-muted">
               {product.pricing.minPages}–{product.pricing.maxPages} pages
               {product.pricing.pageMultiple ? `, in multiples of ${product.pricing.pageMultiple}` : ""}
+              {product.pricing.mixedColor ? ". Count every printed page; colour pages cost more, the rest print in black & white." : ""}
             </p>
           </div>
         )}

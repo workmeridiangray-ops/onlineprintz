@@ -240,7 +240,7 @@ export function ProductEditor({ initial, categories, isNew }: Props) {
               <OptionEditor
                 key={g.id}
                 g={g}
-                required={REQUIRED[model].includes(g.id)}
+                required={REQUIRED[model].includes(g.id) && !(g.id === "color" && model === "book" && book.mixedColor)}
                 locked={model === "grid"}
                 onLabel={(v) => edit((d) => { d.options[gi].label = v; })}
                 onChoiceLabel={(ci, v) => edit((d) => { d.options[gi].choices[ci].label = v; })}
@@ -368,13 +368,45 @@ export function ProductEditor({ initial, categories, isNew }: Props) {
                     <tr key={sz.id} className="border-t border-line/70">
                       <td className="py-1.5 pr-3 font-medium">{sz.label}</td>
                       {(group("binding")?.choices ?? []).map((b) => (
-                        <td key={b.id} className="min-w-24 px-1 py-1.5"><NumCell value={book.binding[sz.id]?.[b.id]} onChange={(v) => edit((d) => { const m = (d.pricing as BookPricing).binding; m[sz.id] ??= {}; if (v === undefined) delete m[sz.id][b.id]; else m[sz.id][b.id] = v; })} /></td>
+                        <td key={b.id} className="min-w-24 px-1 py-1.5 align-top">
+                          {book.bindingTiers?.[sz.id]?.[b.id] ? (
+                            <TierCells tiers={book.bindingTiers[sz.id][b.id]} onChange={(i, v) => edit((d) => { const t = (d.pricing as BookPricing).bindingTiers![sz.id][b.id]; t[i].price = v ?? 0; if (i === 0) (d.pricing as BookPricing).binding[sz.id][b.id] = v ?? 0; })} />
+                          ) : (
+                            <NumCell value={book.binding[sz.id]?.[b.id]} onChange={(v) => edit((d) => { const m = (d.pricing as BookPricing).binding; m[sz.id] ??= {}; if (v === undefined) delete m[sz.id][b.id]; else m[sz.id][b.id] = v; })} />
+                          )}
+                        </td>
                       ))}
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
+            {book.lamination && (
+              <>
+                <h3 className="mt-6 text-sm font-bold">{group("lamination")?.label ?? "Cover finish"} — per copy (₹), by number of copies</h3>
+                <div className="mt-2 overflow-x-auto">
+                  <table className="w-full text-sm">
+                    <thead><tr className="text-left text-xs text-muted"><th className="py-2 pr-3 font-semibold">Size</th>{(group("lamination")?.choices ?? []).map((b) => <th key={b.id} className="px-1 py-2 text-right font-semibold">{b.label}</th>)}</tr></thead>
+                    <tbody>
+                      {sizes.map((sz) => (
+                        <tr key={sz.id} className="border-t border-line/70">
+                          <td className="py-1.5 pr-3 align-top font-medium">{sz.label}</td>
+                          {(group("lamination")?.choices ?? []).map((b) => (
+                            <td key={b.id} className="min-w-24 px-1 py-1.5 align-top">
+                              {book.lamination?.[sz.id]?.[b.id] ? (
+                                <TierCells tiers={book.lamination[sz.id][b.id]} onChange={(i, v) => edit((d) => { (d.pricing as BookPricing).lamination![sz.id][b.id][i].price = v ?? 0; })} />
+                              ) : (
+                                <span className="text-xs text-muted">not offered</span>
+                              )}
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </>
+            )}
           </section>
         )}
 
@@ -509,5 +541,19 @@ function AddInline({ placeholder, button, onAdd, small }: { placeholder: string;
       <input className="input !py-1.5 text-sm" placeholder={placeholder} value={v} onChange={(e) => setV(e.target.value)} />
       <button className="btn-ghost shrink-0 !py-1.5 text-xs" disabled={!v.trim()}>{button}</button>
     </form>
+  );
+}
+
+/** Editable prices for copy-count tiers ("1+ copies", "11+ copies"…); the tier boundaries stay fixed. */
+function TierCells({ tiers, onChange }: { tiers: { minQty: number; price: number }[]; onChange: (i: number, v: number | undefined) => void }) {
+  return (
+    <div className="space-y-1">
+      {tiers.map((t, i) => (
+        <div key={t.minQty} className="flex items-center gap-1.5">
+          <span className="w-10 shrink-0 text-right text-[11px] text-muted">{t.minQty}+</span>
+          <NumCell value={t.price} onChange={(v) => onChange(i, v)} />
+        </div>
+      ))}
+    </div>
   );
 }
