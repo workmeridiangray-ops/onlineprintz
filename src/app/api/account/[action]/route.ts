@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { customerEmail, requestCode, signOutCustomer, verifyCode } from "@/lib/server/customer-auth";
 import { getOrder, ordersForEmail } from "@/lib/server/orders";
 import { loadCatalog } from "@/lib/server/store";
-import { addMessage, getEnquiry, listEnquiriesForEmail, listMessages } from "@/lib/server/admin-data";
+import { addMessage, getEnquiry } from "@/lib/server/admin-data";
 import { notifyTeam } from "@/lib/server/email";
 
 const bad = (error: string, status = 400) => NextResponse.json({ error }, { status });
