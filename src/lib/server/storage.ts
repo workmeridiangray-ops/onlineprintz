@@ -96,6 +96,15 @@ export async function writeLocal(key: string, body: ArrayBuffer) {
   await fs.promises.writeFile(p, Buffer.from(body));
 }
 
+/** Server-side write (R2 or local, whichever is active) — for bundled seed assets, not browser uploads. */
+export async function putObject(key: string, body: Buffer, contentType: string) {
+  if (s3) {
+    await s3.send(new PutObjectCommand({ Bucket: bucket, Key: key, Body: body, ContentType: contentType }));
+    return;
+  }
+  await writeLocal(key, body.buffer.slice(body.byteOffset, body.byteOffset + body.byteLength) as ArrayBuffer);
+}
+
 export async function fileExists(key: string) {
   if (s3) return true; // trusted: key was issued by us and the browser reported a successful PUT
   return fs.existsSync(localPath(key));

@@ -9,6 +9,8 @@ import { SEED_CATEGORIES, SEED_PRODUCTS, defaultSelection } from "@/lib/catalog"
 import { PRODUCT_DESCRIPTIONS } from "./seed/descriptions";
 import { POD_BOOKS } from "./seed/pod-books";
 import { MISSING_GRID_PRODUCTS } from "./seed/missing-grid-products";
+import { SEED_IMAGES } from "./seed/images-map";
+import { putObject, newKey } from "./storage";
 import { quote } from "@/lib/pricing";
 import { DEFAULT_STORE_STATE } from "@/lib/gst";
 import type { Category, Coupon, Product, ProductSummary, PublicSettings } from "@/lib/types";
@@ -167,6 +169,35 @@ async function applyDescriptionsOnce() {
 }
 
 /**
+ * One-time: attaches the bundled seed photos (seed/images/*.jpg) to the matching products,
+ * only for products that have no photos yet (an admin-uploaded photo always wins).
+ */
+async function applyImagesOnce() {
+  const KEY = "migration:images-v1";
+  const [done] = await db.select().from(settings).where(eq(settings.key, KEY));
+  if (done) return;
+  const now = new Date();
+  const cache = new Map<string, string>(); // source filename -> media key already uploaded this run
+  for (const [slug, file] of Object.entries(SEED_IMAGES)) {
+    const [row] = await db.select().from(products).where(eq(products.slug, slug));
+    if (!row) continue;
+    const cur = JSON.parse(row.data) as Product;
+    if (cur.images?.length) continue; // already has photos — don't touch
+    let key = cache.get(file);
+    if (!key) {
+      const filePath = path.join(process.cwd(), "src/lib/server/seed/images", file);
+      if (!fs.existsSync(filePath)) continue;
+      const bytes = await fs.promises.readFile(filePath);
+      key = newKey(file, "media");
+      await putObject(key, bytes, "image/jpeg");
+      cache.set(file, key);
+    }
+    await db.update(products).set({ data: JSON.stringify({ ...cur, images: [key] }), updatedAt: now }).where(eq(products.slug, slug));
+  }
+  await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: now.toISOString() }) }).onConflictDoNothing();
+}
+
+/**
  * Applies a rate sheet to an existing catalog: updates options + prices of products imported before
  * (matched by source id) and adds new ones hidden for review. Names, photos and descriptions edited in admin are kept.
  */
@@ -222,6 +253,7 @@ export async function loadCatalog(): Promise<CatalogData> {
   await seedIfEmpty();
   await applyDescriptionsOnce();
   await addNewProductsOnce();
+  await applyImagesOnce();
   const [prows, crows, s] = await Promise.all([
     db.select().from(products).orderBy(asc(products.sortOrder), asc(products.slug)),
     db.select().from(categories).orderBy(asc(categories.sortOrder)),
