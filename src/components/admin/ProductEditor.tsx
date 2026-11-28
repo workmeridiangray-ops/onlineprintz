@@ -2,10 +2,10 @@
 
 import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
-import { defaultSelection } from "@/lib/catalog";
+import { defaultSelection, optionDisplay } from "@/lib/catalog";
 import { inr, quote } from "@/lib/pricing";
 import { mediaUrl } from "@/lib/media";
-import type { BookPricing, Category, GridPricing, OptionGroup, Product, QtyTier, UnitPricing } from "@/lib/types";
+import type { BookPricing, Category, GridPricing, OptionDisplay, OptionGroup, Product, QtyTier, UnitPricing } from "@/lib/types";
 import { adjustPrices } from "@/lib/adjust-prices";
 import { GridPriceEditor } from "./GridPriceEditor";
 import { ProductVisual } from "@/components/ProductVisual";
@@ -108,6 +108,18 @@ export function ProductEditor({ initial, categories, isNew }: Props) {
       }
     }
     setUploading(null);
+  }
+
+  async function uploadChoiceImage(gi: number, ci: number, file: File) {
+    setMsg(null);
+    try {
+      const sgn = await adminPost("media/sign", { name: file.name, size: file.size, type: file.type });
+      const r = await fetch(sgn.url, { method: "PUT", headers: { "Content-Type": sgn.contentType }, body: file });
+      if (!r.ok) throw new Error("Upload failed");
+      edit((d) => { d.options[gi].choices[ci].image = sgn.key; });
+    } catch (e) {
+      setMsg({ ok: false, text: e instanceof Error ? e.message : "Upload failed" });
+    }
   }
 
   async function save() {
@@ -230,6 +242,8 @@ export function ProductEditor({ initial, categories, isNew }: Props) {
                 onLabel={(v) => edit((d) => { d.options[gi].label = v; })}
                 onChoiceLabel={(ci, v) => edit((d) => { d.options[gi].choices[ci].label = v; })}
                 onChoiceHint={(ci, v) => edit((d) => { d.options[gi].choices[ci].hint = v || undefined; })}
+                onDisplay={(v) => edit((d) => { d.options[gi].display = v; })}
+                onChoiceImage={(ci, f) => (f ? uploadChoiceImage(gi, ci, f) : edit((d) => { delete d.options[gi].choices[ci].image; }))}
                 onAdd={(label) => addChoice(g.id, label)}
                 onRemove={(cid) => removeChoice(g.id, cid)}
                 onRemoveGroup={() => edit((d) => { d.options = d.options.filter((x) => x.id !== g.id); if (d.pricing.model === "unit") delete d.pricing.addons?.[g.id]; })}
@@ -429,6 +443,8 @@ function OptionEditor(props: {
   g: OptionGroup;
   required: boolean;
   locked?: boolean;
+  onDisplay: (v: OptionDisplay) => void;
+  onChoiceImage: (i: number, f: File | null) => void;
   onLabel: (v: string) => void;
   onChoiceLabel: (i: number, v: string) => void;
   onChoiceHint: (i: number, v: string) => void;
@@ -441,6 +457,11 @@ function OptionEditor(props: {
     <div className="rounded-xl border border-line p-4">
       <div className="flex items-center gap-3">
         <input className="input !w-56 !py-1.5 font-semibold" value={g.label} onChange={(e) => props.onLabel(e.target.value)} aria-label="Option group name" />
+        <select className="input !w-44 !py-1.5 text-xs" value={optionDisplay(g)} onChange={(e) => props.onDisplay(e.target.value as OptionDisplay)} aria-label="Shown as">
+          <option value="dropdown">Shown as dropdown</option>
+          <option value="tiles">Shown as tiles</option>
+          <option value="swatches">Shown as picture swatches</option>
+        </select>
         {props.required || props.locked ? <span className="text-xs text-muted">{props.locked ? "From rate sheet" : "Pricing axis"}</span> : <button className="text-xs text-red-600" onClick={props.onRemoveGroup}>Remove group</button>}
       </div>
       <div className="mt-3 space-y-1.5">
@@ -448,6 +469,20 @@ function OptionEditor(props: {
           <div key={c.id} className="flex items-center gap-2">
             <input className="input !py-1.5 text-sm" value={c.label} onChange={(e) => props.onChoiceLabel(ci, e.target.value)} aria-label="Choice name" />
             <input className="input !w-48 !py-1.5 text-sm" placeholder="Note (optional)" value={c.hint ?? ""} onChange={(e) => props.onChoiceHint(ci, e.target.value)} aria-label="Choice note" />
+            {optionDisplay(g) === "swatches" && (
+              c.image ? (
+                <span className="flex shrink-0 items-center gap-1">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={mediaUrl(c.image)} alt="" className="h-8 w-8 rounded-md border border-line object-cover" />
+                  <button className="text-xs text-red-500" onClick={() => props.onChoiceImage(ci, null)} aria-label="Remove photo">×</button>
+                </span>
+              ) : (
+                <label className="shrink-0 cursor-pointer rounded-lg border border-dashed border-line px-2 py-1.5 text-xs font-semibold text-electric hover:border-electric">
+                  + Photo
+                  <input type="file" accept="image/jpeg,image/png,image/webp,image/avif" className="sr-only" onChange={(e) => e.target.files?.[0] && props.onChoiceImage(ci, e.target.files[0])} />
+                </label>
+              )
+            )}
             {!props.locked && <button className="px-2 text-red-500 disabled:opacity-30" disabled={g.choices.length <= 1 || (props.required && g.id === "color")} onClick={() => props.onRemove(c.id)} aria-label="Remove choice">×</button>}
           </div>
         ))}

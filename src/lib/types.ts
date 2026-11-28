@@ -6,12 +6,18 @@ export type Choice = {
   label: string;
   /** Optional note shown under the choice (e.g. dimensions). */
   hint?: string;
+  /** Optional photo (media key), shown on swatch tiles — e.g. a close-up of the material. */
+  image?: string;
 };
+
+export type OptionDisplay = "dropdown" | "tiles" | "swatches";
 
 export type OptionGroup = {
   id: string; // e.g. "size", "paper", "sides", "finish"
   label: string;
   choices: Choice[];
+  /** How customers pick: dropdown, text tiles, or picture swatches. Defaults by group (see optionDisplay). */
+  display?: OptionDisplay;
 };
 
 /** Quantity tier: units >= minQty get this multiplier on the unit price. */

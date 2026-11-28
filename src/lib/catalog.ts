@@ -860,3 +860,12 @@ export function describeSelection(sel: { slug: string; options: Record<string, s
   if (p.pricing.model === "book" && sel.pages) parts.push(`${sel.pages} pages`);
   return parts.join(" · ");
 }
+
+/** Size and shape are dropdowns, materials/paper are picture swatches, everything else text tiles — unless set per product. */
+export function optionDisplay(g: { id: string; label: string; display?: "dropdown" | "tiles" | "swatches"; choices: unknown[] }): "dropdown" | "tiles" | "swatches" {
+  if (g.display) return g.display;
+  const l = `${g.id} ${g.label}`.toLowerCase();
+  if (g.id === "size" || /shape/.test(l)) return "dropdown";
+  if (/material|paper|stock|media|board/.test(l)) return "swatches";
+  return g.choices.length > 8 ? "dropdown" : "tiles";
+}

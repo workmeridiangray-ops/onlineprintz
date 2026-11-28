@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { defaultSelection } from "@/lib/catalog";
+import { defaultSelection, optionDisplay } from "@/lib/catalog";
+import { mediaUrl } from "@/lib/media";
 import { useCart } from "@/lib/cart";
 import { gridLadder, gridRow, inr, quote } from "@/lib/pricing";
 import type { Product, Selection } from "@/lib/types";
@@ -104,31 +105,65 @@ export function Configurator({ product }: { product: Product }) {
   return (
     <div className="grid gap-8 lg:grid-cols-[1fr_360px]">
       <div className="space-y-7">
-        {product.options.map((g) => (
-          <fieldset key={g.id}>
-            <legend className="label">{g.label}</legend>
-            <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3">
-              {g.choices.map((c) => {
-                const on = sel.options[g.id] === c.id;
-                const off = unavailable(g.id, c.id);
-                return (
-                  <button
-                    key={c.id}
-                    type="button"
-                    disabled={off}
-                    onClick={() => pick(g.id, c.id)}
-                    className={`rounded-xl border px-4 py-3 text-left transition ${
-                      on ? "border-electric bg-white ring-2 ring-electric/25" : "border-line bg-white hover:border-electric/50"
-                    } ${off ? "cursor-not-allowed opacity-40" : ""}`}
-                  >
-                    <span className={`block text-sm font-semibold ${on ? "text-electric" : ""}`}>{c.label}</span>
-                    {c.hint && <span className="mt-0.5 block text-xs text-muted">{c.hint}</span>}
-                  </button>
-                );
-              })}
-            </div>
-          </fieldset>
-        ))}
+        {product.options.map((g) => {
+          const mode = optionDisplay(g);
+          if (mode === "dropdown")
+            return (
+              <div key={g.id}>
+                <label className="label" htmlFor={`opt-${g.id}`}>{g.label}</label>
+                <select id={`opt-${g.id}`} className="select" value={sel.options[g.id]} onChange={(e) => pick(g.id, e.target.value)}>
+                  {g.choices.map((c) => {
+                    const off = unavailable(g.id, c.id);
+                    return (
+                      <option key={c.id} value={c.id} disabled={off}>
+                        {c.label}{c.hint ? ` — ${c.hint}` : ""}{off ? " (not available)" : ""}
+                      </option>
+                    );
+                  })}
+                </select>
+              </div>
+            );
+          return (
+            <fieldset key={g.id}>
+              <legend className="label">{g.label}</legend>
+              <div className={`grid gap-2.5 ${mode === "swatches" ? "grid-cols-2 sm:grid-cols-3" : "grid-cols-2 sm:grid-cols-3"}`}>
+                {g.choices.map((c) => {
+                  const on = sel.options[g.id] === c.id;
+                  const off = unavailable(g.id, c.id);
+                  return (
+                    <button
+                      key={c.id}
+                      type="button"
+                      disabled={off}
+                      onClick={() => pick(g.id, c.id)}
+                      aria-pressed={on}
+                      className={`overflow-hidden rounded-xl border text-left transition ${
+                        on ? "border-electric bg-white ring-2 ring-electric/25" : "border-line bg-white hover:border-electric/50"
+                      } ${off ? "cursor-not-allowed opacity-40" : ""}`}
+                    >
+                      {mode === "swatches" && (
+                        <span className="block aspect-[4/3] w-full border-b border-line bg-ice">
+                          {c.image ? (
+                            // eslint-disable-next-line @next/next/no-img-element
+                            <img src={mediaUrl(c.image)} alt={c.label} loading="lazy" className="h-full w-full object-cover" />
+                          ) : (
+                            <span className="grid h-full w-full place-items-center text-silver">
+                              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" aria-hidden><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 15l5-5 4 4 3-3 6 6" /></svg>
+                            </span>
+                          )}
+                        </span>
+                      )}
+                      <span className="block px-3.5 py-2.5">
+                        <span className={`block text-sm font-semibold leading-snug ${on ? "text-electric" : ""}`}>{c.label}</span>
+                        {c.hint && <span className="mt-0.5 block text-xs text-muted">{c.hint}</span>}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            </fieldset>
+          );
+        })}
 
         {isBook && product.pricing.model === "book" && (
           <div>

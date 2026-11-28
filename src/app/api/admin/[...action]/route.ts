@@ -53,7 +53,12 @@ export async function POST(req: Request, { params }: { params: Promise<{ action:
         if (body.isNew && exists) return bad("A product with this URL already exists");
         if (!body.isNew && !exists) return bad("Product not found", 404);
         // Only media keys we issued may be attached as images.
-        prod.images = (prod.images ?? []).filter((k) => typeof k === "string" && /^media\/[\w\-./]+$/.test(k) && !k.includes("..")).slice(0, 12);
+        const okKey = (k: unknown) => typeof k === "string" && /^media\/[\w\-./]+$/.test(k) && !k.includes("..");
+        prod.images = (prod.images ?? []).filter(okKey).slice(0, 12);
+        for (const g of prod.options) {
+          if (g.display && !["dropdown", "tiles", "swatches"].includes(g.display)) delete g.display;
+          for (const c of g.choices) if (c.image && !okKey(c.image)) delete c.image;
+        }
         await saveProduct(prod, { isNew: !!body.isNew });
         return NextResponse.json({ ok: true });
       }
@@ -69,6 +74,32 @@ export async function POST(req: Request, { params }: { params: Promise<{ action:
         const targets = cat.products.filter((p) => !body.category || p.category === body.category);
         for (const p of targets) await saveProduct(adjustPrices(p, pct), { isNew: false });
         return NextResponse.json({ ok: true, count: targets.length });
+      }
+      case "materials/photo": {
+        // One photo for a material name → every swatch choice with that exact label, across all products.
+        const label = String(body.label ?? "").trim();
+        const key = body.key === null ? null : String(body.key ?? "");
+        if (!label) return bad("Missing material name");
+        if (key !== null && (!/^media\/[\w\-./]+$/.test(key) || key.includes(".."))) return bad("Bad image");
+        const { optionDisplay } = await import("@/lib/catalog");
+        const cat = await loadCatalog();
+        let count = 0;
+        for (const p of cat.products) {
+          let changed = false;
+          for (const g of p.options)
+            if (optionDisplay(g) === "swatches")
+              for (const c of g.choices)
+                if (c.label.trim().toLowerCase() === label.toLowerCase()) {
+                  if (key) c.image = key;
+                  else delete c.image;
+                  changed = true;
+                }
+          if (changed) {
+            await saveProduct(p, { isNew: false });
+            count++;
+          }
+        }
+        return NextResponse.json({ ok: true, products: count });
       }
       case "categories/save": {
         const list = (body.categories as Category[]) ?? [];
