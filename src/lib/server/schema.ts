@@ -206,6 +206,24 @@ export const enquiryMessages = sqliteTable("enquiry_messages", {
   createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
 });
 
+// One row per email with a non-empty, unpaid cart — upserted every time the
+// checkout page sees a valid email + priced cart (see POST /api/cart/abandon),
+// so lastSeenAt always reflects the customer's latest cart. The recovery cron
+// (see /api/cron/abandoned-carts) reminds once per cart, and converted is set
+// the moment that email places a real order.
+export const abandonedCarts = sqliteTable("abandoned_carts", {
+  id: integer("id").primaryKey({ autoIncrement: true }),
+  email: text("email").notNull().unique(),
+  name: text("name"),
+  phone: text("phone"),
+  cartJson: text("cart_json").notNull(), // CartLine[] snapshot
+  total: real("total").notNull(),
+  createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
+  lastSeenAt: integer("last_seen_at", { mode: "timestamp" }).notNull(),
+  remindedAt: integer("reminded_at", { mode: "timestamp" }),
+  convertedAt: integer("converted_at", { mode: "timestamp" }),
+});
+
 export const MIGRATIONS = [
   "ALTER TABLE orders ADD COLUMN coupon_code TEXT",
   "ALTER TABLE orders ADD COLUMN discount REAL NOT NULL DEFAULT 0",
@@ -222,4 +240,17 @@ export const MIGRATIONS = [
     created_at INTEGER NOT NULL
   )`,
   "CREATE INDEX IF NOT EXISTS enquiry_messages_enquiry_id_idx ON enquiry_messages (enquiry_id)",
+  `CREATE TABLE IF NOT EXISTS abandoned_carts (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    email TEXT NOT NULL UNIQUE,
+    name TEXT,
+    phone TEXT,
+    cart_json TEXT NOT NULL,
+    total REAL NOT NULL,
+    created_at INTEGER NOT NULL,
+    last_seen_at INTEGER NOT NULL,
+    reminded_at INTEGER,
+    converted_at INTEGER
+  )`,
+  "CREATE INDEX IF NOT EXISTS abandoned_carts_last_seen_idx ON abandoned_carts (last_seen_at)",
 ];

@@ -51,6 +51,21 @@ export default function CheckoutPage() {
   const set = (k: keyof Customer) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) =>
     setC((v) => ({ ...v, [k]: e.target.value }));
 
+  // Debounced "abandoned cart" signal: once there's a valid email and a priced
+  // cart, let the recovery email follow up if they never pay. Quiet failure —
+  // this is a background nicety, not something the customer should ever see.
+  useEffect(() => {
+    if (busy || !totals?.valid || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(c.email)) return;
+    const t = setTimeout(() => {
+      fetch("/api/cart/abandon", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email: c.email, name: c.name, phone: c.phone, cart: lines, state: c.state }),
+      }).catch(() => {});
+    }, 2500);
+    return () => clearTimeout(t);
+  }, [c.email, c.name, c.phone, c.state, lines, totals?.valid, busy]);
+
   async function checkPincode(pin: string) {
     if (!/^[1-9]\d{5}$/.test(pin)) return setShip(null);
     const r = await fetch(`/api/shipping/serviceability?pincode=${pin}&weight=${totals?.weightKg ?? 0.5}`);

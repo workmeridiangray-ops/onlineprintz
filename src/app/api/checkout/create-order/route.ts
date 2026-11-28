@@ -4,6 +4,7 @@ import { priceOrder } from "@/lib/order";
 import { sanitizeCart, validateCustomer, type Customer } from "@/lib/checkout-schema";
 import { razorpayEnabled, razorpayKeyId, rzp } from "@/lib/server/razorpay";
 import { createOrder, customerUsedCoupon } from "@/lib/server/orders";
+import { markCartConverted } from "@/lib/server/abandoned-carts";
 import { findUsableCoupon, loadCatalog, toPublic } from "@/lib/server/store";
 
 export async function POST(req: Request) {
@@ -39,6 +40,7 @@ export async function POST(req: Request) {
 
   // Saved before payment so the webhook can mark it paid even if the customer closes the tab.
   await createOrder({ number, cart, customer, totals, products: catalog.products, razorpayOrderId });
+  await markCartConverted(customer.email).catch(() => {});
 
   return NextResponse.json({
     mode: razorpayEnabled ? "razorpay" : "demo",

@@ -9,6 +9,7 @@ import { applyRateSheet, loadCatalog, readRateSheet, saveCategories, saveProduct
 import { adjustPrices } from "@/lib/adjust-prices";
 import { validateProduct } from "@/lib/server/validate-product";
 import { addMessage, getEnquiry, saveCoupon, setCouponActive, updateEnquiry } from "@/lib/server/admin-data";
+import { remindCartNow } from "@/lib/server/abandoned-carts";
 import { sendPlain } from "@/lib/server/email";
 import { gstReportCsv } from "@/lib/server/reports";
 import { runArchive } from "@/lib/server/archive";
@@ -138,6 +139,9 @@ export async function POST(req: Request, { params }: { params: Promise<{ action:
         return NextResponse.json({ ok: true });
       case "coupons/toggle":
         await setCouponActive(String(body.code), !!body.active);
+        return NextResponse.json({ ok: true });
+      case "abandoned-carts/remind":
+        await remindCartNow(String(body.email ?? ""));
         return NextResponse.json({ ok: true });
       case "enquiries/update":
         await updateEnquiry(Number(body.id), { status: body.status, notes: body.notes });

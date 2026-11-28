@@ -4,6 +4,7 @@ import { priceOrder } from "@/lib/order";
 import { sanitizeCart, validateCustomer, type Customer } from "@/lib/checkout-schema";
 import { razorpayEnabled, createPaymentLink } from "@/lib/server/razorpay";
 import { createOrder } from "@/lib/server/orders";
+import { markCartConverted } from "@/lib/server/abandoned-carts";
 import { loadCatalog, toPublic } from "@/lib/server/store";
 
 // Used by the WhatsApp ordering bot (a separate service — see /areas/whatsapp bot
@@ -27,6 +28,7 @@ export async function POST(req: Request) {
   const amountPaise = Math.round(totals.total * 100);
 
   const order = await createOrder({ number, cart, customer, totals, products: catalog.products });
+  await markCartConverted(customer.email).catch(() => {});
 
   if (!razorpayEnabled) {
     return NextResponse.json({ orderNumber: order.number, amount: amountPaise, totals, paymentLink: null, demo: true });

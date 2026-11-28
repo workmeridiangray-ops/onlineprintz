@@ -9,6 +9,7 @@ const NAV = [
   ["/admin/production", "Production"],
   ["/admin/artwork", "Artwork"],
   ["/admin/customers", "Customers"],
+  ["/admin/abandoned-carts", "Abandoned carts"],
   ["/admin/products", "Products & pricing"],
   ["/admin/materials", "Materials"],
   ["/admin/coupons", "Coupons"],
