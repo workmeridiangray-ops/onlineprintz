@@ -177,7 +177,7 @@ async function applyDescriptionsOnce() {
  * product with 2+ photos has real, admin-curated photos and is left alone.
  */
 async function applyImagesOnce() {
-  const KEY = "migration:images-v9";
+  const KEY = "migration:images-v10";
   const [done] = await db.select().from(settings).where(eq(settings.key, KEY));
   if (done) return;
   const now = new Date();
