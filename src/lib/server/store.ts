@@ -227,6 +227,20 @@ async function applyCategoryTaxonomyOnce() {
 }
 
 /**
+ * One-time: removes "custom-cosmeticbox", an accidental duplicate of the pre-existing
+ * "custom-cosmetic-boxes" (same product, added twice when the 16 missing-from-rate-sheet
+ * products were built). Safe to drop outright — it was never admin-edited and carries no
+ * photos; order_items snapshot their own product data, so past orders are unaffected.
+ */
+async function dedupeCosmeticBoxOnce() {
+  const KEY = "migration:dedupe-custom-cosmeticbox-v1";
+  const [done] = await db.select().from(settings).where(eq(settings.key, KEY));
+  if (done) return;
+  await db.delete(products).where(eq(products.slug, "custom-cosmeticbox"));
+  await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: new Date().toISOString() }) }).onConflictDoNothing();
+}
+
+/**
  * Applies a rate sheet to an existing catalog: updates options + prices of products imported before
  * (matched by source id) and adds new ones hidden for review. Names, photos and descriptions edited in admin are kept.
  */
@@ -285,6 +299,7 @@ export async function loadCatalog(): Promise<CatalogData> {
   await addNewProductsOnce();
   await applyImagesOnce();
   await applyCategoryTaxonomyOnce();
+  await dedupeCosmeticBoxOnce();
   const [prows, crows, s] = await Promise.all([
     db.select().from(products).orderBy(asc(products.sortOrder), asc(products.slug)),
     db.select().from(categories).orderBy(asc(categories.sortOrder)),

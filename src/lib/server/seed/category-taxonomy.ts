@@ -50,7 +50,6 @@ export const CATEGORY_ASSIGNMENTS: Record<string, { category: string; subcategor
   "custom-bubble-courier-envelope": { category: "boxes-packaging", subcategory: "Custom Courier Bags" },
   "custom-collapsible-rigid-box": { category: "boxes-packaging", subcategory: "Boxes" },
   "custom-cosmetic-boxes": { category: "shop-by-industry", subcategory: "Health & Beauty" },
-  "custom-cosmeticbox": { category: "shop-by-industry", subcategory: "Health & Beauty" },
   "custom-courier-poly-bags-with-pod": { category: "boxes-packaging", subcategory: "Custom Courier Bags" },
   "custom-desk-organiser": { category: "marketing-promo", subcategory: "Accessories" },
   "custom-frosted-zipper-bags": { category: "boxes-packaging", subcategory: "Custom Courier Bags" },

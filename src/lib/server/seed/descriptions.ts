@@ -400,8 +400,6 @@ export const PRODUCT_DESCRIPTIONS: Record<string, string> = {
     "Large-format printing for architectural, engineering and CAD drawings — sharp, accurate lines on plotter bond or tracing paper, plus full-colour renders.",
 
   // ── Added from the full pricing sheet ───────────────────────────────────────
-  "custom-cosmeticbox":
-    "Custom cosmetic boxes sized and papered to protect and present skincare, makeup and beauty products on the shelf or in a gift set.",
   "economical-packedf-b":
     "Budget-friendly labels for packed food and beverage products — shape, material and quantity picked to fit your packaging line.",
   "economical-perfume-oils":
