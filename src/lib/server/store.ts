@@ -170,30 +170,38 @@ async function applyDescriptionsOnce() {
 }
 
 /**
- * One-time: attaches the bundled seed photos (seed/images/*.jpg) to the matching products,
- * only for products that have no photos yet (an admin-uploaded photo always wins).
+ * One-time: attaches the bundled seed photo galleries (seed/images/*.jpg) to the matching
+ * products — every image whose descriptive filename matched the product, not just one, so the
+ * storefront gallery shows multiple shots where the source set has them. Only touches products
+ * with 0 or 1 photo already (the single photo a prior run of this migration would have set); a
+ * product with 2+ photos has real, admin-curated photos and is left alone.
  */
 async function applyImagesOnce() {
-  const KEY = "migration:images-v5";
+  const KEY = "migration:images-v6";
   const [done] = await db.select().from(settings).where(eq(settings.key, KEY));
   if (done) return;
   const now = new Date();
   const cache = new Map<string, string>(); // source filename -> media key already uploaded this run
-  for (const [slug, file] of Object.entries(SEED_IMAGES)) {
+  for (const [slug, files] of Object.entries(SEED_IMAGES)) {
     const [row] = await db.select().from(products).where(eq(products.slug, slug));
     if (!row) continue;
     const cur = JSON.parse(row.data) as Product;
-    if (cur.images?.length) continue; // already has photos — don't touch
-    let key = cache.get(file);
-    if (!key) {
-      const filePath = path.join(process.cwd(), "src/lib/server/seed/images", file);
-      if (!fs.existsSync(filePath)) continue;
-      const bytes = await fs.promises.readFile(filePath);
-      key = newKey(file, "media");
-      await putObject(key, bytes, "image/jpeg");
-      cache.set(file, key);
+    if ((cur.images?.length ?? 0) > 1) continue; // already has a real multi-photo set — don't touch
+    const keys: string[] = [];
+    for (const file of files) {
+      let key = cache.get(file);
+      if (!key) {
+        const filePath = path.join(process.cwd(), "src/lib/server/seed/images", file);
+        if (!fs.existsSync(filePath)) continue;
+        const bytes = await fs.promises.readFile(filePath);
+        key = newKey(file, "media");
+        await putObject(key, bytes, "image/jpeg");
+        cache.set(file, key);
+      }
+      keys.push(key);
     }
-    await db.update(products).set({ data: JSON.stringify({ ...cur, images: [key] }), updatedAt: now }).where(eq(products.slug, slug));
+    if (!keys.length) continue;
+    await db.update(products).set({ data: JSON.stringify({ ...cur, images: keys }), updatedAt: now }).where(eq(products.slug, slug));
   }
   await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: now.toISOString() }) }).onConflictDoNothing();
 }
