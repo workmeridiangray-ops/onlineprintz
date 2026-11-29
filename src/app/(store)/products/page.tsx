@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { storeCatalog } from "@/lib/server/store";
 import { ProductCard } from "@/components/ProductCard";
+import { ProductListControls } from "@/components/ProductListControls";
 
 export const metadata: Metadata = { title: "All products" };
 
@@ -55,18 +56,17 @@ export default async function ProductsPage({ searchParams }: { searchParams: Pro
                 <Link href={`/products?category=${g.id}`} className="text-sm font-semibold text-electric">View all {g.items.length} →</Link>
               </div>
             )}
-            {bySub && bySub.length > 1 ? (
-              bySub.map((b) => (
-                <div key={b.label} className="mb-10">
-                  <h3 className="mb-4 text-sm font-bold uppercase tracking-wide text-muted">{b.label}</h3>
-                  <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-                    {b.items.map((p) => <ProductCard key={p.slug} product={p} />)}
-                  </div>
-                </div>
-              ))
+            {active ? (
+              <ProductListControls
+                groups={
+                  bySub && bySub.length > 1
+                    ? bySub.map((b) => ({ label: b.label, items: b.items }))
+                    : [{ label: null, items }]
+                }
+              />
             ) : (
               <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-                {(active ? items : items.slice(0, 6)).map((p) => <ProductCard key={p.slug} product={p} />)}
+                {items.slice(0, 6).map((p) => <ProductCard key={p.slug} product={p} />)}
               </div>
             )}
           </section>
