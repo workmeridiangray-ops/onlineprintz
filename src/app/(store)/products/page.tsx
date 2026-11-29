@@ -6,9 +6,36 @@ import { ProductListControls } from "@/components/ProductListControls";
 
 export const metadata: Metadata = { title: "All products" };
 
-export default async function ProductsPage({ searchParams }: { searchParams: Promise<{ category?: string; subcategory?: string }> }) {
-  const { category, subcategory } = await searchParams;
-  const { summaries: products, categories } = await storeCatalog();
+export default async function ProductsPage({ searchParams }: { searchParams: Promise<{ category?: string; subcategory?: string; q?: string }> }) {
+  const { category, subcategory, q } = await searchParams;
+  const { summaries: allProducts, categories } = await storeCatalog();
+
+  // A header search takes over the whole page: ignore category/subcategory and show matches
+  // across name, tagline and subcategory.
+  if (q && q.trim()) {
+    const needle = q.trim().toLowerCase();
+    const matches = allProducts.filter((p) =>
+      p.name.toLowerCase().includes(needle) || p.tagline.toLowerCase().includes(needle) || (p.subcategory ?? "").toLowerCase().includes(needle)
+    );
+    return (
+      <div className="mx-auto max-w-7xl px-5 py-14">
+        <p className="eyebrow">Search</p>
+        <h1 className="mt-3 text-3xl font-extrabold tracking-tight md:text-5xl">Results for &ldquo;{q}&rdquo;</h1>
+        <p className="mt-3 max-w-xl text-muted">{matches.length} {matches.length === 1 ? "product" : "products"} found.</p>
+        <div className="mt-8">
+          {matches.length > 0 ? (
+            <ProductListControls groups={[{ label: null, items: matches }]} />
+          ) : (
+            <div className="card mt-2 p-8 text-center text-muted">
+              No products matched that search. <Link href="/products" className="font-semibold text-electric">Browse all products →</Link>
+            </div>
+          )}
+        </div>
+      </div>
+    );
+  }
+
+  const products = allProducts;
   const active = categories.find((c) => c.id === category);
   const groups = (active ? [active] : categories).map((c) => ({ ...c, items: products.filter((p) => p.category === c.id) }));
 

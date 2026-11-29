@@ -98,23 +98,22 @@ export default async function Home() {
           </div>
           <Link href="/products" className="hidden text-sm font-semibold text-electric sm:block">View all products →</Link>
         </div>
-        <div className="mt-10 grid grid-cols-2 gap-4 md:grid-cols-4">
+        <div className="mt-10 grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-6">
           {categories.map((c) => {
             const p = firstOf(c.id);
             return (
-              <Link key={c.id} href={`/products?category=${c.id}`} className="card group overflow-hidden transition hover:-translate-y-0.5 hover:border-electric/40">
-                <div className="relative m-2 aspect-square overflow-hidden rounded-xl">
-                  {c.image ? (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img src={mediaUrl(c.image)} alt={c.name} className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" />
-                  ) : p ? (
-                    <ProductVisual product={p} className="transition duration-500 group-hover:scale-[1.03]" />
-                  ) : null}
+              <Link key={c.id} href={`/products?category=${c.id}`} className="group flex flex-col items-center text-center">
+                <div className="relative aspect-square w-full overflow-hidden rounded-2xl bg-electric/[0.07] ring-1 ring-electric/10 transition group-hover:bg-electric/[0.12] group-hover:ring-electric/25">
+                  <div className="absolute inset-[14%] overflow-hidden rounded-xl">
+                    {c.image ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={mediaUrl(c.image)} alt={c.name} className="h-full w-full rounded-xl object-cover transition duration-500 group-hover:scale-[1.05]" />
+                    ) : p ? (
+                      <ProductVisual product={p} className="rounded-xl transition duration-500 group-hover:scale-[1.05]" />
+                    ) : null}
+                  </div>
                 </div>
-                <div className="px-4 pb-4 pt-2">
-                  <div className="font-semibold group-hover:text-electric">{c.name}</div>
-                  <div className="mt-0.5 text-[12.5px] text-muted">{c.blurb}</div>
-                </div>
+                <div className="mt-3 text-[13.5px] font-semibold tracking-tight text-navy group-hover:text-electric">{c.name}</div>
               </Link>
             );
           })}

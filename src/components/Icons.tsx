@@ -25,3 +25,9 @@ export const IconUser = (p: { className?: string }) => (
 export const IconCart = (p: { className?: string }) => (
   <svg {...base} width={18} height={18} className={p.className}><path d="M6 6h15l-1.5 9h-12z M6 6 5 3H2" /><circle cx="9" cy="20" r="1" /><circle cx="18" cy="20" r="1" /></svg>
 );
+export const IconSearch = (p: { className?: string }) => (
+  <svg {...base} width={18} height={18} className={p.className}><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+);
+export const IconArrowRight = (p: { className?: string }) => (
+  <svg {...base} width={16} height={16} className={p.className}><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+);
