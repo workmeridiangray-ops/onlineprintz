@@ -10,7 +10,7 @@ export function ProductCard({ product }: { product: ProductSummary }) {
       href={`/products/${product.slug}`}
       className="card group flex flex-col overflow-hidden transition duration-300 hover:-translate-y-1 hover:border-electric/30 hover:shadow-[0_24px_48px_-24px_rgba(7,27,58,0.35)]"
     >
-      <div className="relative m-2 aspect-[16/11] overflow-hidden rounded-xl">
+      <div className="relative m-2 aspect-square overflow-hidden rounded-xl">
         <ProductVisual product={product} className="transition duration-500 group-hover:scale-[1.03]" />
         {product.featured && (
           <span className="absolute left-3 top-3 rounded-full bg-navy/90 px-2.5 py-1 text-[10.5px] font-semibold tracking-wide text-white backdrop-blur">

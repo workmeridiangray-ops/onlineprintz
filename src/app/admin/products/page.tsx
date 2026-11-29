@@ -40,7 +40,7 @@ export default async function AdminProducts() {
                     const sm = from.get(p.slug);
                     return (
                       <Link key={p.slug} href={`/admin/products/${p.slug}`} className="flex items-center gap-4 px-4 py-3 transition hover:bg-ice/70">
-                        <div className="h-14 w-20 shrink-0 overflow-hidden rounded-lg"><ProductVisual product={p} /></div>
+                        <div className="h-14 w-14 shrink-0 overflow-hidden rounded-lg"><ProductVisual product={p} /></div>
                         <div className="min-w-0 flex-1">
                           <div className="flex items-center gap-2">
                             <span className="font-semibold">{p.name}</span>

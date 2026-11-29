@@ -57,7 +57,7 @@ export default async function Home() {
             <div className="absolute inset-6 rounded-[44px] bg-gradient-to-br from-white/12 to-white/0 ring-1 ring-white/10" />
             <Image src="/brand/app-icon.png" alt="Online Printz" width={270} height={262} className="absolute left-1/2 top-1/2 w-[56%] -translate-x-1/2 -translate-y-1/2 drop-shadow-[0_30px_60px_rgba(8,127,245,0.5)]" priority />
             <div className="absolute -left-3 top-8 w-44 rotate-[-8deg] overflow-hidden rounded-2xl bg-white p-1.5 shadow-2xl">
-              <div className="aspect-[16/11] overflow-hidden rounded-xl">{cards ? <ProductVisual product={cards} priority /> : <ProductArt art="card" slug="hero-card" />}</div>
+              <div className="aspect-square overflow-hidden rounded-xl">{cards ? <ProductVisual product={cards} priority /> : <ProductArt art="card" slug="hero-card" />}</div>
             </div>
             <div className="absolute -right-3 bottom-6 w-44 rotate-[6deg] overflow-hidden rounded-2xl bg-white p-1.5 shadow-2xl">
               <div className="aspect-[16/11] overflow-hidden rounded-xl studio"><ProductArt art="box" slug="hero-box" /></div>
@@ -103,7 +103,7 @@ export default async function Home() {
             const p = firstOf(c.id);
             return (
               <Link key={c.id} href={`/products?category=${c.id}`} className="card group overflow-hidden transition hover:-translate-y-0.5 hover:border-electric/40">
-                <div className="relative m-2 aspect-[4/3] overflow-hidden rounded-xl">
+                <div className="relative m-2 aspect-square overflow-hidden rounded-xl">
                   {c.image ? (
                     // eslint-disable-next-line @next/next/no-img-element
                     <img src={mediaUrl(c.image)} alt={c.name} className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]" />

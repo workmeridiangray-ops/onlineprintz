@@ -34,7 +34,7 @@ export default function CartPage() {
             const p = products.find((x) => x.slug === line.slug);
             return (
               <li key={line.id} className="card flex gap-5 p-4">
-                <div className="h-24 w-32 shrink-0 overflow-hidden rounded-xl bg-ice">{p && <ProductVisual product={p} />}</div>
+                <div className="h-24 w-24 shrink-0 overflow-hidden rounded-xl bg-ice">{p && <ProductVisual product={p} />}</div>
                 <div className="min-w-0 flex-1">
                   <div className="flex items-start justify-between gap-4">
                     <div className="min-w-0">
