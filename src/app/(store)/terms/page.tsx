@@ -14,7 +14,7 @@ export default async function TermsPage() {
       updated={POLICY_UPDATED}
       intro={`These terms govern your use of the ${s.storeName} website and every order you place with us. By browsing the site or placing an order, you agree to them.`}
     >
-      <section>
+      <section id="about">
         <h2>1. About us</h2>
         <p>
           {s.storeName} is a printing business based in {s.city}, India, offering business stationery, marketing material, packaging, labels, books and

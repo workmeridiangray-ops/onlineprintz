@@ -28,6 +28,7 @@ export function Footer({ categories, settings }: { categories: Category[]; setti
             <li><Link href="/track" className="hover:text-ocean">Track your order</Link></li>
             <li><Link href="/account" className="hover:text-ocean">My account</Link></li>
             <li><Link href="/quote" className="hover:text-ocean">Bulk & custom quotes</Link></li>
+            <li><Link href="/terms#about" className="hover:text-ocean">About us</Link></li>
             <li><Link href="/contact" className="hover:text-ocean">Contact us</Link></li>
             <li><Link href="/#faq" className="hover:text-ocean">Artwork guidelines</Link></li>
             <li><Link href="/vendors" className="hover:text-ocean">Become a vendor</Link></li>

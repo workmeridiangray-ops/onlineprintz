@@ -3,6 +3,7 @@ import "@fontsource-variable/plus-jakarta-sans";
 import "./globals.css";
 import { CartProvider } from "@/lib/cart";
 import { SITE_URL } from "@/lib/server/email";
+import { storeCatalog } from "@/lib/server/store";
 
 const SITE_NAME = "Online Printz";
 const SITE_DESCRIPTION =
@@ -29,15 +30,27 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default async function RootLayout({ children }: { children: React.ReactNode }) {
+  const { settings } = await storeCatalog();
   const orgJsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: SITE_NAME,
     url: SITE_URL,
-    email: "support@onlineprintz.com",
+    email: settings.email || "support@onlineprintz.com",
+    ...(settings.phone ? { telephone: settings.phone } : {}),
     description: SITE_DESCRIPTION,
     areaServed: "IN",
+    ...(settings.city
+      ? {
+          address: {
+            "@type": "PostalAddress",
+            addressLocality: settings.city,
+            addressRegion: settings.storeState,
+            addressCountry: "IN",
+          },
+        }
+      : {}),
   };
   const websiteJsonLd = {
     "@context": "https://schema.org",
