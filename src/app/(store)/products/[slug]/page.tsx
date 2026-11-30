@@ -8,12 +8,41 @@ import { ProductGallery } from "@/components/ProductGallery";
 import { ProductReviews } from "@/components/ProductReviews";
 import { ProductDetails } from "@/components/ProductDetails";
 import { IconFileCheck, IconReceipt, IconTruck } from "@/components/Icons";
+import { inr } from "@/lib/pricing";
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
-  const { products } = await storeCatalog();
+  const { products, summaries } = await storeCatalog();
   const p = products.find((x) => x.slug === slug);
-  return p ? { title: p.name, description: p.tagline } : {};
+  if (!p) return {};
+  const s = summaries.find((x) => x.slug === slug);
+  const priceBit = s?.fromPrice != null ? ` — from ${inr(s.fromPrice)}` : "";
+
+  // Soft binding, perfect binding etc. are options *inside* this one product, so a search for
+  // "soft binding" or "spiral binding" only ever lands here — spell out each binding's own
+  // per-copy charge (not the total book cost) so the search snippet shows a real, specific price
+  // instead of a generic "from" figure that doesn't match what the searcher typed.
+  if (p.slug === "print-on-demand-books") {
+    const bindingPricing = (p.pricing as { binding?: Record<string, Record<string, number>> }).binding;
+    const bindingNames: Record<string, string> = {
+      perfect: "Perfect binding", soft: "Soft binding", spiral: "Spiral binding",
+      wireo: "Wire-O binding", hardcase: "Hard case binding", rexin: "Rexin binding",
+    };
+    if (bindingPricing) {
+      const perBinding = Object.entries(bindingNames).map(([id, label]) => {
+        const prices = Object.values(bindingPricing).map((bySize) => bySize[id]).filter((n): n is number => n != null);
+        if (!prices.length) return null;
+        const min = Math.min(...prices);
+        return min > 0 ? `${label} ${inr(min)}/copy` : `${label} included`;
+      }).filter(Boolean);
+      return {
+        title: `Book Printing — Soft Binding, Perfect Binding, Spiral & More${priceBit}`,
+        description: `Self-publish single copies or bulk runs. Binding charge only — printing is separate: ${perBinding.join(" · ")}. ${p.tagline}`,
+      };
+    }
+  }
+
+  return { title: `${p.name}${priceBit}`, description: `${p.tagline}${priceBit ? ` — pricing starts at ${inr(s!.fromPrice!)}.` : ""} ${p.description}`.trim() };
 }
 
 export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
