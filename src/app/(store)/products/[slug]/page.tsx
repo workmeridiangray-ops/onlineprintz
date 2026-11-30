@@ -9,6 +9,8 @@ import { ProductReviews } from "@/components/ProductReviews";
 import { ProductDetails } from "@/components/ProductDetails";
 import { IconFileCheck, IconReceipt, IconTruck } from "@/components/Icons";
 import { inr } from "@/lib/pricing";
+import { mediaUrl } from "@/lib/media";
+import { SITE_URL } from "@/lib/server/email";
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
@@ -38,11 +40,22 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       return {
         title: `Book Printing — Soft Binding, Perfect Binding, Spiral & More${priceBit}`,
         description: `Self-publish single copies or bulk runs. Binding charge only — printing is separate: ${perBinding.join(" · ")}. ${p.tagline}`,
+        alternates: { canonical: `/products/${p.slug}` },
       };
     }
   }
 
-  return { title: `${p.name}${priceBit}`, description: `${p.tagline}${priceBit ? ` — pricing starts at ${inr(s!.fromPrice!)}.` : ""} ${p.description}`.trim() };
+  return {
+    title: `${p.name}${priceBit}`,
+    description: `${p.tagline}${priceBit ? ` — pricing starts at ${inr(s!.fromPrice!)}.` : ""} ${p.description}`.trim(),
+    alternates: { canonical: `/products/${p.slug}` },
+    openGraph: {
+      type: "website",
+      title: `${p.name}${priceBit}`,
+      description: p.tagline,
+      images: p.images?.[0] ? [{ url: mediaUrl(p.images[0]) }] : undefined,
+    },
+  };
 }
 
 export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -52,9 +65,32 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   if (!product) notFound();
   const cat = categories.find((c) => c.id === product.category);
   const related = summaries.filter((p) => p.category === product.category && p.slug !== product.slug).slice(0, 3);
+  const summary = summaries.find((s) => s.slug === product.slug);
+
+  const productJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name: product.name,
+    description: product.tagline,
+    image: (product.images ?? []).map((k) => mediaUrl(k)).map((u) => (u.startsWith("http") ? u : `${SITE_URL}${u}`)),
+    category: cat?.name,
+    url: `${SITE_URL}/products/${product.slug}`,
+    ...(summary?.fromPrice != null
+      ? {
+          offers: {
+            "@type": "Offer",
+            priceCurrency: "INR",
+            price: summary.fromPrice.toFixed(2),
+            availability: "https://schema.org/InStock",
+            url: `${SITE_URL}/products/${product.slug}`,
+          },
+        }
+      : {}),
+  };
 
   return (
     <div className="mx-auto max-w-7xl px-5 py-10">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }} />
       <nav className="text-sm text-muted">
         <Link href="/products" className="hover:text-electric">Products</Link> <span className="mx-1 text-silver">/</span>
         <Link href={`/products?category=${product.category}`} className="hover:text-electric">{cat?.name}</Link> <span className="mx-1 text-silver">/</span>
