@@ -28,6 +28,21 @@ export function BlogBody({ body }: { body: string }) {
         if (b.startsWith("### ")) return <h3 key={k} className="pt-2 text-xl font-bold text-navy">{inline(b.slice(4), k)}</h3>;
         if (b.startsWith("## ")) return <h2 key={k} className="pt-4 text-2xl font-extrabold tracking-tight text-navy">{inline(b.slice(3), k)}</h2>;
         const lines = b.split("\n");
+        if (lines.length > 1 && lines.every((l) => l.trim().startsWith("|"))) {
+          const cells = (l: string) => l.trim().replace(/^\||\|$/g, "").split("|").map((c) => c.trim());
+          const rows = lines.filter((l) => !/^\s*\|[\s:|-]+\|\s*$/.test(l)).map(cells);
+          const [head, ...rest] = rows;
+          return (
+            <div key={k} className="overflow-x-auto rounded-xl border border-line">
+              <table className="w-full min-w-[480px] text-left text-[15px]">
+                <thead className="bg-ice/70 text-navy"><tr>{head.map((h, i) => <th key={i} className="px-4 py-3 font-semibold">{inline(h, `${k}-h${i}`)}</th>)}</tr></thead>
+                <tbody className="divide-y divide-line/70">
+                  {rest.map((r, ri) => <tr key={ri}>{r.map((c, ci) => <td key={ci} className="px-4 py-3 align-top">{inline(c, `${k}-${ri}-${ci}`)}</td>)}</tr>)}
+                </tbody>
+              </table>
+            </div>
+          );
+        }
         if (lines.every((l) => l.trim().startsWith("- ")))
           return (
             <ul key={k} className="list-disc space-y-2 pl-6 marker:text-electric">

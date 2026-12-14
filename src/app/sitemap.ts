@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { storeCatalog } from "@/lib/server/store";
 import { SITE_URL } from "@/lib/server/email";
-import { POSTS } from "@/lib/blog";
+import { allPosts } from "@/lib/blog";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const { summaries } = await storeCatalog();
@@ -20,7 +20,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE_URL}/blog`, lastModified: now, changeFrequency: "weekly", priority: 0.6 },
   ];
 
-  const blogEntries: MetadataRoute.Sitemap = POSTS.map((p) => ({
+  const blogEntries: MetadataRoute.Sitemap = allPosts().map((p) => ({
     url: `${SITE_URL}/blog/${p.slug}`,
     lastModified: new Date(`${p.date}T00:00:00Z`),
     changeFrequency: "monthly",

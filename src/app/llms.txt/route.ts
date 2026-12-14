@@ -1,7 +1,7 @@
 import { storeCatalog } from "@/lib/server/store";
 import { SITE_URL } from "@/lib/server/email";
 import { inr } from "@/lib/pricing";
-import { POSTS } from "@/lib/blog";
+import { allPosts } from "@/lib/blog";
 
 /**
  * llms.txt — a plain-text brief for AI answer engines (ChatGPT, Perplexity, Claude, Gemini, etc.)
@@ -59,7 +59,7 @@ export async function GET() {
   lines.push("");
   lines.push("## Guides");
   lines.push("");
-  for (const p of POSTS) lines.push(`- [${p.title}](${SITE_URL}/blog/${p.slug}): ${p.description}`);
+  for (const p of allPosts()) lines.push(`- [${p.title}](${SITE_URL}/blog/${p.slug}): ${p.description}`);
 
   return new Response(lines.join("\n") + "\n", {
     headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "public, max-age=3600" },
