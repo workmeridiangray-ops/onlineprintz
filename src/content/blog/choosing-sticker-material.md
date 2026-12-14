@@ -2,7 +2,7 @@
 title: Paper, vinyl, transparent or holographic: which sticker material should you choose?
 description: A plain guide to sticker and label materials, where each one works best, and which to choose for packaging, bottles, laptops and outdoor use.
 date: 2026-12-14
-category: Stickers & labels
+category: Labels & stickers
 industry: General
 market: India
 audience: Brands choosing stickers and labels

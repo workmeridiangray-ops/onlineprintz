@@ -2,7 +2,7 @@
 title: Ordering printing from India for delivery to the US, UK or UAE: how it works
 description: A step-by-step guide for overseas brands and publishers ordering packaging, labels or books from India, including shipping options and customs.
 date: 2026-12-14
-category: International
+category: Sourcing from India
 industry: General
 market: International
 audience: Businesses outside India

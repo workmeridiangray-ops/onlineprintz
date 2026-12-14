@@ -2,7 +2,7 @@
 title: Planning labels for food, beverage and cosmetic products
 description: Material, size and layout tips for product labels that hold up on jars, bottles and tubes, plus what to leave space for on the artwork.
 date: 2026-12-14
-category: Stickers & labels
+category: Labels & stickers
 industry: General
 market: India
 audience: Food, beverage and beauty brands
