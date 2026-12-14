@@ -29,7 +29,13 @@ export async function POST(req: Request) {
   }
   if (name.length < 2) return NextResponse.json({ error: "Enter your name" }, { status: 400 });
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return NextResponse.json({ error: "Enter a valid email" }, { status: 400 });
-  if (!/^[6-9]\d{9}$/.test(phone.replace(/\D/g, "").slice(-10))) return NextResponse.json({ error: "Enter a valid 10-digit mobile number" }, { status: 400 });
+  const country = String(b?.country ?? "India").trim().slice(0, 60) || "India";
+  const digits = phone.replace(/\D/g, "");
+  if (country === "India") {
+    if (!/^[6-9]\d{9}$/.test(digits.slice(-10))) return NextResponse.json({ error: "Enter a valid 10-digit mobile number" }, { status: 400 });
+  } else if (digits.length < 7 || digits.length > 15) {
+    return NextResponse.json({ error: "Enter a valid phone number with country code" }, { status: 400 });
+  }
   if (message.length < 10) return NextResponse.json({ error: type === "vendor" ? "Tell us a little more about your business" : "Tell us a little more about what you need" }, { status: 400 });
   if (type === "vendor") {
     // Vendor-only fields are folded into the message so they show in the existing enquiry inbox.
@@ -45,6 +51,7 @@ export async function POST(req: Request) {
       .join("\n");
     if (extra) message = `${extra}\n\n${message}`;
   }
+  if (country !== "India") message = `Country: ${country}\n\n${message}`;
   const okKey = async (k: unknown) => typeof k === "string" && /^artwork\/[\w\-./]+$/.test(k) && !k.includes("..") && (await fileExists(k));
   let fileKey: string | null = null;
   if (await okKey(b?.fileKey)) fileKey = b.fileKey;
@@ -74,6 +81,8 @@ export async function POST(req: Request) {
     fileName: fileKey ? String(b?.fileName ?? "attachment").slice(0, 200) : null,
     extraFiles: extras.length ? JSON.stringify(extras) : null,
   });
-  await notifyTeam(`New ${type === "quote" ? "quote request" : type === "vendor" ? "vendor application" : "message"} from ${row.name}`, `<p><b>${row.name}</b> (${row.email}, ${row.phone})${row.company ? ` — ${row.company}` : ""}</p><p>${row.product ?? ""} ${row.quantity ? `× ${row.quantity}` : ""}</p><p style="white-space:pre-wrap">${row.message.replace(/</g, "&lt;")}</p>`).catch((e) => console.error(e));
+  const esc = (v: string | null | undefined) => String(v ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const kind = type === "quote" ? (country !== "India" ? `international quote request (${country})` : "quote request") : type === "vendor" ? "vendor application" : "message";
+  await notifyTeam(`New ${kind} from ${row.name}`, `<p><b>${esc(row.name)}</b> (${esc(row.email)}, ${esc(row.phone)})${row.company ? ` — ${esc(row.company)}` : ""}</p><p>${esc(row.product)} ${row.quantity ? `× ${esc(row.quantity)}` : ""}</p><p style="white-space:pre-wrap">${esc(row.message)}</p>`).catch((e) => console.error(e));
   return NextResponse.json({ ok: true, id: row.id });
 }

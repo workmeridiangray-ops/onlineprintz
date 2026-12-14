@@ -148,6 +148,9 @@ export default function CheckoutPage() {
   return (
     <div className="mx-auto max-w-7xl px-5 py-12">
       <h1 className="text-3xl font-extrabold tracking-tight">Checkout</h1>
+      <p className="mt-2 text-sm text-muted">
+        Delivering outside India? <Link href="/international" className="font-semibold text-electric">Get an international quote</Link> with shipping included.
+      </p>
       <form onSubmit={pay} className="mt-8 grid gap-8 lg:grid-cols-[1fr_380px]">
         <div className="space-y-6">
           <section className="card p-6">

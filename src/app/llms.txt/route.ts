@@ -1,6 +1,7 @@
 import { storeCatalog } from "@/lib/server/store";
 import { SITE_URL } from "@/lib/server/email";
 import { inr } from "@/lib/pricing";
+import { POSTS } from "@/lib/blog";
 
 /**
  * llms.txt — a plain-text brief for AI answer engines (ChatGPT, Perplexity, Claude, Gemini, etc.)
@@ -29,7 +30,7 @@ export async function GET() {
   lines.push("");
   lines.push(`- Website: ${SITE_URL}`);
   lines.push(`- Support: ${settings.email}`);
-  lines.push(`- Ships to: India${settings.city ? `, printed in ${settings.city}` : ""}`);
+  lines.push(`- Ships to: India${settings.city ? `, printed in ${settings.city}` : ""}. International orders by quote: ${SITE_URL}/international`);
   lines.push(`- Free shipping above ₹${settings.freeShippingAbove.toLocaleString("en-IN")}`);
   lines.push("");
 
@@ -51,6 +52,14 @@ export async function GET() {
   lines.push(`- [Request a custom quote](${SITE_URL}/quote)`);
   lines.push(`- [Contact](${SITE_URL}/contact)`);
   lines.push(`- [Track an order](${SITE_URL}/track)`);
+  lines.push(`- [Printing for businesses](${SITE_URL}/business)`);
+  lines.push(`- [International orders](${SITE_URL}/international)`);
+  lines.push(`- [Artwork guidelines](${SITE_URL}/artwork-guidelines)`);
+  lines.push(`- [About](${SITE_URL}/about)`);
+  lines.push("");
+  lines.push("## Guides");
+  lines.push("");
+  for (const p of POSTS) lines.push(`- [${p.title}](${SITE_URL}/blog/${p.slug}): ${p.description}`);
 
   return new Response(lines.join("\n") + "\n", {
     headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "public, max-age=3600" },

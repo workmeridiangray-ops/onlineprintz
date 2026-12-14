@@ -1,8 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 import { storeCatalog } from "@/lib/server/store";
 import { ProductCard } from "@/components/ProductCard";
-import { ProductArt } from "@/components/ProductArt";
 import { ProductVisual } from "@/components/ProductVisual";
 import { mediaUrl } from "@/lib/media";
 import { IconFileCheck, IconReceipt, IconShield, IconTruck } from "@/components/Icons";
@@ -20,8 +18,16 @@ const faqs = [
 export default async function Home() {
   const { summaries: products, categories, settings } = await storeCatalog();
   const featured = products.filter((p) => p.featured).slice(0, 6);
-  const firstOf = (cat: string) => products.find((p) => p.category === cat) as ProductSummary | undefined;
-  const cards = products.find((p) => p.slug === "standard-business-cards");
+  // Category tile: prefer a product that has a real photo, so tiles don't show the placeholder illustration.
+  const firstOf = (cat: string) =>
+    (products.find((p) => p.category === cat && p.images && p.images.length > 0) ?? products.find((p) => p.category === cat)) as ProductSummary | undefined;
+  // Hero: real product photos (fall back to any photographed products if these change).
+  const preferred = ["premium-paper-bags", "custom-paper-boxes", "flat-thank-you-cards", "holographic-stickers"];
+  const withPhotos = products.filter((p) => p.images && p.images.length > 0);
+  const heroShots = [
+    ...preferred.map((slug) => withPhotos.find((p) => p.slug === slug)).filter((p): p is ProductSummary => Boolean(p)),
+    ...withPhotos.filter((p) => !preferred.includes(p.slug)),
+  ].slice(0, 4);
 
   return (
     <>
@@ -53,15 +59,20 @@ export default async function Home() {
               ))}
             </dl>
           </div>
-          <div className="relative mx-auto aspect-square w-full max-w-[470px]">
-            <div className="absolute inset-6 rounded-[44px] bg-gradient-to-br from-white/12 to-white/0 ring-1 ring-white/10" />
-            <Image src="/brand/app-icon.png" alt="Online Printz" width={270} height={262} className="absolute left-1/2 top-1/2 w-[56%] -translate-x-1/2 -translate-y-1/2 drop-shadow-[0_30px_60px_rgba(8,127,245,0.5)]" priority />
-            <div className="absolute -left-3 top-8 w-44 rotate-[-8deg] overflow-hidden rounded-2xl bg-white p-1.5 shadow-2xl">
-              <div className="aspect-square overflow-hidden rounded-xl">{cards ? <ProductVisual product={cards} priority /> : <ProductArt art="card" slug="hero-card" />}</div>
-            </div>
-            <div className="absolute -right-3 bottom-6 w-44 rotate-[6deg] overflow-hidden rounded-2xl bg-white p-1.5 shadow-2xl">
-              <div className="aspect-[16/11] overflow-hidden rounded-xl studio"><ProductArt art="box" slug="hero-box" /></div>
-            </div>
+          <div className="relative mx-auto grid w-full max-w-[500px] grid-cols-2 gap-4">
+            <div className="pointer-events-none absolute -inset-6 rounded-[44px] bg-gradient-to-br from-white/12 to-white/0 ring-1 ring-white/10" />
+            {heroShots.map((p, i) => (
+              <Link
+                key={p.slug}
+                href={`/products/${p.slug}`}
+                className={`group relative overflow-hidden rounded-2xl bg-white shadow-2xl ring-1 ring-white/10 ${i % 2 === 1 ? "translate-y-8" : ""}`}
+              >
+                <div className="aspect-[4/5] overflow-hidden">
+                  <ProductVisual product={p} priority={i < 2} className="transition duration-500 group-hover:scale-105" />
+                </div>
+                <span className="absolute inset-x-2 bottom-2 rounded-lg bg-navy/80 px-2.5 py-1.5 text-[12px] font-semibold text-white backdrop-blur">{p.name}</span>
+              </Link>
+            ))}
           </div>
         </div>
       </section>

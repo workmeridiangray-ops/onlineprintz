@@ -3,10 +3,11 @@
 import { useState } from "react";
 import { useStore } from "@/lib/store-context";
 import { uploadArtwork } from "@/lib/upload-client";
+import { COUNTRIES } from "@/lib/countries";
 
-export function EnquiryForm({ type }: { type: "quote" | "contact" }) {
+export function EnquiryForm({ type, defaultCountry = "India" }: { type: "quote" | "contact"; defaultCountry?: string }) {
   const { products } = useStore();
-  const [f, setF] = useState({ name: "", email: "", phone: "", company: "", product: "", quantity: "", message: "", website: "" });
+  const [f, setF] = useState({ name: "", email: "", phone: "", company: "", product: "", quantity: "", message: "", website: "", country: defaultCountry });
   const [file, setFile] = useState<{ key: string; name: string } | null>(null);
   const [pct, setPct] = useState<number | null>(null);
   const [err, setErr] = useState<string | null>(null);
@@ -41,7 +42,16 @@ export function EnquiryForm({ type }: { type: "quote" | "contact" }) {
         <label className="block"><span className="label">Full name</span><input className="input" value={f.name} onChange={set("name")} autoComplete="name" /></label>
         <label className="block"><span className="label">Company (optional)</span><input className="input" value={f.company} onChange={set("company")} autoComplete="organization" /></label>
         <label className="block"><span className="label">Email</span><input className="input" type="email" value={f.email} onChange={set("email")} autoComplete="email" /></label>
-        <label className="block"><span className="label">Mobile</span><input className="input" inputMode="tel" value={f.phone} onChange={set("phone")} autoComplete="tel" /></label>
+        <label className="block">
+          <span className="label">Country</span>
+          <select className="input" value={f.country} onChange={set("country")} autoComplete="country-name">
+            {COUNTRIES.map((c) => <option key={c} value={c}>{c}</option>)}
+          </select>
+        </label>
+        <label className="block">
+          <span className="label">{f.country === "India" ? "Mobile" : "Phone / WhatsApp (with country code)"}</span>
+          <input className="input" inputMode="tel" value={f.phone} onChange={set("phone")} autoComplete="tel" placeholder={f.country === "India" ? "10-digit mobile" : "+1 555 123 4567"} />
+        </label>
         {type === "quote" && (
           <>
             <label className="block">
@@ -61,7 +71,7 @@ export function EnquiryForm({ type }: { type: "quote" | "contact" }) {
           className="input min-h-[130px]"
           value={f.message}
           onChange={set("message")}
-          placeholder={type === "quote" ? "Size, paper / material, finish (foil, spot UV, embossing…), colours, deadline and delivery city." : "How can we help?"}
+          placeholder={type === "quote" ? (f.country === "India" ? "Size, paper / material, finish (foil, spot UV, embossing…), colours, deadline and delivery city." : "Size, paper / material, finish, colours, deadline, delivery city and whether you need door delivery or pickup by your freight forwarder.") : "How can we help?"}
         />
       </label>
       {/* Honeypot — hidden from people, filled by bots */}

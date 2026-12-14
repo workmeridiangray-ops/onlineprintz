@@ -69,8 +69,10 @@ export function Header() {
           </span>
           <span className="truncate sm:hidden">Free shipping above ₹{settings.freeShippingAbove.toLocaleString("en-IN")} · Printed in {settings.city}</span>
           <span className="hidden shrink-0 gap-5 sm:flex">
+            <Link href="/business" className="hover:text-ocean">For businesses</Link>
+            <Link href="/international" className="hover:text-ocean">International</Link>
+            <Link href="/blog" className="hover:text-ocean">Guides</Link>
             <Link href="/track" className="hover:text-ocean">Track order</Link>
-            <Link href="/contact" className="hover:text-ocean">Help</Link>
             <Link href="/contact" className="hover:text-ocean">Contact us</Link>
           </span>
         </div>
@@ -110,7 +112,7 @@ export function Header() {
           by a link to browse that whole subcategory, with its individual products underneath so
           people can jump straight to one (or just click the heading to browse the group). */}
       <nav className="hidden border-t border-line/70 bg-white xl:block" onMouseLeave={() => setHovered(null)}>
-        <div className="mx-auto flex max-w-7xl items-stretch gap-1 overflow-x-auto px-5">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-stretch justify-center gap-x-0.5 px-5">
           {categories.map((c) => {
             const subs = subcatsByCategory.get(c.id) ?? [];
             const bySub = productsByCategorySub.get(c.id);
@@ -119,7 +121,7 @@ export function Header() {
               <div key={c.id} className="relative" onMouseEnter={() => setHovered(c.id)}>
                 <Link
                   href={`/products?category=${c.id}`}
-                  className={`flex items-center gap-1 whitespace-nowrap px-2.5 py-2 text-[13.5px] font-medium transition ${isOpen ? "text-electric" : "text-navy/75 hover:text-electric"}`}
+                  className={`flex items-center gap-1 whitespace-nowrap px-2 py-2 text-[13px] font-medium transition ${isOpen ? "text-electric" : "text-navy/75 hover:text-electric"}`}
                 >
                   {c.name}
                   {subs.length > 0 && <span className={`text-[10px] transition ${isOpen ? "rotate-180" : ""}`}>▾</span>}
@@ -254,10 +256,13 @@ export function Header() {
               </div>
             );
           })}
-          <div className="mt-2 flex gap-4 border-t border-line pt-3 text-sm font-semibold text-electric">
+          <div className="mt-2 flex flex-wrap gap-x-4 gap-y-2 border-t border-line pt-3 text-sm font-semibold text-electric">
             <Link href="/account" onClick={() => setOpen(false)}>My account</Link>
             <Link href="/track" onClick={() => setOpen(false)}>Track order</Link>
             <Link href="/quote" onClick={() => setOpen(false)}>Bulk quote</Link>
+            <Link href="/business" onClick={() => setOpen(false)}>For businesses</Link>
+            <Link href="/international" onClick={() => setOpen(false)}>International</Link>
+            <Link href="/blog" onClick={() => setOpen(false)}>Guides</Link>
           </div>
         </nav>
       )}

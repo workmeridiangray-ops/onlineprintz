@@ -4,7 +4,20 @@ import { storeCatalog } from "@/lib/server/store";
 import { ProductCard } from "@/components/ProductCard";
 import { ProductListControls } from "@/components/ProductListControls";
 
-export const metadata: Metadata = { title: "All products" };
+export async function generateMetadata({ searchParams }: { searchParams: Promise<{ category?: string; subcategory?: string; q?: string }> }): Promise<Metadata> {
+  const { category, subcategory, q } = await searchParams;
+  if (q && q.trim()) return { title: `Search: ${q.trim().slice(0, 60)}`, robots: { index: false } };
+  const { categories, summaries } = await storeCatalog();
+  const active = categories.find((c) => c.id === category);
+  if (!active) return { title: "All products", alternates: { canonical: "/products" } };
+  const count = summaries.filter((p) => p.category === active.id && (!subcategory || p.subcategory === subcategory)).length;
+  const name = subcategory ? `${subcategory} — ${active.name}` : active.name;
+  return {
+    title: `${name} — ${count} products, bulk pricing`,
+    description: `${active.blurb ?? ""} See the exact price for every size and quantity, with bulk discounts applied automatically.`.trim(),
+    alternates: { canonical: subcategory ? `/products?category=${active.id}&subcategory=${encodeURIComponent(subcategory)}` : `/products?category=${active.id}` },
+  };
+}
 
 export default async function ProductsPage({ searchParams }: { searchParams: Promise<{ category?: string; subcategory?: string; q?: string }> }) {
   const { category, subcategory, q } = await searchParams;
@@ -50,7 +63,7 @@ export default async function ProductsPage({ searchParams }: { searchParams: Pro
       <p className="eyebrow">{active ? "Category" : "Catalogue"}</p>
       <h1 className="mt-3 text-3xl font-extrabold tracking-tight md:text-5xl">{active ? active.name : "All products"}</h1>
       <p className="mt-3 max-w-xl text-muted">{active ? active.blurb : "Configure any product to see your exact price — bulk discounts apply automatically."}</p>
-      <div className="mt-8 flex flex-wrap gap-2">
+      <div className="-mx-5 mt-8 flex gap-2 overflow-x-auto px-5 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 [&>a]:shrink-0">
         <Link href="/products" className={`rounded-full border px-4 py-2 text-sm font-medium transition ${!active ? "border-navy bg-navy text-white" : "border-line bg-white hover:border-electric"}`}>All</Link>
         {categories.map((c) => (
           <Link key={c.id} href={`/products?category=${c.id}`} className={`rounded-full border px-4 py-2 text-sm font-medium transition ${active?.id === c.id ? "border-navy bg-navy text-white" : "border-line bg-white hover:border-electric"}`}>
@@ -59,7 +72,7 @@ export default async function ProductsPage({ searchParams }: { searchParams: Pro
         ))}
       </div>
       {active && subcats.length > 0 && (
-        <div className="mt-4 flex flex-wrap gap-2">
+        <div className="-mx-5 mt-4 flex gap-2 overflow-x-auto px-5 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 [&>a]:shrink-0">
           <Link href={`/products?category=${active.id}`} className={`rounded-full border px-3 py-1.5 text-xs font-medium transition ${!activeSub ? "border-electric bg-electric/10 text-electric" : "border-line bg-white text-muted hover:border-electric"}`}>All {active.name}</Link>
           {subcats.map((s) => (
             <Link key={s} href={`/products?category=${active.id}&subcategory=${encodeURIComponent(s)}`} className={`rounded-full border px-3 py-1.5 text-xs font-medium transition ${activeSub === s ? "border-electric bg-electric/10 text-electric" : "border-line bg-white text-muted hover:border-electric"}`}>

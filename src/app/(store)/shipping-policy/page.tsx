@@ -77,7 +77,7 @@ export default async function ShippingPolicyPage() {
 
       <section>
         <h2>8. International orders</h2>
-        <p>We currently ship within India only. For international orders, contact us for a custom quote.</p>
+        <p>Online checkout is for delivery addresses in India. We also print for customers abroad: send your requirements through our <a href="/international">international order form</a> and we&apos;ll quote the print and shipping cost to your country. Import duties and taxes in the destination country are paid by the receiver unless agreed otherwise in the quote.</p>
       </section>
     </LegalPage>
   );
