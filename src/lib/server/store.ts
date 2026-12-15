@@ -10,6 +10,7 @@ import { PRODUCT_DESCRIPTIONS } from "./seed/descriptions";
 import { POD_BOOKS } from "./seed/pod-books";
 import { MISSING_GRID_PRODUCTS } from "./seed/missing-grid-products";
 import { SEED_IMAGES } from "./seed/images-map";
+import { smoothGrid } from "@/lib/grid-smooth";
 import { CATEGORY_ASSIGNMENTS, NEW_TOP_CATEGORIES } from "./seed/category-taxonomy";
 import { putObject, newKey } from "./storage";
 import { quote } from "@/lib/pricing";
@@ -248,6 +249,25 @@ async function dedupeCosmeticBoxOnce() {
   await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: new Date().toISOString() }) }).onConflictDoNothing();
 }
 
+/** One-time: bigger quantities never cost more per piece than smaller ones (owner-approved Dec 2026). */
+async function smoothGridPricesOnce() {
+  const KEY = "migration:monotonic-unit-price-v1";
+  const [done] = await db.select().from(settings).where(eq(settings.key, KEY));
+  if (done) return;
+  const now = new Date();
+  let products_ = 0, prices = 0;
+  for (const row of await db.select().from(products)) {
+    const cur = JSON.parse(row.data) as Product;
+    if (cur.pricing.model !== "grid") continue;
+    const { pricing, changed } = smoothGrid(cur.pricing);
+    if (!changed) continue;
+    await db.update(products).set({ data: JSON.stringify({ ...cur, pricing }), updatedAt: now }).where(eq(products.slug, row.slug));
+    products_++;
+    prices += changed;
+  }
+  await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: now.toISOString(), products: products_, prices }) }).onConflictDoNothing();
+}
+
 /**
  * Applies a rate sheet to an existing catalog: updates options + prices of products imported before
  * (matched by source id) and adds new ones hidden for review. Names, photos and descriptions edited in admin are kept.
@@ -263,7 +283,8 @@ export async function applyRateSheet(sheet: RateSheet) {
     const ex = p.source ? bySource.get(p.source) : undefined;
     if (ex) {
       const cur = JSON.parse(ex.data) as Product;
-      const merged: Product = { ...cur, options: p.options, defaults: p.defaults, pricing: p.pricing, qtyPresets: p.qtyPresets, moq: p.moq, notePrompt: p.notePrompt };
+      const pricing = p.pricing.model === "grid" ? smoothGrid(p.pricing).pricing : p.pricing;
+      const merged: Product = { ...cur, options: p.options, defaults: p.defaults, pricing, qtyPresets: p.qtyPresets, moq: p.moq, notePrompt: p.notePrompt };
       await db.update(products).set({ data: JSON.stringify(merged), updatedAt: now }).where(eq(products.slug, ex.slug));
       updated++;
     } else {
@@ -308,6 +329,7 @@ export async function loadCatalog(): Promise<CatalogData> {
   await applyImagesOnce();
   await applyCategoryTaxonomyOnce();
   await dedupeCosmeticBoxOnce();
+  await smoothGridPricesOnce();
   const [prows, crows, s] = await Promise.all([
     db.select().from(products).orderBy(asc(products.sortOrder), asc(products.slug)),
     db.select().from(categories).orderBy(asc(categories.sortOrder)),
