@@ -11,6 +11,9 @@ import { IconFileCheck, IconReceipt, IconTruck } from "@/components/Icons";
 import { inr } from "@/lib/pricing";
 import { mediaUrl } from "@/lib/media";
 import { SITE_URL } from "@/lib/server/email";
+import { approvedReviews } from "@/lib/server/reviews";
+import { postsForProduct } from "@/lib/blog";
+import { abs, breadcrumbs, faqPage, ld, ogImage, ORG_ID, SITE_NAME } from "@/lib/seo";
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
@@ -53,8 +56,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       type: "website",
       title: `${p.name}${priceBit}`,
       description: p.tagline,
-      images: p.images?.[0] ? [{ url: mediaUrl(p.images[0]) }] : undefined,
+      images: p.images?.[0] ? [{ url: mediaUrl(p.images[0]) }] : [{ url: ogImage(p.name, priceBit ? `From ${inr(s!.fromPrice!)}` : SITE_NAME), width: 1200, height: 630 }],
     },
+    twitter: { card: "summary_large_image", title: `${p.name}${priceBit}`, description: p.tagline },
   };
 }
 
@@ -67,30 +71,81 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   const related = summaries.filter((p) => p.category === product.category && p.slug !== product.slug).slice(0, 3);
   const summary = summaries.find((s) => s.slug === product.slug);
 
+  const reviews = await approvedReviews(product.slug).catch(() => ({ rows: [], average: 0, count: 0 }));
+  const guides = postsForProduct(product.slug).slice(0, 6);
+  const unplain = product.category !== "ready" && product.category !== "ready-to-buy";
+  const unit = product.pricing.model === "book" ? (product.moq === 1 ? "copy" : "copies") : "pieces";
+  const faqs = [
+    { q: `What is the minimum order for ${product.name}?`, a: `The minimum order for ${product.name} is ${product.moq.toLocaleString("en-IN")} ${unit}. Pick your options and quantity on this page to see the exact price before you order.` },
+    { q: `How long does ${product.name} take to arrive?`, a: `${product.name} is dispatched in ${product.dispatchDays} after your artwork is approved. After dispatch, metro cities usually receive orders in 2 to 4 working days and the rest of India in 4 to 7 working days.` },
+    ...(unplain ? [{ q: "Will someone check my artwork before printing?", a: "Yes. A print specialist checks every file for free before it is printed and contacts you if anything needs fixing, such as low resolution, missing bleed or text too close to the edge." }] : []),
+    { q: "Do I get an invoice for my business?", a: settings.gstRegistered ? "Yes. Every order comes with an invoice, and you get a GST invoice when you add your GSTIN at checkout, so a registered business can claim input tax credit." : "Yes. Every order comes with an invoice that you can use for your business records." },
+    { q: `Can I order ${product.name} from outside India?`, a: "Yes. Online checkout delivers within India, and buyers in Europe and other countries can order through the international quote form. The quote includes printing and shipping to your country; import duties and taxes are paid by the receiver unless agreed otherwise." },
+  ];
+
   const productJsonLd = {
     "@context": "https://schema.org",
     "@type": "Product",
+    "@id": `${SITE_URL}/products/${product.slug}#product`,
     name: product.name,
-    description: product.tagline,
-    image: (product.images ?? []).map((k) => mediaUrl(k)).map((u) => (u.startsWith("http") ? u : `${SITE_URL}${u}`)),
+    description: `${product.tagline}. ${product.description}`,
+    sku: product.slug,
+    brand: { "@type": "Brand", name: SITE_NAME },
+    image: product.images?.length
+      ? product.images.map((k) => mediaUrl(k)).map((u) => (u.startsWith("http") ? u : `${SITE_URL}${u}`))
+      : [ogImage(product.name, SITE_NAME)],
     category: cat?.name,
     url: `${SITE_URL}/products/${product.slug}`,
+    ...(reviews.count > 0
+      ? {
+          aggregateRating: { "@type": "AggregateRating", ratingValue: reviews.average, reviewCount: reviews.count, bestRating: 5, worstRating: 1 },
+          review: reviews.rows.slice(0, 5).map((r) => ({
+            "@type": "Review",
+            author: { "@type": "Person", name: r.name },
+            datePublished: new Date(r.createdAt).toISOString().slice(0, 10),
+            reviewRating: { "@type": "Rating", ratingValue: r.rating, bestRating: 5 },
+            reviewBody: r.comment,
+          })),
+        }
+      : {}),
     ...(summary?.fromPrice != null
       ? {
           offers: {
             "@type": "Offer",
             priceCurrency: "INR",
             price: summary.fromPrice.toFixed(2),
+            eligibleQuantity: { "@type": "QuantitativeValue", minValue: summary.fromQty, unitText: summary.unitWord },
             availability: "https://schema.org/InStock",
+            itemCondition: "https://schema.org/NewCondition",
             url: `${SITE_URL}/products/${product.slug}`,
+            seller: { "@id": ORG_ID },
+            shippingDetails: {
+              "@type": "OfferShippingDetails",
+              shippingDestination: { "@type": "DefinedRegion", addressCountry: "IN" },
+              shippingRate: { "@type": "MonetaryAmount", value: summary.fromPrice >= settings.freeShippingAbove ? 0 : settings.flatShipping, currency: "INR" },
+            },
+            hasMerchantReturnPolicy: {
+              "@type": "MerchantReturnPolicy",
+              applicableCountry: "IN",
+              returnPolicyCategory: "https://schema.org/MerchantReturnNotPermitted",
+              url: abs("/refund-policy"),
+            },
           },
         }
       : {}),
   };
+  const crumbs = breadcrumbs([
+    { name: "Home", path: "/" },
+    { name: "Products", path: "/products" },
+    ...(cat ? [{ name: cat.name, path: `/products?category=${cat.id}` }] : []),
+    { name: product.name, path: `/products/${product.slug}` },
+  ]);
 
   return (
     <div className="mx-auto max-w-7xl px-5 py-10">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ld(productJsonLd)} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ld(crumbs)} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ld(faqPage(faqs))} />
       <nav className="text-sm text-muted">
         <Link href="/products" className="hover:text-electric">Products</Link> <span className="mx-1 text-silver">/</span>
         <Link href={`/products?category=${product.category}`} className="hover:text-electric">{cat?.name}</Link> <span className="mx-1 text-silver">/</span>
@@ -113,6 +168,29 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
       </div>
 
       <ProductDetails product={product} />
+
+      <section className="mt-16 max-w-3xl">
+        <h2 className="text-2xl font-extrabold tracking-tight">Questions about {product.name}</h2>
+        <div className="mt-5 divide-y divide-line rounded-2xl border border-line bg-white">
+          {faqs.map((f) => (
+            <details key={f.q} className="p-5">
+              <summary className="cursor-pointer font-semibold text-navy"><h3 className="inline">{f.q}</h3></summary>
+              <p className="mt-3 text-sm leading-relaxed text-muted">{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      {guides.length > 0 && (
+        <section className="mt-16">
+          <h2 className="text-2xl font-extrabold tracking-tight">Guides that use {product.name}</h2>
+          <ul className="mt-5 grid gap-3 sm:grid-cols-2">
+            {guides.map((g) => (
+              <li key={g.slug}><Link href={`/blog/${g.slug}`} className="font-semibold text-electric hover:underline">{g.title}</Link></li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {related.length > 0 && (
         <section className="mt-24">

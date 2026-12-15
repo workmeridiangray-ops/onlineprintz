@@ -34,6 +34,7 @@ export function Footer({ categories, settings }: { categories: Category[]; setti
             <li><Link href="/about" className="hover:text-ocean">About us</Link></li>
             <li><Link href="/contact" className="hover:text-ocean">Contact us</Link></li>
             <li><Link href="/artwork-guidelines" className="hover:text-ocean">Artwork guidelines</Link></li>
+            <li><Link href="/editorial-policy" className="hover:text-ocean">How we write our guides</Link></li>
             <li><Link href="/vendors" className="hover:text-ocean">Become a vendor</Link></li>
           </ul>
         </div>

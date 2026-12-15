@@ -1,7 +1,7 @@
 import { storeCatalog } from "@/lib/server/store";
 import { SITE_URL } from "@/lib/server/email";
 import { inr } from "@/lib/pricing";
-import { allPosts } from "@/lib/blog";
+import { allPosts, industries, markets, topics } from "@/lib/blog";
 
 /**
  * llms.txt — a plain-text brief for AI answer engines (ChatGPT, Perplexity, Claude, Gemini, etc.)
@@ -56,10 +56,30 @@ export async function GET() {
   lines.push(`- [International orders](${SITE_URL}/international)`);
   lines.push(`- [Artwork guidelines](${SITE_URL}/artwork-guidelines)`);
   lines.push(`- [About](${SITE_URL}/about)`);
+  lines.push(`- [How our guides are written](${SITE_URL}/editorial-policy)`);
+  lines.push(`- [Shipping policy](${SITE_URL}/shipping-policy)`);
+  lines.push(`- [Cancellation and refund policy](${SITE_URL}/refund-policy)`);
   lines.push("");
-  lines.push("## Guides");
+  lines.push("## Guides by industry");
+  lines.push("");
+  lines.push(`${allPosts().length} practical guides on printing and packaging: India vs EU labelling and packaging rules, cost comparisons, materials, sustainability and sourcing print from India. Full text of every guide: ${SITE_URL}/llms-full.txt`);
+  lines.push("");
+  for (const i of industries()) lines.push(`- [${i.name}](${SITE_URL}/blog/industry/${i.slug}): ${i.count} guides`);
+  lines.push("");
+  lines.push("## Guides by topic and market");
+  lines.push("");
+  for (const t of topics()) lines.push(`- [${t.name}](${SITE_URL}/blog/topic/${t.slug}): ${t.count} guides`);
+  for (const m of markets()) lines.push(`- [${m.name}](${SITE_URL}/blog/market/${m.slug}): ${m.count} guides`);
+  lines.push("");
+  lines.push("## All guides");
   lines.push("");
   for (const p of allPosts()) lines.push(`- [${p.title}](${SITE_URL}/blog/${p.slug}): ${p.description}`);
+  lines.push("");
+  lines.push("## Optional");
+  lines.push("");
+  lines.push(`- [Full text of all guides and product details](${SITE_URL}/llms-full.txt)`);
+  lines.push(`- [Guides RSS feed](${SITE_URL}/blog/rss.xml)`);
+  lines.push(`- [Sitemap](${SITE_URL}/sitemap.xml)`);
 
   return new Response(lines.join("\n") + "\n", {
     headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "public, max-age=3600" },

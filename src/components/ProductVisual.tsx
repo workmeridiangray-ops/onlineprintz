@@ -7,7 +7,7 @@ export function ProductVisual({ product, index = 0, className = "", priority = f
   const img = product.images?.[index];
   if (img)
     // eslint-disable-next-line @next/next/no-img-element
-    return <img src={mediaUrl(img)} alt={product.name} loading={priority ? "eager" : "lazy"} className={`h-full w-full object-cover ${className}`} />;
+    return <img src={mediaUrl(img)} alt={index > 0 ? `${product.name}, photo ${index + 1}` : product.name} loading={priority ? "eager" : "lazy"} decoding="async" {...(priority ? { fetchPriority: "high" as const } : {})} className={`h-full w-full object-cover ${className}`} />;
   return (
     <div className={`studio relative h-full w-full ${className}`}>
       <div className="absolute inset-x-[22%] bottom-[12%] h-[8%] rounded-[50%] bg-black/10 blur-xl" />

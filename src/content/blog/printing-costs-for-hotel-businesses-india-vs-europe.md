@@ -79,7 +79,7 @@ Hotels in India can order online with instant prices. European groups can send a
 
 ## Frequently asked questions
 
-### Which hotel print items are worth ordering from India?
+### Which hotel print items cost less to print in India than in Europe?
 
 Hotel items worth ordering from India are the high-volume, stable consumables, such as key card sleeves, door hangers, disposable coasters and amenity cartons, ordered on a planned annual or twice-yearly basis. These pack densely and reach better quantity breaks. Bar menus, event menus and weekly promotions are usually cheaper and safer to print close to the property.
 

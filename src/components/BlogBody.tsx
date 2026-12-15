@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { headingId } from "@/lib/blog";
 
 /** Inline: **bold** and [text](/internal-path). Only internal links are turned into links. */
 function inline(text: string, key: string): ReactNode[] {
@@ -25,8 +26,8 @@ export function BlogBody({ body }: { body: string }) {
       {blocks.map((block, bi) => {
         const b = block.trim();
         const k = `b${bi}`;
-        if (b.startsWith("### ")) return <h3 key={k} className="pt-2 text-xl font-bold text-navy">{inline(b.slice(4), k)}</h3>;
-        if (b.startsWith("## ")) return <h2 key={k} className="pt-4 text-2xl font-extrabold tracking-tight text-navy">{inline(b.slice(3), k)}</h2>;
+        if (b.startsWith("### ")) return <h3 key={k} id={headingId(b.slice(4))} className="scroll-mt-28 pt-2 text-xl font-bold text-navy">{inline(b.slice(4), k)}</h3>;
+        if (b.startsWith("## ")) return <h2 key={k} id={headingId(b.slice(3))} className="scroll-mt-28 pt-4 text-2xl font-extrabold tracking-tight text-navy">{inline(b.slice(3), k)}</h2>;
         const lines = b.split("\n");
         if (lines.length > 1 && lines.every((l) => l.trim().startsWith("|"))) {
           const cells = (l: string) => l.trim().replace(/^\||\|$/g, "").split("|").map((c) => c.trim());

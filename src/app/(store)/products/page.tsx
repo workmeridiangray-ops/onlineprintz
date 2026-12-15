@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { abs, breadcrumbs, ld } from "@/lib/seo";
 import { storeCatalog } from "@/lib/server/store";
 import { ProductCard } from "@/components/ProductCard";
 import { ProductListControls } from "@/components/ProductListControls";
@@ -58,8 +59,20 @@ export default async function ProductsPage({ searchParams }: { searchParams: Pro
     : [];
   const activeSub = active && subcategory && subcats.includes(subcategory) ? subcategory : undefined;
 
+  const listed = active ? products.filter((p) => p.category === active.id) : products;
+  const collection = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: active ? active.name : "All products",
+    url: abs(active ? `/products?category=${active.id}` : "/products"),
+    mainEntity: { "@type": "ItemList", numberOfItems: listed.length, itemListElement: listed.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: abs(`/products/${p.slug}`), name: p.name })) },
+  };
+  const crumbs = breadcrumbs([{ name: "Home", path: "/" }, { name: "Products", path: "/products" }, ...(active ? [{ name: active.name, path: `/products?category=${active.id}` }] : [])]);
+
   return (
     <div className="mx-auto max-w-7xl px-5 py-14">
+      <script type="application/ld+json" dangerouslySetInnerHTML={ld(collection)} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ld(crumbs)} />
       <p className="eyebrow">{active ? "Category" : "Catalogue"}</p>
       <h1 className="mt-3 text-3xl font-extrabold tracking-tight md:text-5xl">{active ? active.name : "All products"}</h1>
       <p className="mt-3 max-w-xl text-muted">{active ? active.blurb : "Configure any product to see your exact price — bulk discounts apply automatically."}</p>
