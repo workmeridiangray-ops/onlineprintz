@@ -76,4 +76,4 @@ Items that are dense and pack flat usually give the best value after shipping: [
 
 ## Next step
 
-Work through the checklist, then send your details through [international orders](/international). We reply within one working day with a quote that includes shipping. For a regular supply programme, read about [business accounts](/business).
+Work through the checklist, then send your details through [international orders](/international). We reply within one working day with a quote that includes shipping. For a regular supply programme, read about [printing for businesses](/business).

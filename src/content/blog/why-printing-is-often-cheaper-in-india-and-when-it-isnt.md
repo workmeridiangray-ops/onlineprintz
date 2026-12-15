@@ -78,4 +78,4 @@ Our international quotes include shipping, and we reply within one working day. 
 
 ## Next steps
 
-If you want a real number rather than a rule of thumb, send your specification through [international orders](/international). For larger or recurring programmes, see [business accounts](/business), and browse [B2B and bulk](/products?category=b2b-bulk) to get a sense of the product range before you ask.
+If you want a real number rather than a rule of thumb, send your specification through [international orders](/international). For larger or recurring programmes, see [printing for businesses](/business), and browse [B2B and bulk](/products?category=b2b-bulk) to get a sense of the product range before you ask.

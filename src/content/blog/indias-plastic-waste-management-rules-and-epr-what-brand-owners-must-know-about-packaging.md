@@ -77,4 +77,4 @@ Rules change, and the CPCB updates targets and processes from time to time. Alwa
 
 ## Next steps
 
-If you are moving part of your range from plastic to paper, start with our [boxes and packaging range](/products?category=boxes-packaging) or premium paper bags. For larger runs across several SKUs, our [business accounts page](/business) explains bulk ordering, or you can [request a quote](/quote) with your list of components.
+If you are moving part of your range from plastic to paper, start with our [boxes and packaging range](/products?category=boxes-packaging) or premium paper bags. For larger runs across several SKUs, our [printing for businesses page](/business) explains bulk ordering, or you can [request a quote](/quote) with your list of components.

@@ -70,4 +70,4 @@ Customs rules and tariffs change, and the interim low-value duty is explicitly t
 
 ## Where to go next
 
-Our [international ordering page](/international) explains how quotes and shipping work for overseas buyers. If you are buying regularly, the [business accounts page](/business) covers repeat orders. For country-specific detail, see our guides on [shipping and delivery](/shipping-policy) and browse [B2B bulk products](/products?category=b2b-bulk) that travel well.
+Our [international ordering page](/international) explains how quotes and shipping work for overseas buyers. If you are buying regularly, the [printing for businesses page](/business) covers repeat orders. For country-specific detail, see our guides on [shipping and delivery](/shipping-policy) and browse [B2B bulk products](/products?category=b2b-bulk) that travel well.

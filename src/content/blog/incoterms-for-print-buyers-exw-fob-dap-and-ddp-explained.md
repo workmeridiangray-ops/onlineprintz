@@ -77,4 +77,4 @@ A rough way to decide:
 
 ## Ready to compare?
 
-Write a clear brief using our [quote request form](/quote), and tell us the delivery address, the term you prefer and any deadline. We reply within one working day. Large repeat buyers can also look at our [business accounts page](/business).
+Write a clear brief using our [quote request form](/quote), and tell us the delivery address, the term you prefer and any deadline. We reply within one working day. Large repeat buyers can also look at our [printing for businesses page](/business).

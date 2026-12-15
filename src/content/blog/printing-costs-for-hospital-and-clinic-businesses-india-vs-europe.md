@@ -71,4 +71,4 @@ Never include patient names, records or any personal health information in files
 - Group stable items into one or two central orders a year.
 - Keep urgent and changing items with a local supplier.
 
-Hospitals and clinics in India can set up regular orders through our [business accounts page](/business), with a GST invoice when you add your GSTIN. Browse [documents and stationery printing](/products?category=documents), or for international delivery send your list through [international orders](/international) and we'll quote with shipping included within one working day.
+Hospitals and clinics in India can set up regular orders through our [printing for businesses page](/business), with a GST invoice when you add your GSTIN. Browse [documents and stationery printing](/products?category=documents), or for international delivery send your list through [international orders](/international) and we'll quote with shipping included within one working day.

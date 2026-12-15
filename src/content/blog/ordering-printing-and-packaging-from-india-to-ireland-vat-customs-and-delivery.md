@@ -61,4 +61,4 @@ Typical buyers are brands with steady, predictable demand: a coffee roaster that
 
 ## How to get started
 
-Send your specification, quantity and Irish delivery address through [international orders](/international). We reply within one working day. For regular programmes, see [business accounts](/business), and browse [stickers and labels](/products?category=stickers-labels) for label ideas.
+Send your specification, quantity and Irish delivery address through [international orders](/international). We reply within one working day. For regular programmes, see [printing for businesses](/business), and browse [stickers and labels](/products?category=stickers-labels) for label ideas.

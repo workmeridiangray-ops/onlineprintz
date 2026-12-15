@@ -72,4 +72,4 @@ India tends to be most cost-effective for mid-to-large runs of items that pack f
 
 ## Ready to price your order?
 
-Browse the [B2B and bulk](/products?category=b2b-bulk) range and the [boxes and packaging](/products?category=boxes-packaging) category for ideas, then send your specification through [international orders](/international). If you plan regular orders, read about [business accounts](/business).
+Browse the [B2B and bulk](/products?category=b2b-bulk) range and the [boxes and packaging](/products?category=boxes-packaging) category for ideas, then send your specification through [international orders](/international). If you plan regular orders, read about [printing for businesses](/business).
