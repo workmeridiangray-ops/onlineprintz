@@ -90,3 +90,17 @@ We print what your approved artwork shows and can leave clear space for any pane
 ## Order your jewellery packaging
 
 Browse [boxes and packaging](/products?category=boxes-packaging) and order online for delivery in India, or [send an international brief](/international) for packaging shipped to Europe.
+
+## Frequently asked questions
+
+### Where should regulatory details go on a luxury jewellery box?
+
+Regulatory details for a luxury jewellery box usually sit on a small label on the base of the box or the back of a display card, keeping the lid free of text. Care instructions, an identifier and contact details fit comfortably on an insert card. This split lets one box design work across markets, with only the small label or card changing.
+
+### Do earrings sold in the EU need a batch number on the packaging?
+
+Earrings and other jewellery sold in the EU need a type, batch or serial identifier, manufacturer details and, for non-EU brands, an EU-based responsible economic operator under the General Product Safety Regulation. These can appear on the product, packaging or an accompanying document, and for small earrings the packaging or a card is often the only practical place. Confirm current rules with a compliance advisor.
+
+### Does hallmarking change how jewellery packaging is printed?
+
+Hallmarking and assaying of precious metals are separate from packaging rules in both India and the EU, and have their own requirements. Packaging details come under the Legal Metrology rules for prepacked jewellery in India and the General Product Safety Regulation in the EU. Talk to your assay office or compliance advisor about hallmarking itself.

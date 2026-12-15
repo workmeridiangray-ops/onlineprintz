@@ -78,3 +78,17 @@ We print exactly what your approved artwork shows, and can leave space for any r
 ## Ordering
 
 Indian brands get instant online prices and a GST invoice when they add a GSTIN. For export packaging, [send an international brief](/international) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### Do supplement labels sold in the EU need the FSSAI logo or veg symbol?
+
+The FSSAI logo, licence number and veg or non-veg symbol are Indian requirements and are not required on supplements sold in the EU. In the EU, prepacked supplements sold as food follow Regulation (EU) No 1169/2011, with allergens emphasised in the ingredients list and a minimum x-height for text. Both markets also have supplement-specific rules, so get the full content checked by a specialist.
+
+### How should a supplement brand time label print runs around FSSAI changes?
+
+FSSAI has set 1 July each year as the date from which new labelling changes take effect, so supplement brands should avoid holding large stocks of labels across that date. Order shorter runs in the months before 1 July and confirm whether anything on your label must change. Rules change, so check current requirements with FSSAI or a compliance advisor.
+
+### How can I fit all the required text on a small capsule bottle label?
+
+A wrap-around label offers far more space than a front panel alone, and where a carton is used, the long text can go on the carton while the bottle label stays clean. Leave a blank box with an ink-friendly surface for batch and dates added at packing. Brands selling in several EU countries also need to plan for multi-language labels.

@@ -72,3 +72,17 @@ Rules change and some craft categories carry extra requirements, so confirm curr
 ## Ready to order
 
 List your products by material, choose tag, sticker or packaging label for each, and you'll know exactly what to order. When you're ready, send your list through the [quote page](/quote), or use our [international page](/international) for orders shipping abroad.
+
+## Frequently asked questions
+
+### Can I put a price sticker directly on lacquered wooden handicrafts?
+
+A price sticker on lacquered or painted wood can lift the finish when peeled, so a hang tag or a small removable sticker on the base only is safer. Test any sticker on a spare piece and leave it for a week in warm conditions before removing it. For porous or delicate surfaces, put the label on the box instead.
+
+### What information should a handicraft hang tag carry?
+
+A handicraft hang tag usually carries the craft name and region, the artisan or collective's name where they agree, material and size, care instructions, price or product code, and your brand with a QR code. A foldable tag gives four panels, enough for a short story plus practical details. Tie it with cotton or jute string rather than plastic.
+
+### Do handmade products exported to Europe need extra labelling?
+
+Handmade products sold in the EU need manufacturer details, a type, batch or serial identifier and, for non-EU makers, an EU-based responsible economic operator under the General Product Safety Regulation. Textile pieces also need fibre composition labelling. Some craft categories carry extra rules, so confirm current requirements with your buyer, customs broker or a compliance advisor.

@@ -71,3 +71,17 @@ If you want FSC or PEFC logos on your bags, they require a certified chain of cu
 The right answer depends on the bag. A premium boutique bag with rope handles and foil, ordered once a season in thousands, is a strong candidate for India. A plain kraft bag needed in small, frequent batches is better sourced close to home.
 
 Get comparable quotes for the same specification, compare landed cost and timing, and start with one bag style. Browse [boxes and packaging](/products?category=boxes-packaging) and [send an international brief](/international) with your bag size, handle type, quantity and in-store date.
+
+## Frequently asked questions
+
+### Which paper bags are cheaper to print in India than in Europe?
+
+Premium paper bags with rope or ribbon handles, reinforced bases, foil or lamination usually make the strongest case for printing in India, because so much of their cost is hand work. A plain machine-made kraft bag with a one-colour logo has little hand work, so shipping can wipe out the saving. Compare landed cost for the same specification before deciding.
+
+### How can I check the quality of printed paper bags before a big order?
+
+Check printed paper bags by pull-testing the handles with your heaviest product, confirming a reinforcement card sits inside the top fold, and asking whether the base has a board insert. Look for logos lining up across the gusset folds and for bubbles or lifting in the lamination. On kraft, expect brand colours to print warmer and darker.
+
+### How many paper bag sizes does a shop really need?
+
+Many shops manage with three paper bag sizes: small for accessories and cosmetics, medium for folded clothing or books, and large for shoeboxes and bulky gifts. Every extra size adds another setup and another minimum quantity. Test your best-selling items in sample bags of each size before you order.

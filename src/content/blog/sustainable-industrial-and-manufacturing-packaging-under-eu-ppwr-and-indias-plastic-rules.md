@@ -54,3 +54,17 @@ If you ship components or finished goods from India to European customers, your 
 Online Printz prints what your approved artwork shows. We can leave clear space for sorting labels, handling symbols and product identification, and boxes come with a digital proof or dieline so you can check the fit against your parts. Every file is checked by a person before printing. Compliance decisions stay with you and your advisors.
 
 Look at our [full print corrugated mailer boxes](/products/full-print-corrugated-mailer-box), [industrial hi-adhesive labels](/products/industrial-hi-adhesive-labels) and [custom packaging tape](/products/custom-packaging-tape). For labelling rules in both markets, read [industrial and manufacturing packaging and labelling rules, India vs EU](/blog/industrial-and-manufacturing-packaging-and-labelling-rules-india-vs-eu-compared). For export programmes, [start an international quote](/international).
+
+## Frequently asked questions
+
+### Does the EU PPWR apply to industrial and transport packaging?
+
+The EU Packaging and Packaging Waste Regulation is not only about retail packs, because transport and industrial packaging may be in scope for some of its provisions. It applies from 12 August 2026 with obligations phasing in, so ask a packaging compliance advisor which requirements apply to your shipments and when.
+
+### How can a manufacturer cut void fill in its shipping cartons?
+
+A manufacturer can cut void fill by using a small family of carton sizes matched to its main parts instead of one or two standard sizes, and by holding parts with die-cut paperboard inserts. Test any change on a real shipment first, because a part that arrives damaged creates more waste than the packaging you saved.
+
+### What should an Indian exporter agree with its EU customer about packaging?
+
+An Indian manufacturer exporting to Europe should agree packaging expectations with its EU customer or importer early, including maximum empty space, sorting labels, recycled content in plastics and any documentation. Designing the right shipper once is far cheaper than having cartons repacked at the receiving warehouse.

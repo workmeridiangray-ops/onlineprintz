@@ -80,3 +80,17 @@ Indian brands skip the import costs entirely. Order online with instant prices, 
 ## Ask for a quote
 
 European brands can send their full range, quantities and delivery address through the [international page](/international), and we will reply within one working day with shipping included.
+
+## Frequently asked questions
+
+### Why do supplement labels cost more than expected?
+
+Supplement labels often cost more than expected because flavours, sizes, languages and formula updates multiply the number of designs, and each design becomes its own short run. Long nutrition panels can also force a larger label. A shared base design with a variable flavour panel cuts setups and lowers cost wherever you print.
+
+### Are pouches or tubs cheaper for supplements shipped from India to Europe?
+
+Stand-up pouches are usually more economical than tubs for supplements shipped from India to Europe, because a pouch is printed as one piece and ships flat. A tub needs a separate label and takes far more space in a shipping container. Freight is a real part of the landed cost, so flat packing makes a noticeable difference.
+
+### What label material suits protein tubs and gummy bottles?
+
+Protein tubs and gummy bottles need a film label or waterproof stock rather than paper, because tubs are scooped from with wet hands and gummies often sit in humid bathrooms. A void tamper-proof label across the lid adds visible tamper evidence that buyers expect. Choose the material for where the pack actually lives, not only how it looks.

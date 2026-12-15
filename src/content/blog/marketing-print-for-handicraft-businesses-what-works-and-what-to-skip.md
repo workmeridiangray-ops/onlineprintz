@@ -68,3 +68,18 @@ Be careful with claims. Words such as "handmade", "natural dye" or "geographical
 ## Your first order
 
 If you sell mostly at fairs, start with hang tags and business cards. If you sell mostly online, start with thank-you and care cards. Whichever comes first, keep one master file of your logo, colours and maker story, so that the tag, the card and the line sheet all read as the same brand. A collective selling work by many artisans can keep the design fixed and change only the maker's name on each tag. Order online with instant prices for delivery in India, or send your list through [/quote](/quote).
+
+
+## Frequently asked questions
+
+### What should a handicraft hang tag say to help it sell?
+
+A handicraft hang tag sells best when it tells a short story: who made the piece, the village or region, the technique and how long it took. That story justifies the price and turns a browser into a buyer at a fair. Words such as handmade, natural dye or geographical indication may have rules attached, so check with an advisor before printing them.
+
+### What should I put inside online orders of handmade products?
+
+Online orders of handmade products benefit most from one thoughtful thank-you card with a line about the maker, plus a care card for materials that need it, such as brass that tarnishes or natural dyes that need gentle washing. A care card cuts complaints and returns. Skip heavily printed tissue and multiple inserts, because one card does more than four leaflets.
+
+### What print do boutique and export buyers expect from an artisan brand?
+
+Boutique and export buyers expect a line sheet or short catalogue with clear photos, product codes, sizes and colours, with prices kept on a separate sheet so the catalogue lasts. Textile makers should add swatch or sample cards so buyers can feel the fabric and see true colours. Professional letterheads and invoices matter too, because buyers judge reliability partly by paperwork.

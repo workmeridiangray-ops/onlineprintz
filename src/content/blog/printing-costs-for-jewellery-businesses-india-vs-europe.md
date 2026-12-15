@@ -79,3 +79,17 @@ Indian brands avoid import costs completely. Order online with instant prices, u
 ## Next step
 
 European jewellers can send a full list of boxes, cards and bags through our [international quote form](/international). We reply within one working day with shipping included, so you can compare the real landed cost.
+
+## Frequently asked questions
+
+### Which jewellery packaging is cheapest to ship from India to Europe?
+
+Light, flat jewellery print such as earring and necklace display cards, hang tags, certificates, care cards and seal stickers is the cheapest to ship from India to Europe relative to its value. Assembled rigid boxes are bulky, and freight is charged on volume as much as weight. Grouping several card and tag designs into one order shares setup and freight.
+
+### How can a jewellery brand import premium boxes from India without paying to ship air?
+
+A jewellery brand can choose a collapsible rigid box, which folds flat for transport and opens into a solid box, so it keeps the premium feel without paying to ship empty space. Box costs also depend on construction, finish, foil or embossing, inserts and how many sizes you need. A ring box, a pendant box and a bracelet box are three separate jobs.
+
+### Where does the EU safety information go on small pieces of jewellery?
+
+For small pieces of jewellery sold in the EU, the manufacturer details and type, batch or serial identifier required by the General Product Safety Regulation often sit on the display card, tag or box. Non-EU manufacturers also need an EU-based responsible economic operator shown there. Rules change, so confirm with your compliance adviser before printing.

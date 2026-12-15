@@ -66,3 +66,18 @@ These rules are specific and change from time to time, so confirm what applies t
 ## Next steps
 
 For the regulatory comparison, read [pet product packaging and labelling rules for India and the EU](/blog/pet-product-packaging-and-labelling-rules-india-vs-eu-compared). To price pouches, labels and tags together, [request a quote](/quote).
+
+
+## Frequently asked questions
+
+### What packaging keeps dog treats fresh after the pack is opened?
+
+Dog treats stay fresh longest in a resealable stand-up pouch with a barrier layer, because owners use them a few at a time over weeks. Plain paper bags let fat seep through and lose aroma quickly. Without a zip, owners tend to clip the bag shut or decant the treats into a jar, and your branding goes with it.
+
+### Which labels work on pet shampoo bottles that keep getting wet?
+
+Pet shampoo and grooming bottles need a waterproof vinyl or film label with a laminate, because paper labels fail fast around water, foam and wet hands. For squeezable bottles, choose a flexible film that bends with the bottle instead of creasing. Keep instructions short and in large type so a groomer holding a wet dog can read them.
+
+### Do plastic pet treat pouches come under India's plastic EPR rules?
+
+Plastic pet treat pouches and bags count as plastic packaging under India's Extended Producer Responsibility rules, and brand owners register on the CPCB portal. Pet food and treats also have their own labelling standards, and prepacked pet products generally need Legal Metrology declarations. These rules change from time to time, so confirm what applies to your products with a compliance advisor.

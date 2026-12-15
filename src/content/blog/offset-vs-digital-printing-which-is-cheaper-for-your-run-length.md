@@ -78,3 +78,17 @@ You rarely need to pick the method yourself. What you control is the order, and 
 ## Get a price for your quantity
 
 For standard products, the product page gives you an instant price at each quantity break for delivery in India. For large, mixed or unusual runs, send a [quote request](/quote) with your quantities and we'll price the job as a whole. Regular buyers with steady volumes can also look at our [business page](/business).
+
+## Frequently asked questions
+
+### Is digital or offset printing cheaper for a few hundred flyers?
+
+Digital printing is usually cheaper for a few hundred flyers, because it needs no plates and very little setup. Offset printing has a fixed setup cost for plates and make-ready that only pays off once the run is large. The exact crossover depends on size, paper, colours and finishing.
+
+### Which printing method suits gift vouchers with unique numbers?
+
+Personalised items such as gift vouchers with unique numbers or certificates with names almost always suit digital printing, because it prints straight from the file and can change content sheet by sheet. Offset would treat each version as a separate job with its own plates. Many language or design versions also push towards digital.
+
+### Can digital printing match my exact brand colour?
+
+Digital printing builds colours from four process inks, which gets close to most brand colours but can drift on some oranges, bright greens and metallics. Offset can print an exact spot ink. If your logo colour is a strict requirement, mention it when you ask for a price so the right method is chosen.

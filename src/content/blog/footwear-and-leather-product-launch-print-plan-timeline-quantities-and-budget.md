@@ -74,3 +74,17 @@ If money is tight, keep the box plain with a strong logo sticker or one-colour p
 ## Ready to start
 
 Our guide to [footwear and leather packaging materials](/blog/best-materials-and-finishes-for-footwear-and-leather-packaging) helps you choose board and finishes. When your sizes and quantities are clear, send them through [/quote](/quote), or price standard items online with instant prices for delivery in India.
+
+## Frequently asked questions
+
+### Should shoe boxes be printed with the size and colour?
+
+Shoe boxes are best printed generic across sizes, with the size and colour on a small product label on the end panel. A box printed for one size is a classic launch mistake, because if that size sells out and another sits, the leftover boxes cannot be used. Keep the variable labels small, cheap and quick to reprint.
+
+### How many size labels should a footwear brand order for a launch?
+
+Footwear size labels should follow your size curve rather than a flat number per size, because most styles sell more in the middle sizes than at the edges. Order generic boxes in one run for the whole style, plus a margin for damage, and order size labels per size with a small buffer for the busiest middle sizes.
+
+### How early should shoe boxes be ordered before a footwear launch?
+
+Shoe boxes for a footwear launch are usually briefed around nine weeks out and ordered about six weeks before launch day, once the box proof is approved. Smaller items such as size labels, hang tags and care cards can follow about four weeks out. Take final box dimensions from a sample shoe in its tissue, not from the factory sheet.

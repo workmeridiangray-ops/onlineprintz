@@ -66,3 +66,17 @@ We print what your approved artwork shows and can leave space for required detai
 ## Next steps
 
 Order header cards, stickers and wrapping paper online with instant prices for delivery in India. If you supply European shops, [send an international brief](/international) with sizes, quantities and delivery details.
+
+## Frequently asked questions
+
+### Is a children's colouring set labelled as stationery or as a toy?
+
+A children's colouring set or a novelty eraser shaped like an animal may be treated as a toy rather than plain stationery, which changes the rules. Toys need BIS certification and the ISI mark in India and CE marking under the Toy Safety Directive in the EU, so ask a compliance advisor to classify children's items before printing the pack.
+
+### What details must a prepacked notebook show in India?
+
+A prepacked notebook sold in India shows the Legal Metrology declarations: the name and address of the manufacturer, packer or importer, common name, net quantity, month and year of manufacture or import, MRP inclusive of all taxes, unit sale price and consumer care details. A printed paper band can carry these and a barcode while keeping the cover clean.
+
+### Do gift shop products need barcodes to sell through department stores?
+
+Department stores and gift chains usually want a scannable barcode on every item, and retail barcodes need a GS1 company prefix from GS1 India or the national GS1 body in each European country. Plan a barcode panel on the back of every notebook band, card sleeve and box, and keep it clear of decoration.

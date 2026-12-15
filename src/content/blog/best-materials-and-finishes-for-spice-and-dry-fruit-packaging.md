@@ -70,3 +70,17 @@ Keep in mind that the mandatory details still need to be readable. FSSAI labelli
 ## Where to go from here
 
 Compare the costs and the India and EU angles in our guide to [spice and dry fruit printing costs](/blog/printing-costs-for-spice-and-dry-fruit-businesses-india-vs-europe). For a festive range or several SKUs at once, send your sizes and quantities through the [quote page](/quote) and we will reply within one working day.
+
+## Frequently asked questions
+
+### What kind of pouch keeps ground masala fresh after it is opened?
+
+A stand-up zip pouch with a good barrier keeps ground masala fresh after opening, because it holds in aroma, blocks moisture and lets the customer reseal it after each spoonful. Ask about the barrier of the pouch structure, not just the print, since a weak barrier lets the smell escape and humidity in, which leads to clumping.
+
+### Why do paper labels get dark patches on cashew and almond jars?
+
+Paper labels get dark patches on cashew and almond jars because nuts carry natural oils that soak into plain paper. A film label with an oil-resistant surface avoids the problem. Kraft labels still suit an earthy look on whole spices, but keep them away from oily contents or pair kraft packaging with an inner liner.
+
+### What packaging works best for Diwali dry fruit gift boxes?
+
+Rigid or collapsible rigid boxes with a foil logo and matte lamination work best for Diwali hampers, wedding favours and corporate dry fruit gifts. Compartments keep different nuts apart and make a mixed gift look generous, and collapsible styles ship flat, which saves space until you assemble them near your packing table.

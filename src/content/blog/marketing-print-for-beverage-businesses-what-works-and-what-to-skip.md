@@ -75,3 +75,17 @@ Drop what didn't work and reprint the winners at a better quantity break.
 ## Where to start
 
 For the full list of what a drinks business prints, from bottle labels to delivery bags, see our [beverage print checklist](/blog/what-every-beverage-business-needs-to-print-a-complete-checklist). If you supply several outlets or run a chain of juice bars, our [business page](/business) explains bulk and repeat ordering, and you can price most items online with instant prices for delivery in India.
+
+## Frequently asked questions
+
+### What printed material helps a packaged drink sell in kirana stores and supermarkets?
+
+Danglers on chillers and shelf edges usually help a packaged drink most in kirana stores and supermarkets, because they sit right at the moment of choice, a hand's width from the bottle. Shopkeepers are more likely to allow a dangler than give you wall space. Glossy consumer brochures and large flyer drops do far less.
+
+### What should a sampling card for a new juice or drink say?
+
+A sampling card for a new juice or drink should name the drink, say where to buy it nearby and give a reason to buy this week, such as a launch offer. Keep it to one side of A6 or A5. A roll-up standee behind the table tells passers-by what is being poured before they reach you.
+
+### When should a drinks brand in India order its summer marketing print?
+
+A drinks brand in India should order summer danglers, cups and sampling material in late winter, so the print lands before the heat rather than during it. Reprint fast-moving items in smaller top-up runs through summer. Avoid printing seasonal flavours onto long-life pieces, and use a changeable flavour sticker instead.

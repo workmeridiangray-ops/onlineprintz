@@ -67,3 +67,17 @@ If certificates are handed over in folders, choose a board heavy enough to stay 
 ## Planning ahead of the academic year
 
 Admissions and new sessions bring the busiest weeks for school print. Plan kit boxes, bags and envelopes a few weeks before the session starts, and order shared items like mailers and bags in larger runs to reach a better quantity break. Order online with instant prices for delivery in India, or send your full list through [/quote](/quote). Every file is checked by a person before printing.
+
+## Frequently asked questions
+
+### What is the best envelope for sending coaching study material by courier?
+
+Kraft paper mailer envelopes suit flat coaching study material sent by courier, and their brown surface prints a logo and return address clearly. For thick sets of books a corrugated box is safer, because heavy books can split weaker mailers at the corners. Skip lamination on mailers, since it adds cost without helping them survive the courier network.
+
+### Which card should a school choose for certificates that students will keep or frame?
+
+Heavy, textured or uncoated card is the best choice for school certificates, because it feels substantial and takes an ink signature without smudging. Add a foil seal or border for merit awards and toppers. Printing your crest with a blank space for names lets one stock work across several events.
+
+### When should a school order admission kits and event bags?
+
+Schools should plan admission kit boxes, bags and envelopes a few weeks before the new session starts, because admissions bring the busiest weeks for school print. Ordering shared items such as mailers and bags in larger runs helps you reach a better quantity break. Every file is checked by a person before printing.

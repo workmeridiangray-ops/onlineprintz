@@ -66,3 +66,17 @@ Package them in a card-backed cello sleeve or on a printed header card with your
 - Store sticker stock flat, away from heat and humidity, so it does not curl.
 
 When your list is ready, send the working labels and the stickers you plan to sell as one request through [/quote](/quote), and we will price them together.
+
+## Frequently asked questions
+
+### What kind of price sticker peels cleanly off gifts and notebooks?
+
+Price stickers for gifts and notebooks should use a removable adhesive with a smooth face that peels off in one piece. Where you can, stick the price on the packaging, such as a belly band, cello bag or box, rather than the product itself. Test samples on awkward surfaces like soft-touch covers and uncoated paper before ordering a full roll.
+
+### Do imported gifts sold in my Indian shop need an MRP and importer sticker?
+
+Imported gifts sold prepacked in India need the importer's details and the country of origin, along with other Legal Metrology declarations such as MRP and consumer care details, often applied as a sticker over the original pack. A plain black on white rectangular label usually does the job, as long as it is legible and stays on. Rules change, so confirm your requirements with a compliance advisor.
+
+### Which sticker material should I use for laptop and water bottle decals sold in my shop?
+
+Waterproof vinyl is the usual choice for laptop and water bottle decals, because it survives handling, washing and being carried in bags. For collectable packs, holographic stickers stand out on the shelf, while matte paper suits planner stickers that buyers write on. Packaging decals on a printed header card with your own price label lets you sell them in several shops.

@@ -83,3 +83,21 @@ The rules above are the current interim position and will change again before 20
 ## Where to go next
 
 If you're planning a consolidated order, browse [business cards and stationery](/products?category=business-cards-stationery) or [boxes and packaging](/products?category=boxes-packaging), then send everything in one [international quote request](/international).
+
+## Frequently asked questions
+
+### Do small parcels of printed goods still enter the EU duty-free?
+
+Small parcels of printed goods no longer enter the EU duty-free, because the EU removed its customs-duty exemption for low-value consignments on 1 July 2026. An interim flat customs duty per item category now applies to low-value e-commerce parcels until a permanent system is in place, planned by 1 July 2028. Import VAT was already due regardless of value.
+
+### Why can a mixed print order now cost more to import into the EU?
+
+A mixed print order can cost more to import because the EU's interim flat duty on low-value e-commerce parcels is charged per item category, not per parcel. Cups, stickers, loyalty cards and printed tape may sit under different tariff headings, so one small parcel can attract several lots of duty plus import VAT and carrier clearance fees. Your broker can confirm the headings.
+
+### Can a business buying print for its own use rely on IOSS?
+
+IOSS, the EU Import One-Stop Shop, is built for business-to-consumer consignments, so a company buying print for its own use is normally cleared differently. Business importers usually pay duty under the TARIC tariff for the HS code plus import VAT, which is usually reclaimable when VAT-registered. Ask your customs broker or carrier who will be the importer of record.
+
+### Does the end of the EU low-value duty exemption affect orders shipped to the UK?
+
+The end of the EU's low-value duty exemption does not apply to deliveries into the UK, because the UK is outside the EU and has its own customs and VAT rules. UK buyers should check their position with a customs broker or carrier. For EU buyers, consolidating orders into fewer, larger shipments spreads the fixed costs across more units.

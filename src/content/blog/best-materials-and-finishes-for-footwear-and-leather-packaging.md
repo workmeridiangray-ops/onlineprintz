@@ -67,3 +67,17 @@ Prepacked goods sold in India generally carry Legal Metrology declarations, such
 ## Next steps
 
 Order a sample box, put your heaviest pair inside, and stack ten of them. If the bottom box holds its shape after a few days, you've found your board. Then send sizes, quantities and finishes through [/quote](/quote).
+
+## Frequently asked questions
+
+### What is the strongest box for shipping sneakers online?
+
+A full-print corrugated mailer box is the strongest everyday option for sneakers sold online, because it is stackable and doubles as the shipper. Many online-first sneaker brands skip a separate shoe box and use the mailer alone. That saves a layer of packaging while the parcel still arrives looking branded.
+
+### How do I know if my shoe box board will survive stockroom stacking?
+
+The simplest test of shoe box board is to order a sample box, put your heaviest pair inside and stack ten of them for a few days. If the bottom box holds its shape, the board is strong enough. Tall stacks and heavy boots need stronger board or corrugated, and a lid-and-base box usually stacks better than a tuck box.
+
+### Which finish suits a premium leather wallet or belt box?
+
+Matte black with a gold or silver foil logo is the classic finish for premium leather wallets, belts and formal shoes. Embossed logos on a rigid lid echo leather grain, and soft-touch lamination suits suede or nubuck products. Pick one feature finish rather than stacking foil, embossing, spot gloss and soft-touch on the same box.

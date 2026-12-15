@@ -79,3 +79,18 @@ Rules change, so confirm current requirements with the regulator or a compliance
 ## Request a comparison
 
 Send label sizes, materials, SKU counts and annual quantities through [the quote form](/quote). We reply within one working day.
+
+
+## Frequently asked questions
+
+### What label material works on spray bottles of cleaning products?
+
+Cleaning product labels usually need a film face such as waterproof vinyl with a suitable adhesive, because paper labels smudge or peel when they meet the product, wet hands and under-sink storage. The adhesive matters as much as the face material on curved or squeezable bottles. Test a short run on filled bottles left in a damp cupboard for a few weeks before comparing prices.
+
+### How can a cleaning brand cut the number of label versions across scents and sizes?
+
+A cleaning brand can cut label versions by using a common front label per product with a small scent sticker, sharing one back label across scents where the text is the same, and offering refill pouches in one size per product. Each label version needs its own proof, setup and minimum quantity, so fewer versions keep costs down.
+
+### Does a laundry detergent label need hazard warnings and pictograms?
+
+A laundry detergent label often needs hazard warnings, because cleaning products usually fall under chemical hazard labelling rules in both India and the EU, which can set requirements for warning text, pictograms and their size. Confirm what your products need with a regulatory advisor before artwork is final. We print what your approved artwork shows and can leave space for required panels and pictograms.

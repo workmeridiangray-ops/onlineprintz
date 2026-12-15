@@ -72,3 +72,17 @@ Behind the front desk, labels keep things running.
 ## Before you order
 
 Make two lists: products you sell, and things around the gym. Mark anything that gets wet, sweaty or wiped, and choose vinyl or film for those. Keep the brand consistent across both lists with one colour sheet. For the rules side in more depth, read our [gym and fitness labelling rules comparison](/blog/gym-and-fitness-packaging-and-labelling-rules-india-vs-eu-compared), then send your lists through [/quote](/quote) for a reply within one working day.
+
+## Frequently asked questions
+
+### What kind of label lasts on a gym shaker bottle that is washed every day?
+
+A waterproof vinyl label with a strong adhesive is the best choice for a shaker bottle, and a dishwasher-tolerant one if possible. Paper labels break down quickly with sweat, water and daily washing, so keep paper for product boxes and welcome packs that stay dry. Steel water bottles likewise need a durable vinyl decal.
+
+### Can I print muscle gain or fat loss claims on my gym's own protein label?
+
+Claims about muscle gain, fat loss or performance on supplements may be restricted, so have a food regulatory advisor review every claim before printing. Protein powders and supplements sold as packaged food in India also carry the full FSSAI and Legal Metrology details. FSSAI brings labelling changes into effect from 1 July each year, so check again before big reorders.
+
+### Which stickers are useful around the gym floor itself?
+
+Gyms commonly use equipment warning stickers for load limits and wipe-after-use reminders, numbered stickers on bikes, treadmills and racks, locker numbers, mirror stickers and cleaning station labels. Choose vinyl in bright, high-contrast colours so they survive cleaning sprays. Test any sticker on your actual equipment first, because powder-coated steel, rubber and painted surfaces grip differently.

@@ -70,3 +70,17 @@ Order festive stickers well before the season. Corporate orders often arrive lat
 - Confirm whether you need sheets for hand application or rolls for a machine.
 
 When you are ready, send your pack list and quantities through [/quote](/quote).
+
+## Frequently asked questions
+
+### Why do my cashew and almond labels get dark oily patches?
+
+Cashews, almonds, walnuts and oily spices release natural oil over weeks, and uncoated paper labels absorb it, leaving dark patches that spread from the edge. A film label or a laminated paper label keeps the print clean. Label a sample pack with real product inside and check it after two weeks before ordering a full run.
+
+### Should a new masala brand use printed pouches or plain pouches with labels?
+
+A new masala brand can start with plain pouches and a large front label, which is a cheap way to test the market before paying for fully printed pouches. Once volumes settle, a printed stand-up zip pouch usually looks cleaner and saves labelling time. Choose water-resistant material if stock sits in humid storage for months.
+
+### How can I fit all the FSSAI details on a small spice jar label?
+
+A small spice jar can carry all the FSSAI and Legal Metrology details by splitting them across a front label for brand and product name and a back label for the mandatory information. Leave a blank box for batch and date if you stamp them at packing. Confirm the final wording with your food safety consultant, as FSSAI changes apply from 1 July each year.

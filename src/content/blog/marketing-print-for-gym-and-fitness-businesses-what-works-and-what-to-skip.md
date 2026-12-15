@@ -63,3 +63,17 @@ Timing matters as much as the item. Many gyms see a rush of enquiries in early J
 ## Next steps
 
 Our [gym and fitness print checklist](/blog/what-every-gym-and-fitness-business-needs-to-print-a-complete-checklist) lists every item a fitness business typically needs. Most of these items can be priced online with instant prices for delivery in India, with bulk discounts at the quantity breaks shown on each product page. If you run several branches or a franchise, our [business page](/business) explains how bulk and repeat orders work.
+
+## Frequently asked questions
+
+### Do flyers still work for getting new gym members?
+
+Flyers still work for gyms when they go to housing societies, offices and colleges close by, since most members live or work within a short distance. Give each flyer one offer, such as a free trial week, one photo of the space and a deadline. Flyers sent beyond your catchment are mostly wasted.
+
+### What printed item brings in the most trial visits for a gym?
+
+Guest passes handed out by current members are often the best-value print for gym trial visits, because a member's recommendation carries far more trust than a flyer from a stranger. Gift vouchers for memberships or personal training packs work on the same principle and sell well before New Year.
+
+### How can a gym tell which printed marketing actually works?
+
+A gym can tell which print works by giving each item its own code or QR link, such as one for society flyers and another for guest passes. Ask every new member at the front desk how they heard about you and note it down. After two months, the results show which items fill the gym.

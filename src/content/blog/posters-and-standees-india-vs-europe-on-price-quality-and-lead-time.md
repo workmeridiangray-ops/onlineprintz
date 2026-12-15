@@ -85,3 +85,17 @@ Every file is checked by a person before printing, which catches missing bleed a
 ## Next steps
 
 Browse [posters](/products/posters) and [roll-up standees](/products/custom-roll-up-standees) for delivery in India with instant prices online. For European delivery, [send an international brief](/international) with sizes, quantities and your deadline, and we will quote with shipping included.
+
+## Frequently asked questions
+
+### Is it cheaper to print roll-up standees in India for a European trade fair?
+
+Printing roll-up standees in India for a European trade fair rarely pays off for one or two stands, because standees pack into long, heavy cases and are tied to a fixed date. Short, urgent and very small runs are usually better printed locally. India tends to make more sense for batches of standees planned well ahead for many branches.
+
+### When does printing posters in India make sense for a European retailer?
+
+Printing posters in India makes sense for a European retailer running large, planned poster programmes across many stores, or campaign kits shipped together with danglers, tent cards and flyers. Compare landed cost, including shipping, customs duty and import VAT, against a local quote. Last-minute posters with changed prices are better printed locally.
+
+### How do I stop a roll-up standee hiding my logo?
+
+Keep logos and key text on a roll-up standee well above the base and below the top bar, where the hardware can hide them. Supply images at a resolution suited to the final size and viewing distance, and ask about curl, since cheaper banner material can curl at the edges after a few events.

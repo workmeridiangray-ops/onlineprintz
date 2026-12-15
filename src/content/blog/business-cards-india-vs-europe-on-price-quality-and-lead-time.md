@@ -73,3 +73,17 @@ If business cards are your only order and you are in Europe, start with a local 
 ## Next steps
 
 Browse [business cards and stationery](/products?category=business-cards-stationery), and check our [artwork guidelines](/artwork-guidelines) before sending files. For delivery outside India, ask for a quote on our [international page](/international). Team orders for companies can also go through our [business page](/business).
+
+## Frequently asked questions
+
+### Is it worth ordering business cards from India if I live in Germany?
+
+Ordering business cards from India to Germany is usually worth it only for team orders, premium finishes like raised foil or velvet, or when the cards travel with a bigger packaging or brochure order. For one person who needs a single box quickly, a local European printer normally wins, because courier costs can exceed the price of the cards.
+
+### Do business cards shipped from India to the EU pay customs duty?
+
+Business cards shipped from India to the EU can attract customs charges, because since 1 July 2026 even low-value parcels pay duty, with an interim flat amount per item category in low-value e-commerce parcels, and import VAT applies regardless of value. The UK has its own rules. Confirm current charges with your customs broker before ordering.
+
+### What size should I ask for when ordering business cards from another country?
+
+When ordering business cards from another country, give the exact size in millimetres rather than asking for a standard size, because business card sizes vary by country. Card weight is quoted in GSM in both India and Europe, so stock comparisons are straightforward. Set up your file with bleed and safe zones to avoid trimming problems.

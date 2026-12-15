@@ -65,3 +65,17 @@ For EU buyers, business imports normally pay duty under the TARIC tariff for the
 ## Next steps
 
 Start by listing every SKU, size and market you sell into, then work out how many printed versions you truly need. For orders within India, [request a quote](/quote) or browse [shop by industry](/products?category=shop-by-industry). For delivery to Europe, [send an international brief](/international) with your SKU list.
+
+## Frequently asked questions
+
+### How can a spice brand with many products cut its packaging print costs?
+
+A spice brand with many products can cut packaging costs by using one shared printed pouch or box design across the range and putting product-specific details on a separate label. Each extra printed version adds setup work and a minimum quantity, so fewer pouch versions in a larger run usually costs less than many small runs, wherever you print.
+
+### Are Diwali dry fruit gift boxes cheaper to print in India?
+
+Diwali dry fruit gift boxes are often cost-effective to print in India, because rigid board, foil, windows and inserts involve hand-finished work, where lower labour and setup costs help. For European buyers the comparison must include shipping, customs duty, import VAT and a longer lead time, so festive boxes need to be ordered well ahead.
+
+### Why do dry fruit labels for Europe need extra care with allergens?
+
+Dry fruit labels for Europe need extra care because nuts are a common allergen, and Regulation (EU) No 1169/2011 requires allergens to be emphasised within the ingredients list, in a language easily understood where sold and at a minimum text size. Confirm the current requirements with your EU food authority or a compliance advisor before printing.

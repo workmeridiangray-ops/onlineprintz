@@ -77,3 +77,17 @@ If you're printing retail barcodes for products, those need a GS1 company prefix
 ## Next steps
 
 Order a few samples of each label and run them through your actual process for a week before committing to volume. For high-volume, repeat supplies of labels, tape and mailers, our [business page](/business) explains repeat ordering and bulk pricing at the quantity breaks shown on each product.
+
+## Frequently asked questions
+
+### Which label finish scans best in a warehouse?
+
+Matt lamination or a matt varnish is the best default finish for warehouse labels that are scanned often, because gloss can reflect warehouse lighting and make barcodes hard to read from an angle. Print the barcode in dark ink on a light background, keep a quiet zone on both sides and avoid folds and seams. Test samples on your own scanners before a large run.
+
+### Why do shipping labels peel off cartons in a cold room?
+
+Shipping labels peel off in cold rooms mainly because condensation forms on every surface and standard adhesives fail at low temperatures. A freezer-grade adhesive on a synthetic face material copes far better than paper, which softens when damp. Where possible, apply labels to dry cartons before the goods go into the cold.
+
+### Do printed plastic courier bags in India have to follow the plastic waste rules?
+
+Printed plastic courier bags in India fall under the Plastic Waste Management Rules, which require plastic carry bags to be at least 120 microns thick and bring plastic packaging under Extended Producer Responsibility, with brand owners registering on the CPCB portal. These rules change, so confirm with a compliance advisor how they apply to your own courier packaging.

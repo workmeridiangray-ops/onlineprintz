@@ -67,3 +67,17 @@ Before you print 5,000 of anything, print a few hundred and watch what happens. 
 ## Where to go from here
 
 If you are planning a new range, our [tea and coffee launch print plan](/blog/tea-and-coffee-product-launch-print-plan-timeline-quantities-and-budget) covers packs and labels in detail. For café cups, gift boxes or a trade pack programme across several outlets, [request a business quote](/business).
+
+## Frequently asked questions
+
+### What should a brewing card in a tea pack include?
+
+A brewing card in a tea or coffee pack should give the water temperature, quantity and steeping or extraction time, so a first-time buyer makes a good cup and orders again. Print one card per style, such as green, black, oolong, filter coffee or French press, rather than one per product. That keeps quantities high and cost low.
+
+### Are branded paper cups worth it for a small café?
+
+Branded paper cups are worth it for a small café, because every cup that leaves the counter works as a small moving sign that customers carry for you. Disposable coasters do a quieter job at the table, with a QR code to your online shop or a line about the estate you buy from. A sturdy stamp loyalty card helps bring people back.
+
+### Can I call my tea organic on a leaflet?
+
+Calling a tea organic on a leaflet or pack is only safe when you can back it up, and organic logos in particular need a certification behind them. Claims on marketing print can attract the same scrutiny as claims on the pack, including single estate claims and any health benefit. If you are unsure, ask a compliance advisor before printing rather than after.

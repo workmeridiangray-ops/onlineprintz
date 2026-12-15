@@ -80,3 +80,21 @@ Field leads who meet officials, hospitals or schools benefit from simple busines
 ## Plan your next print run
 
 Browse the [marketing and promo range](/products?category=marketing-promo) for event and campaign items. For a larger annual order, a CSR-funded project or a print plan across several locations, send the details through our [quote page](/quote) and we will reply within one working day.
+
+## Frequently asked questions
+
+### How long should an NGO's printed impact report be?
+
+An NGO's printed impact report works well as a short summary of around 8 to 16 pages for key partners, with the full report published as a PDF. Lead with three or four outcomes, each with a photograph and one clear figure from your own records, and put the financial summary on a single spread. A generic cover lets only the year and photo change next time.
+
+### What should go in a donor pack for a CSR partner?
+
+A donor pack for a CSR head or foundation officer usually holds a branded folder, a one-page letter from the director on letterhead, the impact brochure, one or two project sheets with outcomes, a handwritten thank-you card, a certificate of appreciation and a business card for the person who will follow up. Keep a few packs assembled for unexpected visitors.
+
+### How can an NGO reuse banners and standees across the year?
+
+An NGO can reuse banners and standees across the year by designing them without dates and putting event-specific details on flyers or tent cards, which are cheap to reprint. Roll-up standees pack into a carry bag and set up in a minute at indoor venues. Sticking to A4 and A5 sizes also lets templates and frames be reused.
+
+### Can a GST-registered NGO get a GST invoice for printing?
+
+A GST-registered NGO can receive a GST invoice for printing by adding its GSTIN at checkout. Whether input tax credit applies in its case is a question for its accountant. Grouping the year's print into a few larger orders also helps reach the quantity breaks shown on product pages.

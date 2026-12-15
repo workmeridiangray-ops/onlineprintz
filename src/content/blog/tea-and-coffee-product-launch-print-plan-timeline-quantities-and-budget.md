@@ -85,3 +85,17 @@ The reserve line matters most. A launch that sells well will need a second run b
 ## Ready to plan your run?
 
 Product pages show instant prices and bulk discounts at each quantity break, so you can price the whole launch before ordering. For gift boxes, custom pouch sizes or a combined launch kit, send a [quote request](/quote) with your SKUs and we'll come back within one working day.
+
+## Frequently asked questions
+
+### How long before launch should a tea or coffee brand start on print?
+
+A tea or coffee brand should allow ten to twelve weeks between final recipes and launch day for print, because pouches, boxes and labels each need artwork, checking and proofing. The item that runs late is usually the one that needed a dieline or a label size nobody had measured, so weigh real samples in real packs early.
+
+### Should a new coffee brand print custom pouches for every blend?
+
+A new coffee or tea brand usually prints custom pouches only for its core blends and uses plain pouches with labels for trial or limited-edition blends until sales are clear. That keeps blend-specific print small, so a recipe change does not leave you with pouches showing a blend you no longer sell.
+
+### Can I add the roast date to coffee bags at packing time?
+
+Roast dates, batch numbers and other dates can be added to coffee bags at packing time if your label leaves a clear panel for stamping, or if you use small separate labels for roast date, grind size or batch. Plan that blank panel into your artwork before you approve it, so it is ready when you pack.

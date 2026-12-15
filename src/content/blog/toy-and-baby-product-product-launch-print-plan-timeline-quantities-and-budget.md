@@ -66,3 +66,17 @@ Your largest print cost will be retail boxes, so that is where decisions matter 
 ## Getting started
 
 Most launches begin with [custom paper boxes](/products/custom-paper-boxes) or [tuck-top boxes](/products/tuck-top-box) for retail, plus [warning labels](/products/warning-labels) for age and safety text. For the regulatory comparison, read [toy and baby product packaging and labelling rules, India vs EU](/blog/toy-and-baby-product-packaging-and-labelling-rules-india-vs-eu-compared). When your variants are fixed, [ask for a quote](/quote).
+
+## Frequently asked questions
+
+### When should a toy brand in India print boxes showing the ISI mark?
+
+A toy brand in India should only print final boxes showing the ISI mark once its BIS certification under the toy Quality Control Order is in place. Design and proof early, but hold the full box order until the paperwork is settled. This avoids reprinting or stickering over a whole run if details change.
+
+### How many retail boxes should a new toy brand order for launch?
+
+A new toy brand should order retail boxes per variant and size, covering the first production batch and early sales rather than a full year. Colours, characters and age bands multiply variants quickly. Check where the next quantity break falls on each product page before settling the number, and reorder once sales settle.
+
+### How can a baby product brand keep packaging costs down at launch?
+
+A baby product brand can keep launch packaging costs down by sharing one box size across several products and changing only the front artwork, choosing finishes with purpose instead of combining gloss, matte and foil, and printing warnings and instructions on cost-effective label and leaflet stock. Holding back marketing print until channels prove themselves also helps.

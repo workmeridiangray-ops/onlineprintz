@@ -61,3 +61,17 @@ Rules change on both sides. Confirm current requirements with the regulator, you
 Your in-gym print doesn't carry product labelling rules: membership cards, class schedules, posters, trainer business cards, referral flyers and challenge certificates. That's where you can be as bold as your brand allows.
 
 We print what your approved artwork shows and can leave space for required panels on labels and boxes. Every file is checked by a person before printing. For labels, pouches and gym print in India, order online with instant prices, and for larger or export runs, [request a quote](/quote).
+
+## Frequently asked questions
+
+### Does a gym selling its own protein powder need an FSSAI licence number on the tub?
+
+A gym selling its own protein powder in India is selling food, so the tub label needs the FSSAI logo and licence or registration number along with ingredients, nutrition information, the veg or non-veg symbol, allergens and date marking. Legal Metrology details such as MRP also apply to prepacked goods. Supplements can carry further rules, so confirm current requirements with a compliance advisor.
+
+### What do branded gym T-shirts need on their labels to be sold in the EU?
+
+Branded gym T-shirts sold in the EU need fibre composition labelling under Regulation (EU) No 1007/2011. As consumer products, they also need manufacturer details and a type, batch or serial identifier under the General Product Safety Regulation, plus an EU-based responsible economic operator if the maker is outside the EU. Check the current rules with an advisor before printing tags.
+
+### Do gym membership cards and class timetables have any labelling rules?
+
+Gym membership cards, class timetables, posters, trainer business cards, referral flyers and challenge certificates carry no product labelling rules. That makes in-gym print the place where you can be as bold as your brand allows. The rules start once you sell products such as protein, branded clothing or equipment.

@@ -79,3 +79,17 @@ One finish done well usually beats three on the same piece.
 Price sheets, floor plans and specifications are often scrutinised closely by buyers, and in India property marketing comes with its own regulatory requirements, including details that may need to appear on promotional material. Have your legal or compliance team approve every page before printing, because rules change. We print what your approved artwork shows. Our guide to [real estate marketing print](/blog/marketing-print-for-real-estate-and-architecture-businesses-what-works-and-what-to-skip) covers which pieces earn their cost.
 
 When the content is signed off, list your kits, quantities and launch dates, then send them through [/quote](/quote). For boxes we send a digital proof and dieline before printing, so you can check the fit with your real brochures.
+
+## Frequently asked questions
+
+### What finish works best on a property brochure folder handed out at site visits?
+
+Matte lamination is usually the best finish for a site visit brochure folder, because it resists fingerprints and site office dust and protects the cover through repeated handling. Gloss shows every scratch and glares under bright sales gallery lights. Print floor plans and price sheets as separate inserts so prices can change without reprinting the folder.
+
+### What goes inside a handover box for new homeowners?
+
+A handover box for new homeowners usually holds the keys, a welcome letter and a document wallet on a board insert, with warranty and maintenance information on durable paper. Many families keep the box for years to store sale deed copies and appliance manuals. A collapsible rigid box gives that keepsake quality while shipping and storing flat.
+
+### How can an architecture practice make its pitch pack feel crafted without overdoing it?
+
+An architecture pitch pack feels crafted when it uses uncoated, textured or kraft board with one quiet finish, such as blind embossing or a single foil colour on the practice name. One finish done well usually beats three on the same piece. Keep the pack light enough to post, because a heavy pack costs a lot to courier for a competition entry.

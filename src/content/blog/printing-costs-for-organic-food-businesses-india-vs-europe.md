@@ -69,3 +69,17 @@ Rules change, so confirm current requirements with the regulator or your complia
 Send both printers the same specification: size, material, finish, quantity per SKU and delivery address. Ask the European printer for a delivered price and ask us for an international quote, which includes shipping. Then add duty and broker fees. Our guide on [why printing is often cheaper in India, and when it isn't](/blog/why-printing-is-often-cheaper-in-india-and-when-it-isnt) explains the wider picture.
 
 Indian brands can check instant prices on [stand-up zip pouches](/products/custom-print-stand-up-zip-pouch) and labels online. European brands can send a full SKU list through our [international page](/international). We reply within one working day.
+
+## Frequently asked questions
+
+### Is printing organic food labels in India cheaper for a European brand?
+
+Printing organic food labels in India can be cheaper for a European brand when the products are core lines with stable artwork and decent volumes ordered well ahead. The saving shrinks for many small seasonal SKUs, because setup, freight, duty and broker fees weigh heavily on small runs. Compare landed cost against a delivered local quote before deciding.
+
+### Can an Indian exporter print EU labels for organic goods before shipping?
+
+An Indian exporter packing organic goods in India can often print EU-market labels in India too, because the labels travel with the goods and need no separate freight. The EU label must be right before packing, with all mandatory particulars under Regulation (EU) No 1169/2011 in a language easily understood where sold. Your importer or compliance advisor should approve the text.
+
+### Can I put the FSC logo on organic packaging because it looks natural?
+
+The FSC or PEFC logo can only go on organic packaging when the paper comes through a certified supply chain, known as chain of custody, not because the material looks natural. Organic certification marks also have their own rules, so confirm with your certification body first. A wrong claim can mean reprinting a whole run, which costs more than any saving.

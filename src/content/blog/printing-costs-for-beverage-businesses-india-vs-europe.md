@@ -76,3 +76,17 @@ Rules change, so confirm current requirements with your regulator or compliance 
 ## Next steps
 
 Indian drinks brands can see instant prices on our label range. European brands can send a full list of labels and packaging through our [international page](/international) for one quote with shipping included.
+
+## Frequently asked questions
+
+### Is it worth a European drinks brand printing bottle labels in India?
+
+Bottle labels for core flavours are the strongest candidate for printing in India, because they are light, dense, ordered in large numbers and rarely change design. Seasonal flavour labels in small runs are usually cheaper and simpler to print locally, since freight and fees do not shrink in proportion and each run waits weeks in transit.
+
+### What label material should I use on chilled juice bottles?
+
+Chilled drinks need a label that will not wrinkle or peel when the bottle sweats in a fridge, so water and oil proof labels or premium vinyl suit them better than plain paper. Glass bottles also need an adhesive matched to the surface and to conditions such as ice buckets or pasteurising. Mention these conditions to your printer before approving a proof.
+
+### Should a European beverage brand import printed shipping cartons from India?
+
+Printed shipping cartons are bulky for their value, so a European drinks brand usually finds local supply cheaper once freight is counted. Folding gift cartons that ship flat can make sense from India if the design is fixed and ordered well ahead of the season. Branded tape and labels on plain cartons are another option that travels easily.

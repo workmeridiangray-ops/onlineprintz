@@ -93,3 +93,17 @@ On a tiny bottle, all of that won't fit on the front. Ask your advisor how to sp
 - Keep a spare stock of base labels for small-batch scents
 
 Browse our [stickers and labels range](/products?category=stickers-labels), or [request a quote](/quote) for gift boxes with custom inserts.
+
+## Frequently asked questions
+
+### What labels work on small attar roll-on bottles?
+
+Small attar roll-on bottles suit narrow roll-on labels in an oil-resistant or laminated material, because attars are oil-based and an ordinary paper label turns blotchy within days. Keep the front to the brand and scent name, and use a small base sticker for the batch so the front stays clean.
+
+### Are perfumes and attars treated as cosmetics for labelling in India?
+
+Perfumes and attars sold in India generally fall under cosmetics regulation, so the Drugs and Cosmetics Act and the Cosmetics Rules, 2020 ask for details such as manufacturer, licence number, batch, dates and ingredients. As prepacked goods they also carry Legal Metrology declarations, so ask your advisor how to split this information between the bottle and its box.
+
+### How do I get a perfume box that fits my bottle exactly?
+
+A perfume box that fits exactly starts with the exact dimensions of a sample bottle, including the cap, so the box and insert can be made to hold it upright without rattling. Every Online Printz box comes with a digital proof or dieline, so you can check the fit against your actual bottle before the full run is printed.

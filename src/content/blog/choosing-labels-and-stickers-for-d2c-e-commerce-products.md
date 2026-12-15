@@ -63,3 +63,17 @@ We print what your approved artwork shows. Every file is checked by a person bef
 ## Where to start
 
 A typical D2C starter set is [product labels](/products/product-labels), [void tamper-proof labels](/products/void-tamper-proof-label) and [courier poly bags with POD](/products/custom-courier-poly-bags-with-pod). For packaging rules across markets, read [D2C e-commerce packaging and labelling rules, India vs EU](/blog/d2c-e-commerce-packaging-and-labelling-rules-india-vs-eu-compared). Browse all [stickers and labels](/products?category=stickers-labels), or [request a quote](/quote) for larger runs.
+
+## Frequently asked questions
+
+### Which stickers does a new D2C brand actually need for its parcels?
+
+A new D2C brand needs three kinds of sticker for its parcels: clear SKU or variant labels for the warehouse, tough address and handling labels for the courier, and branded seals or thank-you stickers for the customer. Each reader needs something different, so one sticker rarely does all three jobs well. Product labels carry the required declarations on top of these.
+
+### Do D2C products sold on marketplaces need GS1 barcodes?
+
+D2C products sold on marketplaces or planned for retail need a separate barcode for each variant, and retail barcodes need a GS1 company prefix from GS1 India. Internal SKU stickers can use your own codes, but anything a retailer scans should follow GS1. Keep one master spreadsheet of SKU codes so sticker text always matches your inventory system.
+
+### How can I show a customer that their parcel was not opened in transit?
+
+A void label or edge seal placed across the opening of a parcel shows whether it was opened before it reached the customer. These tamper-evident seals matter most for high-value products, where disputes about missing items are more likely. Use water-resistant stock for anything on the outside of the parcel, because a paper label can run in the monsoon.

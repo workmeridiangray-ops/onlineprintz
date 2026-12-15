@@ -74,3 +74,17 @@ Submission deadlines tend to cluster, and so do binding orders. Build in time fo
 ## Printing your thesis or report with us
 
 Send a single PDF with all pages in order, at A4 trim size, with fonts embedded. Every file is checked by a person before printing, which catches blank pages and missing fonts, but cannot check your content against your university's rules. Browse [documents printing](/products?category=documents) for reports and the [books category](/products?category=books) for bound formats, or [request a quote](/quote) with your page count, binding type, number of copies and cover wording.
+
+## Frequently asked questions
+
+### Does my PhD thesis need hard binding in India?
+
+Whether a PhD thesis needs hard binding is decided by your university, not the printer, although many Indian institutions ask for hard case binding for final PhD and master's submissions. Cover colour, lettering, margins and the number of copies can differ between departments. Check your own handbook, or ask your supervisor or department office.
+
+### How do I stop thesis text disappearing into the binding?
+
+Stop thesis text disappearing into the binding by setting a wider inner margin, because a hard-bound or glued thesis does not open fully flat. If you print double-sided, use mirrored margins so the wider margin swaps sides on alternate pages. Check the PDF page by page, especially tables and figures near the edge.
+
+### Is spiral binding acceptable for a college project report?
+
+Spiral or wire binding is commonly used for drafts, review copies and lab manuals, while soft binding often suits project reports and internship reports, but your institution's format guide has the final word. Spiral pages lie flat, though the punched holes eat into the margin, so keep the same wide inner margin.

@@ -68,3 +68,17 @@ On plastic, remember that India's Plastic Waste Management Rules place Extended 
 ## Next steps
 
 Order a few material samples and fill them with your own product before committing. When you are ready, ask for a dieline and quote through [our quote form](/quote). Every file is checked by a person before printing, and boxes come with a digital proof.
+
+## Frequently asked questions
+
+### Is kraft paper the best packaging for an organic food brand?
+
+Kraft is the usual choice for organic food packaging because it looks unbleached and earthy and hides small scuffs, but it is not automatically greener than white board. Kraft absorbs ink, so bright colours print deeper and duller and fine text can lose sharpness. If your brand relies on a precise colour, white board with a natural finish or a printed white panel on kraft may suit better.
+
+### What packaging keeps organic rice, millets and pulses fresh?
+
+Organic grains and pulses are mainly at risk from moisture, insects and crushing, so a stand-up pouch with a zip is the common format, with outer cartons used for gifting. The inner layers of the pouch decide shelf life, so ask about the barrier your product needs. Fill a sample with your own product and leave it on a shelf through a humid month before committing.
+
+### Can I print eco-friendly or FSC claims on my organic food packaging?
+
+Only print claims such as eco-friendly, compostable or an FSC or PEFC logo if you can prove them. FSC and PEFC logos need a certified chain of custody, and the organic logo needs certification of the product itself. Plastic pouches also fall under India's Plastic Waste Management Rules, so confirm your obligations and claim wording with a compliance advisor, since rules change.

@@ -102,3 +102,17 @@ Corners are the weak spot. Choose mailers that fit snugly so the book can't slid
 ## Get started
 
 Most promotional items have instant prices and quantity breaks online for delivery in India. For book printing with specific page counts, paper or binding, send the details through our [quote request form](/quote) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### What should a self-published author print for a book launch?
+
+For a book launch, a self-published author typically prints posters for the venue, a roll-up standee with the cover and author photo, table cards with prices, signed-copy stickers and bookmarks. Bookmarks are the classic choice because readers keep them. Keep every piece in one visual style that matches the cover.
+
+### Why should I finalise a book's interior before designing the cover?
+
+A book's interior should be finalised before the cover because the spine width depends on the page count and paper. If pages change after the cover is designed, the spine will no longer fit. Also get your ISBN from the national ISBN agency first, as the back cover barcode is usually built from it.
+
+### How should publishers post review copies so books arrive undamaged?
+
+Publishers should post review copies in padded or kraft mailer envelopes sized to fit the book snugly, because corners are the weak spot and a loose book slides and dents. Add address labels for batches, a printed letter or card for reviewers and branded tape or seals for bundles.

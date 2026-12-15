@@ -82,3 +82,18 @@ For businesses with many locations or a steady flow of print, our [business page
 ## Reorder now
 
 Browse [all products](/products) and use instant online prices for delivery across India, or [request a quote](/quote) for anything custom. Every file is checked by a person before printing, and orders ship from Kolkata with tracked delivery.
+
+
+## Frequently asked questions
+
+### How do I work out when to reorder printed labels or cup sleeves?
+
+The reorder point for printed items is what you use per week multiplied by the weeks until new stock arrives, plus a safety buffer. Count your own proof approval time along with production and delivery. Mark the reorder point on the carton or shelf itself, for example with a strip of tape in a stack of boxes, so nobody misses it.
+
+### What should I check before reprinting a label from last year's file?
+
+Before reprinting a label, check that the address, phone, email, GSTIN, MRP, net quantity, regulatory details, logo and brand colours are all still current. An old MRP or licence number means a costly reprint. If anything has changed, treat it as a new artwork version, upload it to be checked again and update your reorder sheet.
+
+### Should I order a bigger quantity to reach the next bulk discount?
+
+A bigger print quantity is worth it when the next quantity break costs little more in total and pushes your next reorder further away. It is not worth it if you cannot store the stock or the design is likely to change within a few months. In that case, order only enough for the period the label or box will stay valid.

@@ -83,3 +83,21 @@ Goods sold prepacked to consumers in India carry the Legal Metrology declaration
 ## Next steps
 
 For regular supply of labels, cartons and documents across one or several plants, [talk to us about business orders](/business). You can also order standard labels online with instant prices and every file checked by a person before printing.
+
+## Frequently asked questions
+
+### How can a factory stop pickers shipping the wrong part because labels look alike?
+
+Look-alike part labels are easiest to fix by making the part number and size the largest text, adding a colour band or icon for each product family and placing the barcode where a scanner can reach it without moving the carton. Keep descriptions short, since the label is not a catalogue.
+
+### What labels stay on oily castings and powder-coated panels?
+
+Industrial high-adhesive labels are designed for difficult surfaces such as oily castings, powder-coated panels, cold store cartons and rough corrugated board, where a standard paper label often falls off. Test the label on your actual parts and cartons, in the conditions they will face, before ordering in volume.
+
+### How often should a manufacturer reprint product manuals?
+
+Product manuals are better printed in smaller batches than a whole year's stock at once, because specifications change and old manuals stay in circulation. Add a revision number and date to every page so everyone can see which version they hold. A short quick-start card plus a fuller manual often serves dealers, installers and end users better than one thick booklet.
+
+### How does a manufacturer get a GST invoice for printed labels and documents?
+
+Manufacturers get a GST invoice for printing by adding their GSTIN when they order, which gives a tax invoice that supports input tax credit. Online Printz issues an invoice with every order and a GST invoice when a GSTIN is added. Without the GSTIN, you may receive an ordinary invoice instead.

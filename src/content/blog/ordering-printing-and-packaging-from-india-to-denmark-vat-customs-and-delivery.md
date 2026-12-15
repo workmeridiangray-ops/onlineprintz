@@ -78,3 +78,17 @@ On delivery day, your carrier or broker handles the customs declaration with Dan
 - Request a quote and approve proofs carefully
 
 Popular first orders from webshops include [full print corrugated mailer boxes](/products/full-print-corrugated-mailer-box), [transparent printed tape](/products/transparent-printed-tape) and [hang tags](/products/hang-tags). Browse the full [bulk and B2B range](/products?category=b2b-bulk) to plan your list, then send it through the [international quote form](/international).
+
+## Frequently asked questions
+
+### Do I pay import VAT on printing shipped from India to Denmark?
+
+Import VAT applies to printing and packaging shipped from India to Denmark regardless of value, and it is usually reclaimable if your business is VAT-registered. Customs duty depends on the TARIC tariff for each item's HS code. Your carrier or broker handles the declaration with Danish customs, so have your EORI and VAT details ready.
+
+### Does product packaging sold in Denmark need to be in Danish?
+
+Product packaging sold in Denmark usually needs its label information in Danish, because EU consumer information rules require a language easily understood where the product is sold. If you also sell in Sweden or Norway, a shared Nordic pack with several languages can work, so plan panel space early and check æ, ø and å on every proof.
+
+### Which print jobs should a Danish webshop order from India?
+
+A Danish webshop should order print from India for items it reorders regularly in mid-to-large runs that are not needed next week, such as mailer boxes, branded tape, product labels, hang tags and catalogues. Short, urgent or very small runs are better printed locally, because shipping, duty and import VAT can outweigh any saving.

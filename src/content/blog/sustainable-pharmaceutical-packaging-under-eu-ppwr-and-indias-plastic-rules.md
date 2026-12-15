@@ -72,3 +72,17 @@ We print cartons, labels, leaflets and shippers to the artwork you approve, prov
 ## Next steps
 
 For the coding side of pharma packs, read our guide to [Braille and serialisation on pharma packaging in the EU and India](/blog/braille-and-serialisation-on-pharma-packaging-eu-vs-india). Exporters can send carton specs and volumes through our [international page](/international) for a quote that includes shipping.
+
+## Frequently asked questions
+
+### Can a pharma company make its medicine cartons smaller to meet EU packaging rules?
+
+A pharma company can often right-size secondary cartons to the strip count, since a blister strip in a carton twice its size wastes board and freight. Any smaller carton must still fit the DataMatrix code, the anti-tampering device and the Braille product name that EU medicine packs carry. Bring your regulatory team into the redesign from the first sketch.
+
+### Does EPR apply to a pharma brand whose cartons are mostly paper?
+
+A pharma brand owner in India with mostly paper cartons may still have Extended Producer Responsibility duties, because blister foils, bottles, pouches and shrink wrap can count as plastic packaging. Brand owners register on the CPCB portal under the Plastic Waste Management Rules. Requirements are revised from time to time, so confirm the current position with a compliance advisor.
+
+### Is gloss lamination necessary on medicine cartons?
+
+Full gloss lamination on a medicine carton that sits in a pharmacy drawer adds plastic film for little benefit, so varnish or no coating on plain board is often enough. Check scuff resistance in transit before switching. Leave a clear, uncoated zone for the codes applied on your packing line.

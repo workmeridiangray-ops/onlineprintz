@@ -78,3 +78,18 @@ If most of your answers point to uncertain demand and changing text, keep runs s
 ## Printing your books with Online Printz
 
 You can browse [book printing options](/products?category=books) and see the minimum order quantity and quantity breaks on each product page, with instant prices for delivery in India. Every file is checked by a person before it goes to print, and you get an invoice with every order, or a GST invoice when you add your GSTIN. For a larger run, a special binding or extras such as [custom bookmarks](/products/custom-bookmarks) for launch copies, [request a quote](/quote) and we'll reply within one working day.
+
+
+## Frequently asked questions
+
+### Is print-on-demand cheaper than a bulk run for a self-published book?
+
+Print-on-demand almost always costs more per copy than a bulk run, but it asks for almost nothing up front and leaves no unsold stock. A bulk run spreads setup across every copy, so each book costs less, in exchange for paying for the whole run before you sell anything. Which works out cheaper depends on how many copies you can honestly expect to sell, and how quickly.
+
+### How do I find the break-even between print-on-demand and a bulk book run?
+
+The break-even is the number of copies at which a bulk run's lower per-copy price pays back the money tied up in stock. Compare the bulk run's total cost with the print-on-demand price multiplied by the copies you expect to sell. Above the break-even quantity bulk wins and below it print-on-demand wins, so run the sum with real quotes for both.
+
+### Should a coaching centre use print-on-demand or a bulk run for workbooks?
+
+A school, coaching centre or training institute usually suits a bulk run sized to enrolment, because it knows its headcount before printing. Course workbooks, staff manuals and annual reports fall into the same group, since the quantity is known in advance. Print-on-demand suits titles with uncertain demand or text that is likely to change before the next edition.

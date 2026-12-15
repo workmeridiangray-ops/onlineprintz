@@ -94,3 +94,17 @@ Curved bottles add another factor. A thick, stiff label on a narrow roll-on bott
 - Check them again after a week.
 
 If something fails, tell us the surface, the conditions and how the label was applied when you [request a quote](/quote). Browse the full [stickers and labels range](/products?category=stickers-labels) to compare face materials.
+
+## Frequently asked questions
+
+### What adhesive should I use for labels on frozen food packs?
+
+Frozen food packs need a freezer-grade adhesive, because ordinary adhesives turn brittle and lose grip at freezer temperatures and struggle to bond on cold, frosty surfaces. When ordering, say whether labels go on before freezing or onto already-frozen packs, since those are different problems. A moisture-resistant face also helps where condensation forms.
+
+### What is the difference between removable and repositionable labels?
+
+A removable label is designed to peel off cleanly without tearing or leaving much residue, within a sensible time window, but it may not stick well a second time. A repositionable label is meant to be lifted and placed again. Removable adhesive suits price stickers on gifts and temporary promotional stickers.
+
+### Why does my label peel off an hour after I apply it?
+
+A label that seems loose an hour after application may simply not have reached full strength, because permanent adhesive builds grip over a day or so. Labels also fail when applied cold or damp, on curved, textured or oily surfaces, or when handled too soon. Test on your real container and check again after a full day.

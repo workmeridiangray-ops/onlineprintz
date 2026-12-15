@@ -69,3 +69,18 @@ In much of India, wedding work clusters around auspicious dates and the cooler m
 ## Where to go from here
 
 For a full list of what a wedding or event business typically prints, from client stationery to event signage, see [what every wedding and event business needs to print](/blog/what-every-wedding-and-event-business-needs-to-print-a-complete-checklist). If you need print for several weddings at once or a recurring supply across a team, [talk to us about business orders](/business).
+
+
+## Frequently asked questions
+
+### What kind of business card should a wedding planner use?
+
+A wedding planner or decorator should use a business card that feels considered, such as a velvet touch card or a card with a single foil detail, because families judge your taste at the first meeting. A thin, glossy card from a quick print shop can undermine a pitch for a luxury wedding. Pair it with a printed portfolio and proposals on your own letterhead.
+
+### What should a wedding vendor print for a bridal expo?
+
+A wedding vendor at a bridal expo needs one strong roll-up standee readable from across the aisle, a small take-away card with contact details and a QR code to the portfolio, and a simple enquiry form on a clipboard. Skip thick brochures handed to every passer-by and separate flyers for each service. Have everything ready well before the wedding season starts.
+
+### How can wedding vendors use print to get more referrals?
+
+Wedding vendors get more referrals by sending a handwritten thank-you card after the event and giving the family a few referral cards to pass to friends who are getting married. Gift vouchers for anniversary shoots or future décor encourage repeat business. The period just after a wedding is when families are happiest with you, so keep these cards topped up all year.

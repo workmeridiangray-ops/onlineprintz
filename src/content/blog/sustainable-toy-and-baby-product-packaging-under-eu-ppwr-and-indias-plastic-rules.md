@@ -66,3 +66,17 @@ If you export, think about the shipping carton too. A strong outer carton, paper
 ## Next steps
 
 Read our [toy and baby product labelling rules comparison](/blog/toy-and-baby-product-packaging-and-labelling-rules-india-vs-eu-compared) for the label content side. European buyers and Indian exporters can send pack sizes and quantities through [/international](/international) for a quote with shipping included.
+
+## Frequently asked questions
+
+### How can a toy box show the toy without a plastic window?
+
+A toy box can show the toy without a plastic window by using a cut-out with no film or, more often, a good product photo printed at true size on the front. When the window goes, the printed photo becomes your shop window, so accurate colours and scale matter. Board inserts with slots can also replace twist ties.
+
+### Where should safety warnings go on eco-friendly toy packaging?
+
+Safety warnings on eco-friendly toy packaging should sit in a fixed panel kept in the same position across the whole range, printed in solid, high-contrast colours rather than foil or busy patterns. For loose items like soft toys, a sturdy hang tag carries the warnings and marks. Confirm the required wording with your compliance advisor.
+
+### Can a toy exported from India carry both the ISI mark and CE marking?
+
+A toy pack can need both, because toys sold in India require BIS certification and the ISI mark, while toys sold in the EU need CE marking and safety warnings under the Toy Safety Directive, plus space for the EU operator's details. Plan the pack layout for both markets, and confirm current requirements with your advisor or importer.

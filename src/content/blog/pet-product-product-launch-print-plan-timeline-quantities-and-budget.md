@@ -75,3 +75,17 @@ Run through a short checklist for each track:
 - Tags attached and tested on the actual collar or toy
 
 If you plan to sell abroad later, our guide to [pet product labelling in India and the EU](/blog/pet-product-packaging-and-labelling-rules-india-vs-eu-compared) is a helpful read. When your list is ready, send it to the [quote page](/quote) and we will reply within one working day. We print what your approved artwork shows and can leave space for required panels.
+
+## Frequently asked questions
+
+### Why do pet treat labels take longer to finalise than collar tags?
+
+Pet treat labels take longer than collar tags because animal food labelling has specific requirements that vary by product type, so the label content needs a compliance review before artwork starts. Hang tags for collars and toys can be designed later and still finish early. Rules for pet food in India differ from human food rules, so take specialist advice.
+
+### Should a new pet treat brand use printed pouches or plain pouches with labels?
+
+A new pet treat brand is often better starting with plain kraft pouches and a product label per flavour, because treat flavours change as you learn what pets like. Once a bestseller is clear, it can move to a fully printed pouch. Keep the first run of edible packaging modest, at one production batch plus a spoilage margin.
+
+### What display print helps a pet brand get noticed in pet shops?
+
+Pet brands get noticed in pet shops with danglers or shelf talkers carrying one clear message, a small counter stand or tent card with treat samples, and flyers with a discount code for the shop's customers. Ask the owner before adding stickers to the shop's bags. Simple, sturdy display print works best on crowded shelves.

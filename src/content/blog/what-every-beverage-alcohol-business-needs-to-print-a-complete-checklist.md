@@ -91,3 +91,17 @@ Tick off each line, then group the remaining items into one order where you can,
 ## Next steps
 
 For the questions to put to your advisor, read our comparison of [beverage alcohol labelling rules in India and the EU](/blog/beverage-alcohol-packaging-and-labelling-rules-india-vs-eu-compared). We print what your approved artwork shows, and every file is checked by a person before printing. Send your checklist through [/quote](/quote).
+
+## Frequently asked questions
+
+### Can a craft brewery use the same beer label in every Indian state?
+
+A craft brewery may not be able to use one label everywhere in India, because alcohol is controlled at more than one level of government and label approval may be needed in each state where you sell. A label accepted in one state may need changes for another. Work with a specialist advisor and get written confirmation of the content for each state before the full print run.
+
+### What should a taproom print for its tables and bar?
+
+A taproom typically needs menus, tent cards for specials and food pairings, branded disposable coasters, tasting flight cards, staff training cards behind the bar, and house rules cards with responsible drinking messages. Loyalty or refill cards and gift vouchers for tours and tastings are useful where they are allowed.
+
+### How early should a distillery or winery order labels before launch?
+
+Start six to eight weeks before launch by confirming label content with your advisor, designing the label, sorting barcodes and testing trial labels on real bottles. Order the full label run, cases and gift boxes about four weeks out, and taproom menus, coasters and sell sheets about two weeks out. Recheck the rules before each reorder.

@@ -69,3 +69,18 @@ Plenty of brands split the job. They print the main brand labels in volume in In
 ## Compare for yourself
 
 Look through our [stickers and labels range](/products?category=stickers-labels), including [bottle and jar labels](/products/bottle-and-jar-labels) and [foil stickers](/products/foil-stickers), to see what's available. European buyers can then send a brief through our [international page](/international) for a quote with shipping included, and compare it line by line with a local price.
+
+
+## Frequently asked questions
+
+### Are product labels cheaper to print in India than in Europe?
+
+Product labels are often cheaper to print in India for steady, mid-sized to large runs you can plan ahead, because labour and setup costs tend to be lower and labels are light and dense to ship. Small, urgent or constantly changing runs usually suit a European printer. Compare both suppliers on the same material, finish and quantities, then add shipping, duty and import VAT.
+
+### Will labels printed in India match the quality of European labels?
+
+Label quality depends far more on the specification you give than on the country of print. Name the face material and finish, describe the surface and conditions, give brand colours and approve a proof carefully. At Online Printz every file is checked by a person before printing, which catches problems such as low-resolution images and text too close to the cut.
+
+### Can I print labels in India and add batch numbers and dates locally?
+
+Many brands print their main labels in volume in India with a space left for the date or batch, then add that variable information locally with a small sticker, stamp or on-site printer. The decorative label comes from the cheaper route while the changing details stay flexible. It suits products whose dates or batch numbers change too often for international reprints.

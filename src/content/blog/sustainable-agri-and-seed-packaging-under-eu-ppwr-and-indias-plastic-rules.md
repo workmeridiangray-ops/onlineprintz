@@ -59,3 +59,17 @@ Avoid vague claims like "eco-friendly pack" unless every part qualifies, and onl
 ## Next steps
 
 For the labelling side, read our [agri and seed packaging and labelling rules comparison](/blog/agri-and-seed-packaging-and-labelling-rules-india-vs-eu-compared). Exporters and European buyers can send their pack list through [/international](/international) for a quote with shipping included.
+
+## Frequently asked questions
+
+### Can seed packets be made plastic-free without hurting germination?
+
+Seed packets can usually cut plastic by keeping a barrier inner sachet for moisture and replacing the plastic outer with a printed paper envelope or card wallet. The paper carries the brand, sowing guide and required details. Always test germination after a storage trial before switching a whole range, because a pack that spoils seed is not sustainable.
+
+### Does EPR apply to seed brands that sell in laminated pouches in India?
+
+Extended Producer Responsibility under India's Plastic Waste Management Rules is likely to be relevant to seed and agri brands selling in laminated pouches and poly bags, since producers, importers and brand owners register on the CPCB portal. Seeds and fertilisers also have separate labelling rules, so ask an agri compliance advisor to confirm both sets for your products.
+
+### Can dry fertiliser or compost be sold in paper bags?
+
+Dry fertiliser and compost in smaller packs that stay dry in storage can often be trialled in printed paper bags with strong handles, especially for retail garden centres. Products that need leak-proof or strong moisture protection may still need barrier packaging. Test product quality after a storage trial before changing the whole range.

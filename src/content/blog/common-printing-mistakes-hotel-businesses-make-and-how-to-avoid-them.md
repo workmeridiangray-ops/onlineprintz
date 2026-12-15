@@ -73,3 +73,17 @@ The easiest way to find your own mistakes is to walk the guest's route through t
 ## Next steps
 
 Our [key card paper sleeves](/products/key-card-paper-sleeves), [door hangers](/products/door-hangers) and [disposable coasters](/products/disposable-coasters) are common starting points for hotels. For materials that cope with humidity and handling, read [best materials and finishes for hotel packaging](/blog/best-materials-and-finishes-for-hotel-packaging). For group or multi-property orders, contact our [business team](/business).
+
+## Frequently asked questions
+
+### What should a hotel print on its key card sleeves?
+
+A hotel's key card sleeves should carry only details that do not change, such as the logo, a room number box, the address, the phone number and a QR code that leads to a page you can edit. Wi-Fi passwords, breakfast timings and offers belong on a separate welcome card printed in shorter runs. Use a stiffer board so sleeves don't crease in a pocket.
+
+### Which labels last on shampoo and body wash bottles in hotel bathrooms?
+
+Water-resistant film labels with an adhesive suited to the bottle material last on hotel shampoo, body wash and lotion bottles, while plain paper clouds, wrinkles and peels in steam within a week. Test one labelled bottle in a running shower before ordering for every room. If you refill bottles, choose a label that survives regular wiping.
+
+### How can a hotel restaurant avoid reprinting its whole menu every time prices change?
+
+A hotel restaurant can avoid full menu reprints by printing the fixed core on a single-leaf foam board or card menu and putting specials, seasonal dishes and changing items on separate inserts or tent cards. Reprinting one sheet costs far less than a laminated menu book. Branded coasters and placemats then finish the table without frequent changes.

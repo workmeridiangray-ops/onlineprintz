@@ -74,3 +74,17 @@ Our guide to [paper weights and GSM](/blog/paper-weights-explained-what-gsm-mean
 ## Next steps
 
 For a full list of what a stationery or gift shop prints, see our [stationery and gift shop print checklist](/blog/what-every-stationery-and-gift-shop-business-needs-to-print-a-complete-checklist). For mixed orders of bags, boxes and header cards, send your sizes through [/quote](/quote).
+
+## Frequently asked questions
+
+### What is the best way to package washi tapes and sticker sheets for a peg display?
+
+Washi tapes, sticker sheets and other small stationery pack well in a clear or frosted zipper bag with a folded header card stapled across the top. The bag protects the item, the frosted surface hides fingerprints, and the header card carries your brand, price and a peg hole. Choose a card stiff enough not to droop on the peg.
+
+### Which finish should a gift shop choose for journals and gift boxes?
+
+Soft touch lamination with a small foil logo suits premium journals, planners and gift boxes, though it can mark when rubbed repeatedly, so keep display copies to a minimum. Matt lamination hides fingerprints and gives a calm look, while gloss brightens colours but shows glare under shop lights. Uncoated or kraft finishes feel natural but pick up dirt.
+
+### How can a gift shop give its packaging a Diwali look without wasting stock?
+
+A gift shop can refresh packaging for Diwali, Rakhi or Christmas by keeping its core boxes and bags constant and changing only small, inexpensive elements such as seal stickers, tags, ribbon colours and a seasonal header card. That gives a festive look without leftover printed boxes after the season. A gold or kraft seal sticker works with almost any wrap, which keeps stock simple.

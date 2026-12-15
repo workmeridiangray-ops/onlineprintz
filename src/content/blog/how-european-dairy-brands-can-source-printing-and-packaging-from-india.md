@@ -72,3 +72,17 @@ Our international quotes include shipping. Business imports into the EU normally
 Start with one label family or one sleeve design, plus a seasonal gift carton if timing allows. Test materials in real conditions, confirm the landed cost, and grow from there.
 
 For sleeves around pots and tubs, look at [food box sleeves](/products/food-box-sleeves-f-and-b). Then send your list through [international orders](/international). We reply within one working day with a quote that includes shipping, and a person checks every file before printing.
+
+## Frequently asked questions
+
+### Can a European cheese brand buy its yoghurt pots and cheese wraps from India?
+
+A European dairy brand is usually better keeping primary packaging such as yoghurt pots, cheese wraps and butter papers with a specialist close to its dairy, because these bring food-contact requirements and must fit filling machines. The print that travels well from India is secondary: labels, pot sleeves, gift cartons, shipping boxes and recipe cards. Confirm suitability with your compliance advisor and equipment supplier.
+
+### Will printed labels stay stuck on cheese and butter in the fridge?
+
+Labels on chilled dairy stay put when they use a moisture-resistant face material and an adhesive suited to condensation, or a freezer-grade adhesive for frozen products. Tell your supplier where the label will live and whether the pack is already cold when labelled. Order a small quantity and test it in your own fridges for a couple of weeks first.
+
+### When should a dairy brand order Christmas gift boxes for cheese from India?
+
+A dairy brand should order Christmas cheese gift cartons well before the festive season, because that is usually its peak for gift packaging and the stock has to cover production, transit and customs. Gift cartons ship well from India when they travel flat. International quotes from Online Printz include shipping, so you can compare the landed cost with local supply.

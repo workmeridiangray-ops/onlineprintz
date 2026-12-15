@@ -85,3 +85,17 @@ If you're publishing in India, the import costs vanish and the maths is simpler.
 ## Get a quote
 
 European publishers can send their spec and reprint plans through the [international quote form](/international), with shipping included in the quote. Publishers and authors in India can [request a quote](/quote) for custom book specs. We reply within one working day.
+
+## Frequently asked questions
+
+### Is it cheaper for a European publisher to print books in India?
+
+Printing books in India can lower the unit print cost for a European publisher, especially for reprints, backlist titles and illustrated books in mid-to-large runs. It only lowers the cost per copy sold if you are confident of selling most of the run, because unsold copies, storage, shipping, duty and import VAT all add to the true cost. Launch runs and urgent stock usually suit local printers.
+
+### What affects the price of printing a book the most?
+
+Page count is the largest single factor in the price of printing a book, followed by trim size, paper weight in GSM, a black or full-colour interior, binding style and cover finishes. Paper weight also drives shipping weight. Lock these choices down before requesting quotes, so every supplier prices the same book.
+
+### Should bookmarks and posters be added to a book order from India?
+
+Bookmarks, posters, flyers and review-copy mailers are worth adding to a larger book order from India, because they are light and share the fixed costs of shipping and clearance. Ordered alone in small quantities for delivery to Europe, they are usually better printed locally. Confirm duty and VAT treatment with your customs broker, as it can differ by product and country.

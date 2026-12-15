@@ -67,3 +67,17 @@ Pet brands often have many small variants: three sizes of collar in five colours
 ## Next steps
 
 Read our comparison of [pet product packaging and labelling rules in India and the EU](/blog/pet-product-packaging-and-labelling-rules-india-vs-eu-compared) for the regulatory detail. When you know your sizes and materials, order labels online with instant prices, or send your full range through [our quote form](/quote) for pouches and custom tags.
+
+## Frequently asked questions
+
+### Why do labels on my dog treat pouches go see-through after a few weeks?
+
+Oily treats such as jerky, fatty biscuits and fish-based chews gradually mark plain paper labels as grease seeps through. Use an oil-resistant label stock, or a film label for particularly greasy treats. Test the label on a filled pouch and leave it for a couple of weeks to see whether any oil comes through before ordering in bulk.
+
+### How should I label collars, leashes and pet toys that have no flat surface?
+
+Accessories with no flat surface, such as collars, leashes, beds and toys, are best labelled with sturdy hang tags on a string or loop, which give space for size guidance, materials and care. For toys, attach the tag to the packaging rather than the toy itself, so a pet cannot chew it off and swallow it at home.
+
+### What should a pet product label make obvious on the shelf?
+
+A pet product label should make three things visible from a distance: the animal it is for, the life stage or size, and the flavour or variant. A consistent colour system across the range helps owners choose quickly and helps shop staff spot gaps when reordering. Pet food and pet health products also have their own rules, so confirm label content with a compliance advisor.

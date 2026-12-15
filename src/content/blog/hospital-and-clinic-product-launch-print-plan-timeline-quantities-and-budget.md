@@ -87,3 +87,17 @@ Fund the operational kit fully before spending on promotion. Patients forgive a 
 ## Next steps
 
 Every file is checked by a person before printing, and a GST invoice is provided when you add your GSTIN. Send your full list of forms, signage and promotional items through [/quote](/quote), and we'll reply within one working day.
+
+## Frequently asked questions
+
+### How far ahead should a clinic plan print for a new department?
+
+A hospital or clinic should plan print for a new department around five to six weeks ahead, confirming doctor names, timings and service details before anything is printed. Design patient forms first, as they need the most review, then signage, then promotion. Approve proofs and order the operational kit about three weeks before launch.
+
+### How many patient forms should a new hospital service order at first?
+
+Estimate patient forms by multiplying daily patient numbers for the new service by the pages each patient uses and the weeks until your next reorder, then start modest. Forms often change in the first month as staff find better wording. Appointment cards and report envelopes can be ordered to last two to three months.
+
+### Should a clinic spend more on forms or on flyers for a launch?
+
+A clinic should fully fund the operational kit, meaning forms, pads, letterheads, appointment cards and signage, before spending on promotional flyers. Patients forgive a plain flyer, but not a missing or wrong consent form, which causes problems at every visit. Have promotional wording reviewed by your legal or compliance advisor before approving the proof.

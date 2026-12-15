@@ -73,3 +73,17 @@ We print what your approved artwork shows and can leave space for required panel
 ## Next steps
 
 Order menus, vouchers and labels online with instant prices for delivery in India, with every file checked by a person before printing. For own-label packaging runs or delivery to a European salon group, [request a quote](/quote).
+
+## Frequently asked questions
+
+### Do salon price menus and gift vouchers have to follow cosmetic labelling rules?
+
+Salon price menus, appointment cards and gift vouchers are service print, so cosmetic labelling rules do not govern them, though ordinary consumer and advertising law still applies to what they say. Number each gift voucher, keep a register and consider a foil or holographic element if forgery is a concern. Own-label retail products are a different matter.
+
+### What does a salon need before selling its own-label hair oil in the EU?
+
+A salon selling own-label hair oil or other cosmetics in the EU needs an EU responsible person and a notification on the CPNP portal before sale under Regulation (EC) No 1223/2009. Labels must show the responsible person's details, nominal content, durability date or period-after-opening symbol, precautions, batch, function if not obvious and INCI ingredients. Confirm requirements with a compliance advisor.
+
+### How do I fit a full ingredient list on a small spa roll-on bottle?
+
+A small spa roll-on or dropper bottle often lacks room for a full ingredient list, so a fold-out or peel-back label, or an outer carton, can carry it. Use oil and water resistant labels for massage and hair oils. Printing the brand label once and adding batch and dates with a small sticker also helps for small production lots.

@@ -73,3 +73,17 @@ Regulations change. Always confirm current requirements with FSSAI, the relevant
 ## Start your labels
 
 Browse our [stickers and labels range](/products?category=stickers-labels) for food and drink label options, or read our [artwork guidelines](/artwork-guidelines) before you finalise files. Exporting to Europe? Send your label specs through the [international quote form](/international).
+
+## Frequently asked questions
+
+### Can one food label carry allergen information for both India and the EU?
+
+One label rarely works for both India and the EU, because the two systems place allergen information differently. An FSSAI label carries a separate allergen declaration, while EU rules under Regulation (EU) No 1169/2011 require allergens to be emphasised inside the ingredients list. Most exporters rearrange the label for Europe and confirm the wording with a food compliance advisor.
+
+### How big does allergen text need to be on food sold in Europe?
+
+Food labels sold in the EU need a minimum x-height of 1.2 mm, or 0.9 mm when the largest surface of the pack is under 80 cm². Design to the x-height rather than the point size, because fonts at the same point size can have very different x-heights. Measure the type on the final artwork at actual size before approving it.
+
+### Which label material keeps allergen text readable on chilled or frozen food?
+
+[Water and oil proof labels](/products/water-and-oil-proof-labels-packed-f-and-b) are the safer choice for chilled and frozen food, because they hold up to condensation that can spoil paper labels. A matt finish is often easier to read than a glossy laminate, which can glare under shop lighting. Keep allergen text dark on a light background so it stays legible.

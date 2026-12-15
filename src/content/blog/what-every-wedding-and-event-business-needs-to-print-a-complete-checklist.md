@@ -81,3 +81,17 @@ Most new business in this industry comes from guests who attended an event you p
 - **Ask for a GST invoice.** Add your GSTIN at checkout so you can claim input tax credit on print you bill to clients.
 
 Browse our [marketing and promotional range](/products?category=marketing-promo) for standees, posters and cards, or send a full event list through [the quote form](/quote) and we will reply within one working day.
+
+## Frequently asked questions
+
+### What printed materials help a wedding planner win bookings?
+
+A wedding planner's sales kit usually includes a portfolio booklet of past events, package brochures listing what each tier includes, business cards, mood board or swatch cards, and proposal covers with letterheads for formal quotations. Branded folders to hold contracts and payment schedules finish the kit families take home to compare.
+
+### What signage does a wedding venue need on the day?
+
+Venue print for a wedding typically includes welcome standees at the entrance, directional signs for parking and halls, a seating plan, table numbers and name cards, menu cards that clearly mark vegetarian and Jain options, and hashtag or QR signs for a shared photo album. Print a spare seating plan in case of late changes.
+
+### How do event planners avoid reprints caused by misspelt names?
+
+Get written sign-off on every name before printing, because spelling mistakes in a couple's names or a CEO's title are the most common reason for a reprint. Keep a template library of master files for standees, table numbers and menus, and only you and your client can confirm names, dates and venue details.

@@ -76,3 +76,17 @@ These items cost little and say more about your operation than any brochure.
 ## Putting it together
 
 Start with a capability sheet and a site visit folder, then add branded tape and event basics. For packaging materials in warehousing, see our guide to [logistics and warehousing packaging materials](/blog/best-materials-and-finishes-for-logistics-and-warehousing-packaging). For regular orders of tape, labels and stationery across sites, our [business page](/business) explains bulk ordering, and adding your GSTIN at checkout gets you a GST invoice.
+
+## Frequently asked questions
+
+### What should a logistics company put on its capability sheet?
+
+A logistics company's capability sheet should cover locations and warehouse area, services such as storage, pick and pack, last mile and returns, the systems and integrations you use, service commitments you will put in writing, industries served and one direct contact. Keep it to a single sheet printed on both sides and update it each quarter.
+
+### Are glossy brochures worth printing for a warehousing business?
+
+Long glossy brochures are rarely worth printing for a warehousing business, because they date quickly as sites and services change and operations buyers seldom read them. A one-page capability sheet, a site visit folder and a short process brochure give prospects the clear, checkable facts they actually look for.
+
+### Should a 3PL put its own branding on client parcels?
+
+A 3PL should keep its own branding off parcels it packs under a client's brand unless the client asks for it. Branded packaging tape, handling labels and courier bags work well on your own outbound shipments and your own e-commerce fulfilment service, where every carton becomes low-cost marketing.

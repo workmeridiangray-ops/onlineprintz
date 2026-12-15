@@ -72,3 +72,17 @@ International quotes include shipping. On arrival, business importers normally p
 ## Request a quote
 
 Send your consumable list, weekly usage and site addresses through our [international page](/international). We reply to quote requests within one working day.
+
+## Frequently asked questions
+
+### Which warehouse consumables are worth sourcing from India?
+
+The warehouse consumables most worth sourcing from India are the ones used by the thousand with designs that rarely change, such as printed packaging tape, courier bags, address and despatch labels, handling stickers and bubble envelopes. Large, steady, predictable volumes suit printing in India. Operational print like rack labels and signage can join the same shipment when you open or refit a site.
+
+### How much packaging tape and courier bag stock should a 3PL order from India?
+
+A 3PL should base its order on how many rolls, bags and labels each site uses per week, then cover production, transit, customs and a safety margin for peak season. Logistics teams already forecast volumes, so apply the same discipline to packaging. Store tape and labels dry, away from direct heat, and rotate stock first in, first out.
+
+### Are courier bags and printed tape covered by the EU packaging regulation?
+
+Courier bags and printed tape are packaging, so the EU Packaging and Packaging Waste Regulation (EU) 2025/40 applies to them from 12 August 2026. It covers recyclability, minimising weight and empty space, recycled content for plastics and harmonised labels, with obligations phasing in over the following years. Ask your compliance advisor how this affects the materials you choose.

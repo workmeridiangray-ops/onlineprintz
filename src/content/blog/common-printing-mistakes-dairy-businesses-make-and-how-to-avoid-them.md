@@ -70,3 +70,18 @@ Diwali, Raksha Bandhan and wedding seasons bring a surge in orders for ghee gift
 Every file sent to Online Printz is checked by a person before printing, but a few habits on your side prevent most problems: keep one master file for the legal panel, label each artwork file with its product and version, and keep a printed sample of the last approved label for comparison.
 
 For a container-by-container view, read our guide to [choosing labels for dairy products](/blog/choosing-labels-and-stickers-for-dairy-products). When you're ready to reorder, send the details through [/quote](/quote).
+
+
+## Frequently asked questions
+
+### Why do labels slide off curd cups and paneer packs in the fridge?
+
+Labels slide off chilled curd cups and paneer packs because cold, condensation and fat defeat ordinary adhesives, and a label tested on a dry jar at a desk tells you little. Run sample labels through your real process of filling, chilling, applying, storing and wiping, then check the edges after a week. If they lift, switch to a film face with a cold-rated adhesive.
+
+### Can one label stock work for milk bottles, ghee jars and butter?
+
+One label stock rarely works for milk, ghee and butter together, because ghee and butter need an oil-resistant film while milk, curd and paneer need a water-resistant film. Dry, room-temperature items such as milk powder can often use paper. Grouping products by oil, water or dry gives you three stocks at most, which still keeps ordering simple.
+
+### Should a dairy print the expiry date into its labels or add it later?
+
+Dairy labels work best with a clear, unvarnished box where the date and batch are stamped, inkjet-coded or added on a small sticker, rather than printed into each label run. Printing dates into the artwork means reprinting every few days or throwing away labels once the date passes. The rest of the FSSAI label content stays fixed, so confirm the current list with FSSAI or a compliance advisor.

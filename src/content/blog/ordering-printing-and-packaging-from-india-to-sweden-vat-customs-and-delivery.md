@@ -77,3 +77,17 @@ A few planning habits help Swedish buyers:
 ## Ready to quote
 
 Send your product list, sizes, quantities and delivery city through our [international page](/international). We reply within one working day with price, shipping and a timeline. Before you send files, read our [artwork guidelines](/artwork-guidelines), and browse [boxes and packaging](/products?category=boxes-packaging) for ideas.
+
+## Frequently asked questions
+
+### Do Swedish companies pay import VAT on packaging printed in India?
+
+A Swedish company importing printed packaging from India pays import VAT on the goods regardless of their value, plus customs duty set by the EU's TARIC tariff for each item's HS code and any clearance fees. A VAT-registered business normally reclaims the import VAT through its VAT return. Ask your customs broker for the duty on each product before comparing quotes.
+
+### Do product labels sold in Sweden have to be in Swedish?
+
+Food labels sold in Sweden need their mandatory information in a language easily understood there, which usually means Swedish under Regulation (EU) No 1169/2011. Brands selling across the Nordics often print Swedish alongside other Nordic languages on one label, or run separate labels per country. Confirm current requirements for your products with a compliance advisor before you send artwork.
+
+### How should a Swedish brand compare an Indian print quote with a local one?
+
+A Swedish brand should convert the Indian quote and the local quote into kronor at the same rate on the same day, then add duty, clearance fees and the time spent on proofs. A small currency move can change which option is cheaper on a large order, so keep a margin in your budget. International quotes from Online Printz include shipping.

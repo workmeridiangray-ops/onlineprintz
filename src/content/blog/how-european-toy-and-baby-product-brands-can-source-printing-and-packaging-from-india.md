@@ -72,3 +72,17 @@ Lead time matters most in this industry because of seasonality. Christmas packag
 ## Ready to start
 
 Send your item list and quantities through [our international page](/international). We reply within one working day with a quote that includes delivery.
+
+## Frequently asked questions
+
+### Do toy boxes printed in India for the EU need a CE mark?
+
+Toys sold in the EU carry CE marking and safety warnings under the Toy Safety Directive 2009/48/EC, so a toy box printed in India for the EU needs space for them in the approved artwork. Your compliance advisor or EU responsible economic operator should sign off that text before printing, because the printer prints the artwork but does not decide which warnings apply.
+
+### Can printed toy packaging be delivered to my manufacturer in India?
+
+Printed toy packaging can be delivered straight to your manufacturer's factory in India, so products and packaging ship to Europe together as finished stock. That removes a second freight leg and lets each toy be packed before export. Include the factory address and the date the packaging must arrive in your brief.
+
+### How early should a European toy brand plan Christmas packaging from India?
+
+A European toy brand should plan Christmas packaging from India early, because packaging approved in October may not arrive in time if it travels by sea. Many brands print steady sellers in India and keep seasonal or promotional runs local, so a peak season does not depend on a long shipping leg.

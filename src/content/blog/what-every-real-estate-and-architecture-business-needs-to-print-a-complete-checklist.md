@@ -99,3 +99,17 @@ Our guide to [A0 and large-format printing](/blog/a0-and-large-format-printing-p
 ## Next step
 
 If you buy print for several projects, offices or channel partners, our [business page](/business) explains how regular bulk orders work. Start with your sales gallery kit and build outwards from there.
+
+## Frequently asked questions
+
+### Should property prices go in a real estate brochure?
+
+Property prices and payment plans are best kept off the main real estate brochure and printed as separate inserts, because they change with every phase and offer. Reprinting a single insert costs far less than reprinting the whole brochure. Floor plans also work well as separate inserts, with a version code on every sheet.
+
+### What should a developer include in a possession day kit?
+
+A developer's possession day kit usually includes a welcome folder with the home manual, warranty contacts and society rules, custom logo keychains for the first set of keys, a premium thank-you card signed by the project head and a branded paper bag to carry it all home. Possession day is the moment buyers photograph and share.
+
+### What print should an architecture studio invest in?
+
+An architecture or interior design studio should invest in crisp large-format drawing sets, presentation boards, renders on heavier and smoother stock, and a short-run portfolio for client meetings and award submissions. Business cards and letterheads that reflect the studio's design sense matter too. Send outlined fonts and high-resolution renders so lines and text stay sharp at scale.

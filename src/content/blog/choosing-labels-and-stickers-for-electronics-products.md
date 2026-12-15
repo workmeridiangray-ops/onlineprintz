@@ -73,3 +73,17 @@ Keep feature stickers off the rating label area so nothing important gets covere
 Order durable labels in larger runs, since the content rarely changes and quantity breaks on each product page reduce the unit cost. Order serialised or SKU-specific labels in smaller batches tied to production. Every file is checked by a person before printing, which helps catch tiny type that will not read on a small device.
 
 For a mixed order across several label types, send the list through our [quote page](/quote). We reply within one working day.
+
+## Frequently asked questions
+
+### Which label shows whether a customer has opened a gadget before a warranty claim?
+
+A warranty seal or a void tamper-proof label placed over a screw hole or seam shows your service team whether a gadget has been opened before a warranty claim. A void label leaves a pattern on the surface when peeled. Keep the seal small enough to sit flat, because a wrinkled seal looks tampered with even when it is not.
+
+### What material should the rating label on a charger or router be made of?
+
+The rating label on a charger or router should be a durable film such as polyester or vinyl with a strong adhesive, not paper. It must stay readable for years, often near a warm surface, and industrial high-adhesive labels hold well on textured plastic and metal housings. Test a sample on your actual casing first.
+
+### Do electronics sold in India need BIS registration details on the label?
+
+Many electronics products need BIS registration under the Compulsory Registration Scheme before they can be sold in India, and the registration details shown on the product follow rules set by the regulator. Rules change, so confirm current requirements with BIS, your test lab or a compliance advisor. We print exactly what your approved artwork shows.

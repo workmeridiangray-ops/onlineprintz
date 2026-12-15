@@ -89,3 +89,21 @@ At Online Printz, every file is checked by a person, boxes and bags come with a 
 Score each quote on landed unit cost, lead time, minimum quantity and how well the sample matched your spec. Rules and charges at the border change, so confirm duty and VAT treatment with your customs broker before you commit.
 
 When you're ready to compare, send your spec sheet through our [international quote form](/international). We reply within one working day with shipping included. To see how quantity breaks look on real products, browse [bulk and B2B products](/products?category=b2b-bulk), or read about [ordering as a business](/business).
+
+## Frequently asked questions
+
+### How do I compare a print quote from India with a local quote in the Netherlands or Germany?
+
+A print quote from India becomes comparable with a European quote once both describe the same specification, delivered to the same door by the same date, and each is turned into a landed cost per unit. For the Indian quote, add customs duty, import VAT and any clearance or broker fees to the print and shipping price, then divide by the quantity.
+
+### Do Indian and European printers use the same paper sizes and GSM?
+
+Indian and European printers both use ISO 216 paper sizes such as A4, A5 and A3, and both measure paper weight in GSM, so a specification sheet needs no unit conversion. Send the identical spec to every supplier, and note any material a supplier proposes as an alternative rather than letting it slip into the main comparison.
+
+### Does import VAT make printing from India more expensive for a VAT-registered business?
+
+Import VAT on printing bought from India is usually reclaimable for a VAT-registered business, so it mostly affects cash flow rather than final cost. Customs duty, set by the TARIC tariff for the HS code, and clearance fees are real costs to include in the landed price. Confirm duty and VAT treatment with your customs broker before you commit.
+
+### When is a local European printer the better choice?
+
+A local European printer is usually the better choice for short, urgent or very small runs, or for a launch with a fixed date that cannot absorb a longer lead time. At small quantities, fixed shipping and clearance costs are spread across fewer units and can close the gap with India entirely. Request prices at two or three quantities to see where the balance tips.

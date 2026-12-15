@@ -72,3 +72,17 @@ Do not save on the insert, the opening action of the lid or the print quality of
 ## Next steps
 
 For the rules on labelling and declarations, read [jewellery packaging and labelling rules in India and the EU](/blog/jewellery-packaging-and-labelling-rules-india-vs-eu-compared). When you have chosen a structure, ask for a dieline and quote through [our quote form](/quote). Every box comes with a digital proof before printing.
+
+## Frequently asked questions
+
+### What box should an online jewellery brand use to ship gift boxes?
+
+A collapsible rigid box suits many online jewellery brands because it arrives flat, saving storage space, then folds into a box that feels solid and gift-worthy. Fine and bridal pieces often suit a rigid lift-off or magnetic box, while fashion jewellery can go in a lighter printed paperboard box, ideally inside a mailer for transit.
+
+### How do I stop silver jewellery tarnishing inside its box?
+
+Silver jewellery can tarnish when stored with some papers, rubbers and adhesives, so many brands place silver pieces in an anti-tarnish pouch or bag inside the box. Adding a small care card that explains how to clean and store the piece also helps customers keep it looking new for longer.
+
+### Which insert colour looks best with gold or silver jewellery?
+
+Deep navy, black and wine inserts tend to flatter gold jewellery, while grey and white often suit silver and diamonds. Choose the insert as carefully as the outer box, because a ring that rattles or a necklace that tangles undoes the effect of good packaging. Slotted inserts suit rings and studs, and deeper trays suit bangles and sets.

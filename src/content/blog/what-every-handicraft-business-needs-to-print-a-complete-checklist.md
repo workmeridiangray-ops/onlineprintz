@@ -88,3 +88,17 @@ Rules change. Confirm current requirements with your buyer, customs broker or co
 - Add your GSTIN at checkout for a GST invoice to support your accounts.
 
 Every file is checked by a person before printing. Browse the [business cards and stationery range](/products?category=business-cards-stationery) for fair essentials, or [request a quote](/quote) for export cartons and custom boxes.
+
+## Frequently asked questions
+
+### What should a handicraft story tag say?
+
+A handicraft story tag should name the craft, the region it comes from and include a line about the artisan or cluster, kept short because buyers read a tag for seconds. Kraft or textured stock suits most crafts. Keep price tags separate from story tags so you can change prices without reprinting the story.
+
+### Do handmade pieces exported to Europe need a Made in India label?
+
+Handicraft exports usually carry Made in India marking on tags or cartons, and the importer will often have its own list of required print. Consumer products sold in the EU also need General Product Safety Regulation details, and textile crafts need fibre composition labelling. Confirm current requirements with your buyer, customs broker or compliance advisor.
+
+### What print does an artisan brand need for a craft mela or exhibition?
+
+For a craft mela or exhibition, an artisan brand needs plenty of business cards, a trade price list kept separate from retail prices, a tri-fold brochure or simple catalogue, order forms for bulk buyers and a roll-up standee or backdrop banner. Kraft business cards suit a handmade brand better than glossy ones, and enquiry cards help collect contacts.

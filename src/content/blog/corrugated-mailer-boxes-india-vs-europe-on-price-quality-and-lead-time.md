@@ -79,3 +79,17 @@ Allow for proofing across time zones, production, export packing, transit and cu
 ## Next steps
 
 See our [full print corrugated mailer box](/products/full-print-corrugated-mailer-box) for options and quantity breaks. Pair mailers with [custom packaging tape](/products/custom-packaging-tape) and [flat thank-you cards](/products/flat-thank-you-cards) to complete the unboxing. For delivery to Europe, request a quote through our [international page](/international).
+
+## Frequently asked questions
+
+### Is it cheaper for a European brand to buy printed mailer boxes from India?
+
+Printed corrugated mailers from India can cost less per box than many European quotes, especially with full-colour print inside and out, but the unit price is only half the comparison. Add international shipping, customs duty, import VAT and storage for a larger batch, and compare both quotes the same way at your real order volume.
+
+### Why does the size of my mailer box matter so much for shipping from India?
+
+Shipping cost for corrugated mailers is driven mostly by the space the boxes take up rather than their weight. Flat-packed mailers ship far better than assembled ones, and a standard set of two or three sizes packs more efficiently than many different sizes. Give exact internal dimensions and quantities so the shipping estimate in your quote reflects the real volume.
+
+### When should a European business order mailers locally instead of from India?
+
+A local European supplier usually suits urgent launches with new sizes, small trial runs of a few hundred boxes and designs that change often. Large, regular orders of fixed sizes and seasonal boxes planned months ahead tend to lean towards India. Many brands order core sizes from India in bulk and keep a local supplier for urgent runs.

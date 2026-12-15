@@ -79,3 +79,17 @@ Images of bumper harvests next to a yield figure invite complaints if a season g
 ## Next steps
 
 Our guide to [agri and seed packaging and labelling rules in India and the EU](/blog/agri-and-seed-packaging-and-labelling-rules-india-vs-eu-compared) covers the regulations in more depth. For pouches, labels and dealer kits in several languages, send details through [/quote](/quote) and we will reply within one working day.
+
+## Frequently asked questions
+
+### Should batch numbers and dates be printed into the artwork of seed packets?
+
+Batch numbers, dates and other lot details are better left out of the main seed packet artwork and added at packing by stamp, inkjet or a small label. Printing them in means a new print run for every lot, and old packets become waste. Ask your regulatory advisor which fields must appear and where, and check again when rules change.
+
+### Which languages should a seed brand use on packets sold across several states?
+
+A seed brand selling across several states should print key information such as sowing and dosage instructions in each region's language, or use a multi-language panel where space allows. English and Hindi alone can leave farmers guessing. Keep the brand design constant and change only the text layer, so each language version is a quick variant.
+
+### What dealer display material actually stays visible in a small agri-input shop?
+
+Danglers hung from the ceiling or a shelf edge, and compact shelf strips, tend to stay visible longer in a small agri-input shop than large posters, which get covered within days. Ask a few dealers what space they really have before designing a display kit. A simple one-page crop guide in the local language is also easier for dealers to explain.

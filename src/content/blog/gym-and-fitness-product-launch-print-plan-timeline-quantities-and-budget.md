@@ -87,3 +87,17 @@ Illustrative example, not a quote: a studio planning 2,000 flyers across the who
 ## Next steps
 
 If you plan to sell supplements abroad, our [gym and fitness rules comparison](/blog/gym-and-fitness-packaging-and-labelling-rules-india-vs-eu-compared) sets out India and EU labelling side by side. Send your three-phase list through [/quote](/quote) for a combined price.
+
+## Frequently asked questions
+
+### How many flyers should a new gym print before opening?
+
+A new gym should print flyers for the households and offices it can realistically reach in its catchment, usually a few kilometres, rather than the whole city. A smaller, well-targeted drop is easier to follow up. Check the quantity breaks on the product page, since a slightly larger run can cost little more.
+
+### What should a gym print for launch week?
+
+A gym's launch week print should help staff turn walk-ins into members. Typical items are roll-up standees at the entrance with membership plans, tent cards at the supplement counter, fee cards or brochures for people who want to think it over, referral gift vouchers and trainer business cards. Have these ready before the doors open.
+
+### What must go on the label of my own-brand protein powder in India?
+
+An own-brand protein powder in India is a food product, so its label follows the FSSAI Labelling and Display Regulations, 2020, including the FSSAI logo and licence number, ingredients, nutrition information, veg or non-veg symbol, allergens, net quantity, date marking and batch. Supplements have extra rules and claims are regulated, so have a food regulatory advisor approve it.

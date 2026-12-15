@@ -78,3 +78,18 @@ Rules on product labels do not pause for the festive season. If you add a season
 ## Get your season on the calendar
 
 Indian buyers can see instant prices and quantity breaks for festive items such as [luxury foil paper bags](/products/luxury-foil-paper-bags) and gift boxes. European buyers can send the full festive list through [/international](/international) for a quote with shipping included, and we reply within one working day.
+
+
+## Frequently asked questions
+
+### When should I order Diwali gift boxes and festive packaging?
+
+Diwali gift boxes should be ordered by working backwards from the date they must be in customers' hands, allowing for brief, artwork, proof, printing, finishing, shipping and packing. Foil, embossing and rigid boxes take longer than standard items. Plain or lightly branded boxes without a seasonal message can be printed in quiet months and stored, leaving only stickers and sleeves for the busy period.
+
+### Can the same gift box work for both Diwali and Christmas?
+
+The same gift box can often serve both Diwali and Christmas, such as a deep red rigid box with gold foil, with a sticker or sleeve carrying the seasonal message. That lets you print the box early and in larger quantity. Unused plain boxes keep until next year, while dated festive stickers do not, so order the seasonal layer more carefully.
+
+### Why do festive print orders from India to Europe need to be placed earlier?
+
+Festive print orders from India to Europe need extra time for proof rounds across time zones, international shipping and import clearance, none of which speed up in October. Grouping all festive items into one shipment means one freight charge, one customs entry and one delivery to track. Small, urgent seasonal reorders are often better printed locally in Europe.

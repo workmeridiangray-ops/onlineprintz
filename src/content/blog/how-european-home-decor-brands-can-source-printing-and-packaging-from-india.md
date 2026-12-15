@@ -79,3 +79,17 @@ If you are new to ordering from India, our guide to [ordering printing from Indi
 ## Getting a quote
 
 Send your list of items, sizes, quantities and delivery details through [/international](/international). If the print should go to a factory in India rather than to Europe, say so, and we'll quote for delivery there. Quotes include shipping and we reply within one working day.
+
+## Frequently asked questions
+
+### Can swing tags for my Indian-made cushions be printed in India and attached at the factory?
+
+Swing tags, header cards and belly bands for cushions, throws and rugs made in India can be printed in India and delivered to the factory, so products ship to Europe as finished retail stock. Agree who receives the print, how many spares to send for rejects, and name each file version clearly so the right tag reaches the right batch.
+
+### Where should a home décor brand show the GPSR details for products made in India?
+
+A home décor brand manufacturing in India can often show its EU General Product Safety Regulation details, including manufacturer details, a type or batch identifier and the EU responsible economic operator, on the swing tag, a product label or the retail box. The rules allow the product, its packaging or an accompanying document. Confirm what applies to your product with your compliance advisor.
+
+### What markings do table lamps from India need on their boxes for the EU?
+
+Table lamps and other electrical décor sold in the EU need CE marking and the WEEE crossed-out wheeled bin symbol, and the retail box and instruction leaflet should leave room for these alongside your design. Whether the product qualifies for the markings is a matter for you and your compliance advisor. The printer prints what your approved artwork shows.

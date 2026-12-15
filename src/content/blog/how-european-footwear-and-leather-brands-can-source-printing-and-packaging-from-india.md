@@ -78,3 +78,17 @@ Since 1 July 2026 the EU no longer exempts low-value consignments under €150 f
 ## Getting started
 
 Send us your size run, box styles, quantities and where you want delivery, either to your Indian factory or to Europe, through our [international page](/international). International orders are quoted with shipping included, and we reply within one working day.
+
+## Frequently asked questions
+
+### Should a European shoe brand ship empty shoe boxes from India?
+
+Shipping empty shoe boxes from India rarely makes sense for a European brand making shoes in Europe, because boxes are bulky and light. If the shoes are made in India, printing boxes there and packing them at the factory lets them travel full. For European production, buy flat items such as swing tags, care cards and stickers in India, or choose boxes that fold flat.
+
+### What should I include in a shoe box specification for an Indian printer?
+
+A shoe box specification should cover the construction, the size range, print coverage, a clear end panel for the style, colour, size and barcode sticker, and any inside touches such as sealed tissue. Most brands need two or three box sizes to cover a size run. A collapsible rigid box gives a premium feel while folding flat for transit.
+
+### Which EU rules apply to packaging for leather bags and wallets?
+
+Leather bags and wallets sold to EU consumers fall under the General Product Safety Regulation, so the product, packaging or an accompanying document must show manufacturer details, a type or batch identifier and, for non-EU makers, an EU-based responsible economic operator. Their packaging also falls under the Packaging and Packaging Waste Regulation from 12 August 2026. Confirm category-specific requirements with your compliance advisor.

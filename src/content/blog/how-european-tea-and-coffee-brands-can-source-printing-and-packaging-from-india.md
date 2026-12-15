@@ -84,3 +84,17 @@ If you'd like to see how the costs compare item by item, our [tea and coffee pri
 ## Starting with Online Printz
 
 Send your list of items through [international orders](/international). We reply within one working day with a quote that includes shipping, and every file is checked by a person before printing.
+
+## Frequently asked questions
+
+### What should a coffee roaster in Europe order first from an Indian printer?
+
+A European coffee roaster should start with one stable reorder item, such as labels for core blends, flat tea cartons, tasting note cards or branded packing tape. These are reordered on a predictable cycle, rarely change design and ship flat. Valve-fitted coffee bags and technical pouches can follow once you know how the supplier works, and urgent micro-lot labels are better kept local.
+
+### What minimum text size applies to tea and coffee labels sold in the EU?
+
+Mandatory text on prepacked tea and coffee sold in the EU must meet a minimum x-height of 1.2 mm, or 0.9 mm when the largest surface of the pack is under 80 cm². It must also be in a language easily understood where the product is sold. Rules change, so confirm current requirements with your compliance advisor before approving artwork.
+
+### How do I handle artwork proofs with a printer in India from Europe?
+
+Proofing with an Indian printer from Europe works best when one named person on your side approves artwork, so proofs do not wait for a group decision. India is a few hours ahead, so comments sent at the end of your day can come back as a revised proof the next morning. For a first order, ask for physical samples before the full run.

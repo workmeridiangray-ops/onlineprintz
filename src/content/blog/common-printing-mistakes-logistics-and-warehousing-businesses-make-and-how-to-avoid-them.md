@@ -69,3 +69,18 @@ Logistics businesses that put their own brand on plastic packaging, such as cour
 ## Next steps
 
 Fix whatever fails the audit first. For the rules side, our [logistics rules comparison](/blog/logistics-and-warehousing-packaging-and-labelling-rules-india-vs-eu-compared) covers India and the EU. Send label sizes, materials and volumes through [/quote](/quote).
+
+
+## Frequently asked questions
+
+### Why do warehouse barcode labels need several scans before they read?
+
+Warehouse barcodes usually need several attempts because the bars are too thin, printed too small or low in contrast. Increase the size, print black on white and keep a clear margin around the code. If labels scan at the desk but not on the rack, glossy faces may be reflecting overhead lights, so choose a matte label face or matte lamination.
+
+### What rack labels stay stuck in a cold room or on powder-coated steel?
+
+Rack labels in a cold room need an adhesive made for cold use, applied when the beam is dry, because standard adhesives lose grip at low temperatures. Powder-coated and dusty steel is a hard surface for ordinary glue, so industrial high-adhesive labels on a cleaned beam give a far better bond. Make the location code the biggest element so pickers can read it from the aisle.
+
+### Do courier bags printed with our logo come under India's plastic EPR rules?
+
+A logistics business that puts its own brand on plastic courier bags may have obligations as a brand owner under India's Plastic Waste Management Rules, including Extended Producer Responsibility and registration on the CPCB portal. Plastic carry bags must also be at least 120 microns thick. Rules change, so confirm your position with a compliance advisor before ordering printed plastic packaging.

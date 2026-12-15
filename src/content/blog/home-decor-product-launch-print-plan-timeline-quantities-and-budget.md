@@ -67,3 +67,17 @@ If you sell to stores, hotels or interior designers, a short printed lookbook st
 ## Your launch checklist
 
 Lock box sizes first, test pack before launch, and keep product-specific print to realistic quantities. When you are ready, order online or send the whole launch list through [/quote](/quote), and we will reply within one working day.
+
+## Frequently asked questions
+
+### How far ahead should I start printing for a home décor collection launch?
+
+Allow about eight weeks between final product samples and launch day if the collection needs custom boxes, and four to five weeks if it needs only labels, tags and cards. Boxes set the pace because they depend on final product sizes, so measure every piece with its protective wrap and lock box dimensions first.
+
+### How many hang tags should I order for a new cushion or ceramics range?
+
+Order product-specific hang tags to match your sales forecast for that line plus a margin, because décor ranges have a few fast sellers and many slow ones. Order shared items such as shipping boxes, tape and thank-you cards in larger runs. A generic tag with your brand story and space for a price sticker can work across the whole range.
+
+### How do I ship ceramics and glass décor safely to online customers?
+
+Pack ceramics, glass and mirrors in a corrugated mailer box with a fitted board insert that stops the item moving, and add fragile or this way up labels to the outer carton. Before launch, test pack ten real orders to check whether anything rattles, whether tag strings snag and whether care cards fit.

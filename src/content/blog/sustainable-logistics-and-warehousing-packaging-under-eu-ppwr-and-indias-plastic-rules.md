@@ -65,3 +65,17 @@ Be careful with green claims on cartons and mailers. Words such as "recyclable" 
 ## Where to go from here
 
 We print what your approved artwork shows, check every file by hand and provide digital proofs for boxes and mailers. For more on the Indian rules, see [India's plastic waste rules and EPR](/blog/indias-plastic-waste-management-rules-and-epr-what-brand-owners-must-know-about-packaging), then send your carton and tape list through the [quote page](/quote).
+
+## Frequently asked questions
+
+### Who carries packaging obligations when a 3PL packs orders for client brands?
+
+Packaging obligations under India's plastic rules and the EU's PPWR usually fall on the brand owner, producer or importer rather than whoever packs the box. A 3PL may carry obligations for its own branded cartons and mailers, while client brands carry them for theirs. Where the line falls depends on your contracts and the rule definitions, so ask a compliance advisor.
+
+### How many carton sizes should a warehouse stock for e-commerce orders?
+
+A warehouse should stock a small set of carton sizes chosen from its own order data, rather than one or two large cartons for everything or dozens of sizes nobody can track. Group orders by size and pick cartons that fit most of them closely, which cuts void fill, freight cost and waste. Soft single items can often go in a paper mailer instead.
+
+### What can replace plastic air pillows as void fill in parcels?
+
+Paper fill or folded board inserts can replace plastic air pillows and foam chips for many items, and a right-sized carton reduces how much fill you need at all. For fragile single items, a snug carton with a board insert often works better than lots of loose fill. Write a short packing guide with photos so every shift makes the same choices.

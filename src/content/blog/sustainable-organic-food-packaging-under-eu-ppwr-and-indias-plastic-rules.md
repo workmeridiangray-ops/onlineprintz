@@ -70,3 +70,17 @@ Add sorting marks and certification logos on top of that and space runs out fast
 ## Next steps
 
 Read our [EU PPWR explainer](/blog/eu-ppwr-explained-for-brands-that-buy-printed-packaging) for more on the European rules. If you're exporting, send your pack list through our [international page](/international) for a quote with shipping included. We reply within one working day.
+
+## Frequently asked questions
+
+### Can organic rice and millets be packed in paper instead of plastic?
+
+Organic rice, millets and pulses can often move from a printed plastic bag to a paper bag or carton with a simple inner liner, but test pest and moisture protection over the full shelf life first. Some products, such as flours and oil-rich seeds, genuinely need a barrier. The aim is to remove plastic that is not doing a job and simplify the rest.
+
+### Can I print the FSC logo on my organic food box?
+
+The FSC logo can only go on an organic food box when a certified chain of custody stands behind it, and printing on paper alone does not give you that right. The same applies to PEFC, and organic certification logos have their own rules on who may use them. Use only the marks your certifier has approved for that product.
+
+### Do organic food exporters need to change their packaging for the EU PPWR?
+
+Organic food exporters should expect the EU Packaging and Packaging Waste Regulation, applying from 12 August 2026, to put pressure on hard-to-recycle mixed-material packs and oversized gift boxes, and to call for room on the artwork for harmonised sorting labels. Several obligations phase in over the following years. Confirm current requirements with a compliance advisor and ask your EU importer what they expect.

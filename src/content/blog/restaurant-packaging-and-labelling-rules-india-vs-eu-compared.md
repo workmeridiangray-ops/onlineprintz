@@ -70,3 +70,17 @@ Every file is checked by a person before printing, and you get a digital proof o
 ## Next steps
 
 Browse our [shop by industry](/products?category=shop-by-industry) range for restaurant packaging, or [request a quote](/quote) for a full kit of boxes, cups, sleeves and labels. For European locations, [send an international brief](/international).
+
+## Frequently asked questions
+
+### Does a restaurant's bottled chutney need a full food label?
+
+A restaurant's bottled chutney sold prepacked needs a full food label, unlike freshly prepared food sent out for delivery. In India that means the FSSAI particulars such as ingredients, allergens, nutrition, net quantity, date marking, the veg or non-veg symbol and the FSSAI licence number, plus Legal Metrology details like MRP. In the EU, Regulation (EU) No 1169/2011 applies. Confirm current rules with a compliance advisor.
+
+### Can a cloud kitchen in India still use plastic carry bags for delivery?
+
+Plastic carry bags used by a cloud kitchen in India must be at least 120 microns thick, and certain single-use plastic items have been banned since 1 July 2022. Brand owners using plastic packaging also have Extended Producer Responsibility obligations on the CPCB portal. Many restaurants have moved to paper bags, paper trays and board boxes, but confirm current rules before you order.
+
+### Can I use the same sauce label for my restaurant's products in India and Europe?
+
+A sauce sold in both India and Europe usually needs separate labels, because the required items, symbols and language differ between FSSAI rules and EU Regulation (EU) No 1169/2011. India needs items such as the veg or non-veg symbol and MRP, while the EU sets minimum text sizes and language rules. Plan a back label for each market and leave a blank panel for batch and date coding.

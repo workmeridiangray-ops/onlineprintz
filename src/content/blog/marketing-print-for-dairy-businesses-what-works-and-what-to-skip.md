@@ -80,3 +80,17 @@ Reprint what worked at the next quantity break and drop what didn't.
 ## Where to go next
 
 For a full list of what a dairy business prints, from pouch labels to delivery crates, see our [dairy print checklist](/blog/what-every-dairy-business-needs-to-print-a-complete-checklist). Dairy co-operatives and multi-outlet brands ordering for many routes or stores can find bulk and repeat ordering details on our [business page](/business).
+
+## Frequently asked questions
+
+### What is the best printed marketing for a milk subscription service?
+
+Door hangers with a trial code are one of the best printed marketing items for a milk subscription service, because they reach homes you can actually deliver to and the returned codes show which housing society responded. Subscription cards and monthly bill inserts then help keep the daily habit going once a family has signed up.
+
+### Why do paper posters fail near dairy chillers?
+
+Paper posters fail near dairy chillers because condensation turns paper limp within days, so anything placed near a chiller needs a moisture-resistant material. Danglers hung near the chiller with one short message, and film labels for pack stickers that sit in the cold, hold up far better than paper.
+
+### How can a dairy brand tell whether its printed marketing is working?
+
+A dairy brand can test printed marketing cheaply by giving two housing societies door hangers with different codes and offers, trying a dangler in some shops and comparing sales with similar shops without one, or adding a recipe card to one month's bill. Reprint what worked at the next quantity break and drop what did not.

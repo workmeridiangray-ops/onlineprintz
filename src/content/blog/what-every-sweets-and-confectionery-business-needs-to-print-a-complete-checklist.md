@@ -90,3 +90,17 @@ If you sell through delivery apps or your own website, add:
 ## Next steps
 
 Browse [boxes and packaging](/products?category=boxes-packaging) to price sweet boxes online, or [request a quote](/quote) for rigid festive boxes and larger runs. Every file is checked by a person before printing, and boxes come with a digital proof or dieline to approve.
+
+## Frequently asked questions
+
+### How can a mithai shop get festive boxes without designing new ones?
+
+A mithai shop can get festive boxes without new designs by keeping one or two plain or lightly printed box sizes and dressing them up with printed sleeves, seal stickers and ribbon. Sleeves cost less than a full new box design, so you order fewer box designs and still have a festive look when you need it.
+
+### Do sweets packed at the counter need the same FSSAI label as prepacked sweets?
+
+Sweets packed in front of the customer at the counter are handled differently from sweets packed in advance and sold sealed, which carry the FSSAI prepacked label and Legal Metrology details. Ask your FSSAI consultant which details apply to each part of your business, and review labels before each 1 July and any big reprint.
+
+### How early should a sweet shop order Diwali gift boxes?
+
+A sweet shop should plan Diwali and other festival print at least a few weeks before the rush begins, ordering premium collapsible rigid gift boxes first because they take longer to make. Test hamper inserts with your actual sweets, and print festival order forms with the last order dates shown clearly.

@@ -79,3 +79,17 @@ Prepacked goods in India also need Legal Metrology details such as the manufactu
 ## Your launch checklist
 
 Write down your launch date, confirm the container and formula, and test a label before anything else. For label stock choices in more depth, read [choosing labels for household cleaning products](/blog/choosing-labels-and-stickers-for-household-cleaning-product-products), then send your list through the [quote page](/quote).
+
+## Frequently asked questions
+
+### What label material holds up on a bottle of floor cleaner or toilet cleaner?
+
+Floor and toilet cleaner bottles usually need film labels, such as water and oil proof labels or premium vinyl, because acids, alkalis, solvents and surfactants can soften ink, dissolve adhesive or turn paper transparent. Test sample labels on filled bottles, let the product drip down the side and wipe them repeatedly before ordering in quantity.
+
+### How long before launch should a cleaning brand start its label printing?
+
+A cleaning brand should allow around ten weeks from a fixed container and formula to launch, with label text and warnings started roughly eight to ten weeks out. The main label print comes once the proof is approved. Any change to fragrance or bottle after the text is written restarts the chain from that point.
+
+### How can I keep label costs down when launching cleaners in several fragrances?
+
+A cleaning range in several fragrances stays affordable when one label layout serves every variant, changing only the colour and fragrance name. Order your main fragrance in a larger quantity at the quantity breaks, and keep niche fragrances at the minimum order quantity until sales show demand. Allow extra labels for spoilage during application.

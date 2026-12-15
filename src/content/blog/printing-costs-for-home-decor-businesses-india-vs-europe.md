@@ -75,3 +75,17 @@ For Indian home décor brands, the freight and duty questions fall away. Order o
 ## Get a full-range quote
 
 [Warning labels](/products/warning-labels) for fragile goods, tags and mailers can all go in one request. European brands can send their list through the [international quote form](/international), and we will reply within one working day with shipping included.
+
+## Frequently asked questions
+
+### Which home décor print items are cheapest to source from India for a European brand?
+
+Swing tags, product labels, printed tissue, wrapping paper, lookbooks and flat-packed boxes in common sizes make the strongest case for printing in India, especially when ordered together in one shipment. Small quantities of large printed boxes and anything needed within days are a weaker case, and urgent reprints after a product change are better done locally.
+
+### How can I reduce freight when importing décor packaging from India?
+
+Order mailer boxes and cartons flat rather than assembled, and use fully printed mailers only for the sizes you ship most, with plain boxes and a branded sticker or tape for odd sizes. Combine light items such as tags, labels, tissue and tape in the same shipment as the boxes, and ask whether air or sea suits the mix.
+
+### Do cushion covers and throws sold in the EU need extra labelling?
+
+Textile home décor such as cushion covers and throws needs fibre composition labelling under Regulation (EU) No 1007/2011, and consumer products also need the General Product Safety Regulation details, including manufacturer information and an identifier. That extra text may mean a bigger tag or a second label. Confirm current requirements with your compliance adviser, since rules change.

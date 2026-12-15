@@ -67,3 +67,17 @@ For larger corporate orders, plan the custom elements, such as a company logo on
 Give each printed piece a small, separate code. One code on sample cards, another on gift vouchers, another on the QR on your notes card. After a season you will see whether samples or vouchers brought back more buyers, and you can reprint the winner at a better quantity break.
 
 When you are ready, price cards, bags and labels online with instant prices for delivery in India, or send a brief for gift sets and corporate orders through [/quote](/quote).
+
+## Frequently asked questions
+
+### What is the best printed marketing for an attar brand?
+
+The best printed marketing for an attar or perfume brand is whatever travels with a sample, such as sample cards, notes cards and thank-you cards tucked into orders with a tester of a different fragrance. Since you cannot print a smell, print that gets someone to try the fragrance usually pays back. Flyers describing scents to strangers usually do not.
+
+### When should an attar brand order print for Eid gift sets?
+
+An attar brand should order print for Ramzan and Eid gift sets before the gifting wave begins, not during it, so gift sets, sample bundles and greeting cards are in hand on time. A festive sleeve over your standard box is often cheaper than a new festive box and leaves usable boxes once the season ends. Allow time for a proof round on custom elements.
+
+### How do I stop customers mixing up perfume testers at the counter?
+
+Customers mix up perfume testers less when each bottle on the tray has its own tent card showing the fragrance name and three notes. Use one fragrance per card rather than a crowded list. In a small kiosk, a dangler above the counter highlights a launch without blocking the tester tray the way a standee would.

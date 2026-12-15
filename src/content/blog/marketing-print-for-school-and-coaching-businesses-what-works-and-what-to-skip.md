@@ -69,3 +69,17 @@ Admissions seasons are predictable, so print can be too. Order the prospectus an
 ## Next steps
 
 For a complete list of what an institution prints in a year, read [what every school and coaching business needs to print](/blog/what-every-school-and-coaching-business-needs-to-print-a-complete-checklist). When your admission plan is ready, send the list through [/quote](/quote).
+
+## Frequently asked questions
+
+### Should a school print its fees inside the prospectus?
+
+A school should print fees and batch timings on a separate sheet rather than inside the prospectus, because fees change every year. Reprinting a whole prospectus for a fee change is a common waste. Keep the prospectus focused on curriculum, facilities, timings, transport and the admission process, and order fee sheets once the year's fees are approved.
+
+### Do flyer drops work for a new coaching centre?
+
+City-wide flyer drops rarely work well for a new coaching centre, because most students come from nearby and few people are looking for a batch that week. Door hangers, local posters where permission is given, and material at school gates and nearby stationery shops usually reach the right families. Spend more on print handed over after a visit.
+
+### Can a coaching institute put toppers' photos on its posters?
+
+A coaching institute should use a student's name or photo on posters only with the family's written consent, and keep that consent on file. Claims about ranks, selections and pass rates may also fall under advertising guidelines, so they must be accurate and supportable. Ask an advisor to review result posters before printing and check current requirements each year.

@@ -66,3 +66,18 @@ If you sell or distribute printed books in the EU, remember that the General Pro
 ## Next steps
 
 When you have decided which stickers you need, order them online with instant prices and bulk discounts at the quantity breaks shown. For custom shapes, larger runs or stickers to match a book printed elsewhere, send us the cover finish and sizes through [our quote form](/quote).
+
+
+## Frequently asked questions
+
+### Will a signed copy sticker damage a matt laminated book cover?
+
+A signed copy sticker can damage a book cover if the adhesive is wrong, so choose a removable adhesive, or a gentle permanent one on a sturdy cover. A sticker that removes cleanly from gloss may lift fibres from uncoated paper or leave residue on soft-touch. Test a few on your actual cover stock, leave them a week or two somewhere warm, then peel them off.
+
+### Can I fix a wrong price or unscannable barcode on printed books with a sticker?
+
+A correction sticker is usually much cheaper than reprinting books with a wrong price or faulty barcode. Price stickers should use a permanent adhesive and fully cover the old price. Barcode stickers must be fully opaque so the old code cannot be read through, with the new code printed at a size and contrast scanners accept, so test a sample with a real scanner first.
+
+### What should a self-published author print for mailing books to readers?
+
+Self-published authors who sell directly usually need pre-printed address labels with the imprint's name and return address, which save time and look neater than handwriting on every parcel. A small sticker sealing the book's wrap or tissue makes a parcel feel personal for little cost. A bookmark tucked into each order carries your website or next title.

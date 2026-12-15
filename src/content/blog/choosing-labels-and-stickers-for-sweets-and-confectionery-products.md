@@ -66,3 +66,17 @@ Order festive stickers early. They are small and cheap to store, and running out
 ## Putting it together
 
 Make a short list of every format you sell, mark which ones touch oil, syrup or chill, and choose film labels for those. Use paper, kraft and foil for everything else. Then order festival stickers as a separate small run that you can reorder each season. Browse our [stickers and labels range](/products?category=stickers-labels) or send your box sizes and quantities through [/quote](/quote).
+
+## Frequently asked questions
+
+### Why do labels on mithai boxes get oil stains?
+
+Labels on mithai boxes get oil stains because ghee and syrup seep through the butter paper or tray inside, and a paper label placed near that spot soaks it up. Put the main label on the lid or the side furthest from the sweets, and use a film or oil-proof label wherever it has to sit near the tray.
+
+### What label should I use on kulfi or frozen dessert cups?
+
+Kulfi and frozen dessert cups need a film label with freezer-grade adhesive, because ordinary glue lets go in the freezer. Rasgulla and gulab jamun tubs are similar, since syrup and chill make paper labels fail, so a film label with strong adhesive is the safer choice for both.
+
+### How early should a sweet shop order Diwali stickers?
+
+A sweet shop should order Diwali and other festive stickers well before the festival weeks, because running out in the week before Diwali is a common and avoidable problem. Festive stickers are small and cheap to store, and ordering them as a separate run lets you give a standard box a seasonal look and reorder each season.

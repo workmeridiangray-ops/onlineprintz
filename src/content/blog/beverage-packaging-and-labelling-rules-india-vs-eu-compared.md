@@ -74,3 +74,17 @@ The second route is the most common for small and mid-sized drinks brands, becau
 We print the labels, sleeves and shipper cartons your approved artwork shows. We can leave space on a design for the FSSAI panel, MRP block or multilingual text you need, but deciding what that content says stays with you and your advisor.
 
 Indian brands can order labels online with instant prices and quantity breaks. European distributors can send label sizes and quantities through [/international](/international) for a quote with shipping included.
+
+## Frequently asked questions
+
+### Can a juice brand use the same bottle label in India and Germany?
+
+A juice or drinks brand usually cannot use one identical label in India and Germany, because each market needs different details on the back panel. An Indian label carries the FSSAI logo and licence number, veg symbol, MRP and consumer care details, while an EU label needs information in the language of the country of sale. Many brands keep a shared front label and change only the back label.
+
+### Why do labels peel off chilled drink bottles?
+
+Labels peel off chilled drink bottles when the stock and adhesive are not made for cold, wet conditions such as ice buckets, chillers and supermarket fridges. A label that falls off leaves the bottle without its mandatory details, which is a compliance problem as well as an untidy one. Choose water-resistant label stock and an adhesive suited to condensation.
+
+### Do PET drink bottles fall under plastic EPR rules in India?
+
+PET bottles, shrink sleeves and plastic caps count as plastic packaging under India's Plastic Waste Management Rules, so the Extended Producer Responsibility framework applies. Producers, importers and brand owners register on the CPCB portal. In the EU, the Packaging and Packaging Waste Regulation brings rules on recyclability and recycled content for plastics, so confirm current requirements with a compliance advisor.

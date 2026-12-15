@@ -91,3 +91,17 @@ Many new members live or work nearby, so local print still works.
 - Add your GSTIN at checkout for a GST invoice to support input tax credit.
 
 Every file is checked by a person before printing. Browse [marketing and promo print](/products?category=marketing-promo) for flyers and posters, or [request a quote](/quote) for own-brand supplement packaging.
+
+## Frequently asked questions
+
+### Which stickers survive sweat and cleaning spray on gym machines?
+
+Premium vinyl waterproof stickers survive sweat, cleaning sprays and daily wiping on gym machines far better than paper. Use them for how-to-use steps, weight limits and safety notes on each machine, and choose vinyl or laminated finishes for anything else that gets wiped down. Warning labels suit cable machines, treadmills and heavy lifting areas.
+
+### What should go in a gym joining kit for new members?
+
+A gym joining kit usually holds the membership terms, house rules, a class timetable and a welcome letter in a folder or envelope, with a membership card or a logo keychain that doubles as an entry tag. Health declaration and waiver forms belong at the front desk too, with their wording decided by your legal advisor.
+
+### Does my gym's own-brand protein powder need an FSSAI label?
+
+Own-brand protein powder or supplements sold by a gym in India are food products, so their labels follow the FSSAI Labelling and Display Regulations, 2020, plus Legal Metrology declarations such as MRP. Supplements can carry further requirements, and the contract manufacturer usually supplies the approved label text. Confirm current requirements with FSSAI, the manufacturer or a compliance advisor.

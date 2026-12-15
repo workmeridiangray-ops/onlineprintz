@@ -67,3 +67,17 @@ Food packaging adds another layer in both regions. If ink will be near food, ask
 - Can I see a printed sample on the actual material?
 
 When you request a quote, mention the destination market and how the item will be used. Every file is checked by a person before printing, and boxes and bags come with a digital proof. For anything not listed on our product pages, [request a quote](/quote) and we will reply within one working day.
+
+## Frequently asked questions
+
+### Which ink is better for printing on kraft paper bags and corrugated boxes?
+
+Water-based inks are usually the natural fit for kraft paper bags and corrugated boxes, because they dry by soaking into absorbent paper and board. Colours look slightly softer, and every ink looks more muted on kraft than on white. Test exact brand colours on the real material before a large run.
+
+### Do UV inks make packaging harder to recycle?
+
+UV inks can be harder to separate during paper de-inking, especially as heavy cures or thick varnishes over large areas. For paper packaging, though, plastic lamination, plastic windows, heavy metallic foils and glued-on mixed materials usually cause more recycling trouble than the ink. Ask about the ink and coating system for your specific product.
+
+### Why are UV inks used for product labels and stickers?
+
+UV inks are used for product labels and stickers because they cure almost instantly on the surface under ultraviolet light, giving bright colour, very sharp detail and high rub and scratch resistance on coated board, vinyl and film. That toughness helps labels that face moisture, oil or handling.

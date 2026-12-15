@@ -86,3 +86,17 @@ A simple sheet with one row per item, showing weekly usage, reorder point and la
 ## Ready to reorder
 
 Once you know your numbers, check prices at each quantity break on the product page and order online with delivery across India. Every file is checked by a person before printing, and you get an invoice with every order, or a GST invoice if you add your GSTIN. For regular high-volume orders across several items, browse [bulk and B2B products](/products?category=b2b-bulk) or see our [business page](/business).
+
+## Frequently asked questions
+
+### How do I work out how many mailer boxes to order for my online shop?
+
+Order quantity equals weekly usage multiplied by the weeks of cover you want, plus safety stock, minus the stock you already have on the shelf. Take weekly usage from dispatch records rather than memory, and count stock physically before each order. Then check the product page and round up if a quantity break sits just above your answer.
+
+### When is the right time to reorder printed packaging?
+
+Reorder printed packaging when stock on hand falls to your reorder point, which is weekly usage multiplied by lead time in weeks, plus safety stock. Lead time should cover the whole gap from placing the order to having stock on your shelf, including artwork approval, printing and delivery. Record each order's real lead time so the figure improves over time.
+
+### Should I order product labels in the same large quantities as shipping boxes?
+
+Product labels with changing ingredients, prices or regulatory text should be ordered for shorter cover than shipping boxes, tape and mailers. A label with an outdated MRP or ingredient list is a problem, not a saving. High-use consumables with stable artwork can be ordered for longer cover, because running out of them halts dispatch.

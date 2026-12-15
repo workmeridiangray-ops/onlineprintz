@@ -77,3 +77,17 @@ Order launch print once the cover is final, because the cover image appears on a
 ## Before you send files
 
 Every file we receive is checked by a person before printing, but the content is yours. Read the test copy, check the ISBN and price on the back cover, and make sure the spine text is centred for your final page count. Browse our [books range](/products?category=books) for formats, then send your specifications through the [quote page](/quote). We reply within one working day.
+
+## Frequently asked questions
+
+### How many copies should a self-published author print for a first run in India?
+
+A self-published author's first print run should match the copies you can realistically place in the first few months, not the quantity with the lowest price per copy. Add up pre-orders, launch event sales, review copies, bookshop consignment and your own online stock. Many authors find a modest first run with a reprint later safer than storing unsold copies.
+
+### Why print a test copy of my book before the main run?
+
+A printed test copy catches problems a screen hides, such as a chapter heading at the bottom of a page, images that print too dark or margins too tight near the spine. Approving it is the real deadline in a launch plan, so leave time for one round of corrections. If a single copy is not possible, print the smallest quantity the product allows.
+
+### When should bookmarks and posters for a book launch be ordered?
+
+Bookmarks, posters and flyers for a book launch should be ordered once the cover is final, because the cover image appears on almost all of them. In a typical schedule they are printed alongside the main run, a few weeks before the event. Keep launch print small and useful, such as bookmarks with a QR code and one poster for the venue.

@@ -81,3 +81,17 @@ If your products carry conformity marks, such as CE marking on electrical goods 
 ## Next step
 
 For regular label and packaging supply, see our [business page](/business). For a one-off comparison, send specifications and annual quantities through [the quote form](/quote) and we will reply within one working day.
+
+## Frequently asked questions
+
+### Is it worth a European manufacturer importing machine rating labels from India?
+
+Importing durable machine rating labels from India can be worth it for a European manufacturer, because labels are light and dense, so they ship cheaply, and a year's supply of a standard design suits a planned order. Add customs duty, import VAT and brokerage to the comparison. Labels with unique serial numbers need careful file handling wherever they are printed.
+
+### Should a factory in Europe order empty corrugated cartons from India?
+
+Importing empty corrugated cartons from India rarely makes sense for a European factory, because cartons are bulky and you would mostly be paying to ship air. Freight then takes a large share of the landed cost. Compact items such as carton labels and printed packaging tape are much better candidates for ordering from India.
+
+### How should a manufacturer print operating manuals that change often?
+
+Operating manuals that are revised often are best printed in shorter runs close to the factory, because old versions held in stock become waste after each engineering change. Another option is a short printed quick-start guide with a QR code to the current online version. Large runs of a stable manual can be cost-effective in India.

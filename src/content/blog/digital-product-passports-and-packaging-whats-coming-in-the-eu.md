@@ -58,3 +58,17 @@ From our side, we print exactly what your approved artwork shows. We can leave s
 ## Planning your next print order
 
 If you are redesigning packaging for the EU this year, send us the dieline you have in mind and tell us which panels must stay clear. Every file is checked by a person before printing, and boxes get a digital proof and dieline so you can see the spare panel in place. For delivery to Europe, [send an international brief](/international) and we will reply with a quote that includes shipping, usually within one working day.
+
+## Frequently asked questions
+
+### What is an EU digital product passport?
+
+An EU digital product passport is a digital record about a product that buyers, retailers or authorities can look up, usually by scanning something on the product or its packaging. The clearest confirmed example is toys, under the new EU Toy Safety Regulation that will apply in the coming years. For other product categories, ask a compliance advisor what applies and when.
+
+### Should I redesign my packaging now for digital product passports?
+
+Most brands do not need to redesign packaging for digital product passports yet, but should leave a clear, flat panel roughly the size of a large barcode at the next redesign. The exact code type, size and placement will be set by the rules for each product group. Avoid overstocking long-life packaging if your category is likely to be affected soon.
+
+### Does a digital product passport replace the labelling the EU already requires?
+
+A digital product passport does not replace existing EU labelling, so details such as manufacturer information, a type, batch or serial identifier and an EU responsible economic operator under the General Product Safety Regulation still need to appear physically. Do not remove anything a current rule requires until you are told you can, and confirm requirements with a compliance advisor.

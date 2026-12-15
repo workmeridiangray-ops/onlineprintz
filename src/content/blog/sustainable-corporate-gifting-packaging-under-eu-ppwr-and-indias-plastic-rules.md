@@ -72,3 +72,17 @@ We print gift boxes, bags, cards, ribbons and stickers to your approved artwork,
 ## Next steps
 
 Take last season's best-selling kit, lay out every layer and decide keep, swap or drop for each one. Send the revised specification through [/business](/business) for repeat seasonal orders, or [/international](/international) if the kits are going to Europe.
+
+## Frequently asked questions
+
+### How can a corporate gift box be more sustainable without looking cheap?
+
+A corporate gift box becomes more sustainable without looking cheap when it is sturdy enough to keep, sized closely to its contents and filled with paper or a board insert instead of foam or shredded plastic. Swap plastic carry bags for paper ones, drop individual shrink-wrap where hygiene allows, and keep the client logo discreet so the box gets reused.
+
+### Does the EU packaging regulation affect corporate gift hampers sent to Europe?
+
+Corporate gift hampers sent to Europe are affected by the EU Packaging and Packaging Waste Regulation, which applies from 12 August 2026 and targets packaging weight, volume and empty space. A large box holding a few small items and a lot of fill is exactly what it aims at. Check the detail and timing with a packaging compliance advisor.
+
+### What sustainability wording can go on a corporate gift card?
+
+Sustainability wording on a corporate gift card should say exactly what you changed, such as "no plastic fill in this kit", rather than a broad claim like "eco-friendly packaging". Only use FSC or PEFC logos when the supply chain holds chain-of-custody certification, and check any wider claim with your advisor.

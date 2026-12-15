@@ -80,3 +80,17 @@ When each department orders its own print, you end up with three versions of the
 ## Getting it right next time
 
 Start with the item your staff complain about most, fix it with a short trial run, then work through the list. For a full view of what a clinic needs, see our [hospital and clinic print checklist](/blog/what-every-hospital-and-clinic-business-needs-to-print-a-complete-checklist). If you order for several departments or branches, our [business page](/business) explains how we handle regular bulk orders.
+
+## Frequently asked questions
+
+### What labels survive fridges and disinfectant on hospital sample tubes?
+
+Film labels with a strong adhesive survive fridges, gloved handling and disinfectant on sample tubes far better than plain paper labels, which smudge, curl and fall off. Test before ordering by sticking a label on a real tube, refrigerating it overnight and wiping it with your usual disinfectant to see whether the print survives.
+
+### How can a clinic avoid wasting prescription pads when a doctor leaves?
+
+A clinic can avoid wasting prescription pads by keeping long-run stationery to fixed details such as the logo, address, registration details and main phone number. Items with changeable details, like individual doctor pads, OPD timetables and department contact cards, are better ordered in smaller quantities or printed as a base design with a sticker for the part that changes.
+
+### Does Online Printz check medical content in patient leaflets?
+
+Online Printz checks every file by eye for print problems such as low-resolution images and text too close to the trim, but medical accuracy is for your clinical team to confirm. Health information and medical advertising have their own rules in India, so check any claims or promotional wording with a healthcare compliance advisor before printing.

@@ -68,3 +68,17 @@ We print what your approved artwork shows, send a digital dieline for boxes, and
 ## Next steps
 
 For a fuller comparison of the rules, read [toy and baby product packaging rules in India and the EU](/blog/toy-and-baby-product-packaging-and-labelling-rules-india-vs-eu-compared). When your artwork is ready, send box sizes and quantities through [/quote](/quote).
+
+## Frequently asked questions
+
+### Where should the ISI mark go on a toy box?
+
+The ISI mark should sit in a clear panel on the back or base of every toy box size, reserved on the dieline before any illustration begins. Toys sold in India need BIS certification under the toy Quality Control Order, and squeezing the mark in at the last minute looks cramped or gets missed. Ask your certification consultant which details must appear alongside it.
+
+### Can Legal Metrology details go on a toy's swing tag instead of the box?
+
+Legal Metrology details for a toy are safer on the box itself, or on a label applied to it, than on a swing tag or removable sleeve that gets thrown away in the shop. These details include the manufacturer or packer, net quantity, month and year of manufacture, MRP and consumer care information. Confirm the exact wording with a compliance advisor before each major reprint.
+
+### Which label survives baby wipes and sanitiser on feeding sets?
+
+A waterproof vinyl label survives baby wipes, water and sanitiser on feeding sets and bath toys, whereas paper labels turn soft and peel within days. Test the label with the actual wipes and cleaners parents use. For items that go into a baby's mouth, many brands keep printed information on the packaging rather than the product, so take advice if unsure.

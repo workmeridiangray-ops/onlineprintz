@@ -77,3 +77,17 @@ In the EU, the Packaging and Packaging Waste Regulation, Regulation (EU) 2025/40
 ## Next steps
 
 For a deeper look at the two food rulebooks, read our [side-by-side guide to EU 1169/2011 and FSSAI labelling](/blog/eu-food-labelling-regulation-1169-2011-vs-fssai-labelling-a-side-by-side-guide). We print what your approved artwork shows and can leave space for the legal panel and coding area. For export labels or mixed dairy packaging, [request a quote](/quote).
+
+## Frequently asked questions
+
+### Which details on a milk, curd or paneer label matter most?
+
+On a milk, curd or paneer label, the date mark and the storage or use instructions matter most, because these products have a short life and depend on staying cold. Customers and inspectors read those lines first, so give them clear space. EU rules list storage conditions, and FSSAI labels carry date marking and instructions for use where needed.
+
+### What kind of label works on chilled dairy packs that get wet?
+
+Chilled dairy packs need water and oil proof labels or waterproof vinyl, because condensation forms every time a pack leaves the fridge and paper labels wrinkle and smudge. Check the adhesive as well, since standard adhesives may lose grip in a fridge or freezer, and leave an uncoated panel where dates and batches can be printed on the line.
+
+### Can an Indian ghee label be used unchanged for export to Europe?
+
+An Indian ghee label usually needs revising for export to Europe, because EU Regulation (EU) No 1169/2011 asks for items such as storage conditions and a language easily understood where sold, while MRP and the FSSAI logo are not EU particulars. Dairy products also face extra import requirements, so check with the authorities and your importer before planning print.

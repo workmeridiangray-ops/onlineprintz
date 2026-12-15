@@ -77,3 +77,17 @@ Whatever material you choose, make sure the information panel stays readable. Sm
 ## Next steps
 
 If you're weighing board types, our guide to [kraft vs white board](/blog/kraft-vs-white-board-for-packaging-look-cost-and-sustainability) goes deeper on look and cost. When your sizes and quantities are ready, send them through our [quote page](/quote) and we'll reply within one working day, or check instant prices on product pages for delivery in India.
+
+## Frequently asked questions
+
+### How do I stop oil from namkeen showing through my snack packaging?
+
+Oil from namkeen and fried snacks is best held back by a barrier layer, such as a laminated pouch, with the printed board or paper outside doing the selling. Uncoated paper shows grease spots within days. Where you label oily products, water and oil proof labels stop the print smearing when hands or damp shelves touch it.
+
+### Is kraft board or white board better for a biscuit carton?
+
+White folding board usually gives the strongest colour for a retail biscuit or snack carton, while kraft board signals traditional recipes or millets without a word on the pack. The trade-off with kraft is colour, because bright shades print darker and a red logo can turn brick-coloured. Check either board on a proof before ordering.
+
+### Which label adhesive should I use for frozen food packs?
+
+Frozen food packs need a freezer-grade adhesive, because a standard adhesive can let go once condensation forms on the pack. Ask for it when you order. Keep the mandatory FSSAI and Legal Metrology panel on a plain, light background with dark text, and confirm current labelling requirements with a food regulatory advisor before each reprint.

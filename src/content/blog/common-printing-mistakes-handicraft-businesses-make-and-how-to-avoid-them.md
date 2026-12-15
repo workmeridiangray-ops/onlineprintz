@@ -75,3 +75,17 @@ Rules change, so confirm with your buyer, your customs broker or a compliance ad
 ## Next steps
 
 When your box sizes and card content are ready, send them through [/quote](/quote) for a price on mixed items. We ship from Kolkata with tracked delivery in India, and box orders come with a digital proof or dieline before printing.
+
+## Frequently asked questions
+
+### Do I need a custom box for every handicraft product I sell?
+
+A handicraft seller does not need a custom box for every piece. Group the range into three or four size families, choose a box for each, and hold each piece in place with a simple insert or paper padding. This cuts empty space, stops pieces moving in transit and reduces breakage without the cost of a box per product.
+
+### What should a story card for handmade crafts actually say?
+
+A good handicraft story card names the craft, the region, how the piece is made and, where the artisan agrees, who made it. A line such as cast in brass by the lost-wax method in Bankura sells far better than a generic handmade in India. Keep it to a few honest sentences, and add a note that each handmade piece varies slightly.
+
+### What extra packaging details do I need when a European buyer orders my handicrafts?
+
+Handicrafts exported to Europe usually need country of origin and importer details, and consumer products fall under the EU General Product Safety Regulation. That calls for manufacturer details, a type or batch identifier and, for non-EU manufacturers, an EU-based responsible economic operator on the product, packaging or accompanying document. Rules change, so confirm with your buyer, customs broker or a compliance advisor.

@@ -84,3 +84,17 @@ Indian skincare brands avoid the import costs entirely. Order online with instan
 ## Get pricing
 
 Browse [custom cosmetic boxes](/products/custom-cosmetic-boxes) and [health and beauty labels](/products/health-and-beauty-labels). European brands can send a full range spec through the [international quote form](/international), and we'll reply within one working day with shipping included.
+
+## Frequently asked questions
+
+### Is it cheaper for a European skincare brand to print cosmetic boxes in India?
+
+Printing cosmetic boxes in India can be cheaper for a European skincare brand on mid-to-large runs with premium finishes, because finishing is labour-intensive and India has lower labour and setup costs. The Indian quote must also cover shipping, customs duty, import VAT, broker fees and a longer lead time. Tiny test batches and urgent kits usually suit local printers.
+
+### How can a skincare brand reduce label costs across many products?
+
+A skincare brand can reduce label costs by sharing one label size across several bottle sizes, using a common base design with a small variable panel for product name and INCI list, and ordering several designs together to share setup and shipping. Choosing material by use, such as waterproof labels for shower products, also avoids costly failures.
+
+### Why do EU cosmetic labels need more space than Indian ones?
+
+EU cosmetic labels often need more space because they must show the EU responsible person, nominal content, a durability date or period-after-opening symbol, precautions, batch, function where not obvious and an INCI ingredients list, in a language understood where sold. Multi-country packs need extra room, and larger panels can mean larger cartons. Confirm the requirements with your regulatory advisor.

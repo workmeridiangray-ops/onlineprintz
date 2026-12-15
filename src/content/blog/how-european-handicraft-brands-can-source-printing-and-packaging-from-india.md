@@ -92,3 +92,17 @@ If you sell to other shops as well as directly, you will also need:
 ## Start with a brief
 
 Tell us your product range, quantities and whether print should go to India or to Europe through our [international page](/international). We reply to quote requests within one working day.
+
+## Frequently asked questions
+
+### Can hang tags be printed in India and attached at the workshop before export?
+
+Hang tags and labels for handicrafts can be printed in India and delivered to the exporter or main workshop, so they are attached during final packing and the goods reach Europe ready for the shelf. Tell us the workshop or exporter address in your brief, since we ship from Kolkata with tracked delivery within India.
+
+### What details must handmade products sold in the EU show under the GPSR?
+
+Handmade consumer products sold in the EU fall under the General Product Safety Regulation (EU) 2023/988, which asks for the manufacturer's details, a type, batch or serial identifier and, for non-EU makers, an EU-based responsible economic operator. These can appear on the product, its packaging or an accompanying document. Confirm current requirements with a compliance advisor.
+
+### Can a craft brand print the FSC logo on its tags and boxes?
+
+A craft brand can only use the FSC or PEFC logo on its tags and boxes if the whole supply chain is certified, which is known as chain of custody. Without that, natural-looking materials such as kraft board, uncoated paper and recycled paper still suit handmade goods well, but no certification logo should appear.

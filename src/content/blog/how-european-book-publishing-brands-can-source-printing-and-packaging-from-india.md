@@ -79,3 +79,17 @@ If the dates do not fit, split the order. Print books locally for launch and sou
 ## Start with a brief
 
 List each item, its size, quantity and finish, and send it through [our international page](/international). We reply within one working day with a quote that includes delivery.
+
+## Frequently asked questions
+
+### Which book launch items are worth printing in India for a European publisher?
+
+Bookmarks, art cards, signed-copy stickers, special edition boxes and posters suit printing in India because they are light, dense and ordered in planned quantities. Paperback runs can also be competitive at mid-to-large quantities when the publication date leaves room for freight. Urgent reprints are usually better printed locally in Europe.
+
+### How should I size a collector's edition box for a book printed in India?
+
+Size a collector's edition box from the exact trimmed size and thickness of the finished book, not the planned size, because books bulk up differently depending on the paper. The safest route is to print the books first, or get a bound sample, and then size the box from it. Raise any FSC or PEFC logo needs at the quote stage.
+
+### Will a small parcel of bookmarks from India attract EU customs duty?
+
+Since 1 July 2026 the EU no longer exempts low-value consignments from customs duty, so even a small parcel of bookmarks or proofs may attract a charge, and import VAT applies regardless of value. Printed books and printed promotional items may be classified differently, so ask a customs broker what applies. UK buyers follow separate UK rules.

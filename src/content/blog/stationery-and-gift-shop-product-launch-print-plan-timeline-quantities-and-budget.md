@@ -82,3 +82,17 @@ Once you sell your own prepacked products, you take on labelling duties. Under t
 ## Next steps
 
 Make a list of every item in your range with sizes, designs and quantities. Send it through our [quote page](/quote) for a combined price, and we'll reply within one working day.
+
+## Frequently asked questions
+
+### How many designs should a gift shop launch in its first own-brand range?
+
+A gift shop launching its first own-brand range often starts with a capsule of six to ten designs for one season, such as Diwali, Rakhi or back-to-school, because small runs keep the risk low. The designs that sell can then become a signature line you keep selling all year.
+
+### Is it worth ordering festive stationery at a higher quantity break?
+
+Ordering festive stationery at a higher quantity break rarely makes sense when the design is dated, such as a card or tag that names one year's festival, because leftovers cannot be sold next season. Bigger breaks suit evergreen items with a long shelf life, such as plain-branded wrapping paper or core bookmark designs.
+
+### How do I make sticker sheets and bookmarks hang on a peg hook?
+
+Sticker sheets, bookmarks and other small stationery can hang on a peg hook when packed in a cello bag with a printed bag topper or header card folded over the top. The header card turns a plain bag into a retail pack and gives you space for your brand name and product details.

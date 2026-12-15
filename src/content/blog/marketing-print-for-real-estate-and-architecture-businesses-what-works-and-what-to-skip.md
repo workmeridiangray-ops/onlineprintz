@@ -52,3 +52,17 @@ Property advertising in India is regulated, and there are rules on what a projec
 ## Next steps
 
 For developers, start with a [bi-fold brochure](/products/bi-fold-brochure) and [raised foil business cards](/products/raised-foil-business-cards). For handover kits, add [custom logo keychains](/products/custom-logo-keychains). If you are comparing where to print, read [printing costs for real estate and architecture businesses](/blog/printing-costs-for-real-estate-and-architecture-businesses-india-vs-europe). For project-wide orders, speak to our [business team](/business).
+
+## Frequently asked questions
+
+### Should a property developer print prices inside the project brochure?
+
+A property developer is better off keeping prices and payment plans on a separate loose insert rather than inside the project brochure, because prices and offers change during a launch. The brochure then stays current for longer while the price sheet is reprinted cheaply. Have your legal or compliance advisor check every brochure before printing.
+
+### What should an architecture studio print to win new clients?
+
+An architecture studio wins clients with a short, well-edited printed portfolio of projects, plus one-page project sheets that can be tailored to each client. Stationery that matches the studio's drawing sheets and a restrained business card on uncoated or kraft stock round out the set, because clients judge consistency.
+
+### Are newspaper leaflet drops worth it for selling flats?
+
+Newspaper and letterbox leaflet drops rarely pay off for selling flats, because they reach a large number of people who are not buying and are mostly thrown away unread. Property is a slow, high-value decision, so budget is better spent on the project brochure, site office print and sales team business cards that follow a site visit.

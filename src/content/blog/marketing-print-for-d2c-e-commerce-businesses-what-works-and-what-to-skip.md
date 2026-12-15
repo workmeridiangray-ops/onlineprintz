@@ -69,3 +69,17 @@ If an item has no measurable effect after a fair test, drop it and put the money
 ## Next steps
 
 Our [business page](/business) explains repeat and bulk ordering for brands that ship every day, with a GST invoice on every order when you add your GSTIN.
+
+## Frequently asked questions
+
+### What printed insert should a D2C brand put in every parcel?
+
+A D2C brand usually gets the most from one simple thank-you card with a short message and a discount code for the next order. Reorder, how-to or referral cards can earn a place too, but only where they help the customer buy again or tell a friend. Choose a size that fits your smallest mailer flat, so one card works for every order.
+
+### Is it worth putting a printed catalogue in online orders?
+
+A printed catalogue is rarely worth putting in online orders, because the customer has already found your website and a QR code to the shop does the same job. One card that gets read beats several leaflets that go straight in the bin, so spend on inserts only after a fair test shows they help.
+
+### How can a D2C brand tell whether its parcel inserts are working?
+
+A D2C brand can tell whether parcel inserts work by giving each one its own discount code and tracking redemptions, changing QR destinations to see which versions get scanned, and comparing repeat orders for parcels with and without a card over a few weeks. Also note how much packing time each insert adds, and drop anything with no measurable effect.

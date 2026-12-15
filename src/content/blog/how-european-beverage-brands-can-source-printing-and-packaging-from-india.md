@@ -61,3 +61,17 @@ Business buyers importing larger shipments into the EU normally pay customs duty
 ## How to start
 
 Send us your current label spec, bottle type, roll requirements, quantities per flavour and target delivery date. Include a photo of the label on the bottle if you have one. We reply to international briefs within one working day with a quote that includes shipping. Start at our [international ordering page](/international).
+
+## Frequently asked questions
+
+### Will labels printed in India survive condensation on chilled drinks bottles?
+
+Drinks labels survive condensation and ice buckets when they use a water-resistant or vinyl stock with an adhesive chosen for wet, cold conditions, wherever they are printed. Test a sample run on your actual glass or PET bottles, through your bottling line and in a chiller, before committing to a full order. Tell the supplier your applicator's core size, winding direction and roll diameter.
+
+### What is the minimum text size on a drinks label sold in the EU?
+
+Drinks sold in the EU are foods under Regulation (EU) No 1169/2011, which sets a minimum x-height of 1.2 mm for mandatory particulars, or 0.9 mm when the largest surface is under 80 cm². That matters on small bottles and cans. Information must also be in a language easily understood where the drink is sold, so confirm requirements with a compliance advisor.
+
+### Which beverage print items should a European brand keep printing locally?
+
+A European beverage brand should usually keep limited editions, festival runs and urgent promotion stickers with a local printer, because lead time from India includes production, shipping and customs clearance. Steady core range labels, multipack sleeves, gift boxes, coasters, tent cards and bar posters are better candidates for India once the specification has been proven with samples.

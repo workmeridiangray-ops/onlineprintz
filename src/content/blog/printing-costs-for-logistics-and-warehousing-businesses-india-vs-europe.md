@@ -72,3 +72,17 @@ A European fulfilment centre uses 500,000 shipping labels and 200,000 poly bags 
 ## Supplies you can count on
 
 Every file is checked by a person before printing, bulk discounts apply at the quantity breaks shown on each product page, and Indian buyers get a GST invoice when they add a GSTIN. For regular consumable supply across sites, see our [business page](/business). European operators can send quantities and delivery details through our international quote form.
+
+## Frequently asked questions
+
+### Which warehouse consumables are worth importing from India to Europe?
+
+Light, compact warehouse consumables such as roll labels, void and tamper labels and rack or location labels are the best candidates for importing from India to Europe, because freight adds little to their cost. Bulky items like courier poly bags and bubble envelopes are usually better sourced locally, as freight and duty can erase the saving.
+
+### How much stock of courier bags and labels should a warehouse keep?
+
+A warehouse should work out average weekly use of each consumable, add a buffer for peak seasons, and reorder when stock reaches that buffer rather than zero. For items sourced from far away, the buffer must cover the full lead time, including freight and customs. Running out costs far more than any unit saving.
+
+### Why do frequent small orders of shipping labels cost more to import into the EU?
+
+Frequent small orders of shipping labels cost more to import into the EU because, since 1 July 2026, consignments under the old low-value threshold no longer escape customs duty, so each top-up parcel attracts charges. Fewer, larger shipments are usually more efficient. Confirm current rules with your customs broker.

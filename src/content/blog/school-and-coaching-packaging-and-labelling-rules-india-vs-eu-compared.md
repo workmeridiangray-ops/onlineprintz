@@ -72,3 +72,17 @@ Most of your budget will go on print that needs no labels at all. A few ideas th
 ## Next steps
 
 Send your list of items, quantities and dates through our [quote page](/quote). Add your GSTIN for a GST invoice, and we'll reply to quote requests within one working day.
+
+## Frequently asked questions
+
+### Do school report cards and certificates have to follow labelling rules?
+
+School report cards, certificates, brochures, study notes and timetables carry no packaging labelling rules in India or the EU, so they are yours to design as you like. What matters is accuracy, durability and delivery before the date they are needed. Rules start when a school sells or hands out a product, such as a stationery kit or a learning toy.
+
+### Does a stationery kit sold to parents need an MRP label in India?
+
+A prepacked stationery kit sold to parents in India can fall under Legal Metrology rules, which call for details such as the manufacturer or packer's name and address, net quantity, month and year of manufacture, MRP inclusive of all taxes and consumer care details. Many schools simply let an established supplier pack and label the kits. Confirm current requirements with a compliance advisor.
+
+### Do science kits sold by a coaching institute need toy certification?
+
+Whether a science or activity kit counts as a toy is a question for a compliance advisor, because toys in India need BIS certification and the ISI mark, while toys in the EU need CE marking and safety warnings. Once you have the answer, the box and leaflet are printed exactly as your approved artwork shows.

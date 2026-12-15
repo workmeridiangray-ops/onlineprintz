@@ -74,3 +74,17 @@ A practical starting order for a small bakery might be one seal design, four or 
 ## Next steps
 
 Browse the full range of [stickers and labels](/products?category=stickers-labels) for options and minimum quantities. If you need several designs or a large run for multiple outlets, send the details through our [quote page](/quote) and we will reply within one working day.
+
+## Frequently asked questions
+
+### What stickers stop cake boxes being opened during delivery?
+
+Edge seal stickers wrapped at least a centimetre over each side of the box edge keep cake boxes shut during delivery. For orders handled by third-party riders, a void tamper-proof label adds reassurance because it leaves a visible mark if someone lifts it. Round seals of around 40 to 50 mm suit most cake and cookie boxes, while longer edge seals work better on folded bags.
+
+### Which label material survives butter, buttercream and the fridge?
+
+Oil-resistant or waterproof film labels survive butter, fingerprints and fridge condensation far better than paper. Paper and kraft stickers look warm and handmade, so keep them for cake box lids and dry surfaces. Use film on pastry boxes, cupcake trays and jars kept in a chiller, and small round film stickers on takeaway cup lids and sleeves.
+
+### Do packed cookies and rusks sold from my bakery shelf need a full label?
+
+Bakes packed to sell later need a full product label, because in India the FSSAI labelling regulations and Legal Metrology rules ask for details such as the FSSAI logo and licence number, ingredients, allergens, veg or non-veg symbol, net quantity, date marking and MRP. Plan the label size around this information first. FSSAI brings changes into force from 1 July each year, so confirm current rules before printing.

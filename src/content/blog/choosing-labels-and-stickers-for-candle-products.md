@@ -69,3 +69,21 @@ If stockists want barcodes, you will need a GS1 company prefix, as retail barcod
 ## Next steps
 
 If you are still choosing materials, our guide to [the best materials and finishes for candle packaging](/blog/best-materials-and-finishes-for-candle-packaging) covers oil-resistant stocks and adhesives. To price a set of labels across your range, [request a quote](/quote).
+
+## Frequently asked questions
+
+### How many labels does a candle jar actually need?
+
+A finished candle usually needs four or five labels and stickers working as a set. A front label sells the scent, a base label carries burn instructions, warnings and maker details, a lid or seal sticker shows the candle is unopened, and small stickers tell scents apart. Giving each one a single job keeps them the right size and material.
+
+### How do I stop a label wrinkling on a tapered candle jar?
+
+A label wrinkles on a tapered candle jar when it is cut as a plain rectangle, so it needs a shape curved to match the taper. Measure the top and bottom circumference of the jar and wrap a paper mock-up around it before finalising the label shape. Candle labels can be cut to custom shapes for unusual vessels.
+
+### Should I label candle jars before or after pouring the wax?
+
+Many candle makers apply the base label to empty jars and the front label after pouring and curing. Labelling empty jars is faster, but wax spills or heat during pouring can mark the front label. Labelling after setting avoids that but takes longer and risks fragrance oil fingerprints, so test both with a small batch.
+
+### Can I sell twelve candle scents without printing twelve different front labels?
+
+Selling twelve candle scents does not require twelve front labels, because you can use one shared front label plus a small scent sticker or coloured dot for each fragrance. This keeps stock simpler and lets you launch a seasonal scent without reprinting the main label. Colour-coding by fragrance family also helps stockists pick the right candle quickly.

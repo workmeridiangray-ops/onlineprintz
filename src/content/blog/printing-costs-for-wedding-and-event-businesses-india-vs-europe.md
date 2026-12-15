@@ -68,3 +68,17 @@ If favour boxes hold sweets or other prepacked food for sale, food labelling rul
 - Ask for a digital proof and dieline for every box and bag before the full run.
 
 Indian planners can check instant prices online. For destination events and overseas orders, send your list through our [international page](/international) for a quote within one working day.
+
+## Frequently asked questions
+
+### Should I print welcome bags for a destination wedding in India locally or bring them from Europe?
+
+Welcome bags, luggage tags, favour boxes and signage for a destination wedding in India are usually best printed in India and delivered to the venue or local planner, because nothing then crosses a border. That avoids international freight, customs and import VAT. Build extra time into the schedule for proof approvals across time zones.
+
+### Why does personalised wedding stationery cost more per piece?
+
+Personalised wedding stationery costs more per piece because guest names, table numbers and monograms turn one design into many versions, each of which needs checking. At small wedding quantities, setup and proofing also take a bigger share of the price. Separate personalised items from bulk items, and send all guest names in one file on a fixed date.
+
+### Is it worth ordering place cards from India for a wedding in France?
+
+Small, urgent, personalised items such as place cards and table plans for a wedding in France are usually better printed by a local printer. Printing in India pays off for large, stable, non-personalised items ordered well ahead, such as a corporate client's conference bags. Since July 2026, even small parcels into the EU carry customs charges.

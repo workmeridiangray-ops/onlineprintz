@@ -66,3 +66,17 @@ Moving fast also means missing details on product labels. Prepacked goods sold i
 ## Next steps
 
 Pick the symptom you recognise, fix that first, then send your packaging set for a combined price through [/quote](/quote).
+
+## Frequently asked questions
+
+### Should a new D2C brand print a separate box for every product?
+
+A new D2C brand is usually better off keeping outer boxes generic in the first year and putting product-specific details on labels or sleeves. A fully printed box per SKU can become dead stock if a bottle shape or size changes. Once a product is stable and selling steadily, move it to its own printed box at a quantity that reaches a good price break.
+
+### How do I stop packers sticking the courier label over my logo?
+
+Stop packers covering your logo by adding a clear, plain panel to the mailer design, sized for your courier labels, and showing the packing team where it is. Courier poly bags with a printed proof-of-delivery pocket also give the label and invoice an obvious home, so they no longer land across your branding.
+
+### Why does my brand colour look different on boxes, stickers and tape?
+
+Your brand colour looks different across boxes, stickers and tape when each supplier matches it from a screen or a PDF rather than a shared print reference. Define the colour with a proper print reference, give the same reference to every supplier, or order the parcel set together. Keep a printed sample of the approved colour to check each reorder.

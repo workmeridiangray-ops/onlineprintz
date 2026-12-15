@@ -77,3 +77,17 @@ Festive weeks are busy for everyone in print, from paper suppliers to couriers. 
 ## Get your event stickers printed
 
 Browse the full [stickers and labels range](/products?category=stickers-labels) for instant prices with delivery across India. For large festival orders, several designs or sponsor packs, [request a quote](/quote) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### Which stickers last at a Holi party or a monsoon marathon?
+
+Waterproof vinyl stickers last best at Holi events, marathons, cycle rides and monsoon festivals, where paper stickers soften and peel. Use strong contrast so the design reads in bright sun, and keep QR codes large with a plain white margin. Paper or kraft stickers are fine for sealing sweet and gift boxes indoors.
+
+### Should I print the year on my Durga Puja or Diwali stickers?
+
+Leaving the year off Durga Puja, Diwali or other festival stickers lets you reuse leftovers next season, while a dated design becomes waste once the event ends. Order seals by the number of boxes you will pack rather than the number of visitors, and keep a small buffer for last-minute stalls and sponsors.
+
+### How early should a college fest order its stickers?
+
+A college fest or festival committee should order stickers once the design and sponsor list are locked, since late sponsor logos cause the most delays. Work backwards from the day you need them in hand, allowing time for a person to check the file, for any changes and for tracked delivery from Kolkata. Festive weeks are busy for printers and couriers.

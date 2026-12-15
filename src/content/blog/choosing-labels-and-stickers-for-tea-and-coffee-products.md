@@ -65,3 +65,17 @@ If you plan to sell in Europe as well, the rules differ in several ways. Our com
 - Check the label size against a filled pouch, not an empty one. A full pouch bulges.
 
 Browse our [coffee and tea labels](/products/coffee-tea-labels) for sizes and minimum quantities, or send your full range through [/quote](/quote) and we will price every label together.
+
+## Frequently asked questions
+
+### Why do labels lift at the edges on kraft coffee pouches?
+
+Labels lift on kraft coffee and tea pouches because the uneven fibres give a thin label with a light adhesive little to grip, especially on a warm shelf. Ask for a stronger adhesive and press each label down firmly with a flat hand or roller. Size the label against a filled pouch, since a full pouch bulges.
+
+### Where should the label go on a coffee pouch with a degassing valve?
+
+A coffee pouch label should be sized and placed so it does not cover or crowd the one-way valve, which looks careless and can interfere with it. Mark the valve position on a real pouch before you finalise the artwork. Tea pouches rarely have a valve, so a tea range can often take a larger front label than coffee from the same brand.
+
+### Do I need a new label for every roast date or micro-lot?
+
+A coffee or tea brand does not need a new main label for every roast date or micro-lot. Keep one evergreen label per blend and add small stickers for roast or packing date, grind type, tasting notes or origin. Order date and batch stickers in plain sheets or rolls you can use across the range, which keeps stock simple.

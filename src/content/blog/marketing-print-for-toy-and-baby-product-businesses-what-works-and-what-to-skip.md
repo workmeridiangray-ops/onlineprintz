@@ -65,3 +65,17 @@ For the labelling side of toys and baby products in India and Europe, our [toy a
 ## Bringing it together
 
 Begin with the insert that goes in every order, since it reaches every customer and costs little per piece. Keep it simple enough to read while a toddler is pulling at the box. Then add one retailer piece, such as a dangler or catalogue. Leave the glossy brochure until you know who will read it. Browse our [marketing print range](/products?category=marketing-promo) or send your list through [/quote](/quote).
+
+## Frequently asked questions
+
+### What should a toy brand put inside the box for parents?
+
+A toy brand should put a short insert in the box that tells parents how to use the toy, how to clean a baby product or offers a simple activity idea. It gets read because it arrives with the product. A colouring or sticker sheet also gives a child something to do while the parent unpacks.
+
+### Is it safe to add badges or small giveaways to baby product parcels?
+
+Small promotional giveaways such as badges, keychains or loose stickers can be a choking hazard for very young children. If your products are for babies and toddlers, think carefully before adding small items to the parcel, and check with your product safety advisor first.
+
+### What print helps toy shops sell my products from the shelf?
+
+Toy shops sell more from the shelf with danglers that show the age range and a key feature, and with a seasonal catalogue grouped by age band, since that is how shelves are arranged and how parents ask for help. Update the catalogue once a season rather than reprinting it every month.

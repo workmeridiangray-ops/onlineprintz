@@ -66,3 +66,17 @@ Readers increasingly notice paper. Recycled stocks and forest-certified papers a
 - Ask your advisor about EPR and EU requirements before changing formats
 
 We print what your approved artwork shows and can leave space for any required marks. When you are ready, send your mailer sizes and print runs through [/quote](/quote), or through [/international](/international) for delivery to Europe with shipping included in the quote.
+
+## Frequently asked questions
+
+### Do paperbacks need to be shrink-wrapped before shipping?
+
+Most standard paperbacks going straight to a reader do not need shrink-wrap, because a well-sized mailer usually protects the book better than plastic film. Shrink-wrap still makes sense for colouring books with removable pages, titles bundled with loose items, or books handled heavily in shops. A paper band or sticker seal can often do the same job.
+
+### What is the best mailer for posting a single paperback?
+
+A kraft paper mailer envelope sized to your trim size, with a little room for thickness, is usually the best way to post a single paperback. A mailer that is too large lets the book slide and dent its corners. Hardbacks and multiple copies travel better in a corrugated mailer box sized close to the stack.
+
+### Does the EU packaging regulation apply to books printed in India and sold in Europe?
+
+The EU Packaging and Packaging Waste Regulation applies to the packaging around books, such as mailers, cartons and shrink film, rather than the book itself. It applies from 12 August 2026 and targets excess weight, volume and empty space, so books printed in India for European readers should ship in packaging sized to the stack. Confirm current requirements with a compliance advisor.

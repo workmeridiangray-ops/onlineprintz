@@ -84,3 +84,17 @@ Before you sign off a pharma pack, check each of these:
 ## Next steps
 
 For larger runs across many SKUs, our [bulk and B2B range](/products?category=b2b-bulk) and the [quote page](/quote) are the quickest routes. Send your dielines, quantities and any export destinations, and we will reply within one working day.
+
+## Frequently asked questions
+
+### Should medicine cartons have a matte or gloss finish?
+
+Medicine cartons usually read best with a matte varnish or matte lamination, which reduces glare under pharmacy lighting and keeps small text clear. Light gloss can protect brand colour areas, but glare over barcodes and fine print makes scanning and reading harder. Foil and heavy effects are rarely needed on pharma packs.
+
+### Why does my batch number smudge on printed pharma cartons?
+
+Batch numbers often smudge on pharma cartons when the line coder prints over a varnish it does not suit. Leave the coding area uncoated, or test that your coder works on the chosen finish before the full run. A smeared batch number or expiry date is a serious problem in this sector, so check it on real cartons.
+
+### What extra space does a pharma carton need for export to Europe?
+
+A pharma carton for export needs room for DGFT track-and-trace barcodes on packs leaving India and, for prescription medicines sold in the EU, a 2D DataMatrix unique identifier, an anti-tampering device and the product name in Braille. Each affects board and finish choice. Confirm current requirements with your regulatory affairs team or a compliance advisor before printing.

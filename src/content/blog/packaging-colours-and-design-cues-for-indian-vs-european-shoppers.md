@@ -71,3 +71,17 @@ Whatever palette you choose, consistency is what shoppers notice over time. Spec
 ## Next steps
 
 Explore [boxes and packaging](/products?category=boxes-packaging) for formats that suit both markets. If you are a European brand thinking of printing in India, send your brief through [international orders](/international) for a quote with shipping included.
+
+## Frequently asked questions
+
+### Why do Indian festive packs use so much red and gold?
+
+Red, maroon, saffron and gold on Indian festive packs draw on strong links with weddings, Diwali and other celebrations, and foil accents often signal a gift worth giving. Many Indian shoppers read rich colour and foil as value in sweets, jewellery and corporate gifting. These are common tendencies rather than rules, so test any design with people who actually buy your product.
+
+### Does minimal packaging look more premium to European shoppers?
+
+Minimal packaging often reads as premium to many European shoppers, with white space, a limited palette and simple typography common in premium cosmetics, coffee and home goods. Brown kraft and uncoated board often signal natural or eco-minded products, but only send that signal if any environmental claim on the pack can be backed up. Your own customers remain the real test.
+
+### Can one box design work for both Indian and European shoppers?
+
+One box design can work for both Indian and European shoppers if you keep a strong common brand block and put the market-specific text on a sleeve or label. Festive colour can come from ribbon, seal stickers or a gift bag rather than a reprinted core box. Test print colours on the real board, since kraft and white board shift colours differently.

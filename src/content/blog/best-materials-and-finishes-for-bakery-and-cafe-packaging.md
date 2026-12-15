@@ -84,3 +84,18 @@ If budget is tight, upgrade in this order.
 ## Where to go next
 
 Browse boxes and bags in our [packaging range](/products?category=boxes-packaging), where each product page shows instant prices and quantity breaks. For custom box sizes, windows or a mix of items for a new outlet, send a [quote request](/quote) with your product sizes and we'll reply within one working day.
+
+
+## Frequently asked questions
+
+### Which board should I use for cake boxes so the base doesn't sag?
+
+Cake boxes usually work best in a rigid folding board, in white or kraft, with a base stiff enough for heavy sponge. A thin base can bow under a tiered or dense cake, so check strength before looks. Lock-bottom bases help with heavier cakes, and leaving clearance inside the box stops icing and cream touching the lid.
+
+### How do I stop croissant and puff boxes from showing oil stains?
+
+Pastry and cookie boxes stay clean when the board has a grease-resistant inner surface, because plain uncoated board wicks butter and shows translucent patches within hours. Keep laminates and foils on the outside of the box. If a box will hold unwrapped food, say so when you ask for a quote and confirm the material suits food contact for your exact use.
+
+### Is kraft or white board better for an artisan bakery's packaging?
+
+Kraft and white board suit different bakery brands rather than one being better. White board shows photographs and bright or pastel colours cleanly, which suits celebration cakes, while kraft reads as rustic and hides small marks, which suits sourdough and artisan coffee. Neither is automatically more sustainable, and light colours and fine detail fade on brown kraft.

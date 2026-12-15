@@ -79,3 +79,17 @@ We print exactly what your approved artwork shows and can leave space for every 
 ## Ordering
 
 Every file is checked by a person before printing, and boxes come with a digital proof and dieline. Indian brands can order online with instant prices and bulk discounts at quantity breaks. For candle boxes and labels delivered to Europe, use our [international page](/international) to get a quote with shipping included, or browse [boxes and packaging](/products?category=boxes-packaging).
+
+## Frequently asked questions
+
+### What details must be on a candle label sold in India?
+
+A candle label in India follows the Legal Metrology (Packaged Commodities) Rules, 2011, which ask for the manufacturer, packer or importer's name and address, the generic name, net quantity, month and year of manufacture, MRP inclusive of all taxes, unit sale price and consumer care details. Rules change, so confirm current requirements with your compliance advisor before printing.
+
+### Does an Indian candle maker need an EU representative to sell candles in Europe?
+
+An Indian candle maker selling consumer candles in the EU needs an EU-based responsible economic operator under the General Product Safety Regulation (EU) 2023/988. That operator's name and contact details must appear on the product, its packaging or an accompanying document, along with manufacturer details and a batch or type identifier. Arrange this before you sell into the EU.
+
+### Can I use one candle label design for both India and Europe?
+
+One candle label design can work for India and Europe if you keep the front label identical and move market-specific details to a base or back label. That way only one small label changes for export. Leave a clear box for batch and date, and confirm each market's current rules with a compliance advisor before printing.

@@ -79,3 +79,17 @@ Working back from those dates gives every piece time for a proof and, if needed,
 ## Next steps
 
 For a complete list of what an institute prints across the year, see our [school and coaching print checklist](/blog/what-every-school-and-coaching-business-needs-to-print-a-complete-checklist). For study material, brochures or certificates in larger runs, send details through [/quote](/quote).
+
+## Frequently asked questions
+
+### How can a coaching institute stop its prospectus going out of date every year?
+
+Keep fees, batch timings, deadlines and the session year on a separate insert sheet instead of printing them into the main prospectus. The brochure can then run for two or three years, while the insert is reprinted each session when details change. This also avoids handing parents a brochure with last year's dates on the cover.
+
+### What binding should I choose for thick coaching study modules?
+
+Choose binding by how the module is used, because a thick module that is stapled or perfect bound with a weak spine can fall apart halfway through the course. Thin worksheet booklets are fine stapled. Think about whether students open the book flat on a desk, carry it daily or write in it before you decide.
+
+### How do schools avoid spelling mistakes on printed certificates?
+
+Send certificate names as a spreadsheet exported from your records rather than typing them by hand from a register. Ask a second person to check the list against the register before printing, and proofread at least one certificate per class. Certificates are kept and framed for years, so a misspelt name causes real upset.

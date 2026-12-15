@@ -68,3 +68,17 @@ Most skincare brands launch with five to fifteen products. To keep costs sensibl
 ## Getting started
 
 Every product page shows instant prices and quantity breaks, and every file is checked by a person before printing. If your range needs several sizes, white ink on clear stock, or matching cartons, send a [quote request](/quote) with your container sizes and we'll reply within one working day.
+
+## Frequently asked questions
+
+### What label material should I use on a face oil or serum bottle?
+
+Face oil and serum bottles need film labels such as vinyl or BOPP with a protective laminate, because paper absorbs oil and turns translucent. Measure the flat area of the bottle rather than its full height, since shoulders curve. Always test the label on a real, filled bottle before ordering a full run.
+
+### How do I get a printed-on look with labels on clear glass skincare bottles?
+
+A printed-on look on clear glass skincare bottles comes from clear labels with white ink, which gives light colours a solid base so they do not vanish. Add foil to the brand name if you want shine without crowding a small label. Keep ingredient text in a solid, dark colour so it stays readable.
+
+### What has to be printed on a cosmetic label in India?
+
+Cosmetic labels in India fall under the Drugs and Cosmetics Act and the Cosmetics Rules, 2020, administered by CDSCO, and need the manufacturer's details, licence number, batch number, dates and ingredients list, among other items. Which details may go on the bottle versus the outer carton is a regulatory question, so confirm it with a cosmetics compliance advisor.

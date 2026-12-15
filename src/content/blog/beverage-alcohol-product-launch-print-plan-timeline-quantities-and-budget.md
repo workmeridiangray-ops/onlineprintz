@@ -77,3 +77,17 @@ Promoting alcohol is restricted in India, and what counts as advertising can be 
 ## Next steps for your launch
 
 Map approvals with your advisor first, design the back label with a state panel, and prepare everything else while you wait. For label stocks and finishes, see [best materials and finishes for beverage alcohol packaging](/blog/best-materials-and-finishes-for-beverage-alcohol-packaging), then send your label list through the [quote page](/quote).
+
+## Frequently asked questions
+
+### When should a new liquor brand in India print its labels in volume?
+
+A new liquor brand in India should print labels in volume only after the label for that state has been approved. Approvals can take far longer than printing and vary from state to state, so use the waiting time to prepare shippers, gift boxes and trade print. Your licensing consultant can map the approval process for each state.
+
+### Do I need a different label for every Indian state I sell my spirit in?
+
+Many spirit brands in India end up with more than one back label, because MRP and some statutory text can differ between states. A practical approach is one shared front label for every market and a back label with a clearly defined panel for state-specific details. A new state then needs a new back label, not a full redesign.
+
+### Can I print coasters and table cards to promote my alcohol brand in bars?
+
+Alcohol promotion is restricted in India, and what counts as advertising can be a fine line, so check any promotional print with your advisor before ordering. Items that support service, such as tent cards for a bar's own menu, coasters and staff product sheets, are common in the trade. The wording on them still matters.

@@ -68,3 +68,17 @@ Minimum order quantities apply per product and are listed on each product page, 
 ## Next steps
 
 Sort your kits by lifespan, choose the box type for each, and pick one finish to spend on. Then send the specifications for every kit together through [/quote](/quote), and we will reply within one working day.
+
+## Frequently asked questions
+
+### What packaging should a startup use for new-hire welcome kits sent to homes?
+
+New-hire kits that travel once by courier and are then recycled usually only need a printed corrugated mailer box with a simple finish. Printing the inside lid as well as the outside gives a branded reveal without extra pieces, and a matte or uncoated surface hides courier scuffs better than gloss.
+
+### Is a rigid box worth the cost for a PR or influencer kit?
+
+A rigid box is usually worth it for a PR or influencer kit, because people keep these boxes on a shelf for storage, which keeps your logo in view long after the launch. A collapsible rigid box ships flat to save space and freight, then folds into a solid box on arrival. Pair it with one well-placed finish rather than several.
+
+### How can an agency get a client to sign off on custom box artwork?
+
+An agency can use the digital proof and dieline that comes with every Online Printz box order as the client's approval document, with the artwork placed on it, rather than a flat mock-up. It also helps to show the client a printed sample early, because a colour on screen can look very different on kraft or soft-touch board.

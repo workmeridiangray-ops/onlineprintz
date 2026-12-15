@@ -66,3 +66,17 @@ Drawings deserve their own planning. Our guide to [A0 and large-format printing]
 ## Getting a quote
 
 Send the same specification to every supplier: size, page count, paper, finishes, quantity, variants and the date you need stock in hand. For launch brochures, owner kits and stationery, [request a quote](/quote), or use our [international page](/international) if you need delivery to Europe. Every file is checked by a person before printing, and quote replies come within one working day.
+
+## Frequently asked questions
+
+### Should a European property developer print launch brochures in India?
+
+Premium launch brochures printed once in volume, with heavy covers and finishes such as foil or spot UV, can be much cheaper from India, because hand finishing and setup cost less there. Heavy brochures lose some of that advantage in freight, so compare landed cost including duty and import VAT. Allow enough time before the launch date, since rush work from overseas may not be possible.
+
+### Should architectural drawings and plans be printed overseas?
+
+Drawings, plans and anything tied to an approval or an upcoming meeting nearly always belong with a local printer, because late changes need quick turnaround. Material printed abroad cannot be corrected quickly. Indian architecture practices print drawings locally for the same reasons European firms do.
+
+### How can a developer avoid reprinting brochures every time prices change?
+
+Keep the brand story, renders and amenities in the main brochure and put prices, availability and specifications on loose inserts. Prices and floor plans change as approvals come through, and every reprint costs a fresh setup. For a township with several towers, shared pages printed once with tower inserts also keep costs down.

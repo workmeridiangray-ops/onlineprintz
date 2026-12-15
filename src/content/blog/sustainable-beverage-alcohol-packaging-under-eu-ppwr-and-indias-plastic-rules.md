@@ -62,3 +62,17 @@ These rules change and their details depend on the format, so confirm what appli
 ## How we can help
 
 We print what your approved artwork shows, check every file by hand and provide digital proofs and dielines for boxes and bags, so inserts and sizes can be set precisely. For the labelling side, read [beverage alcohol labelling rules in India and the EU](/blog/beverage-alcohol-packaging-and-labelling-rules-india-vs-eu-compared). Exporters can request a quote with shipping included via our [international page](/international).
+
+## Frequently asked questions
+
+### How can a craft brewery cut plastic from its four-pack packaging?
+
+A craft brewery can often replace plastic rings and shrink-wrapped four-packs with paperboard carriers, printing the brand on the carrier itself so no separate sleeve is needed. Matching shipping cartons to common order sizes also avoids half-empty cases and filler. In the taproom, paper coasters, menus and table cards do the job without plastic.
+
+### How can a spirits brand make its gift box more sustainable without looking cheaper?
+
+A spirits brand can keep a premium gift box while cutting material by sizing the box to the bottle, replacing foam or plastic trays with a board insert covered in the same paper, and avoiding a printed sleeve over an already printed box. A collapsible rigid box folds flat for storage and transport. A box worth keeping is less likely to be thrown away at once.
+
+### Does a shrink sleeve on a glass bottle affect recycling?
+
+A full-body plastic shrink sleeve on a glass bottle can affect how easily the glass is sorted and recycled, compared with a paper or film label covering part of the bottle. Before switching label materials, ask your bottle supplier or a packaging advisor which labels and adhesives suit the recycling routes in your markets. Keep any recyclable claim true for the whole pack.

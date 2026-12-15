@@ -74,3 +74,17 @@ Because sample labels are tiny and needed in many designs, order them as a sheet
 ## Bringing it together
 
 Write down every bottle and box you sell, note which ones meet oil or alcohol, and use coated film there. Put the full information panel on the box, keep the bottle label simple, and add a seal for anything sold online. For the boxes themselves, see our [perfume and attar boxes](/products/custom-perfume-attar-boxes), and for the rules in more depth, read our [perfume and attar labelling rules comparison](/blog/perfume-and-attar-packaging-and-labelling-rules-india-vs-eu-compared). Send your bottle sizes and quantities through [/quote](/quote) for a reply within one working day.
+
+## Frequently asked questions
+
+### Why do paper labels go see-through on attar bottles?
+
+Paper labels on attar bottles go see-through because the oil runs down the glass and soaks into the paper, leaving translucent stains. A clear or white film label with lamination or varnish resists this far better. For alcohol-based perfume, ask for a film label with a coating suited to alcohol, and test it by wiping a finished label with your actual fragrance.
+
+### How do I fit the required cosmetic details on a tiny attar bottle in India?
+
+Small attar and perfume bottles usually carry only the brand, fragrance name and volume, with the full information panel, batch, dates and ingredients on the box or outer pack. Perfumes sold as cosmetics in India fall under the Cosmetics Rules, 2020, and which details must sit on the bottle itself depends on container size. Confirm this with a cosmetics regulatory advisor before printing.
+
+### Which stickers help prove a perfume is genuine when sold online?
+
+Holographic stickers on the box seam or cap and void tamper-proof labels across the box opening help buyers trust a perfume sold online, because they are hard to copy casually and show if a pack was opened. Numbered batch stickers also suit limited editions. These matter most online, where the customer cannot inspect the box before it arrives.

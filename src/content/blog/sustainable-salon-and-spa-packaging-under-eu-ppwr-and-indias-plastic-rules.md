@@ -61,3 +61,17 @@ Back-room consumables are mostly outside our area, but printing habits still mat
 ## Next steps
 
 For the complete rules picture, read our [salon and spa packaging and labelling guide for India and the EU](/blog/salon-and-spa-packaging-and-labelling-rules-india-vs-eu-compared). Salons and beauty brands supplying Europe can request a quote with shipping included through our [international page](/international). We print what your approved artwork shows and can leave space on labels for details you add later.
+
+## Frequently asked questions
+
+### Can my salon still give clients plastic carry bags in India?
+
+Plastic carry bags used by a salon in India must be at least 120 microns thick, and certain single-use plastic items have been banned since 1 July 2022. Many salons simply switch to paper bags, which also print a logo better. Rules change, so confirm current requirements before ordering bags in bulk.
+
+### What rules apply when a salon sells its own brand of shampoo?
+
+A salon selling own-label shampoo is selling cosmetics, so cosmetic labelling rules apply. In India that means the Drugs and Cosmetics Act and the Cosmetics Rules, 2020, and plastic bottles may bring Extended Producer Responsibility as a brand owner. In the EU it means an EU responsible person, CPNP notification and specific label details. Confirm current requirements with the regulator or a compliance advisor.
+
+### How can a spa cut waste from treatment menus and price lists?
+
+A spa cuts menu waste by using a durable foam board menu for services and keeping prices on a smaller card that can be replaced on its own when they change. Before each reprint of flyers or appointment cards, count what is left from the last run and order less if stock went unused. Avoiding waste at the ordering stage is the cheapest gain.

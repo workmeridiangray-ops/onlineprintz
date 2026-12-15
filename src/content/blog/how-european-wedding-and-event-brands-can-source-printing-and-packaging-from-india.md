@@ -75,3 +75,17 @@ Event businesses importing print for their work are business importers. Larger s
 ## Getting started
 
 Send your stock list, colours, quantities and the date you need goods in hand through our [international enquiry page](/international). Every file is checked by a person before printing, and boxes and bags come with a digital proof or dieline first.
+
+## Frequently asked questions
+
+### Which wedding print should a European planner order from India?
+
+A European wedding or event planner gets most from ordering stock items from India, such as favour boxes, printed ribbon, seal stickers, wrapping paper, thank-you cards and reusable table number cards, which can be ordered months ahead and stored. Name-specific items like seating plans and place cards are usually better printed locally close to the event.
+
+### How much time should I allow to get event print shipped from India?
+
+Allow time for every stage when shipping event print from India: brief, quote, artwork and proof, an optional sample, production, transit and customs, and a buffer before the event. Ask for a timeline with every quote, and leave enough buffer that you could reprint locally if something went wrong.
+
+### Do small top-up parcels of event print from India still pay EU customs duty?
+
+Small top-up parcels of event print from India no longer escape EU customs duty, because the EU removed its customs-duty exemption for low-value consignments from 1 July 2026, and import VAT applies regardless of value. UK planners deal with UK customs and VAT separately, and a customs broker can confirm current rules.

@@ -71,3 +71,17 @@ Make sure no marketing piece contradicts the label. If the tub says one scoop a 
 ## Next steps
 
 For the rules side, see our [supplement labelling rules comparison for India and the EU](/blog/supplement-packaging-and-labelling-rules-india-vs-eu-compared). For repeat orders of labels, cards and seals across your stockists, use our [business page](/business), where bulk discounts apply at the quantity breaks shown on each product.
+
+## Frequently asked questions
+
+### What printed material helps a supplement brand sell through chemists?
+
+Supplement brands selling through chemists do best with a counter tent card naming the product, who it is for and pack sizes, a small shelf strip or dangler, and a factual product information sheet for the pharmacist. Large posters usually waste money, since most pharmacies have no room for them or reserve the space for paid displays.
+
+### Can I print before-and-after results on my protein powder flyers?
+
+Before-and-after flyers for protein powders and other supplements are risky, because careless statements about results can breach the rules on health claims and they tend to lower trust. Health supplements have their own rules on composition and claims in India, so have a regulatory advisor check any printed claim. Plain how-to-use and serving cards usually work better.
+
+### How do I stop my gym cards and supplement labels giving different dosages?
+
+Supplement brands keep gym cards, inserts and labels consistent by using one master text document for every printed piece and updating them all together whenever a dosage or formula changes. If the tub says one scoop a day, no card should say two. Matching colour references across labels and cards also helps the range look trustworthy.

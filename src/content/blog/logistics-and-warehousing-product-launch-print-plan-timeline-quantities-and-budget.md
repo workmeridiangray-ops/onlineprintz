@@ -66,3 +66,17 @@ If cash is tight at launch, keep the sales kit lean and spend on durable locatio
 ## Ready to plan
 
 For warehouse operators and 3PLs that order consumables on a cycle, our [business page](/business) explains bulk and repeat ordering. Most labels, tape and bags can be priced online with instant prices for delivery in India, and we ship from Kolkata with tracked delivery.
+
+## Frequently asked questions
+
+### When should a new warehouse order its rack and bin location labels?
+
+A new warehouse should order rack and bin location labels once its layout and rack, shelf and bin numbering are fixed, about seven weeks before go-live, and order safety and zone signage at the same time. Count every rack face, shelf level and bin position, add spares, and order in one run so colours and fonts match.
+
+### How do I work out how much printed tape a fulfilment centre needs each month?
+
+A fulfilment centre can estimate printed tape by multiplying its expected parcels per month by the tape each parcel uses, then dividing by the roll length to get the number of rolls. Add a margin for wastage and growth, decide how many weeks of stock to hold, and check the tape width matches your dispensers before ordering.
+
+### Should a logistics company launching a new hub spend more on signage or on sales brochures?
+
+A logistics company with a tight launch budget should spend on durable location labels and a full first cycle of consumables before a large sales kit. A warehouse that cannot find stock or runs out of tape costs far more than a thin brochure. Treat set-up print and recurring consumables as separate budgets so neither delays go-live.

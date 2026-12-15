@@ -76,3 +76,17 @@ International orders are quoted through [/international](/international) with sh
 ## Start with the hero box
 
 Send us your box sizes, finishes, colours and quantities, together with any reference samples you have. We'll reply within one working day with a quote and dielines to check.
+
+## Frequently asked questions
+
+### Where do I put EU product safety details on tiny jewellery packaging?
+
+EU product safety details for small jewellery often go on the display card, a small label on the box base or the care card, because there is rarely room on the piece itself. Under the General Product Safety Regulation these include manufacturer details, a batch or type identifier and an EU responsible economic operator. Decide placement with your compliance advisor.
+
+### Why should a jewellery brand order boxes, bags and cards from one printer?
+
+Ordering jewellery boxes, bags, display cards and care cards together from one printer helps colours and finishes line up across every layer the customer unwraps. A black rigid box with rose gold foil looks wrong beside a bag with a slightly different black and a brassier foil. Approve a physical sample of the hero box first.
+
+### How can a jewellery brand cut freight costs on rigid boxes shipped from India?
+
+A jewellery brand can cut freight on rigid boxes from India by choosing a collapsible rigid box that folds flat, since assembled rigid boxes are bulky to ship. Using two or three standard box sizes with interchangeable inserts also keeps quantities per item higher, which helps reach better quantity breaks.

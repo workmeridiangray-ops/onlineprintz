@@ -64,3 +64,17 @@ Rules change, so confirm current requirements before each print run. We print wh
 ## Next steps
 
 For the rules side in detail, read [household cleaning product packaging and labelling rules for India and the EU](/blog/household-cleaning-product-packaging-and-labelling-rules-india-vs-eu-compared). To price labels and pouches for a full range, [request a quote](/quote).
+
+## Frequently asked questions
+
+### Can I use paper labels on floor cleaner bottles?
+
+Paper labels are a poor choice for floor cleaner bottles, because the product drips down the bottle and detergents lift ink off plain paper and soften weak adhesives. Use a laminated film label with a strong adhesive suited to the container instead. Keep paper labels for cartons and dry products such as dishwash bars and powders.
+
+### How do I test whether a label will survive my toilet cleaner formula?
+
+The simplest test for a toilet cleaner label is to put a drop of your actual product on a labelled sample, leave it for a day, then rub it. Repeat the test with a damp cloth. If the print or the edges fail, move up to a tougher chemical-resistant film with a laminate.
+
+### Do refill pouches for eco cleaning products fall under plastic EPR in India?
+
+Refill pouches for cleaning products are still plastic packaging, so Extended Producer Responsibility under India's Plastic Waste Management Rules applies and brand owners register on the CPCB portal. Refills remain a good way to cut plastic use overall. Rules change, so confirm your current obligations with a compliance advisor before you launch a refill range.

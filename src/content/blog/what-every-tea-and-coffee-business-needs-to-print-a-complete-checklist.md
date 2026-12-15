@@ -87,3 +87,17 @@ Selling to cafés, hotels, offices and retailers brings its own print needs.
 Check that brand colours are specified consistently across pouches, labels and cups, since each material prints colour a little differently. Leave blank panels for roast dates and batch codes. Read our [artwork guidelines](/artwork-guidelines) for bleed and safe areas.
 
 When you are ready, browse [shop by industry](/products?category=shop-by-industry) or [request a quote](/quote) for a full launch kit. Bulk discounts apply at the quantity breaks shown on each product page.
+
+## Frequently asked questions
+
+### Do coffee pouches need a one-way valve?
+
+Coffee pouches with a one-way valve are worth considering if you sell freshly roasted whole beans, because roasted coffee releases gas for some time after roasting. Loose tea and ground coffee are usually packed in stand-up zip pouches, so check with your printer whether your chosen pouch can take a valve.
+
+### How can a roaster use one pouch design for every single-origin coffee?
+
+A roaster can use one pouch design for every single-origin lot by printing the pouch once in a large run and adding a label for the origin, roast date, roast level and tasting notes. The mandatory FSSAI and Legal Metrology details still need space, so plan them into the pouch or the label with your compliance advisor.
+
+### What should a new tea brand print first if the budget is tight?
+
+A new tea or coffee brand on a tight budget should print its pouches and compliant labels first, because you cannot sell without them. Café cups and menus come next if you run a café, then a wholesale brochure and cartons, while event and gifting material can be ordered as the season needs it.

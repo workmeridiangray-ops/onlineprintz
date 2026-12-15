@@ -78,3 +78,18 @@ Every file we receive is checked by a person before printing, but testing on you
 ## Where to go next
 
 For the full rules picture, read our [restaurant packaging and labelling rules for India and the EU](/blog/restaurant-packaging-and-labelling-rules-india-vs-eu-compared). Browse all [stickers and labels](/products?category=stickers-labels), or send a brief through [/quote](/quote) if you need several designs and sizes priced together.
+
+
+## Frequently asked questions
+
+### Why do labels peel off hot delivery containers, and how do I stop it?
+
+Labels peel off hot delivery containers because condensation forms on the lid and lifts paper labels at the corners. Stick the label on a dry, cool part of the pack, such as the side of the container or the outer bag, rather than over the steam. For anything that touches oil, use a coated or film label that oil does not soak through.
+
+### What kind of seal sticker proves a food delivery bag hasn't been opened?
+
+A void label that leaves a visible pattern or tears when lifted proves a delivery bag hasn't been opened, whereas a plain printed sticker can be peeled off and pressed back. One seal across the folded top of a paper bag is usually enough. On a box, place it across the flap and the side, or use an edge seal that wraps over the rim.
+
+### What does my restaurant need on the label to sell its chutney in jars?
+
+A restaurant selling chutney in prepacked jars needs FSSAI packaged food labelling, including the FSSAI logo and licence number, name of the food, ingredients, nutrition information, veg or non-veg symbol, allergens, net quantity, date marking, batch and manufacturer details. Legal Metrology adds MRP and consumer care details. Requirements change, so confirm what applies with FSSAI or a food compliance advisor.

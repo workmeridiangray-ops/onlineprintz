@@ -74,3 +74,17 @@ India can be cost-effective for mid-size and large runs of non-urgent items, tha
 ## Next steps
 
 Read [how international orders work](/international), browse [boxes and packaging](/products?category=boxes-packaging), and check our [shipping policy](/shipping-policy). When you are ready, send your brief with your Italian delivery address and deadline.
+
+## Frequently asked questions
+
+### Do Italian businesses pay import VAT on packaging printed in India?
+
+Italian businesses pay import VAT on packaging printed in India, since it applies to goods imported into the EU regardless of value, along with customs duty based on the TARIC tariff for the HS code. A VAT-registered business can usually reclaim the import VAT through its VAT return. Ask your customs broker to confirm the right HS codes, because cartons, bags and printed matter can differ.
+
+### Do food labels printed in India for sale in Italy need to be in Italian?
+
+Food labels for products sold in Italy must carry the mandatory information in a language easily understood there, which means Italian, under EU Regulation No 1169/2011. Mandatory particulars include the name of the food, ingredients with allergens emphasised, net quantity, date marking, storage conditions, the operator's name and address, and usually a nutrition declaration. Confirm current requirements with your compliance advisor before approving artwork.
+
+### What paperwork helps a print shipment from India clear Italian customs?
+
+A print shipment from India clears Italian customs more smoothly with a commercial invoice, a packing list and accurate product descriptions, because vague wording such as printed items can lead to delays. Have your Partita IVA and customs registration details ready, confirm HS codes with your broker, and agree in advance who pays duty and import VAT.

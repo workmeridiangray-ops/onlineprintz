@@ -108,3 +108,17 @@ Admission season is the busiest period for every printer as well as for you, so 
 ## Ordering
 
 Every file is checked by a person before printing, and bulk discounts apply at the quantity breaks shown on each product page. Add your GSTIN at checkout for a GST invoice. For a full admissions kit or a term's worth of study material, send your list through [the quote form](/quote) and we will reply within one working day.
+
+## Frequently asked questions
+
+### What printed material does a new coaching institute need first?
+
+A new coaching institute usually needs flyers and pamphlets for local distribution, a course brochure with batch timings and fees, admission and enquiry forms, business cards, and topic-wise study booklets for its first batch. Standees at the entrance and certificates for course completion follow soon after. Print study material per batch plus a margin for late joiners.
+
+### How do schools avoid reprinting the prospectus every year when fees change?
+
+Schools can avoid reprinting the prospectus each year by printing it without the fee table and putting fees on a separate insert that can be updated cheaply. The main booklet with facilities and curriculum then stays current for longer. The same approach works for coaching brochures with changing batch timings.
+
+### Can a coaching centre print toppers' names and photos on result posters?
+
+A coaching centre should only print toppers' names, photographs or results on posters with the consent its institution requires, usually from parents for younger students. Check every name against a final spreadsheet before approving the proof, because a misspelt name on a poster or certificate costs a reprint and an apology.

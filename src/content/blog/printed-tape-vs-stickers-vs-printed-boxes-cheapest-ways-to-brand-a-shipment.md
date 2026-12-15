@@ -77,3 +77,17 @@ Many brands move through the options in stages rather than choosing one forever.
 ## Price your own mix
 
 Every product page shows instant prices for delivery in India, and every file is checked by a person before printing. For a mixed order of tape, stickers and boxes, or a box in a size we don't list, [request a quote](/quote). If you're weighing tape for an overseas warehouse too, our guide to [printed packaging tape in India vs Europe](/blog/printed-packaging-tape-india-vs-europe-on-price-quality-and-lead-time) covers the trade-offs.
+
+## Frequently asked questions
+
+### What is the cheapest way for a small online seller to brand a parcel?
+
+The cheapest way for a small online seller to brand a parcel is usually a plain box with a logo sticker, with printed tape a close second. Stickers have the lowest setup cost and work on any box size, but each one adds a peel-and-place step. Printed tape costs more to start, then brands every parcel during sealing at no extra time.
+
+### When is it worth switching from stickers to printed mailer boxes?
+
+Switching from stickers to printed mailer boxes makes sense when one box size carries most of your orders, or when unboxing matters for gifting and premium ranges. Printed boxes cost the most per parcel and need a separate run for each size, but they remove the extra packing step. Keep stickers for limited editions and odd sizes.
+
+### Does printed packaging tape show if a parcel has been opened?
+
+Printed packaging tape shows whether a parcel has been opened, because it seals the box and any tampering disturbs the printed design. Logo stickers only give that signal when placed across the seal, and printed boxes need tape or a seal sticker to do the same. Tape also brands every parcel without adding a step at the packing table.

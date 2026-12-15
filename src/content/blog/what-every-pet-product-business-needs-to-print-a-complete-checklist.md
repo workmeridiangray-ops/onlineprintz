@@ -84,3 +84,17 @@ Order pouches and boxes in quantities that match your shelf life and storage spa
 ## Next steps
 
 For regular orders across several products or branches, see our [business page](/business). Add your GSTIN at checkout for a GST invoice, and we ship from Kolkata with tracked delivery across India.
+
+## Frequently asked questions
+
+### What should the front of a dog treat pouch show first?
+
+The front of a dog treat or food pouch should show the pet's size or life stage, such as puppy, adult or senior, in large type, because owners scan for that first. Pet shop shelves are crowded, so the pack needs to be readable from about a metre away. A resealable stand-up pouch suits treats, chews and kibble.
+
+### What print does a dog grooming salon or boarding kennel need?
+
+A grooming salon or boarding kennel typically needs appointment and loyalty cards, vaccination and grooming record cards, gift vouchers, a price list, kennel cards with diet and medication notes, and consent and pick-up forms. Use uncoated or matt stock for cards staff write on, and waterproof labels for shampoo bottles in wet areas.
+
+### Do pet product packs sold in India need MRP and consumer care details?
+
+Prepacked pet products sold in India carry Legal Metrology declarations, including the manufacturer, packer or importer's name and address, net quantity, month and year of manufacture, MRP inclusive of all taxes, unit sale price and consumer care details. Pet food and treat labels can need more, so confirm the exact content with a compliance advisor before each reprint.

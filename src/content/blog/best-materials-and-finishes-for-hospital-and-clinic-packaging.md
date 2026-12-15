@@ -68,3 +68,17 @@ Larger hospitals often have dozens of departments ordering print separately, whi
 ## Working with us
 
 If you buy print for several departments or branches, start with our [business page](/business). For a mixed list of labels, envelopes and kit boxes, send a [quote request](/quote) with each item, its size, the conditions it faces and the quantity you use in a typical month. Every file is checked by a person before printing, and we reply to quotes within one working day.
+
+## Frequently asked questions
+
+### Which labels survive being wiped down with disinfectant in a hospital ward?
+
+Vinyl or polyester-type film labels with a protective laminate are the usual choice for hospital items that get wiped with disinfectant, because unprotected ink can rub off. A matt finish also helps, as it cuts glare under bright ward lighting. Test samples with your own cleaning routine before ordering a large run.
+
+### Can clinic staff write on laminated labels with a pen?
+
+Laminated and glossy film labels tend to resist pen ink and smudge, so they are a poor choice where clinic staff add details by hand. Use an uncoated paper label where the item stays dry, or a synthetic label with a writable top coat where it may get wet. Test with the exact pens your staff use.
+
+### Who is responsible for what goes on a hospital dispensing label?
+
+The hospital or pharmacy is responsible for the content of a dispensing label, which can fall under its own rules and institutional protocols. Confirm the requirements with your pharmacist in charge, quality team or a healthcare compliance advisor, as they vary and change. Online Printz prints what your approved artwork shows and can leave blank fields for handwritten details.

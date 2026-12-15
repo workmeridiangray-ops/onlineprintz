@@ -57,3 +57,17 @@ Household chemicals and cleaning products are subject to specific safety, hazard
 ## Next order
 
 Fix the variant colours and the label material first, because those affect every bottle you sell. Then order labels online with instant prices and bulk discounts at the quantity breaks shown, or send your full range through [/quote](/quote). Every file is checked by a person before printing.
+
+## Frequently asked questions
+
+### Why do labels peel off my squeezable floor cleaner bottles?
+
+Labels lift on squeezable cleaning bottles because a stiff paper label with an ordinary adhesive cracks every time the bottle flexes. Choose a flexible film label with an adhesive suited to the bottle material, and make sure bottles are wiped dry after filling. Test by squeezing a labelled bottle around fifty times before a full run.
+
+### How can I check whether my cleaning product will damage the label print?
+
+Wipe a printed label with the cleaning product itself and leave it for a day before approving the run. Some cleaning chemicals can attack certain inks, coatings or adhesives if the product drips down the bottle. A waterproof film label also helps the print survive wet hands and damp cupboards under the sink.
+
+### Does a refill pouch of cleaning liquid need its own full label?
+
+A refill pouch is a pack in its own right and needs its own complete label, not a cut-down version of the bottle label. Cleaning products also carry specific safety and hazard labelling rules beyond general packaging rules, so have a regulatory advisor review the content for each product and market, and check again before reprints.

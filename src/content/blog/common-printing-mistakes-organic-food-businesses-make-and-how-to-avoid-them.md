@@ -79,3 +79,21 @@ That last point matters for shelf appeal and for customers comparing products. K
 ## Next steps
 
 Our [organic food print checklist](/blog/what-every-organic-food-business-needs-to-print-a-complete-checklist) lists everything a farm-to-home brand typically needs. When your artwork is ready, order labels and pouches online with instant prices for delivery in India, or send a brief through [/quote](/quote) for mixed ranges. Every file is checked by a person before printing.
+
+## Frequently asked questions
+
+### Can I print the word organic on my food pack if I farm without chemicals but am not certified?
+
+Printing an organic certification logo on a food pack without holding that certification can cause problems with certification mark rules and with customers. Until you are certified, describe what you actually do, such as growing without synthetic pesticides on your own farm. Confirm what wording is allowed with your certifying body or a compliance advisor before printing.
+
+### Does an organic food label in India still need FSSAI details?
+
+An organic food label in India still needs every FSSAI particular, because organic status does not remove the rules for prepacked food. That includes the FSSAI logo and licence number, name of the food, ingredients, nutrition, the veg or non-veg symbol, allergens, net quantity, date marking, batch and manufacturer details. A food safety consultant can check the content.
+
+### How do I stop paper labels staining on jars of ghee and cold-pressed oil?
+
+Jars of ghee and cold-pressed oil need film labels or labels sold for oily and wet conditions, because plain paper eventually stains, wrinkles and lifts. Test the chosen label on a filled jar for a couple of weeks before ordering in bulk. For honey and other glass jars, apply labels to clean, dry, room-temperature containers.
+
+### Should an organic brand print a separate pouch for every crop variety?
+
+An organic brand with a changing seasonal range usually does better with one shared branded pouch and a product label on the front for each variety, weight and legal details. You buy pouches in one larger run and labels in smaller runs as the range moves, so pouches do not outlast discontinued products.

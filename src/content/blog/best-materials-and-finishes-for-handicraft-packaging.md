@@ -78,3 +78,21 @@ Craft packaging is often bought in advance and stored for festivals or fairs. Ke
 ## Next steps
 
 If you send pieces abroad, our guide to [packaging fragile products shipped from India to Europe](/blog/packaging-for-fragile-products-shipped-from-india-to-europe) covers the longer journey. When you have chosen your materials, send your sizes and quantities through [our quote form](/quote). Boxes come with a digital proof or dieline, and every file is checked by a person before printing.
+
+## Frequently asked questions
+
+### What is the safest way to pack terracotta or ceramic pieces for courier delivery?
+
+Terracotta and ceramic pieces travel most safely in a corrugated box with a fitted insert or partitions, so the piece cannot move inside. The insert matters more than the outer print, since a piece held still rarely breaks. Pack a few real pieces and send them on a real courier route before ordering packaging in volume.
+
+### Is kraft paper a good packaging choice for handmade crafts?
+
+Kraft paperboard suits many handmade crafts because its brown, unbleached look sits naturally with terracotta, jute and wood. It works well for small brass items, wooden toys and other light pieces. Kraft absorbs ink, so keep printed designs bold and simple, and test any bright colour before committing to a full run.
+
+### Which finishes make handicraft packaging look premium without feeling mass-produced?
+
+Handicraft packaging looks premium when finishes stay restrained, such as a matt or uncoated surface with a single foil mark or emboss on the logo. One or two printed colours taken from the craft itself also work well. Heavy gloss lamination and several special effects on one box can make a handmade piece look factory-made.
+
+### What should a story tag on a handmade product say?
+
+A story tag on a handmade product should name the craft, the region it comes from and a line about the maker or cooperative. Print it on sturdy card and attach it so it cannot scratch the piece. Only use words like handmade or natural dyes where they are true for that specific piece.

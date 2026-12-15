@@ -61,3 +61,17 @@ Whatever you change, the date marking, storage instructions and other particular
 - Leave space on export cartons for future sorting labels
 
 For label content, see our guide to [dairy labelling rules in India and the EU](/blog/dairy-packaging-and-labelling-rules-india-vs-eu-compared). To price sleeves, boxes or labels, send your specification through [/quote](/quote), or [/international](/international) for delivery in Europe.
+
+## Frequently asked questions
+
+### Can a dairy replace plastic milk pouches and curd cups with paper?
+
+Primary dairy packaging such as milk pouches and curd cups is hard to move away from plastic, because milk, curd and paneer need moisture barriers, hygiene and a cold chain that paper alone cannot provide. Most of the realistic gains are in secondary packaging, such as replacing shrink film on curd multipacks with printed board sleeves or using unlaminated rigid gift boxes for ghee.
+
+### Does a dairy selling branded milk in plastic pouches need EPR registration in India?
+
+A dairy selling branded milk or curd in plastic packaging is very likely in scope for Extended Producer Responsibility under India's Plastic Waste Management Rules, which require producers, importers and brand owners to register on the CPCB portal. If you have recently launched a branded product line, check with an EPR consultant whether you now count as a brand owner.
+
+### Which labels work on glass milk and ghee bottles that are returned and washed?
+
+Glass dairy bottles need labels made for wet and oily conditions, such as water and oil proof labels, because they face cold, condensation and sometimes washing. For returnable bottles, decide whether the adhesive should stay put or come off cleanly when bottles are washed for reuse, since these need different adhesives. Test any new label in your own chillers for a week.

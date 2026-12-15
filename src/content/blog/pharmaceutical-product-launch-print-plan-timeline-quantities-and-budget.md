@@ -68,3 +68,17 @@ Export packs bring their own requirements. Medicines exported from India must me
 We print what your approved artwork shows. Every file is checked by a person before printing, and cartons come with a digital proof or dieline for your QA team to sign off. You get an invoice with every order, and a GST invoice when you add your GSTIN.
 
 Start with our [medicine and pharma boxes](/products/custom-medicine-and-pharma-box) and [standard business cards](/products/standard-business-cards) for the field team. For label choices, read [choosing labels and stickers for pharmaceutical products](/blog/choosing-labels-and-stickers-for-pharmaceutical-products). For launch-scale orders across both tracks, talk to our [business team](/business).
+
+## Frequently asked questions
+
+### How far ahead should a pharma company start packaging print for a launch?
+
+A pharma company should start the packaging print track at least twelve weeks before launch, because cartons and labels wait for regulatory affairs sign-off and move slowly. Promotional material such as visual aids and leave-behinds can start around eight weeks out, though it still needs medical and compliance review. Keep the last two weeks as a buffer for reprints.
+
+### How many leave-behind leaflets does a pharma field force need for a launch?
+
+Leave-behind leaflets for a pharma launch are counted as the number of target doctors times the planned visits in the launch cycle, plus a margin. Visual aids are one per medical representative with spares for new joiners and damage, and visiting cards are a box per representative. Group these orders for the whole team rather than placing separate ones.
+
+### Why should first carton runs for a new medicine be kept short?
+
+First carton runs for a new medicine are best kept short, because launch artwork almost always changes in the first few months and a text change can leave a year's stock unusable. Short runs cost more per carton but less than discarding stock. Leaving space for batch, dates and prices to be added on the line lets the carton itself run in larger quantities.

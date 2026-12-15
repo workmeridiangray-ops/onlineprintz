@@ -62,3 +62,17 @@ The easiest way to stop wasting money on print is to know which pieces worked. G
 ## Next steps
 
 If you are planning the full set, our [complete print checklist for packaged food brands](/blog/what-every-packaged-food-business-needs-to-print-a-complete-checklist) lists everything from pouches to cartons. Browse [marketing and promotional print](/products?category=marketing-promo) for danglers, posters and flyers, and use [/business](/business) if you want to set up repeat orders across outlets. Bulk discounts apply at the quantity breaks shown on each product page.
+
+## Frequently asked questions
+
+### What point-of-sale print helps a new snack flavour sell in kirana stores?
+
+Shelf danglers, small counter posters or tent cards near the billing area, and trial packs for tastings help a new snack flavour most in kirana stores. Shoppers decide in a few seconds at the shelf or counter, so print that reaches them there works harder than brochures. Keep counter pieces tidy so shop owners are happy to put them up.
+
+### What should a sell sheet for food distributors include?
+
+A distributor sell sheet works best as one page per product with pack shots, case size, shelf life, MRP and your contact details. Distributors and retail buyers want facts quickly, so a clean sell sheet and price list usually beat a thick catalogue. Keep a PDF of the same sheet to send by email.
+
+### Can I print no added sugar or high protein on food posters and danglers?
+
+Health or nutrition claims such as no added sugar or high protein on posters and danglers must be supported by the product and its label, and food advertising claims have their own rules separate from labelling. Check every claim with a food regulatory advisor before printing, and review them each time you reprint because rules change.

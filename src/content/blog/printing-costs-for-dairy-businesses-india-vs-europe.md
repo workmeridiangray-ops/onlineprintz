@@ -71,3 +71,17 @@ Imagine a European cheese brand with four stable SKUs, each needing 10,000 front
 ## Next steps
 
 Browse [food service labels](/products/food-service-labels) and [custom paper boxes](/products/custom-paper-boxes) for prices in India, or [request a quote](/quote). For delivery to Europe, [send an international brief](/international) and we will reply within one working day.
+
+## Frequently asked questions
+
+### What labels stay stuck on paneer and curd tubs in the fridge?
+
+Paneer and curd tubs in the fridge need moisture-resistant labels with an adhesive made for cold surfaces, because standard paper labels can peel or smudge when chilled or wiped. Water and oil proof labels cost more per piece but are often worth it. For tubs that go into a freezer, the adhesive matters as much as the face stock.
+
+### When should a dairy brand in India time a big label reprint?
+
+A dairy brand in India should time big label reprints with FSSAI's annual cycle in mind, because 1 July each year is the date from which new labelling changes take effect. Ordering a large run just before a change could leave you with outdated stock. Confirm current requirements with a compliance advisor before printing.
+
+### Is it cheaper for a European cheese maker to order labels and boxes from India?
+
+A European cheese maker may find Indian printing cheaper on gift boxes, while stable labels can be close enough to local prices that speed decides. Add shipping, customs duty, import VAT, longer lead times and stock holding costs to compare fairly. Run the numbers with real quotes for your own SKUs before choosing.

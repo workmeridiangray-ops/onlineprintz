@@ -67,3 +67,17 @@ Our guide on [how to compare a print quote from India with one from Europe](/blo
 ## Get a quote
 
 Send us your box specs, insert drawings and manual page counts through [the quote form](/quote), or use our [international page](/international) for delivery to Europe.
+
+## Frequently asked questions
+
+### Which electronics packaging items cost the most to print?
+
+The retail box and its insert usually make up most of the print bill for an electronics product, especially rigid lift-off lid boxes, magnetic closures and board inserts that need accurate cutting and hand assembly. Manuals and labels add up more quietly through the number of versions. Foil, spot UV and embossing each add further steps.
+
+### How can an electronics brand cut packaging costs for several markets?
+
+An electronics brand can cut packaging costs for several markets by printing one common box and adding a small market-specific label for regulatory marks, importer details or language. A single multi-language manual, or a short guide with a QR code linking to full documentation, also reduces versions, and one booklet covering several languages can cost less than several short runs.
+
+### Is it cheaper to print electronics boxes in India for a European launch?
+
+Printing electronics boxes in India for a European launch is often cheaper at mid-size runs of finished rigid boxes and inserts, because labour-intensive hand finishing tends to cost less there. The importer still adds customs duty, import VAT and longer transit time. Small regional stickers or urgent variants are usually better printed locally in Europe.

@@ -56,3 +56,17 @@ We print what your approved artwork shows and can leave space for sorting labels
 ## Where to start
 
 Choose your highest-volume shipment, usually apparel, and change its outer packaging first. Order mailers, bags and tape online for delivery in India, or send export packaging specs through [/international](/international), with shipping included in the quote.
+
+## Frequently asked questions
+
+### What can a fitness brand use instead of poly mailers for gym wear?
+
+A fitness brand can ship gym wear and activewear in a kraft paper mailer envelope instead of a poly mailer, which carries a T-shirt or leggings without a plastic outer and prints a logo cleanly. Test it against rain and courier handling on your real routes before switching your whole dispatch.
+
+### Can dumbbells and kettlebells ship without foam packaging?
+
+Dumbbells and kettlebells can often ship without foam when they go in a correctly sized corrugated box with board dividers and folded corner pieces. Iron and rubber weights can crush thin board, so test the box with your heaviest item and a realistic drop before replacing foam blocks across your range.
+
+### Does a fitness equipment brand in India need EPR registration for its packaging?
+
+A fitness brand selling equipment or apparel under its own name in plastic packaging will usually count as a brand owner under India's Plastic Waste Management Rules, so EPR registration on the CPCB portal applies. That includes mailers, film and protective packaging, not only the retail pack. Check any format change with your EPR consultant.

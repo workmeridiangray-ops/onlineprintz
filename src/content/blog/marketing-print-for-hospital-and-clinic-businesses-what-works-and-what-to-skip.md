@@ -74,3 +74,17 @@ Order larger runs of items that rarely change, like letterheads, report envelope
 ## Where to go next
 
 For clinical paperwork rather than marketing, such as forms, sample labels and patient files, see our guide to [printing for clinics and labs](/blog/printing-for-clinics-and-labs-forms-files-and-labels). Hospital groups and diagnostic chains ordering for several branches can set up bulk and repeat orders through our [business page](/business).
+
+## Frequently asked questions
+
+### Can a clinic print discount coupons or before-and-after photos in its leaflets?
+
+Discount coupons and before-and-after photos in clinic leaflets can sit badly with healthcare promotion rules in India and with patient trust, and before-and-after images are often restricted. Ask your medical council advisor, legal counsel or a compliance advisor what your type of practice may print. Keeping material factual, covering services, location, hours and booking, is a safe working habit.
+
+### What printed material helps a specialist clinic get referrals from GPs?
+
+A specialist clinic gets more from print aimed at referring doctors than at the public, such as quality doctor visiting cards with direct consultation numbers and a short service sheet listing specialties, visiting hours and how to refer. A referring GP wants practical information quickly. One well-designed page often beats a thick brochure.
+
+### How often should a hospital update its patient leaflets and reception cards?
+
+A hospital should review all patient-facing print every quarter, because doctors, OPD timings and services change and outdated print sends patients at the wrong time. Put timings and rosters on cheap, replaceable items such as tent cards and small posters. Keep the address and main phone number on letterheads and cards ordered in larger runs.

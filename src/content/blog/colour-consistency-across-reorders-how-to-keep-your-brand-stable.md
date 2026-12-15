@@ -77,3 +77,17 @@ This is not a reason to change your brand. It is useful to know when you are des
 When you place the next order, give us the product name, quantity, the approved file and a note of the stock and finish from your record. If you are ordering online, choosing the same product options as last time does most of the work. Every file is checked by a person before printing, and boxes and bags get a digital proof and dieline, so tell us if anything has changed since the last order.
 
 Keep the invoice from each order with your colour record. It lists what you bought, which makes the next reorder quicker. You will find stationery and packaging in [boxes and packaging](/products?category=boxes-packaging), or [request a quote](/quote) if your reorder includes a change of spec.
+
+## Frequently asked questions
+
+### Why does my reordered box look a different shade from my first order?
+
+A reordered box can print a different shade when the paper or board, the finish, the file or the press conditions change, even if the artwork looks identical. Small batch variation in paper and ink also happens with any printer. Keeping the stock, finish and approved file exactly the same as last time prevents most noticeable drift.
+
+### What should I keep on record to match colours on the next print order?
+
+To match colours on the next print order, keep a short record of the product and size, the stock, the finish, the colour mode, the final approved file name and one approved printed sample. Store the sample flat and out of sunlight so it stays a fair reference. Keep each order's invoice with the record too.
+
+### Will my brand colours look the same on kraft as on white board?
+
+Brand colours will not look the same on kraft as on white board, because kraft absorbs ink differently and warms and darkens every colour. Treat a switch from white board to kraft as a redesign rather than a reorder. Moving a design to a sticker or paper bag is also a new surface, so expect a close match rather than an identical one.

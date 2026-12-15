@@ -69,3 +69,17 @@ Books carry an ISBN barcode and imprint page details, and books sold abroad may 
 ## Next steps
 
 Browse our [book printing range](/products?category=books) or [request a quote](/quote) for a print run with matching mailers.
+
+## Frequently asked questions
+
+### What is the best envelope to post a single paperback to a reader?
+
+A kraft paper mailer envelope suits a slim paperback posted to one reader, since it is light, paper-based and can carry your logo. Thicker books and hardbacks are better in a bubble envelope or a small book-wrap box that protects the corners. Whatever you pick, size it to the book so it cannot slide around.
+
+### Is matte or gloss lamination better for a self-published novel cover?
+
+Matte lamination often suits literary fiction, non-fiction and poetry, giving a soft, understated look, while gloss lamination brings out bold colours on children's books and cookbooks. Both protect the cover and keep spine text readable after repeated reading. Gloss can glare under shop lights, and matte can show scuffs on very dark covers.
+
+### How should I pack a box of books for a bookshop or literature festival?
+
+A bulk delivery of books to a bookshop or festival should go in a sturdy corrugated box, packed tight so the books cannot shift. Lay books flat, alternating spines for an even stack, and fill gaps with paper. Label the outside with the title, quantity and ISBN so the receiving team can check stock without opening it.

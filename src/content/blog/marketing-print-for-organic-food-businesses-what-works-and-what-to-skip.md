@@ -54,3 +54,17 @@ Organic brands often prefer muted, earthy designs on kraft or uncoated paper. Th
 ## Where to begin
 
 If your budget is small, start with farm story cards and a recipe card set, because they go to people who have already bought from you. Add shelf talkers once you are in stores. Browse [marketing and promotional print](/products?category=marketing-promo) for options, or send a list of what you need through [/quote](/quote) and we will reply within one working day.
+
+## Frequently asked questions
+
+### What printed inserts work best in an organic vegetable box delivery?
+
+Farm story cards, recipe cards and a weekly slip listing what is in the box work best in organic vegetable deliveries. A farm card with the village name and this season's harvest feels personal, recipe cards turn trial of millets or pulses into repeat purchases, and storage tips reduce complaints. Rotate the cards every few months.
+
+### Can I print an organic logo on my stall signs and stickers?
+
+An organic certification mark should appear on stall signs, cards or stickers only if your certification covers that product and your certifier allows that use, because organic claims are governed by their own rules in India and abroad. Check with your certification body or a regulatory advisor before printing, since the decision about claims stays with you.
+
+### Is a glossy brochure a good idea for a small organic farm brand?
+
+A glossy multi-page brochure is rarely a good idea for a small organic farm brand, because crops and prices change and it dates quickly. A single-sheet product list you can reprint often usually works better. Kraft business cards with a QR code and a clear market stall sign also suit most farm brands at markets.

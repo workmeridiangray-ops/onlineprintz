@@ -80,3 +80,17 @@ If you want FSC or PEFC logos on boxes, a certified chain of custody is required
 ## Next steps
 
 Browse [boxes and packaging](/products?category=boxes-packaging) for candle box styles and [warning labels](/products/warning-labels) for safety text. Order within India with instant prices online or [request a quote](/quote). For European delivery, [send an international brief](/international) with your box spec and scent list.
+
+## Frequently asked questions
+
+### Is it cheaper to print candle boxes in India for a European candle brand?
+
+Candle boxes are where printing in India can save a European brand the most, especially rigid boxes with foil, embossing, inserts and hand assembly, because labour and setup costs are lower. Simple folding boxes in small runs may cost close enough locally to win on speed. Compare landed cost, including shipping, duty and import VAT, from real quotes.
+
+### How can a candle brand with many scents keep label costs down?
+
+A candle brand with many scents can keep label costs down by using one box size across several scents and adding a scent-specific label or seal sticker. Keep the jar label design consistent and change only a colour band per scent, and put batch numbers on a separate small label rather than in the box artwork.
+
+### What details must a candle label show for sale in the EU?
+
+A candle sold in the EU falls under the General Product Safety Regulation, which asks for manufacturer details, a type, batch or serial identifier and, for non-EU manufacturers, an EU-based responsible economic operator. Candles also usually carry fire safety warnings, so check which warnings and pictograms your market expects with a compliance advisor before printing.

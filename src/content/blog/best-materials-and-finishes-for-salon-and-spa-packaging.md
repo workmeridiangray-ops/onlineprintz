@@ -61,3 +61,17 @@ Choose one hero finish and use it everywhere. A gold foil logo on the voucher, t
 ## Next steps
 
 Start with [gift vouchers](/products/gift-voucher), [velvet touch business cards](/products/velvet-touch-business-cards) for appointments and [health and beauty labels](/products/health-and-beauty-labels) for your retail range. Add [luxury foil paper bags](/products/luxury-foil-paper-bags) for the festive season. For the rules side, read [salon and spa packaging and labelling rules, India vs EU](/blog/salon-and-spa-packaging-and-labelling-rules-india-vs-eu-compared), or [get a quote](/quote) for a full set.
+
+## Frequently asked questions
+
+### Which labels hold up on massage oil bottles in a spa?
+
+Water- and oil-resistant film labels, or paper labels protected by a laminate, hold up on massage oil bottles in a spa. Plain paper labels stain within a day and peel within a week once oily hands touch them. Test a new label by rubbing a little oil over it and leaving it near a steam room overnight.
+
+### What card should a spa use for gift vouchers?
+
+A spa gift voucher looks best on thick card with one restrained finish, such as a foil logo, presented in an envelope or sleeve. Thin, shiny paper makes a premium spa feel ordinary. Soft-touch lamination also suits vouchers and appointment cards, though it can show fingerprints, so leave a matte area if staff need to write on it.
+
+### Do Indian salons need special labels for their own-brand hair and skin products?
+
+Own-brand cosmetic products sold by salons in India fall under the Cosmetics Rules, 2020, so labels need manufacturer details, a licence number, batch, dates and ingredients among other items. Plan space for that text before starting the design. Rules change, so have a regulatory advisor review the labels, because Online Printz prints what your approved artwork shows.

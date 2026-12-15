@@ -73,3 +73,17 @@ The comparison is between suppliers and quantities, not countries. A few habits 
 ## Next steps
 
 Indian brands can price mailers, tape and inserts instantly across our [boxes and packaging range](/products?category=boxes-packaging). European brands can send their full packaging list through our [international page](/international) for a quote with shipping included, then compare landed cost item by item.
+
+## Frequently asked questions
+
+### Which D2C packaging items are worth importing from India into Europe?
+
+Flat, dense D2C packaging items such as thank-you and insert cards, seal stickers, labels, printed tape and poly mailers usually travel well from India to Europe. Bulky items like corrugated mailer boxes and assembled rigid gift boxes can lose the print saving in freight, so compare their landed cost carefully. The flatter and denser the item, the better it travels.
+
+### Does import VAT affect cash flow for a European e-commerce brand buying packaging from India?
+
+Import VAT affects cash flow for a European e-commerce brand buying packaging from India, because it is paid when the goods arrive even though VAT-registered businesses can usually reclaim it later. Customs duty for business imports is normally charged according to the TARIC tariff for each item's HS code. Fewer, larger shipments also reduce per-shipment broker and clearance fees.
+
+### How can an Indian D2C brand cut its packaging cost per order?
+
+An Indian D2C brand can cut packaging cost per order by comparing quantity breaks with instant online prices and standardising on two or three mailer sizes, so each order is larger. Keep inserts and seasonal cards in smaller runs, since they change most. Adding your GSTIN at checkout gives a GST invoice that supports input tax credit.

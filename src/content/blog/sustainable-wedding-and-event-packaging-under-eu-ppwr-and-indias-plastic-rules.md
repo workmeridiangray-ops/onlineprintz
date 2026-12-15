@@ -67,3 +67,17 @@ We print what your approved artwork shows, send a digital proof and dieline for 
 ## Next steps
 
 For the labelling side of edible favours and hampers, read [wedding and event packaging and labelling rules for India and the EU](/blog/wedding-and-event-packaging-and-labelling-rules-india-vs-eu-compared). For guests or clients overseas, request a quote with shipping included on our [international page](/international).
+
+## Frequently asked questions
+
+### How can we make Indian wedding invitation boxes more eco-friendly?
+
+Wedding invitation suites become greener when an acrylic or plastic-sleeved box is swapped for a board box or envelope with a belly band and seal sticker, and loose inserts are combined into one folded card. Keep the festive look with foil or embossing on the card and a ribbon tie. Schedules and maps can go on a QR code, with printed copies for guests who ask.
+
+### Can I still use foil on wedding favour boxes and keep them recyclable?
+
+Foil can stay on wedding favour boxes as an accent on the card or logo, but heavy metallic lamination and glitter make paper harder to recycle. If sustainability matters to the couple, avoid laminating the whole box in foil. A premium paper bag with a single foil logo is a gentler choice than a fully foiled bag.
+
+### Can a wedding venue in India use plastic carry bags for return gifts?
+
+Plastic carry bags for return gifts at an Indian wedding must be at least 120 microns thick since 31 December 2022, and certain single-use plastic items have been banned since 1 July 2022. Many venues and caterers now ask suppliers to avoid banned items, so check with the venue early. Paper bags avoid the question altogether.

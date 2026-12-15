@@ -76,3 +76,17 @@ We print what your approved artwork shows and can leave space for every panel. C
 ## Next steps
 
 For a wider look at textile and garment rules, see our guide to [fashion and apparel packaging and labelling](/blog/fashion-and-apparel-packaging-and-labelling-rules-india-vs-eu-compared). Indian brands can order online with instant prices. For décor packaging delivered to Europe, [send an international brief](/international).
+
+## Frequently asked questions
+
+### Do cushion covers sold in the EU need a fibre composition label?
+
+Cushion covers, throws, curtains and similar textile décor sold in the EU need fibre composition labelling under Regulation (EU) No 1007/2011. Map the composition for every fabric variant early, since each SKU needs the correct details. Like all consumer products, they also need the manufacturer details and identifier required by the General Product Safety Regulation. Confirm current requirements with a compliance advisor.
+
+### What must a home décor box sold in India show on its label?
+
+A prepacked home décor item sold to consumers in India follows the Legal Metrology (Packaged Commodities) Rules, 2011, showing the manufacturer, packer or importer's name and address, common name, net quantity as a count or dimensions, month and year of manufacture, MRP inclusive of all taxes, unit sale price and consumer care details. Electrical décor such as lamps may also need BIS registration.
+
+### How can I cut breakages when shipping ceramics and glass décor?
+
+Ceramic and glass décor arrives intact more often in a right-sized corrugated box with inserts than in a large box full of filler, and a snug box also suits EU rules on empty space. Add bright fragile and handling labels on every carton, orientation marks for mirrors and glass art, and a care card that also helps reduce returns.

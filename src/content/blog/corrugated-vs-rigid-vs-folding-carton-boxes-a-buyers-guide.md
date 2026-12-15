@@ -83,3 +83,17 @@ If you sell plastic-packed goods inside any of these boxes, remember that India'
 ## Get the right box made
 
 Every box order with us comes with a digital proof and dieline before printing, and bulk discounts apply at the quantity breaks shown on each product page. Browse all [boxes and packaging](/products?category=boxes-packaging), or if you are not sure which construction suits your product, send the details through our [quote page](/quote) and we will help you choose.
+
+## Frequently asked questions
+
+### Which type of box is best for shipping online orders in India?
+
+Corrugated boxes are the best fit for online orders, because the fluted board gives strength and cushioning for its weight in a courier van. Printed corrugated mailers have become the standard for online brands in India, protecting the product while still giving a branded unboxing. Folding cartons usually need to travel inside a corrugated shipper.
+
+### Is a rigid box worth it for a gift set?
+
+A rigid box is worth it when the packaging is part of the value, as with jewellery, premium perfume, corporate gift sets or influencer launch kits. It costs more per unit, takes longer to make and needs more storage, unless you choose a collapsible version that ships flat. For everyday shipping it is rarely the right choice.
+
+### Can a folding carton hold a heavy glass jar?
+
+A folding carton on its own can crush or tear at the corners under a heavy glass jar, so ask for a thicker board or a protective insert. Folding cartons suit light products that travel inside a bigger shipper. For heavier jars and bottles sent by courier, a corrugated box is the safer choice.

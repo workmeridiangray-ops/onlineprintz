@@ -87,3 +87,17 @@ Order labels in quantities that match your production batches. If an ingredient,
 ## Getting started
 
 Every file is checked by a person before printing, and boxes and bags come with a digital proof. Bulk discounts appear at quantity breaks on each product page, and you receive a GST invoice when you add your GSTIN. If you supply several distributors or run high-volume production, our [business page](/business) explains how we handle regular bulk orders.
+
+## Frequently asked questions
+
+### What must a protein powder label show in India?
+
+A protein powder regulated as food in India follows the FSSAI Labelling and Display Regulations, 2020, so the label shows the FSSAI logo and licence number, ingredients, nutrition information, the veg or non-veg symbol, allergens, net quantity, date marking, batch, manufacturer details and instructions for use. Legal Metrology adds MRP, unit sale price and consumer care details. Confirm the category and current rules with your regulatory advisor.
+
+### How many supplement labels should I order at a time?
+
+Supplement labels are best ordered in quantities that match your production batches rather than years of stock. If an ingredient, claim or MRP changes, old labels become waste. Tamper-evident seals follow the same rhythm, while letterheads and business cards can be ordered once or twice a year.
+
+### Do supplement flyers and inserts need to follow the same claims rules as the label?
+
+Claims on supplement flyers, inserts and posters should stay consistent with what your label and regulatory advisor allow. A bold promise on a flyer can cause trouble even when the label itself is careful. Check marketing wording with your advisor before each print run.

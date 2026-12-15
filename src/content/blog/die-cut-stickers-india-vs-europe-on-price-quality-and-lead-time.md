@@ -76,3 +76,17 @@ Many buyers use both. Bulk staples come from India on a planned schedule, and ur
 ## Getting a price
 
 Indian buyers can order stickers online with instant prices, bulk discounts at the quantity breaks shown on each product page, and tracked delivery from Kolkata. Buyers outside India can send designs, sizes, materials and quantities through [international orders](/international) for a quote that includes shipping, usually within one working day.
+
+## Frequently asked questions
+
+### Is it worth ordering die-cut stickers from India if my business is in Europe?
+
+Ordering die-cut stickers from India is often worth it for a European business with large, repeat orders that can be planned ahead, because stickers are light and flat, so shipping is a modest share of the total. For small batches, urgent launches or one-off event stickers, a local European printer is usually simpler and may cost less once import costs are counted.
+
+### Why do ten sticker designs cost more than one design in the same total quantity?
+
+Ten sticker designs usually cost more than the same quantity of one design because each die-cut design can need its own cutting setup, and setup is shared across a smaller run. Merging designs that differ only in colour, using one material for the whole order and keeping outlines smooth can lower the cost wherever you print.
+
+### Does an Indian-printed sticker look any different from one printed in Europe?
+
+Sticker quality depends on the printer and the materials rather than the country, so ask any supplier the same questions about materials, lamination, safe distance from the cut line and file checks. Order a small test quantity first. Vinyl suits outdoor and water bottle use, while holographic stickers suit merch and packaging seals.

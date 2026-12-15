@@ -85,3 +85,17 @@ That last row catches many bakeries. Brown kraft stock looks lovely, but thin, l
 - Keep the year off festive artwork
 
 Our guide to [bakery labels and stickers](/blog/choosing-labels-and-stickers-for-bakery-and-cafe-products) goes deeper on materials. When your sizes are settled, order online with instant prices for delivery in India or send a brief through [/quote](/quote). Every file is checked by a person before printing, and box orders come with a digital proof or dieline.
+
+## Frequently asked questions
+
+### How do I choose the right cake box height for a bakery?
+
+The right cake box height comes from measuring your tallest cake with decorations, toppers and candles in place, then adding a little headroom. Sizing boxes to the cake you make most often means two-tier or drip cakes get crushed. If your range varies a lot, two or three box heights cost less than reprinting one size that fails.
+
+### Why do seal stickers fall off cake boxes from the fridge?
+
+Seal stickers fall off chilled cake boxes because condensation forms on the box, and a paper seal applied to that damp surface soon lifts. Apply seals before the box goes into the cold display, or choose a film seal with an adhesive suited to cold, damp conditions. Test the sticker on a real chilled box before ordering a large run.
+
+### Should a bakery print best-before dates on its cookie jar labels?
+
+A bakery should not print best-before dates or batch numbers into its cookie jar label artwork, because they change with every bake and would force a new run each day. Leave a clear, uncoated panel where you can stamp or write the date, or add a small date sticker. The rest of the FSSAI label can then be printed in larger, cheaper runs.

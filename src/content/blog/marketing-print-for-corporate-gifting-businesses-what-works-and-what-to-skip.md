@@ -75,3 +75,17 @@ After one festive season you will know where to put next year's print budget.
 ## Next steps
 
 For a full list of what a gifting business prints, from hamper labels to dispatch stickers, see our [corporate gifting print checklist](/blog/what-every-corporate-gifting-business-needs-to-print-a-complete-checklist). If you print client-branded packaging for many orders at once, our [business page](/business) explains bulk pricing and repeat ordering, with GST invoices when you add your GSTIN at checkout.
+
+## Frequently asked questions
+
+### What marketing print helps a corporate gifting company win orders from HR teams?
+
+A shareable catalogue grouped by budget band, a well-packed sample box and a professional quote on proper letterhead help a corporate gifting company win orders from HR and procurement teams. Buyers compare several vendors and often show options to a committee, so print should make you easy to choose and justify. Keep detailed prices on a separate sheet updated each season.
+
+### Should a gifting company put its own logo on a client's gift box?
+
+A gifting company should usually keep its own branding small inside a client's gift, because most clients want the gift to feel like it comes from them. A discreet curated by line on the back of the message card is usually welcome, while a large vendor logo on the box usually is not. Use a co-branded sleeve or seal sticker to show the client's logo.
+
+### When should corporate gift sleeves and message cards be ordered for Diwali?
+
+Corporate gift sleeves and message cards for Diwali should be ordered as soon as a client confirms artwork, because the whole gifting trade is printing at the same time. Marketing print aimed at buyers should be ready a few months before Diwali, when budgets are being decided. Year-end, new year and onboarding kits follow their own peaks.

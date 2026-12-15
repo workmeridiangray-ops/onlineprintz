@@ -76,3 +76,17 @@ Next season, you only redesign the product and campaign layers.
 ## Start planning
 
 For ideas on which promotional pieces are worth it, read [marketing print for fashion and apparel businesses](/blog/marketing-print-for-fashion-and-apparel-businesses-what-works-and-what-to-skip). If you are launching with bulk quantities or several stores, see our [business ordering page](/business) for bulk and repeat orders.
+
+## Frequently asked questions
+
+### When should a clothing brand order hang tags for a new collection?
+
+A clothing brand should order hang tags around six to eight weeks before a collection drop, once the tag design, fastener and style code format are settled, with a test batch first if the design is new. Mailer boxes and poly mailers usually come even earlier, because every order needs them.
+
+### Should I print the collection name on my mailer boxes?
+
+Collection names are best kept off reusable packaging such as mailer boxes, tape and tissue, because those items should carry your brand rather than a season. Brands that print the collection name on mailers often end up with boxes they cannot use next season, so keep collection details on hang tags, lookbooks and posters instead.
+
+### How can one hang tag design work across sizes and price changes?
+
+One hang tag design can work across sizes and price changes if you print the tag without a price and add a small size or price sticker. The back of a double-sided garment tag can then carry your story or wash guidance, while the sticker handles the details that vary by style.

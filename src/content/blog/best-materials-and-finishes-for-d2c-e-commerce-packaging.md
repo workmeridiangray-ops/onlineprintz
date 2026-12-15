@@ -74,3 +74,17 @@ If you ship in plastic courier bags under your own brand, India's Plastic Waste 
 ## Testing before you scale
 
 Before you order thousands of anything, ship a few test parcels to yourself or friends in different cities, including one during heavy rain if you can. Look at the corners, the print and the contents when they arrive. Then order with confidence. You can price mailer boxes, envelopes and tape online with instant prices for delivery in India, or send a full brief through [/quote](/quote). Every box order comes with a digital proof or dieline.
+
+## Frequently asked questions
+
+### Should my D2C brand use kraft or white mailer boxes?
+
+Kraft mailer boxes hide scuffs and dirt and suit food, wellness and sustainable brands, while white boxes show colour more accurately but also show every courier mark. A common middle path is a kraft outside with a printed white or coloured inside, so the parcel arrives looking honest and the bright print appears when the customer lifts the lid.
+
+### Is foil stamping a good idea on an e-commerce shipping box?
+
+Foil stamping on the outside of an e-commerce shipping box can rub off at the corners in transit, so it is usually better kept on the inside of the box or on items packed inside. Keep the outside tough and simple, with uncoated or lightly varnished board, and save delicate finishes for the surfaces only the customer touches.
+
+### Does a D2C brand shipping in branded plastic courier bags need EPR registration in India?
+
+A D2C brand that ships in plastic courier bags under its own name may count as a brand owner under India's Plastic Waste Management Rules, where Extended Producer Responsibility applies and registration is on the CPCB portal. Rules change, so check your own position with a compliance advisor before you order plastic packaging in volume.

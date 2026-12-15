@@ -63,3 +63,17 @@ Before you approve your next pet product print run, check these.
 ## Where to go from here
 
 Our guide to [labels and stickers for pet products](/blog/choosing-labels-and-stickers-for-pet-product-products) goes deeper on stocks and finishes. When you're ready to order, send your list through the [quote page](/quote). Every file is checked by a person before printing.
+
+## Frequently asked questions
+
+### Why do dog treat pouches get greasy patches?
+
+Dog treat pouches get greasy patches because jerky, chews and baked treats carry natural fats that seep through plain paper within days, especially in warm stores. A barrier pouch, or a grease-resistant label on a plain pouch, keeps the pack looking fresh. A resealable stand-up zip pouch also suits treats that owners hand out a few at a time.
+
+### What label should I use on pet shampoo bottles?
+
+Pet shampoo bottles need a waterproof film label made for wet conditions, because paper labels absorb water, wrinkle and lift in bathrooms, on grooming tables and in vans. Apply labels to clean, dry bottles at room temperature. On a tightly curved or squeezable bottle, size the label to the flat area rather than the full height.
+
+### How should size charts be printed on pet harness and collar packaging?
+
+Size charts on pet harness and collar packaging work best in centimetres, with a simple diagram showing where to measure, rather than breed names alone. Keep the chart large enough to read on the pack in a shop. A size sticker on each item that matches the chart also helps store staff and cuts down on returns.

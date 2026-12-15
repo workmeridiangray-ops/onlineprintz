@@ -59,3 +59,21 @@ For a deeper look at Indian pack declarations, read our guide to [Legal Metrolog
 ## How we fit in
 
 We print what your approved artwork shows and can leave space for the sector and general details your advisor specifies. We don't decide what your packet must say. Every file is checked by a person before printing, and pouches and boxes come with a digital proof first. Order labels and pouches online for delivery in India, or [send an international brief](/international) for export packaging.
+
+## Frequently asked questions
+
+### Who decides what has to be printed on a seed packet sold in India?
+
+The core content of a seed packet in India, such as crop, variety, lot number and test dates, comes from sector rules for seeds, which sit outside general packaging law. On top of that, Legal Metrology declarations like net quantity, MRP and manufacturer details apply to prepacked goods. Get your full list from the regulator, your industry association or a compliance advisor before designing.
+
+### Do edible seeds like flax or pumpkin seeds need food labels instead of seed labels?
+
+Edible seeds sold for eating are treated as food, so in India FSSAI labelling applies, with the FSSAI logo and licence number, veg symbol, ingredients, nutrition, allergens and date marking. In the EU the same seeds follow Regulation (EU) No 1169/2011 on food information. Confirm the current requirements with the regulator or a compliance advisor for each market.
+
+### Does a home-garden seed kit sold in Europe need an EU contact on the pack?
+
+A home-garden seed kit sold to the public in the EU generally comes under the General Product Safety Regulation, which asks for manufacturer details, a batch or type identifier and, for non-EU makers, an EU-based responsible economic operator. How this interacts with seed sector rules depends on the product, so check with your advisor before printing.
+
+### How can one print run of seed pouches cover many different seed lots?
+
+A single print run of seed pouches can serve many lots if you pre-print the main design and add lot number, dates and test results on a small label at packing time. This keeps the pouch artwork stable while the changing data stays accurate for each batch, and it avoids reprinting packets every time a new lot comes in.

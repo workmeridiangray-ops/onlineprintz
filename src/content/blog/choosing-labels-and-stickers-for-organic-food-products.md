@@ -67,3 +67,17 @@ For shapes, a consistent family helps more than variety. Rectangles for the back
 ## Ready when you are
 
 Browse our [stickers and labels range](/products?category=stickers-labels) to compare stocks and quantity breaks, or send your full label family through the [quote page](/quote). Every file is checked by a person before printing, and we reply to quotes within one working day.
+
+## Frequently asked questions
+
+### Can I print an organic certification logo on every product in my range?
+
+An organic certification logo should only appear on products your certifier has confirmed may carry it, following their size and placement guidance. If you sell both certified and uncertified items, keep the mark off the uncertified labels entirely. Words such as "natural" or "chemical-free" can also read as claims, so check them with your certifier or advisor.
+
+### Which label stock works for cold-pressed oil and ghee containers?
+
+Cold-pressed oil and ghee containers need an oil-resistant film label, because oil drips and grease quickly stain and lift plain paper. Paper or kraft labels are fine for dry goods such as millets, pulses and flours kept dry, but on anything oily or damp a film label usually costs less over time than replacing spoiled paper ones.
+
+### How can an organic brand keep its labels consistent as it adds new products?
+
+An organic brand keeps labels consistent by building a label family: one front label layout that changes only colour or illustration per product, a back label for FSSAI and Legal Metrology details, and small stickers for harvest, batch or offers. Each new product then slots into the same system, so the shelf looks like one brand.

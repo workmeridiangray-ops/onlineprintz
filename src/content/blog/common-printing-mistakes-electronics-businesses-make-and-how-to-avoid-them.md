@@ -60,3 +60,17 @@ Run through this before approving any proof.
 ## Where to go next
 
 If you're planning a full range, our [electronics launch print plan](/blog/electronics-product-launch-print-plan-timeline-quantities-and-budget) sets out the order of work. When you're ready, send your labels, boxes and inserts through the [quote page](/quote) and we will reply within one working day.
+
+## Frequently asked questions
+
+### Should I print gadget boxes before my BIS registration comes through?
+
+Printing a full run of gadget boxes before BIS registration is granted is risky, because the registration details usually appear on the product or pack and you may end up stickering over thousands of boxes. Print a short run, or use plain boxes with labels, until the details are confirmed. Check current requirements with BIS or a compliance advisor.
+
+### What kind of label should go on a charger or power bank that gets warm?
+
+Chargers, power banks and adapters need durable film labels rather than paper stickers, because warmth can discolour paper and soften its adhesive. Waterproof vinyl or industrial high-adhesive labels cope far better on plastic housings. Print a test at actual size too, so the rating text stays readable for service engineers and customs officers.
+
+### What marks does an electronics box need before it ships to the EU?
+
+Electrical goods sold in the EU generally need CE marking and the crossed-out wheeled bin symbol for WEEE. Under the General Product Safety Regulation they also need manufacturer details, a type, batch or serial identifier and, for non-EU makers, an EU-based responsible economic operator. Leave space for these on export packs and confirm the current rules with a compliance advisor.

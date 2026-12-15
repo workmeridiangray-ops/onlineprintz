@@ -67,3 +67,18 @@ Because most of this print lives in outlets, track it through the trade. Note wh
 ## Next steps
 
 Start with coasters, tent cards and sell sheets, then add gift packaging for festive seasons. For labels and materials that survive ice buckets, see our guide to [beverage alcohol packaging materials](/blog/best-materials-and-finishes-for-beverage-alcohol-packaging), and send your outlet kit list through [/quote](/quote) for a reply within one working day.
+
+
+## Frequently asked questions
+
+### What marketing print can a craft beer or spirits brand use in Indian bars?
+
+A craft beer or spirits brand in India gets most value from print at the point of drinking, such as coasters, tent cards, menu inserts, tasting cards and laminated staff product cards behind the bar. These reach people who are already choosing what to order. Alcohol advertising is tightly restricted in India and varies by medium and state, so confirm each piece with a legal advisor first.
+
+### Can a liquor brand print outdoor posters and promotional flyers in India?
+
+Outdoor posters, hoardings and mass flyers promoting an alcoholic drink are risky in India, because restrictions on alcohol advertising exist at national and state level and a removed sign is wasted money. Price-led flyers such as two for one offers should wait until your advisor confirms they are allowed in that state and outlet. Rules change, so recheck whenever you enter a new market.
+
+### How can a brewery tell whether its coasters and tent cards are working?
+
+A brewery can measure coasters and tent cards through the trade by noting which accounts received a kit and comparing their reorders with accounts that didn't. A different QR code on the tasting cards for each outlet, leading to your website or tour booking page, lets you count scans per venue. Start with coasters, tent cards and sell sheets before adding festive gift packaging.

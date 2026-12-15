@@ -81,3 +81,17 @@ Remember to include carry bags and outer shipping cartons. They are easy to forg
 ## Start planning
 
 For the cost side, read [printing costs for corporate gifting businesses](/blog/printing-costs-for-corporate-gifting-businesses-india-vs-europe). For repeat bulk orders through the season, visit our [business ordering page](/business).
+
+## Frequently asked questions
+
+### How far ahead should a corporate gifting company print its Diwali catalogue?
+
+A corporate gifting company should have its catalogue and sample kits in buyers' hands about three months before Diwali, because most companies decide their festival gifts weeks ahead. Packaging stock should be ready about six weeks before the festival, once orders are confirmed and you know the quantities you actually need.
+
+### Should I print client logos directly on corporate gift boxes?
+
+Client logos are usually better printed on sleeves, belly bands, cards or seals rather than on the gift box itself, unless one client's order is large enough to justify a dedicated box run. Keeping plain branded boxes as base stock lets the same boxes serve every client and next season too.
+
+### What files should I ask corporate clients for before printing co-branded hampers?
+
+Ask corporate clients for vector logo files on day one, along with their brand colour references, because logos copied from email signatures are usually too low in resolution to print well. Then have the client approve the proof themselves, and set a cut-off date for logos and message text in your contract.

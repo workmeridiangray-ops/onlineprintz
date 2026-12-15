@@ -61,3 +61,17 @@ Festive corporate orders arrive late and want delivery early. A few habits make 
 ## Next steps
 
 For most gifting studios, the core trio is [custom seal stamp stickers](/products/custom-seal-stamp-sticker), [foil stickers](/products/foil-stickers) and [transparent stickers](/products/transparent-stickers) for client logos. For rules on hamper contents, read [corporate gifting packaging and labelling rules, India vs EU](/blog/corporate-gifting-packaging-and-labelling-rules-india-vs-eu-compared). For recurring festive volumes, set up an account with our [business team](/business).
+
+## Frequently asked questions
+
+### How can a gifting company put its own name on a hamper made for a client?
+
+A gifting company can keep its name on a client hamper with a small co-branded sticker, such as a curated by sticker on the base or inside the lid, while the client's logo sits on the front. This keeps your name in front of the recipient without competing with the client. Keep a stock of your own seal stickers and order client stickers per job.
+
+### Which stickers suit Diwali corporate hampers?
+
+Gold or silver foil stickers suit Diwali corporate hampers and premium dry fruit boxes, while holographic stickers suit younger brands and tech companies. A foil seal on a plain kraft box with a printed ribbon can look as finished as a fully printed rigid box, at a lower cost per kit. Test each sticker on the real box or tin overnight before a large order.
+
+### Can a branding sticker go over the food label on items inside a gift hamper?
+
+A branding sticker should never cover the food label on sweets, dry fruits, chocolates or tea inside a gift hamper. Those items carry their own FSSAI and Legal Metrology details, normally applied by the food maker or packer, and your decorative sticker does not replace them. If you pack loose food into jars yourself, check with a food regulatory advisor first.

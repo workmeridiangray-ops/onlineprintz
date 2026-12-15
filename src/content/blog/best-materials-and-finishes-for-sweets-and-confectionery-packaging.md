@@ -75,3 +75,17 @@ If money is tight, spend it on the layer that protects the product, then on one 
 ## Next steps
 
 If you are rethinking plastic in your packing, read our guide to [sustainable sweets and confectionery packaging](/blog/sustainable-sweets-and-confectionery-packaging-under-eu-ppwr-and-indias-plastic-rules). For boxes, we send a digital proof and dieline before printing. Send your box sizes and festive quantities through [/quote](/quote).
+
+## Frequently asked questions
+
+### How do I stop ghee from mithai staining the sweet box lid?
+
+Ghee stains on a mithai box are best prevented with a grease-resistant layer next to the sweets, such as butter paper or glassine, plus a small gap between the sweets and the inside of the lid. Matte lamination on the outer box also gives some protection against grease spotting. Ask your liner supplier to confirm the material suits direct food contact.
+
+### Which box should a sweet shop use for Diwali corporate gifting?
+
+A rigid box suits wedding, corporate and festive sweet gifting, and a collapsible rigid box gives the same premium weight while arriving flat, which helps a small shop short of storage before Diwali. Everyday counter sales usually work well in folding paperboard boxes. Keep to one or two finishes, such as a foil logo, rather than stacking several.
+
+### How should sweet boxes be stored through the monsoon?
+
+Sweet boxes cope with monsoon humidity best when they are laminated, stored flat in a dry place off the floor and folded up close to packing time. Uncoated board absorbs moisture from the air and softens. For chocolate sent by courier, an inner box inside a corrugated mailer, with room for a cooling pack if you use one, helps.

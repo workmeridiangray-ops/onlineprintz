@@ -69,3 +69,17 @@ If you sell on marketplaces, check their rules on what you may include in the pa
 ## Getting your cards printed
 
 Browse the [marketing and promotional range](/products?category=marketing-promo) for cards, flyers and leaflets, with instant prices for delivery in India and bulk discounts at the quantity breaks shown on each product page. Every file is checked by a person before printing. If you'd like several designs with different codes in one order, [request a quote](/quote) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### Do thank-you cards in parcels really bring customers back?
+
+Thank-you cards in parcels can bring customers back, but mainly when the card gives a reason or an easy way to return, such as a reorder code, a refill reminder or a useful tip. There is no universal figure for the effect, because your products and customers decide it. A unique code per card design lets you measure the result yourself.
+
+### How can I test whether my packaging insert is worth printing?
+
+To test a packaging insert, give each card design its own unique code, send some orders without a card as a comparison group, and judge results over each product's natural buying cycle. Add the card's print cost to the discount given, then divide by redemptions. Change only one thing at a time between tests.
+
+### What should a small brand print on an insert card for a tea or skincare order?
+
+An insert card for consumables like tea or skincare works best with the useful part first, such as a reorder code or a usage tip, and one clear next step like a single web address or WhatsApp number. Keep the thank-you message beside it. If you sell on marketplaces, check their rules on parcel inserts before printing.

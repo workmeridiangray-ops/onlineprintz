@@ -61,3 +61,17 @@ If your designs are copied or you sell high-value pieces, a holographic or void 
 ## Where to begin
 
 Most apparel brands start with [garment hang tags](/products/hang-tags-garment-and-fashion), [DTF transfer stickers for fabrics](/products/dtf-transfer-stickers-for-fabrics) and [custom round stickers](/products/custom-round-sticker) for tissue seals. For the rules side, read [fashion and apparel packaging and labelling rules, India vs EU](/blog/fashion-and-apparel-packaging-and-labelling-rules-india-vs-eu-compared). Browse the full range of [stickers and labels](/products?category=stickers-labels) or [ask for a quote](/quote) for a collection.
+
+## Frequently asked questions
+
+### Can I put an adhesive size sticker directly on a T-shirt?
+
+Adhesive stickers should not go on the fabric of a T-shirt or any other garment, because they belong on swing tags, polybags, boxes and tissue paper. Anything that has to sit on the garment itself, such as a brand and size mark inside the neck, works better as a heat-applied DTF transfer or a sewn label chosen to survive washing.
+
+### How do I test a tagless neck print before printing a full collection?
+
+Test a tagless neck print by pressing one DTF transfer onto your actual fabric, washing it several times the way your care label says, and checking the edges. Transfers behave differently on cotton jersey, polyester sportswear and blends, and a small print with light ink coverage is less likely to be felt through thin fabric.
+
+### Do clothes exported to Europe need fibre composition on the label?
+
+Textile products sold in the EU need fibre composition labelling under the EU textile labelling regulation, Regulation (EU) No 1007/2011. That information usually sits on a sewn label from your garment maker, so agree with your manufacturer where it will appear, and confirm current requirements with a compliance advisor before you export.

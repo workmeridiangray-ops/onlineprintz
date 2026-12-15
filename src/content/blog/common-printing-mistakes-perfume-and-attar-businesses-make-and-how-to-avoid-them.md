@@ -57,3 +57,17 @@ If you also ship to Europe, our guide to [perfume and attar labelling rules in I
 That last line is worth a word. Carriers can apply restrictions to alcohol-based fragrance in transit, so check with your courier before you plan e-commerce packaging around a particular service.
 
 When your files are ready, order labels and boxes online with instant prices for delivery in India, or send a brief through [/quote](/quote) for gift sets and larger runs. Every file is checked by a person before printing, and box orders come with a digital proof or dieline.
+
+## Frequently asked questions
+
+### What kind of label will not stain on an attar roll-on bottle?
+
+An attar roll-on bottle needs a film-based label or one made for oily conditions, because paper labels absorb fragrance oil and darken within days. Coated paper can still stain at the edges. Measure the bottle's flat labelable area, leave a small margin, and test a few labels with your actual oil before ordering thousands.
+
+### Why does gold print look mustard on my perfume box instead of shiny?
+
+Gold built from CMYK inks usually prints as a flat mustard or brown on a perfume box, not a metallic shine. For real shine you need foil. Keep foil for the logo, the name and borders, because very fine lines and tiny script lettering can fill in or break, and print small text in a solid colour.
+
+### How do I keep Urdu or Arabic lettering from breaking in my attar label file?
+
+Urdu, Arabic or Hindi lettering on an attar label can break when the file is opened on a computer without the same fonts, so letters separate or a default font replaces yours. Convert all text to outlines or embed the fonts in the PDF. Then check the proof letter by letter, ideally with a fluent reader.

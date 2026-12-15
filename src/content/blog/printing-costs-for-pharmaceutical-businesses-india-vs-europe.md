@@ -71,3 +71,17 @@ Illustrative example, not a quote. A company needs 50,000 cartons across five SK
 ## Next steps
 
 Domestic pharma and healthcare brands in India can order cartons and labels online with bulk pricing at each quantity break and a GST invoice when you add your GSTIN. For export programmes or multi-SKU projects, [request a quote](/quote) or use our [international page](/international) for delivery outside India. Read the [artwork guidelines](/artwork-guidelines) for small-text sizes and safe zones before you send files.
+
+## Frequently asked questions
+
+### Which pharmaceutical print is easiest to move to a lower-cost supplier in India?
+
+Promotional print for doctors and retailers, such as detailing aids, tri-fold brochures and visiting cards for medical representatives, is usually the easiest pharmaceutical print to move to a lower-cost supplier in India. It carries fewer regulatory controls than primary packaging and can be ordered in bigger, planned batches. Cartons and labels need more careful planning.
+
+### Should medicine cartons with frequently changing artwork be printed in India for Europe?
+
+Medicine cartons whose artwork is likely to change soon are often better printed locally, because each safety update can make existing stock obsolete and write-offs can wipe out the saving from a lower unit cost. A common approach is to source stable SKUs from India and order volatile ones closer to the packing site, comparing on a landed basis.
+
+### Does the carton printer add the DataMatrix codes for EU prescription medicines?
+
+The unique 2D DataMatrix identifiers required by the EU Falsified Medicines Directive are usually applied during packing rather than pre-printed on every carton, so the carton printer typically supplies a clear, coated area for coding on the line. Check exact needs with your packaging engineer, and confirm current requirements with your regulatory team, since rules change.

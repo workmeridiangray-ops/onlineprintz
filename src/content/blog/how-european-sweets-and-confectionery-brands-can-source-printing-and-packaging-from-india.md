@@ -72,3 +72,17 @@ Small decorative items are light and dense, so they ship cheaply relative to the
 ## Start your quote
 
 Send your range list, quantities and the date stock must arrive through our [international quote form](/international). We reply within one working day with shipping included, so you can see the full cost before your season planning is locked.
+
+## Frequently asked questions
+
+### When should a European chocolate brand order Christmas gift boxes from India?
+
+A European chocolate brand should plan Christmas gift boxes from India so the stock is in its warehouse well before the autumn trade orders ship. Add sea freight transit, customs clearance and a proof round to that date. If the season is close, split the order, with the core range by sea and a small top-up by air or from a local printer.
+
+### Should confectionery brands print the legal label on the gift box itself?
+
+Many confectionery brands keep the legal label as a separate sticker applied in Europe while sourcing the decorative gift box from India. That way a recipe change means a new sticker rather than a new pallet of boxes. The label still needs every mandatory particular under Regulation (EU) No 1169/2011, in a language easily understood where the sweets are sold.
+
+### Why do collapsible rigid boxes suit confectionery shipped from India?
+
+A [collapsible rigid box](/products/custom-collapsible-rigid-box) suits confectionery gift ranges shipped from India because it ships flat, which cuts freight volume, and then assembles into a sturdy box at your packing table. Size it closely around the contents, since the EU packaging regulation targets excess empty space. Order a sample of any new rigid box before the full run.

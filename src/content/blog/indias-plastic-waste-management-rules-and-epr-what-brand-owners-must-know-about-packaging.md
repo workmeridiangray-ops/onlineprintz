@@ -78,3 +78,17 @@ Rules change, and the CPCB updates targets and processes from time to time. Alwa
 ## Next steps
 
 If you are moving part of your range from plastic to paper, start with our [boxes and packaging range](/products?category=boxes-packaging) or premium paper bags. For larger runs across several SKUs, our [printing for businesses page](/business) explains bulk ordering, or you can [request a quote](/quote) with your list of components.
+
+## Frequently asked questions
+
+### Does a small brand need EPR registration for plastic packaging in India?
+
+A small brand that sells under its own name in plastic packaging, such as pouches, poly mailers or shrink-wrapped trays, may count as a brand owner with Extended Producer Responsibility under India's Plastic Waste Management Rules. EPR is not only for large FMCG companies. Confirm whether your business must register on the CPCB portal with the portal itself or an EPR consultant.
+
+### How thick must plastic carry bags be in India?
+
+Plastic carry bags in India must be at least 120 microns thick, a requirement in force since 31 December 2022. Many shops and cafés have moved to paper carry bags rather than sourcing thicker plastic. Certain single-use plastic items have also been banned since 1 July 2022, so check giveaways and add-ons against the current list.
+
+### Does switching to paper packaging end my plastic EPR obligations?
+
+Switching to paper packaging only removes plastic where every layer is plastic-free, because a paper bag with a plastic window, a film-laminated carton or a vinyl sticker still contains plastic. List every component of the pack, including tapes, liners and windows, and ask your EPR advisor how the change affects your reporting. Some products genuinely need a plastic barrier.

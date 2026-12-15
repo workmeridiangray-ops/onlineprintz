@@ -73,3 +73,17 @@ Precious metal jewellery in India has rules on hallmarking, and pieces sold in p
 ## Next steps
 
 Collect one of each piece, measure them, and list your box sizes. Then send your list through our [quote page](/quote) for a combined price on boxes, bags and cards. We reply within one working day.
+
+## Frequently asked questions
+
+### How early should a jewellery brand order packaging before a Diwali launch?
+
+A jewellery brand should start choosing box styles and sizes about eight to ten weeks before a Diwali launch, because foil, embossing and rigid boxes take more steps than flat printed cards. Approve proofs and order boxes and bags first, around four to five weeks out, then tags, cards and stickers. Leave the lookbook until photography is done.
+
+### How do I work out box quantities for a jewellery collection with many designs?
+
+Work out jewellery box quantities per box size rather than per design. Twenty designs might fit into just three sizes, such as small for rings and studs, medium for pendants and earrings, and long for necklaces. Order each size with a buffer for damage and display stock, and order carry bags by expected footfall instead of stock count.
+
+### Where should a small jewellery label spend most of its packaging budget?
+
+A small jewellery label usually gets the best value by spending on the box the customer keeps and the bag everyone sees at an event, while keeping foil and raised effects to the logo. One premium box size for hero pieces and a simpler folding box for the rest keeps the luxury feel where the price justifies it.

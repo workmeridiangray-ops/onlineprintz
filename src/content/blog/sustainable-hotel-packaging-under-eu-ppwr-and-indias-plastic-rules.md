@@ -59,3 +59,17 @@ We print what your approved artwork shows and can leave space for sorting labels
 ## Making the change
 
 Pick one room category and change two items at your next reorder, so housekeeping can test them before you roll out across the property. Order online for delivery in India, or send amenity and stationery lists through [/international](/international) if they are for a European property.
+
+## Frequently asked questions
+
+### What hotel amenities can switch from plastic to paper packaging?
+
+Many hotel amenities can move to paper-based packaging, including bar soap in a printed soap box, dental and shaving kits in small cartons, paper laundry bags, paper key card sleeves, board door hangers and paper bags for room service. Test each swap for moisture, hygiene sealing and strength. Refillable dispensers and fabric laundry bags can remove some single-use items altogether.
+
+### Does a hotel in India have EPR duties for branded amenity bottles?
+
+A hotel in India that orders amenity bottles or kits printed with its own brand name may count as a brand owner of that plastic packaging under the Plastic Waste Management Rules, even if a supplier makes them. Brand owners have Extended Producer Responsibility obligations and register on the CPCB portal. Check your position with an EPR consultant before the next amenity order.
+
+### How should a hotel tell guests it has reduced plastic?
+
+A hotel can explain packaging changes with a small tent card that states facts plainly, such as that dental kits now come in a paper box. Avoid broad claims like plastic-free hotel unless that is true across the whole property. Factual wording helps guests understand why things look different without overstating the change.

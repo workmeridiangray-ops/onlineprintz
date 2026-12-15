@@ -75,3 +75,17 @@ Many candles end with an empty jar and no idea where to buy another. A small car
 ## Next steps
 
 For a full view of what candles need on their packs, read [candle packaging and labelling rules in India and the EU](/blog/candle-packaging-and-labelling-rules-india-vs-eu-compared). When you are ready to print, order labels online with instant prices, or send a brief for boxes and gift sets through [our quote form](/quote).
+
+## Frequently asked questions
+
+### Why are the labels on my candle jars bubbling and sliding off?
+
+Candle jar labels usually bubble or slide because they were applied while the glass was still warm from the pour or had a thin film of fragrance oil on it. Let jars cool fully and wipe them clean and dry before labelling. An oil-resistant candle label or film label also holds up better than uncoated paper.
+
+### What details does a candle sold in Indian shops need on its pack?
+
+A candle sold prepacked at retail in India carries the Legal Metrology declarations, including the manufacturer or packer's name and address, the common name, net quantity, month and year of manufacture, MRP inclusive of all taxes and consumer care details. A clear, readable safety warning is good practice too. Check your full list with a compliance advisor, as rules change.
+
+### How do I stop glass candle jars breaking when I ship them by courier?
+
+Glass candle jars break in transit mostly when the box fits the jar tightly with no insert or protective layer. For online orders, plan an insert or partition inside the candle box and test-ship a few parcels to another city before a full run. Wipe jars before boxing too, since fragrance oil leaves rings on kraft.

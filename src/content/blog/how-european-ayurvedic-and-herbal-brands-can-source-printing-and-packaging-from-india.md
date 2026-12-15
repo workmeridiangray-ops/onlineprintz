@@ -88,3 +88,17 @@ The first order teaches you a lot. For the second, consider:
 | Shipping | Delivery address and customs broker | Shipping included in the quote |
 
 Ready to start? Send your product list through [/international](/international), or browse our [boxes and packaging range](/products?category=boxes-packaging) first.
+
+## Frequently asked questions
+
+### Which ayurvedic packaging should a European brand print in India and which locally?
+
+A European ayurvedic brand usually gets the best result by printing stable, visual items in India in volume, such as cartons, rigid gift boxes, tea pouches, brand labels and leaflets. Small batches of language-specific information labels, urgent reprints and single-market test runs are often better kept local. If your products are filled in India, the packaging can usually be printed there and travel with the goods.
+
+### Does a herbal tea sold in the EU follow cosmetic or food label rules?
+
+A herbal tea or churna sold as prepacked food in the EU follows Regulation (EU) No 1169/2011, so the label needs the name of the food, ingredients with allergens emphasised, net quantity, date marking, storage conditions, operator details and usually a nutrition declaration. Herbal oils, balms and soaps are often cosmetics under different rules. Confirm each product's category with your compliance advisor, because claims can move it.
+
+### Do I pay customs duty and VAT on ayurvedic packaging shipped from India to the EU?
+
+A business importing ayurvedic packaging from India into the EU normally pays customs duty, based on the TARIC tariff for the product's HS code, and import VAT, which is usually reclaimable if you are VAT-registered. A customs broker or courier can handle the declaration. Rules change, so confirm current requirements with your broker before you ship.

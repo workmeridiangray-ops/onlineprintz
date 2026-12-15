@@ -66,3 +66,17 @@ Décor buyers judge colour closely, so a marketing piece that makes an indigo th
 ## Bringing it together
 
 Start with care cards and tags for every product, add swatch cards if you sell fabric to trade buyers, and keep a slim lookbook for designers. Then decide whether exhibitions are worth a dedicated kit. Browse our [marketing and promo range](/products?category=marketing-promo) for formats, or send your list through the [quote page](/quote) for a combined price.
+
+## Frequently asked questions
+
+### What printed material actually helps sell cushions and curtains to interior designers?
+
+Swatch cards with real fabric attached help sell cushions, curtains and upholstery to interior designers far more than brochures do. Print the collection name, fabric composition, width and care symbols on the card. A slim lookbook without prices, plus a separate price list you can update cheaply, also suits trade buyers.
+
+### Should a home decor brand put care cards in online order parcels?
+
+A home decor brand benefits from a care card in every parcel, because explaining how to wash a block-printed cushion or oil a mango wood tray reduces complaints and returns. The card also gives space for your website, social handle and a reorder offer, so it keeps working after the first delivery.
+
+### Is a printed price catalogue a good idea for a home furnishings business?
+
+A thick printed catalogue with prices is usually a poor investment for a home furnishings business, because it goes out of date as soon as prices or stock change. A lookbook without prices, paired with a separate price sheet, stays useful across more than one season and costs less to keep current.

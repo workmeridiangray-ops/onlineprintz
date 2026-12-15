@@ -78,3 +78,17 @@ A rough way to decide:
 ## Ready to compare?
 
 Write a clear brief using our [quote request form](/quote), and tell us the delivery address, the term you prefer and any deadline. We reply within one working day. Large repeat buyers can also look at our [printing for businesses page](/business).
+
+## Frequently asked questions
+
+### What is the difference between DAP and DDP when I buy printing from abroad?
+
+Under DAP the supplier pays transport to a named place, such as your warehouse, but you handle import clearance and pay duty and import VAT. Under DDP the supplier also clears customs and pays duty and taxes, so you simply receive the goods. DDP is easiest for the buyer, but not every supplier offers it and the convenience is built into the price.
+
+### Does FOB make sense for printed goods sent by courier?
+
+FOB is a sea freight term, so it rarely fits printed goods sent by air or courier. For those shipments a freight forwarder will usually suggest a different term, such as FCA. If a print quote says FOB for a courier parcel, ask the supplier what is really meant before you accept it.
+
+### Why is an EXW print quote not always the cheapest option?
+
+An EXW print quote looks cheapest because the buyer pays for everything after the goods leave the supplier's premises, including collection, export clearance in the supplier's country, transport, import clearance, duty and taxes. That suits large buyers with a forwarder already collecting in that city. For a smaller business, the extra costs and export paperwork can outweigh the lower unit price.

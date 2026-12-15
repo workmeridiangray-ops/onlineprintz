@@ -60,3 +60,17 @@ The PPWR, Regulation (EU) 2025/40, applies from 12 August 2026 and covers recycl
 ## Next steps
 
 Start with your dry products, then plan a refill for your best-selling liquid. Send your formats through [/quote](/quote), or through [/international](/international) for delivery in Europe with shipping included in the quote.
+
+## Frequently asked questions
+
+### How can a cleaning brand use less plastic for its liquid products?
+
+A cleaning brand uses less plastic for liquids by treating a sturdy spray bottle as a long-term item and selling the regular purchase as a refill pouch or a concentrate. Refill pouches use much less material than new bottles, but they need a clean pour, clear dilution instructions where relevant, and the full safety information on the pack.
+
+### Can detergent powder be packed in a carton instead of a plastic bag?
+
+Detergent powder can often move from a plastic bag to a printed carton with an inner liner or a well-closed flap, because powders do not leak. The board must stay dry in humid homes, so ask about board grades that resist humidity. Dishwash and laundry bars can switch to a paper wrap or small carton, tested in humid conditions.
+
+### Does a cleaning refill pouch need the same safety information as the bottle?
+
+A cleaning refill pouch needs its full safety information just like the original bottle, because it is still a product placed on the market. Plan the label around the required hazard warnings and first-aid text first and the branding second, and work with a chemical regulatory advisor on the requirements for your formulation.

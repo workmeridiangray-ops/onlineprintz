@@ -77,3 +77,17 @@ After two or three cycles you will know which items to scale up at a better bulk
 ## Where to go next
 
 For a full list of items a herbal brand typically prints, from labels to letterheads, see our [ayurvedic and herbal print checklist](/blog/what-every-ayurvedic-and-herbal-business-needs-to-print-a-complete-checklist). To price a mix of cards, leaflets and sampling labels, send your list through [/quote](/quote).
+
+## Frequently asked questions
+
+### What marketing print works best for a new ayurvedic brand?
+
+Ingredient and usage cards are the most useful marketing print for a new ayurvedic or herbal brand, because they name the key herbs and explain use in plain language. Trial sachets or mini packs with a QR code to the full product page also work well, since sampling converts better than describing. Glossy heritage brochures and mass leaflet drops mostly do not pay back.
+
+### Can I print that my herbal hair oil cures hair fall?
+
+Printing that a herbal product cures or treats a condition can create legal trouble, because claims on labels and in advertising for ayurvedic and herbal products are regulated in India. What you may say depends on how the product is classified and licensed. Have a regulatory advisor review every printed claim before it goes to press, and check again before each reprint.
+
+### How can a herbal brand tell which printed pieces bring in customers?
+
+A herbal brand can measure its print by giving each piece its own short offer code or QR link, printing smaller runs first and reordering what performs. Ask stockists which pieces customers pick up, and compare reorder rates for customers who received a sample with those who did not. After two or three cycles, scale up the winners at a better bulk price.

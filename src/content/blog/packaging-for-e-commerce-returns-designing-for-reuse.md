@@ -76,3 +76,17 @@ For boxes and bags you receive a digital proof or dieline before printing, so yo
 ## Next steps
 
 Brands in India can order with instant prices online and bulk discounts at quantity breaks. For larger programmes, set out your formats and volumes on the [business page](/business), and if you are shipping into Europe, send your brief through [international orders](/international) for a quote with shipping included.
+
+## Frequently asked questions
+
+### How can a clothing brand make its courier bags reusable for returns?
+
+A clothing brand can make courier bags reusable by choosing bags with a second adhesive strip for the return trip, so one bag covers both journeys. Add a printed returns card with the deadline, pickup or drop-off steps and how to reseal the pack. Courier bags with a POD pocket keep the paperwork attached to the parcel.
+
+### Where should return instructions go in an online order?
+
+Return instructions should go on a printed card in the parcel or on a panel inside the box lid, because customers look inside the box rather than at a returns web page. Keep it short, and include a printed area that says where to stick the return label so old courier labels are covered.
+
+### How do I test whether my packaging works for returns?
+
+Test returns packaging by packing a sample, opening it as a customer would and sending it back to yourself. If you reach for scissors or tape at any point, the design needs another look. Check the size and label area on the digital proof or dieline before printing.

@@ -91,3 +91,17 @@ Developers often order brochures in the thousands for a launch event, then revis
 ## Next steps
 
 Plan the full sequence with our [real estate and architecture launch print plan](/blog/real-estate-and-architecture-product-launch-print-plan-timeline-quantities-and-budget). For a project launch kit with brochures, standees and stationery, [request a quote](/quote).
+
+## Frequently asked questions
+
+### Should property prices be printed inside a real estate brochure?
+
+Property prices, offers and payment plans are better printed on a separate insert or price sheet than inside the main brochure. Prices and schemes can change within weeks of launch, and a brochure with old figures either gets thrown away or creates awkward conversations. Keeping them separate lets the main brochure last the whole sales cycle.
+
+### How large should floor plans be in a property brochure?
+
+Each unit type's floor plan should get at least a half page in a property brochure, with room dimensions in a font size buyers can read without a magnifying glass. Use one unit system throughout, state which area measurement each figure refers to, and cut lifestyle copy before you shrink a plan.
+
+### What registration details should appear on real estate brochures in India?
+
+Real estate brochures in India are generally expected to show project registration details for registered projects, but property advertising is regulated at state level and the exact requirements vary by state and change over time. Have your legal or compliance advisor confirm what must appear on each brochure, flyer, hoarding and standee before you approve artwork.

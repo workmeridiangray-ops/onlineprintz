@@ -69,3 +69,17 @@ Another quiet mistake is reordering only when the last carton is opened. Pouches
 ## Next steps
 
 For the full rules picture, read our guide to [tea and coffee labelling in India and the EU](/blog/tea-and-coffee-packaging-and-labelling-rules-india-vs-eu-compared). When your files are ready, order labels and pouches online with instant prices, or send a brief through [/quote](/quote) for tins, gift boxes or larger runs.
+
+## Frequently asked questions
+
+### Do I need a separate printed pouch for every coffee blend I roast?
+
+A coffee roaster does not need a separate printed pouch for every blend. Each printed pouch hits its own minimum order quantity, and slow sellers sit in storage for months. A common fix is one well-printed brand pouch for the whole range, with a separate coffee and tea label for each origin or blend.
+
+### Why does my dark coffee artwork look muddy on kraft pouches?
+
+Deep browns and blacks soak into natural kraft and can print flatter and darker than on screen, with fine detail filling in. Design for kraft with bolder shapes, fewer subtle shades and a light colour behind small text. For clean colour on a brown surface, white ink labels lay white under the colours.
+
+### Where should the roast date and batch number go on a tea or coffee pack?
+
+Roast dates and batch numbers change with every lot, so leave a clear, uncoated box on the tea or coffee pack for a date stamp or small printed sticker rather than printing them into the main artwork. FSSAI and Legal Metrology rules ask for date marking and batch details, so confirm the current list with a compliance advisor.

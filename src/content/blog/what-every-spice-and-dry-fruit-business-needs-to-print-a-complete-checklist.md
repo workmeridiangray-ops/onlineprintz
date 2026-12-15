@@ -103,3 +103,17 @@ If you sell in plastic pouches under your own brand, check whether the Plastic W
 - Add your GSTIN at checkout to get a GST invoice for input tax credit
 
 Every file is checked by a person before printing, and boxes and bags come with a digital proof or dieline. Browse the [stickers and labels range](/products?category=stickers-labels), or [request a quote](/quote) for custom pouches and gift boxes.
+
+## Frequently asked questions
+
+### Do I need country of origin on almonds and pistachios I repack in India?
+
+Country of origin is one of the Legal Metrology declarations for imported goods, so it matters for imported almonds, dates or pistachios you repack and sell in India. Your labels also need FSSAI details such as the licence number, veg symbol and an allergen declaration, which is important for nuts. Confirm current requirements with your compliance advisor before printing.
+
+### How do I protect high-value saffron packs from tampering?
+
+High-value saffron and premium dry fruit gift packs can be sealed with void tamper-proof labels, which leave a visible mark if someone lifts them. Glass or PET jars with printed labels suit saffron and premium masalas. Leave space for batch and date details if you code by hand.
+
+### How can a dry fruit seller keep pouch and label stock simple?
+
+A dry fruit seller can keep stock simple by standardising on two or three pouch sizes and using labels to tell products apart, so one plain pack serves many items. Print labels in larger runs than pouches, since they cover many products. Order festive gift boxes, bags and seals early, before production queues fill up.

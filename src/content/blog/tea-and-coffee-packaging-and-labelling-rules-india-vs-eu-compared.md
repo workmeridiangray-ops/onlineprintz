@@ -82,3 +82,17 @@ Rules change. Confirm current requirements with FSSAI, the Legal Metrology depar
 ## Plan your packs
 
 Indian roasters and estates can order labels and pouches online with instant prices and quantity breaks. If you're preparing EU stock, send your formats and quantities through our [international page](/international) for a quote that includes shipping.
+
+## Frequently asked questions
+
+### Can one tea pouch label be used in both India and Germany?
+
+One tea pouch label rarely works well in both India and Germany, because the Indian pack needs a veg symbol, an FSSAI number and an MRP, while the German pack needs the information in German and EU minimum text sizes. Most exporters keep a shared design with two label versions, or a base pack with market-specific stickers.
+
+### What is the minimum text size for coffee and tea labels in the EU?
+
+Mandatory text on coffee and tea labels sold in the EU must meet a minimum x-height of 1.2 mm under Regulation (EU) No 1169/2011, or 0.9 mm when the largest surface of the pack is under 80 cm². Check the x-height at the printed size rather than on screen, and avoid thin, light fonts on foil or kraft.
+
+### When do new FSSAI labelling changes take effect for tea and coffee packs?
+
+New FSSAI labelling changes take effect from 1 July each year, the date FSSAI has set for them, so Indian tea and coffee brands should plan label reprints around it. Confirm current requirements with FSSAI, the Legal Metrology department or a food compliance advisor before each reprint.

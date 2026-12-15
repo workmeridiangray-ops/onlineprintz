@@ -66,3 +66,17 @@ We print what your approved artwork shows, check every file by hand and can leav
 ## Next steps
 
 For a full comparison of labelling rules, read [jewellery packaging and labelling rules in India and the EU](/blog/jewellery-packaging-and-labelling-rules-india-vs-eu-compared). If you're shipping to European stockists, send your box sizes and quantities through our [international page](/international) for a quote with shipping included.
+
+## Frequently asked questions
+
+### How can a jewellery brand cut plastic from its packaging without losing the luxury feel?
+
+A jewellery brand can cut plastic by replacing small poly bags with paper pouches or tissue and a seal sticker, plastic-backed earring cards with printed board cards, and foam or flocked trays with die-cut board inserts. Put the luxury feeling into print and finishes such as a foil logo. Silver pieces may still need anti-tarnish protection.
+
+### Is a large jewellery box a problem under the EU packaging rules?
+
+A large jewellery box used for small pieces such as studs is mostly empty space, and minimising empty space is part of the EU Packaging and Packaging Waste Regulation, which applies from 12 August 2026. Group your range into three or four box sizes from real measurements and match each mailer to the box. Confirm what applies with a compliance advisor.
+
+### What is the best way to ship a ring box sold online?
+
+For many brands, a ring box shipped in a kraft paper mailer envelope uses less material and costs less to post than a carton filled with bubble wrap. A collapsible rigid box ships flat and folds into a sturdy keepsake that buyers often keep. Check the insert fit against your actual pieces using the digital proof and dieline.

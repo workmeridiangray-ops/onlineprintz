@@ -69,3 +69,17 @@ The EU food information rules, Regulation (EU) No 1169/2011, also set a minimum 
 We print what your approved artwork shows. We don't certify products or check whether you hold a certificate, so the responsibility for using a mark correctly stays with you and your certifier. What we can do is leave space for the panels you need, send a digital proof for boxes and bags, and have a person check every file before printing.
 
 If you're printing [product labels](/products/product-labels) for India, you can order online with instant prices. For labels or packaging going to Europe, send your brief through [international orders](/international) and we'll quote with shipping included, usually within one working day.
+
+## Frequently asked questions
+
+### Can I print a halal logo on my food label without a certificate?
+
+A halal logo should only be printed when a certification body has certified your product, and only in the form that body allows. Printing it without certification can be a misleading claim and a breach of the certifier's rules. Collect the certificate, the official logo files and the usage guidelines from your certifier before artwork goes to print.
+
+### Can one organic label work for food sold in India and Europe?
+
+One organic label rarely suits both India and Europe, because the claim wording matters as much as the logo and each certificate covers specific markets. Ask your certifier whether your certificate covers both markets and whether the exact claim is permitted. Many brands print an Indian version with FSSAI details and a separate European version in the local language.
+
+### Is the veg symbol required on food packs sold in the EU?
+
+The green veg symbol and the brown non-veg symbol are required on packaged food in India under FSSAI rules, but they are not part of EU food labelling. EU packs follow Regulation (EU) No 1169/2011 instead, including a minimum x-height for mandatory text. Rules change, so confirm current requirements for each market with the regulator or a compliance advisor.

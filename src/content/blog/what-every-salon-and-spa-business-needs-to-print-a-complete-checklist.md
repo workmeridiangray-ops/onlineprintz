@@ -93,3 +93,18 @@ If you plan to sell abroad later, our comparison of [cosmetics labelling rules i
 - Add your GSTIN at checkout to get a GST invoice for your accounts.
 
 Every file is checked by a person before printing. Browse [business cards and stationery](/products?category=business-cards-stationery) for instant prices, or [request a quote](/quote) for own-brand product packaging.
+
+
+## Frequently asked questions
+
+### What does a new salon need to print before opening day?
+
+A new salon or spa needs a service menu, business or appointment cards, numbered gift vouchers and clear signage before opening day. A foam board menu at reception, a take-home brochure and tent cards at each station cover most service menu needs. List services by category with duration and price, and leave room to add services later.
+
+### What rules apply when a salon launches its own hair oil or scrub?
+
+A salon's own-brand hair oils, scrubs and masks are cosmetics under the Drugs and Cosmetics Act and the Cosmetics Rules, 2020 in India, with labels showing manufacturer details, licence number, batch, dates and ingredients, plus Legal Metrology details such as MRP. Many salons work with a contract manufacturer who holds the licence and supplies approved label text. Confirm current requirements with the regulator or a compliance advisor.
+
+### How do loyalty cards and aftercare cards help a salon in its first year?
+
+Loyalty cards with a stamp grid reward regulars, for example a free head massage after five visits, while aftercare cards for colour, keratin, facials or massages give simple dos and don'ts that lead to better results and fewer complaints. Referral cards and seasonal flyers for wedding season help bring in new clients. These are first-year items, added once regulars start coming back.

@@ -83,3 +83,17 @@ These rules change, so confirm your obligations with a compliance advisor. We pr
 ## Start planning
 
 For the regulatory side, especially if you plan to sell into Europe later, read [D2C e-commerce packaging and labelling rules for India and the EU](/blog/d2c-e-commerce-packaging-and-labelling-rules-india-vs-eu-compared). For repeat bulk orders as you scale, see our [business ordering page](/business).
+
+## Frequently asked questions
+
+### How much packaging should a new D2C brand order before launch?
+
+A new D2C brand should size its packaging runs to the orders it can realistically ship in the first two to three months, plus a buffer. Order shipping boxes, courier bags and tape generously, product labels per variant, and launch inserts lightly because their wording often changes. Review stock every two weeks and reorder before you reach your last few hundred units.
+
+### How do I work out packaging cost per order for my online store?
+
+Packaging cost per order is the sum of the price per piece of everything in a typical order, such as the shipping box or courier bag, tape or seal sticker, product label, inner pouch, thank-you card, filler and any promotional insert. Compare that total with your average order value. If it eats too much margin, look first at oversized boxes and extra inserts.
+
+### Should an online apparel brand ship in mailer boxes or courier bags?
+
+An online apparel brand usually ships soft goods in printed courier bags, because they are lighter and cheaper to send than boxes. Printed corrugated mailer boxes suit fragile or premium products that need protection and an unboxing moment. If you use plastic courier bags, Extended Producer Responsibility for plastic packaging applies to brand owners in India, so confirm your obligations with a compliance advisor.

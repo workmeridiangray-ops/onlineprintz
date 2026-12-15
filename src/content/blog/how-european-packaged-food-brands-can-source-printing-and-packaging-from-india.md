@@ -66,3 +66,17 @@ India is often cost-effective for snack packaging when runs are mid-sized to lar
 ## Talk to us
 
 Look through [stickers and labels](/products?category=stickers-labels) and packaging options, then [send an international brief](/international) with your SKU list, pack formats and target delivery date.
+
+## Frequently asked questions
+
+### Which food packaging should a European snack brand move to India first?
+
+A European snack brand should move stable, high-volume, non-urgent items to India first, such as multipack cartons, food box sleeves, printed shipper boxes and labels for core flavours that rarely change. Keep fast-changing items such as promotional stickers or a new limited flavour with a local printer. If a stock-out would stop your packing line tomorrow, it should not be the first India order.
+
+### Does printing food labels in India change what an EU label must say?
+
+Printing food labels in India does not change what an EU label must say, because Regulation (EU) No 1169/2011 sets the mandatory particulars wherever the label is printed. These include the food name, ingredients with allergens emphasised, net quantity, date marking, storage conditions, the food business operator's details and a nutrition declaration for most prepacked foods. Confirm current requirements with your regulator or a compliance advisor.
+
+### Should I order a physical sample before a large carton run from India?
+
+A physical sample is worth ordering before a large carton run from India when the format is new, especially a carton that runs through an automatic packer. The digital proof and dieline confirm the artwork, but only a real sample shows how the carton behaves on your line. The extra time is small compared with the cost of a full run that jams.

@@ -84,3 +84,17 @@ Note that even a small sample parcel into the EU now faces customs. From 1 July 
 ## Ready to start
 
 Send your brief through our [international order page](/international) and mention that you want to proof before you commit. Shipping is included in the quote, and we reply within one working day. Before you send artwork, run through our [artwork guidelines](/artwork-guidelines), and browse [boxes and packaging](/products?category=boxes-packaging) for formats.
+
+## Frequently asked questions
+
+### What should I check on a digital proof before approving an overseas order?
+
+On a digital proof, check every word on a 100 percent scale printout, have someone who did not design it read it, and verify legal text against your compliance source. Confirm the barcode, batch area and blank panels sit where planned, read each language version separately, and send all comments in one consolidated message.
+
+### How can I test box size before a printed sample arrives from India?
+
+You can test box size by printing the dieline at full size on card, cutting it out, folding it and putting your product inside. Check that the product does not rattle, the lid closes, inserts fit and the box does not waste space in shipping cartons. This needs no printed sample and saves courier time.
+
+### When is a printed sample worth waiting for on a large print run?
+
+A printed sample is worth waiting for when a brand colour is critical, when you have chosen finishes you have not seen before such as foil or soft-touch lamination, when a reprint would hurt, or when you are showing packaging to a retailer. Ask about samples in your quote request, since availability depends on the product and order.

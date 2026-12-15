@@ -89,3 +89,17 @@ Our guide to [seasonal print planning](/blog/seasonal-print-planning-diwali-chri
 - A bulk orders brochure for schools and companies
 
 Order quantities to match the quantity breaks shown on product pages, so you get bulk discounts on the items you use all year. Add your GSTIN at checkout for a GST invoice. Browse the [marketing and promo range](/products?category=marketing-promo) for posters and danglers, or [request a quote](/quote) for own-label packaging.
+
+## Frequently asked questions
+
+### Do own-label sticker packs sold in a gift shop need an MRP label?
+
+Own-label sticker packs, tag packs and card sets sold prepacked in India follow the Legal Metrology (Packaged Commodities) Rules, 2011, so they need details such as MRP, net quantity, the packer's name and address and consumer care information. A small back label on a sealed packet is the usual solution. Confirm current requirements with the Legal Metrology department or an advisor.
+
+### What should a gift shop stock for its wrapping counter?
+
+A gift shop wrapping counter usually needs branded wrapping paper, custom ribbon in the shop colour, logo seal stickers, gift boxes in two or three standard sizes, paper carry bags and gift message cards. A simple wrapping menu with standard, premium and festive options helps. Gift wrapping is one of the cheapest ways to raise the average bill.
+
+### When should a stationery shop order print for Diwali and back to school?
+
+A stationery and gift shop should order Diwali gift boxes, wrap, greetings and corporate hampers by late summer, and back-to-school labels and stationery sets about a month before term starts. Christmas cards and planners need ordering by early autumn. Print for the busiest weeks should always arrive before them, not during them.

@@ -81,3 +81,17 @@ GST decides the tax on the invoice. It doesn't decide whether a particular purch
 ## Ready to order with your GSTIN?
 
 Browse [business cards and stationery](/products?category=business-cards-stationery) for everyday office print, or send a list of items with quantities and your GSTIN through [/quote](/quote) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### Can my business claim GST back on printing it buys?
+
+A GST-registered business can usually claim the GST on printing bought for business use as input tax credit, provided the tax invoice shows its correct GSTIN and legal name. Enter the GSTIN at checkout, because an order without it gets a normal invoice rather than one that supports credit. Your accountant decides whether a particular purchase qualifies.
+
+### How do I know whether my print order will be billed with IGST or with CGST and SGST?
+
+A printing invoice shows IGST when the supply crosses state lines and CGST plus SGST when it happens within one state. Orders printed and shipped from Kolkata to buyers outside West Bengal usually show IGST, though different bill-to and ship-to states can change this. The split changes which ledger the credit sits in, so ask your accountant how to handle it.
+
+### Which GSTIN should a company with several state branches use for printing orders?
+
+A company with several state registrations should decide which branch is buying before it orders, then use that branch's GSTIN and legal name. Head office can order for all branches, or each branch can order separately with its own account, and event orders in another state often raise place-of-supply questions. Agree the approach with your accountant beforehand.

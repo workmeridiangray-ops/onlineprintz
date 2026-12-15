@@ -72,3 +72,17 @@ Many brands now try to reduce plastic in their packs, using paper tape, paper pa
 ## Next steps
 
 Take your three most popular products, measure them with padding, and choose one outer and one inner material for each. Then send your list through our [quote page](/quote) and we will reply within one working day.
+
+## Frequently asked questions
+
+### What box should I use to ship ceramic vases and glass votives to online customers?
+
+Ceramic vases, glass votives and other fragile décor travel best in a corrugated mailer box, because fluted board absorbs knocks during courier handling. Leave room in the box size for padding on every side, since fragile items break at the corners. Box orders come with a digital proof and dieline, so you can check the inside size against the padded product.
+
+### How should I pack cushion covers so they don't arrive creased?
+
+Cushion covers and table linen are usually packed flat in a kraft paper mailer envelope or a slim mailer box, which keeps soft goods in shape and is cheaper to ship. Inside, tissue or wrapping paper closed with a seal sticker gives the pack a gift feel. A hang tag with size, material and care instructions completes it.
+
+### Do home décor textiles sold in Europe need a fibre composition label?
+
+Home décor textiles such as cushion covers and throws sold in the EU need their fibre composition labelled under Regulation (EU) No 1007/2011. Consumer products there also need manufacturer details and a type or batch identifier under the General Product Safety Regulation. Rules change, so confirm current requirements with an advisor or your importer before you print tags.

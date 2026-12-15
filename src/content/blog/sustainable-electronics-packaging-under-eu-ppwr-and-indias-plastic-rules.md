@@ -65,3 +65,17 @@ We print what your approved artwork shows and can leave space for these panels. 
 ## Next steps
 
 For the labelling side in detail, read [electronics packaging and labelling rules in India and the EU](/blog/electronics-packaging-and-labelling-rules-india-vs-eu-compared). If you are a European brand looking at India for boxes and inserts, [start an international quote](/international) with your device dimensions and quantities.
+
+## Frequently asked questions
+
+### How can I replace foam trays in electronics packaging?
+
+Foam trays in electronics packaging can often be replaced by a die-cut paperboard insert, especially for lighter items such as earbuds, power banks, smart plugs and accessories. The insert needs a snug fit from the device's exact dimensions, folds that cushion the corners and a separate pocket for cables. Drop-test any change, since heavier or fragile devices may need more protection.
+
+### Can I shorten the manual in my gadget box to save paper?
+
+Shortening a gadget manual to a quick-start card with a QR link can cut paper, but make sure required information does not disappear with it. Electrical goods in the EU carry CE marking and the WEEE bin symbol, and consumer products show manufacturer details, an identifier and, for non-EU makers, an EU-based responsible economic operator. Check with a compliance advisor before cutting content.
+
+### Can one electronics box be used for both India and Europe?
+
+One electronics box can serve both India and Europe if the structure and insert are shared and only language panels, marks, declarations, importer details and barcodes change. Plan a clear area on the base or side for market-specific labels rather than reprinting the whole box. Decisions on what each panel must say stay with you and your compliance advisors.

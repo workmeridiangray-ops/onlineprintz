@@ -84,3 +84,18 @@ Business buyers importing into the EU normally pay customs duty per the TARIC ta
 ## Putting it together
 
 Browse [custom cosmetic boxes](/products/custom-cosmetic-boxes) and [health and beauty labels](/products/health-and-beauty-labels) to see the formats. For rules side by side, our guide to [EU and Indian cosmetics labelling](/blog/eu-cosmetics-labelling-vs-indias-cosmetics-labelling-rules) is a useful companion. When your range list is ready, send it through the [international quote form](/international) and we will reply within one working day with shipping included.
+
+
+## Frequently asked questions
+
+### How do I make sure cartons printed in India fit my serum bottles?
+
+Cartons printed in India fit best when they are sized from a real filled unit with its cap or pump, measured in millimetres, rather than from a bottle drawing. Send a physical sample if the fit is critical, such as a dropper bottle in a snug carton. Approve the dieline before any printing starts, and for gift sets measure every product that sits in the insert.
+
+### Who decides the INCI list and EU responsible person details on my cosmetic cartons?
+
+Your brand's regulatory team decides the label content required by the EU Cosmetics Regulation, including the INCI ingredients list and the EU responsible person's name and address, and the printer prints what your approved artwork shows. Put a discreet version code on every carton and label, and approve proofs against a master spreadsheet. Confirm current requirements with your responsible person or regulatory adviser.
+
+### Is it worth printing a small cosmetics packaging order in India for a European brand?
+
+A small cosmetics order of a few hundred cartons shipped alone rarely makes sense from India once freight, customs duty and import VAT are added. India tends to work best for core range cartons and labels you reorder regularly, premium finishes on mid-to-large runs and planned seasonal gift boxes. Small urgent runs, such as a pop-up event next week, are usually better printed near you.

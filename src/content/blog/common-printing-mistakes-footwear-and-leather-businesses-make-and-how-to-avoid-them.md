@@ -69,3 +69,17 @@ Many brands print these on the box end label, which keeps the main box generic. 
 - Have the Legal Metrology details been checked against the latest product data?
 
 Fix the box and label split first, because it saves the most money over a season. Then work through tags and cards. Browse [boxes and packaging](/products?category=boxes-packaging) for box styles, or send your size range and quantities through [/quote](/quote).
+
+## Frequently asked questions
+
+### Do I need a separate printed shoe box for every size and colour?
+
+A shoe brand does not need a separate printed box for every size and colour. Keep the printed box generic for the style or the whole brand, and put size, colour and article number on a small product label on the box end. Labels are cheap in small runs per size, while the box run stays large and reorderable.
+
+### Why won't the barcodes on my shoe boxes scan at the retailer?
+
+Shoe box barcodes often fail to scan because they are printed too small, squashed onto a narrow box end, or set in low contrast, such as dark ink on brown kraft. Retail barcodes also need a GS1 company prefix, from GS1 India for Indian trade. Print them on a white label with quiet space and test a sample first.
+
+### How do I stop hang tags from marking leather bags and wallets?
+
+Hang tags mark leather when a heavy laminated tag or a metal or plastic fastener presses against the finished surface in transit. Choose a tag weight and string that suit the item, and place the tag away from the finished face. Wrapping soft leather in tissue before the tag goes against it also helps.

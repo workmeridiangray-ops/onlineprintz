@@ -80,3 +80,17 @@ Many artisan brands launch in India and then sell to buyers in Europe. If that's
 ## Ready to plan
 
 Send your collection list, packing families and launch date through [/quote](/quote), and we'll suggest formats and quantities. Every file is checked by a person before printing, and boxes come with a digital proof and dieline.
+
+## Frequently asked questions
+
+### How do I plan packaging for a handicraft collection with dozens of different pieces?
+
+A handicraft collection with dozens of different pieces is easiest to pack by grouping items into three or four packing families, such as flat textiles, small hard goods, fragile pieces and large or awkward items. Print is then planned per family, while one shared tag, story card and seal sticker serve the whole collection.
+
+### How many hang tags should an artisan brand order for a launch?
+
+An artisan brand should order one hang tag per piece plus around a fifth extra for spoilage, price changes and re-tagging after shows. Story cards are counted per order rather than per piece. Rounding each figure up to the next quantity break on the product page makes sense, since tags and cards stay usable while your story stays the same.
+
+### What should a handicraft brand print first if the budget is tight?
+
+A handicraft brand with a tight print budget should spend first on protection, meaning boxes and inserts for fragile pieces, because a broken piece costs the item, the shipping and the customer. Tags and story cards come next, then presentation such as wrapping paper and seal stickers, and catalogues, banners and flyers last.

@@ -89,3 +89,17 @@ Add your GSTIN at checkout to get a GST invoice for your clinic's accounts.
 ## Next steps
 
 Start with the [documents range](/products?category=documents) for forms, or [request a quote](/quote) if you need a mixed order of forms, stationery and labels for one or several branches. Larger groups can set up repeat ordering through the [business page](/business).
+
+## Frequently asked questions
+
+### What paper is best for clinic patient registration and consent forms?
+
+Uncoated paper is the best choice for patient forms because it takes a pen easily and does not smudge, unlike glossy stock. Leave generous line spacing, using A4 rather than cramming the form onto A5. Add a small form code and revision date in the footer so staff can spot out-of-date stock when wording changes.
+
+### Which labels stay on lab sample tubes in a refrigerator?
+
+Sample tubes kept in cold storage need waterproof labels with a strong adhesive, because paper labels that work on file folders can peel off in a cold, damp environment. The adhesive matters as much as the face material, so test a few labels on your actual tubes before ordering a large run. Print patient names and sample IDs on site from your lab system.
+
+### How do I make sure lab reports print correctly on pre-printed letterhead?
+
+Ask your lab software provider for the printable area, then design the letterhead so the header and footer stay clear of it. A small mismatch means every report has text running into your logo. Test the alignment with a few printed reports before ordering a full run, and use dummy text, never real patient data, in any mock-up.

@@ -81,3 +81,17 @@ Nothing here needs special materials. It needs a clear brief and artwork that ha
 ## Next steps
 
 If your EU packaging needs a rethink, browse our [boxes and packaging range](/products?category=boxes-packaging) for styles with enough panel space, then send your dieline needs and destination through our [international enquiry page](/international). We reply to quote requests within one working day, and shipping is included in international quotes.
+
+## Frequently asked questions
+
+### What does the EU General Product Safety Regulation require on a product label?
+
+The EU General Product Safety Regulation (EU) 2023/988 asks consumer products to show manufacturer details, a type, batch or serial identifier and, for makers outside the EU, an EU-based responsible economic operator. These go on the product or, where that is not possible, on its packaging or an accompanying document. Confirm details for your product with a compliance advisor.
+
+### How do I add changing batch numbers to boxes printed months in advance?
+
+Boxes printed months ahead can still carry changing batch numbers if you leave a clear, unprinted panel for your packing team to stamp or write on. Another option is small blank product labels with a Batch field filled in at packing. Decide this before artwork is final, because adding a panel later often means a new dieline.
+
+### Does an Indian maker of homeware need EU details on the box?
+
+An Indian maker selling homeware to EU consumers needs an EU-based responsible economic operator under the General Product Safety Regulation, shown with manufacturer details and an identifier on the product, box or accompanying document. That operator can be your EU importer. Confirm the arrangement and wording with your EU importer or compliance advisor before signing off artwork.

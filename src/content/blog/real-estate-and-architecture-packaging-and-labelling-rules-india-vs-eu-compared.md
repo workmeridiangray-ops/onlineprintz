@@ -76,3 +76,17 @@ Our guide to [FSC and PEFC certified paper](/blog/fsc-and-pefc-certified-paper-w
 - Large format drawings and presentation boards on standard ISO sizes, which India and Europe share.
 
 Indian developers can order online with instant prices and add a GSTIN for a GST invoice. Overseas practices can send their list through our [international page](/international) for a quote with shipping included.
+
+## Frequently asked questions
+
+### Do packaging rules apply to welcome kits that developers give new homeowners?
+
+Packaging rules can reach a developer's welcome kit, because the box and any plastic inside count as packaging under India's Plastic Waste Management Rules and, in the EU, the PPWR from 12 August 2026. Whether a free gift is treated differently from a product for sale is a question for your advisor. Sizing the box to its contents also avoids half-empty packaging.
+
+### Can a builder use plastic carry bags for brochures at a sales event in India?
+
+Plastic carry bags used at a property sales event in India must be at least 120 microns thick since 31 December 2022, and certain single-use plastic items have been banned since 1 July 2022. Premium paper bags sidestep the carry bag question entirely and suit a sales gallery. Confirm current requirements with a compliance advisor, because rules change.
+
+### Who labels the sweets and candles inside a developer's corporate gift box?
+
+Sweets, candles and other items inside a developer's gift box bring their own labelling rules, and the maker or food supplier normally applies those labels. The simplest approach is to buy gift items that are already correctly labelled and print only the outer presentation, such as the box, card and folder. Ask your advisor about any gift that is not prelabelled.

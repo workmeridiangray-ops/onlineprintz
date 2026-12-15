@@ -71,3 +71,17 @@ Only print what you can back up. "Plastic-free packaging" is fine if it is true 
 ## Next steps
 
 Run the hundred-order exercise this week and choose your box family. Then order samples of each size before switching. Indian brands can order from our [boxes and packaging range](/products?category=boxes-packaging), and European brands can send box sizes and volumes through [/international](/international).
+
+## Frequently asked questions
+
+### How many box sizes does a D2C brand really need?
+
+Most D2C brands can cover the majority of shipments with three or four box and mailer sizes chosen from their real order data, rather than one or two oversized boxes for everything. Export your last hundred orders, note item sizes, the box used and the fill, and design each size around a common basket. Order samples before switching.
+
+### Do poly mailers count under India's EPR rules for D2C brands?
+
+Poly mailers, bubble wrap, plastic tape and product pouches used by a D2C brand can all count as plastic packaging under India's Plastic Waste Management Rules, which place Extended Producer Responsibility on brand owners, producers and importers who register on the CPCB portal. Check your current position on the CPCB portal or with a compliance advisor.
+
+### Can I print "plastic-free" or an FSC logo on my shipping boxes?
+
+A D2C brand can print "plastic-free packaging" only where it is true for that order, and FSC or PEFC logos only when its supply chain holds chain of custody certification. Environmental claims and compliance stay with your team and advisor. The printer prints your approved artwork and sends a digital dieline for boxes.

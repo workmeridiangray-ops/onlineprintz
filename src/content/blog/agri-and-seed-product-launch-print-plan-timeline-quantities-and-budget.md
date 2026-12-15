@@ -67,3 +67,17 @@ Agri print lives in godowns, open-fronted shops and fields. Choose materials acc
 Spend first on packets and labels, then farmer leaflets, then dealer point-of-sale. Use the quantity breaks shown on product pages to set packet numbers, and keep season-specific schemes off long-run items.
 
 Start with [stand-up zip pouches](/products/custom-print-stand-up-zip-pouch), [product labels](/products/product-labels) and [danglers](/products/danglers) for dealer counters. For the regulatory comparison, read [agri and seed packaging and labelling rules, India vs EU](/blog/agri-and-seed-packaging-and-labelling-rules-india-vs-eu-compared). When your regions and pack sizes are set, [ask for a quote](/quote).
+
+## Frequently asked questions
+
+### When should a seed company order its packets and labels before the kharif season?
+
+A seed company should order its packets, pouches and labels about six to eight weeks before farmers in its earliest region start buying. That leaves time for packing and for stock to reach dealers two to three weeks before demand begins. Work back from the earliest region on your list, because buying starts at different times in different states.
+
+### How many farmer leaflets should I print for a seed launch?
+
+Print enough farmer leaflets for every packet you forecast to sell, plus extra for field days and krishi melas, split by the language each district reads. Start from your distribution plan rather than a round number. Have someone from each region read the leaflet before printing, because a city translation may use words farmers there do not use.
+
+### What material keeps seed packets and agri labels usable through the monsoon?
+
+Seed packets hold up best as moisture-resistant pouches, ideally with a zip if farmers use part of a packet and store the rest. Labels for sacks and containers that sit on damp godown floors are better on water-resistant stock. Posters that hang in open shopfronts through the monsoon last longer on heavier paper with lamination.

@@ -94,3 +94,17 @@ For exhibitions abroad, our guide to [printing for trade shows in Europe](/blog/
 - **Keep artwork masters** for every label so reorders match.
 
 Rules change. Confirm current requirements with the regulator or a compliance advisor. Browse [B2B and bulk printing](/products?category=b2b-bulk) or read our [page for business buyers](/business).
+
+## Frequently asked questions
+
+### What labels stay stuck on factory machines exposed to oil and coolant?
+
+Factory machine labels that face oil, coolant, heat and cleaning last best as industrial high-adhesive labels, which stay put on painted metal and textured surfaces. Test any label on the real surface before ordering thousands, because one that peels after a week of coolant is expensive. Keep a standard size and layout so reorders match.
+
+### Do industrial parts sold to other businesses need Legal Metrology labels?
+
+Many industrial parts sold business to business are not prepacked for consumers, so whether Legal Metrology declarations apply depends on how each product is sold. Retail-ready parts sold prepacked to consumers in India carry details such as manufacturer, net quantity, MRP and consumer care. Ask your compliance advisor which of your products are in scope.
+
+### How can a manufacturer reduce what it spends on printed labels and forms?
+
+A manufacturer can reduce print spend by consolidating orders from every department into one quarterly order, which reaches better quantity breaks. Keep artwork masters for each label so reorders match, and add your GSTIN at checkout for a GST invoice that supports input tax credit. Start with warning, asset, QC and dispatch labels, then add posters and catalogues.

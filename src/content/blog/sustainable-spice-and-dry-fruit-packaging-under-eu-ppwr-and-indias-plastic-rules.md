@@ -69,3 +69,17 @@ We print what your approved artwork shows, check every file by hand, and supply 
 ## Next steps
 
 For the regulation itself, read our plain-English guide to [EU PPWR for brands that buy printed packaging](/blog/eu-ppwr-explained-for-brands-that-buy-printed-packaging). Exporters can send pack sizes and quantities through our [international page](/international) for a quote with shipping included.
+
+## Frequently asked questions
+
+### Can a dry fruit gift box be smaller without looking less generous?
+
+A dry fruit gift box can be smaller without looking less generous if you design it around the contents, hold the packs in place with board inserts instead of crumpled fill, and print a greeting inside the lid. Offering two or three box sizes rather than one size for every hamper also cuts empty space, which the EU PPWR aims to minimise.
+
+### Should I remove the plastic barrier from spice pouches to be more sustainable?
+
+The inner barrier layer in a spice or dry fruit pouch usually does a real job, keeping aroma in and stopping dry fruits going soft, so it is generally better kept where it is needed. The easier gains come from dropping plastic extras such as film windows, shrink wrap and moulded trays, after testing each change for freshness.
+
+### Can I print recyclable or an FSC logo on my spice packaging?
+
+Words like recyclable or eco-friendly and forest-certification logos should only appear on spice packaging when you can back them up, because FSC and PEFC logos need a certified chain of custody and green claims can attract scrutiny in India and the EU. If you are unsure, leave the claim out and check with an advisor.

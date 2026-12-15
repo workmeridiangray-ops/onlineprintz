@@ -72,3 +72,17 @@ If you sell textiles abroad, fibre composition labelling becomes important, and 
 ## Making the choice
 
 List every product you sell, mark whether the label goes on the product or the pack, and pick removable or permanent adhesive for each. Group items with the same material into one order to reach quantity breaks. Then send your list through [/quote](/quote).
+
+## Frequently asked questions
+
+### Should a price sticker on a ceramic vase be removable?
+
+A price or logo sticker on a ceramic vase should usually be removable, because customers remember scraping off sticky residue for the wrong reason. Labels on packaging can be permanent. Removable adhesives behave differently on glazed ceramic, terracotta and raw wood, so test a sample on each material before ordering in bulk.
+
+### How do I test whether a removable label leaves residue on wood or terracotta?
+
+To test a removable label, stick a sample on each material you sell and leave it for two weeks, ideally somewhere warm, since heat strengthens many adhesives. Then peel it and check for residue or a pale mark. A label that peels cleanly off glazed ceramic may still mark unglazed terracotta or finished wood.
+
+### Which stickers help home décor parcels survive the courier?
+
+Bold fragile, handle with care and this side up stickers help home décor parcels through courier hubs, although they never replace good padding. Seal stickers across tissue paper show the customer the parcel was packed carefully, and address labels should be sized to your courier's needs.

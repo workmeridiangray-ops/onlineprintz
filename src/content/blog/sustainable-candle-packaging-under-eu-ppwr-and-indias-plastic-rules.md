@@ -65,3 +65,17 @@ Avoid printing FSC or PEFC logos unless your supply chain holds chain of custody
 ## Next steps
 
 For a side-by-side view of the rules, read our [candle packaging and labelling guide for India and the EU](/blog/candle-packaging-and-labelling-rules-india-vs-eu-compared). Brands supplying European shops can request a quote with shipping included through our [international page](/international).
+
+## Frequently asked questions
+
+### How can I ship glass jar candles safely without bubble wrap?
+
+Glass jar candles can ship safely without bubble wrap when the retail box is sized so the jar barely moves and several jars are separated by a board partition inside a corrugated mailer. Put the heaviest jar at the bottom, fill gaps with crumpled paper and mark the outer box as fragile glass. Test by shipping a few to yourself before switching the whole range.
+
+### What does the EU packaging regulation mean for candle gift boxes?
+
+The EU Packaging and Packaging Waste Regulation, applying from 12 August 2026, pushes candle packaging towards minimum weight and volume and limits empty space, alongside rules on recyclability and labelling. Oversized boxes and mailers are exactly what it targets. Designing one box per jar size with a snug insert solves most of it, and your importer or a compliance advisor can confirm who is responsible for what.
+
+### Does a candle brand in India need EPR registration if its boxes are paper?
+
+A candle brand in India can still have Extended Producer Responsibility obligations even with paper boxes, because plastic lids, shrink film, bubble wrap and poly mailers count as plastic packaging. Producers, importers and brand owners register on the CPCB portal. Rules change, so confirm your current position with the CPCB portal or a compliance advisor.

@@ -58,3 +58,17 @@ Seeds, fertilisers and crop protection products each have specific labelling req
 ## Ordering for the season
 
 Sowing seasons are fixed, so packaging must arrive before your packing window, not during it. Plan pouches and labels well ahead of kharif and rabi packing, and order online with instant prices for delivery in India, or send your range and quantities through [/quote](/quote). Every file is checked by a person before printing.
+
+## Frequently asked questions
+
+### What packaging keeps vegetable seed packets dry in a damp storeroom during the monsoon?
+
+A printed stand-up zip pouch is a strong choice for retail vegetable seed packets, because it acts as a moisture barrier, reseals after opening and hangs on display strips. For small trial lots, frosted zipper bags with a printed label keep seed dry while letting farmers see it. Design for moisture first, then sunlight, handling and looks.
+
+### Which labels stay on bio-fertiliser bottles stored on wet godown floors?
+
+Waterproof film labels, such as premium vinyl labels with a strong adhesive, last far longer on bio-input bottles than paper labels, which tend to wrinkle, smear or fall off in damp storage. Test the label on your actual bottle before a full order, because some plastic containers have a waxy surface that resists adhesive.
+
+### Can I stamp lot numbers and test dates on a laminated seed pouch?
+
+Stamping lot numbers onto a laminated seed pouch is risky because the ink can smear, so leave a blank, uncoated panel for lot numbers, test dates and packing details. That panel can then be filled by stamp or coder at packing time. Keep fixed text such as dosage in large, solid colours so it stays readable after weeks of handling.

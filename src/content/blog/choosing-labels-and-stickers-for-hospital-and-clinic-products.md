@@ -72,3 +72,18 @@ Labels can make a hospital feel calmer and easier to navigate. Clear room number
 Start with a small audit: walk each department and list what is missing, faded or peeling. Then group the list by material, which usually shows that two or three stocks cover most needs. You can see options and minimum quantities in [stickers and labels](/products?category=stickers-labels).
 
 For large or multi-site orders, send your list through our [quote page](/quote). Every file is checked by a person before printing, and we reply within one working day.
+
+
+## Frequently asked questions
+
+### What labels survive daily disinfectant wiping in a hospital?
+
+Hospital labels that get wiped with disinfectant need a durable film face, such as vinyl or polyester, and a strong adhesive rather than paper. For equipment that is moved and knocked, such as beds, trolleys and monitors, industrial high-adhesive labels stay put on textured plastics and metal. Paper labels are fine for files and patient folders that are only handled.
+
+### How can a clinic tell whether an emergency drug tray has been opened?
+
+Void tamper-proof labels used as seals on emergency trays and drug kits let staff see at a glance whether a kit has been opened, because they leave a visible pattern when someone peels them off. The same labels also help on hospital equipment where theft or tampering is a concern, since an asset tag that has been lifted is easy to spot.
+
+### Can you print biomedical waste segregation signs for our hospital?
+
+Biomedical waste and safety signs can be printed from the artwork you approve, using the colours and wording you supply. India has specific rules on segregating and handling biomedical waste, including colour coding of bins and bags, and these are revised from time to time. Confirm what your facility needs with the relevant authority or a compliance advisor before ordering.

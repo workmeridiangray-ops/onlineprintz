@@ -72,3 +72,17 @@ We print what your approved artwork shows and can leave space for hazard panels 
 ## Next steps
 
 Order labels and pouches online with instant prices for delivery in India. For larger runs or delivery to Europe, [request a quote](/quote) and include the product type, label size, material and quantities per variant.
+
+## Frequently asked questions
+
+### Who decides the hazard warnings printed on a cleaning product label?
+
+Hazard warnings on a cleaning product label are set by the product's chemistry and its classification under each region's chemical rules, so the wording should come from your formulator or a regulatory consultant. Treat that text as fixed, and do not let the designer shorten or restyle it. Your printer prints what your approved artwork shows and does not classify products.
+
+### Does a cleaning brand switching to refill pouches need to update its EPR registration in India?
+
+A cleaning brand moving to refill pouches in India should check that the new formats are covered in its Extended Producer Responsibility registration on the CPCB portal. Plastic bottles, caps, pouches and sachets all fall under the Plastic Waste Management Rules. In the EU, refill formats also need checking against PPWR obligations, so confirm with a compliance advisor.
+
+### Can I print plant-based or eco-friendly on my cleaning product bottles?
+
+Green claims such as plant-based, biodegradable or eco-friendly on cleaning bottles should be specific and backed by evidence your formulator or supplier can provide. Use certification logos only when you hold the certification. A clear, provable claim on a small panel is worth more than a vague one in large type.

@@ -83,3 +83,17 @@ A studio launching a new service or relaunching its brand needs a portfolio, not
 ## Get started
 
 Developers ordering for several projects or towers can find bulk and repeat ordering details on our [business page](/business), with a GST invoice for every order when you add your GSTIN.
+
+## Frequently asked questions
+
+### How many brochures should a developer print for a housing project launch?
+
+A developer should base brochure quantities on expected qualified site visits in the first months, not on the lowest unit price. Print a measured first run of the main brochure, split floor plan inserts by unit type mix, keep price sheets to short runs, and review stock monthly. Set aside a reprint reserve for corrections and top-ups after launch.
+
+### Why should floor plans and prices be printed separately from a property brochure?
+
+Floor plans and prices printed as separate inserts let a developer update one sheet when pricing or layouts change, instead of reprinting the whole property brochure. Unit pricing often changes in the first weeks after launch. Keep detailed prices and final floor plans out of pre-launch print altogether, because they may still change.
+
+### What details must appear on real estate promotional print in India?
+
+Real estate promotional print in India comes with its own rules, including which project registration details must appear. These vary and are updated from time to time, so confirm what your brochures, leaflets and standees must carry with your legal team or an advisor before printing. Online Printz prints what your approved artwork shows.

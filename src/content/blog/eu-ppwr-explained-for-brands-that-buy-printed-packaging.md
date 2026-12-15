@@ -83,3 +83,17 @@ Remember that importing into the EU also involves customs duty and import VAT fo
 ## Next steps
 
 Start with the review above, then talk to your advisor about the dates that apply to your products. When you're ready to price new packaging, browse [boxes and packaging](/products?category=boxes-packaging), read our [artwork guidelines](/artwork-guidelines), and send your specification through [international orders](/international). We reply to quote requests within one working day, and shipping is included in the international quote.
+
+## Frequently asked questions
+
+### When does the EU packaging regulation PPWR start to apply?
+
+The EU Packaging and Packaging Waste Regulation, Regulation (EU) 2025/40, applies from 12 August 2026, with several of its obligations phasing in over the following years. What a brand must do on a given date depends on its product, packaging format and category. Confirm the dates that apply to your range with a compliance advisor or the relevant national authority.
+
+### Does PPWR stop EU brands buying printed packaging from India?
+
+PPWR does not restrict where packaging is made, so EU brands can still buy printed packaging from India. The regulation sets rules for the packaging placed on the EU market, which means the same design requirements apply whether a box is printed in Kolkata or in Europe. Tell your printer the destination country and the product the packaging will hold.
+
+### What should I check on my boxes before reordering under PPWR?
+
+Before reordering boxes under PPWR, list every packaging component, note each material, flag mixed materials that are hard to separate, and measure each product against its box for wasted space. Also check where a sorting label could sit on each item. This review does not make you compliant by itself, but it gives you a clear picture to take to your advisor.

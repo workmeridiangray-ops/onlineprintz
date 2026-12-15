@@ -70,3 +70,17 @@ The fix in most cases is simple: test one label on the real container before you
 ## Next steps
 
 For a side-by-side view of rules in India and Europe, read our [ayurvedic and herbal labelling rules comparison](/blog/ayurvedic-and-herbal-packaging-and-labelling-rules-india-vs-eu-compared). When your files are ready, request pricing through our [quote page](/quote). Every file is checked by a person before printing, and we reply to quote requests within one working day.
+
+## Frequently asked questions
+
+### Should I print batch numbers and expiry dates into my ayurvedic carton design?
+
+Batch numbers, manufacturing dates and expiry should not be printed into an ayurvedic carton design, because they change every run and would force new cartons for each batch. Leave a clear blank area so these details can be stamped, inkjet coded or added on a small label. The main carton can then be reordered unchanged.
+
+### Which label works on a herbal hair oil bottle without staining?
+
+A herbal hair oil bottle needs a label in a water and oil resistant material, because ordinary paper labels turn translucent once oil reaches them. Size the label for the bottle's curve and test one on the real container before ordering. Bottles vary slightly between suppliers, so a label that fits one may wrinkle on another.
+
+### Can I write that my herbal product cures a condition on the pack?
+
+Words like cures, permanent or guaranteed results on a herbal product pack invite trouble, because claims on health and wellness products are regulated. Have a regulatory advisor review the wording on every printed piece, including leaflets and inserts. Settle your product's category with the advisor too, since that decides which labelling rules apply.

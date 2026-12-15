@@ -74,3 +74,17 @@ Agree who handles which part of the journey before the first order. Our guide to
 ## Start with a list
 
 Send us your sorted list of items, quantities and destination addresses through our [international page](/international). We reply to quote requests within one working day, and every file is checked by a person before printing.
+
+## Frequently asked questions
+
+### Which restaurant consumables should a European chain order from India?
+
+Flat, dense, high-volume items whose artwork rarely changes suit ordering from India, such as tray liners, placemats, disposable coasters, seal stickers, container labels, napkin bands and food box sleeves. Menus with prices, weekly specials and urgent top-ups are better printed locally. Bulky items like paper bags and takeaway boxes are worth a trial while you compare full landed cost.
+
+### Is ordering print from India worth it for a single independent restaurant in Europe?
+
+A single independent restaurant with one menu and a small storeroom will usually do better buying print locally. The model suits multi-site groups, franchise brands supplying a standard kit, delivery-only brands across several countries, and Indian and South Asian restaurant groups that already work with Indian suppliers.
+
+### Do sauce bottles sold in my restaurants in several EU countries need different labels?
+
+Prepacked products such as bottled sauces or spice blends fall under Regulation (EU) No 1169/2011, and their information must be in a language easily understood where they are sold, usually that country's official language or languages. A group trading in several countries may need separate label versions or a multilingual layout. Confirm the content with your compliance advisor before each reprint.

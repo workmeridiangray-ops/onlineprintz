@@ -70,3 +70,17 @@ Rules change, and wedding set-ups vary a lot. Confirm current requirements with 
 - Lock names and dates early, because every couple's artwork is a new version.
 
 For destination events, send us your list, quantities and venue address through our [international page](/international). International orders are quoted with shipping included.
+
+## Frequently asked questions
+
+### Do wedding invitations need any labelling rules?
+
+Wedding invitations, save-the-dates, menu cards, seating charts and other paper that only carries words have no packaging or labelling rules. The concerns there are spelling, colour and delivery dates. Packaging that holds sweets, cosmetics, candles or other products is different, because the contents decide which rules apply in India or the EU.
+
+### Who is responsible for the label on wedding mithai boxes?
+
+When a sweet shop or caterer packs mithai into boxes for a wedding, the labelling question usually sits with them as the food business. A family moving sweets into decorative boxes as a gift is in a different position. A planner selling hampers as a product may be responsible, so ask an advisor which applies to your set-up.
+
+### Can I ship wedding favours from India to a destination wedding in Europe?
+
+Printed paper goods such as invitations, menu cards, bags, tags and ribbon are usually the simplest wedding items to ship from India to Europe. Food sent across borders can face extra checks, and import VAT and customs duty apply to shipments into the EU. Many planners print the paper items in India and buy edible favours from a local European supplier.

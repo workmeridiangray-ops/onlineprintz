@@ -91,3 +91,17 @@ Every file is checked by a person before printing, but the details above are you
 ## Print your next title
 
 Browse the [books range](/products?category=books) for binding options, and read our [book publishing rules for India and the EU](/blog/book-publishing-packaging-and-labelling-rules-india-vs-eu-compared) for the wider picture. For a run shipped to Europe or the UK, send your specification through [international orders](/international) and we'll reply with a quote, shipping included, within one working day.
+
+## Frequently asked questions
+
+### Does a book printed in India need a new ISBN to be sold in Europe?
+
+A book printed in India keeps the same ISBN when sold in Europe, because the ISBN belongs to the publisher and the edition, not the place of printing. ISBNs come from the agency serving the publisher's country, and the printer never supplies or changes the number. Each format and each translated edition usually needs its own ISBN, so confirm the details with your agency.
+
+### Should the imprint page say Printed in India if my publisher is based in Europe?
+
+A Printed in India line on the imprint page is normal and states the country of origin in the book itself. Keep the printing line separate from the publisher's address, because a Kolkata printing line beside a European publisher's address is not confusing, while a line suggesting the book was printed somewhere else is.
+
+### Why might the back-cover ISBN barcode fail to scan?
+
+Most ISBN barcode scanning problems come from design choices rather than printing. Common faults are a barcode shrunk below the distributor's minimum size, dark or red backgrounds behind the bars, artwork crowding the margins, bars too close to the spine fold or trim, and foil or spot UV on the barcode. Supply it as vector artwork and scan the proof with a phone app.

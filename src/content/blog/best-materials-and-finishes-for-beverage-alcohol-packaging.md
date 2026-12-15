@@ -69,3 +69,21 @@ Alcoholic beverages in India carry their own labelling requirements, set nationa
 ## Next steps
 
 Brands with non-alcoholic ranges such as mixers can compare notes in our guide to [materials for beverage packaging](/blog/best-materials-and-finishes-for-beverage-packaging). For label trials, gift boxes or multi-SKU orders, send your bottle sizes and quantities through [/quote](/quote).
+
+## Frequently asked questions
+
+### Which label material stops craft beer labels wrinkling in an ice bucket?
+
+Film labels hold up best for craft beer that sits in ice water and condensation, because paper can wrinkle, bubble or slide within an hour. If you prefer a paper look, ask about wet-strength or coated papers and test them in an ice bucket first. Apply labels to dry, room-temperature bottles before chilling, using an adhesive suited to cold, damp glass.
+
+### How do I get a printed-on-glass look for a gin or vodka bottle without screen printing?
+
+A clear label printed with white ink underneath the colours gives a spirits bottle a printed-on-glass look without screen printing. The white layer keeps colours bright against clear or tinted glass. This look works best on clean, smooth bottles, so try a sample on your actual bottle before ordering a full run.
+
+### Should I test a textured wine label paper before ordering in bulk?
+
+Testing a textured wine label paper before a bulk order is worth the effort, because uncoated and felt-marked papers absorb moisture and stains more readily. Ask for a sample of the actual stock, apply it to one of your bottles and leave it in your cellar or cold room for a week. How it looks after that week matters most.
+
+### Can a printer tell me what statutory warnings my alcohol label in India must carry?
+
+Statutory warnings and other details on alcohol labels in India are set nationally and by individual states, and they vary and change, so they should come from the relevant excise authority, FSSAI or a compliance advisor. Online Printz prints what your approved artwork shows and can leave space for details or stickers added state by state.

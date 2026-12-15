@@ -82,3 +82,17 @@ Fragrance sells heavily in the run-up to Christmas, Valentine's Day, Eid and Mot
 ## Request your quote
 
 Our guide to [cosmetics labelling rules in India and the EU](/blog/cosmetics-and-skincare-packaging-and-labelling-rules-india-vs-eu-compared) covers the wider rules for beauty products. When you're ready, send bottle measurements, quantities and finishes through [international orders](/international) and we'll reply within one working day with a quote that includes shipping.
+
+## Frequently asked questions
+
+### How do I fit EU cosmetic label details on a small attar roll-on?
+
+A small attar roll-on rarely has room for every EU cosmetic label detail, so brands design the bottle label and the outer box together. The EU Cosmetics Regulation requires the responsible person's name and address, nominal content, durability date or period-after-opening symbol, precautions, batch number, function where not obvious and INCI ingredients. Agree with your regulatory advisor which details must sit on the container itself.
+
+### Will perfume oil smudge my printed bottle labels?
+
+Fragrance oils and alcohol can lift or smudge some labels, so a perfume or attar bottle needs a label material that suits oils and glass. Ask for a suitable stock when you request a quote. Test a sample label on a filled bottle before ordering the full run, especially for roll-ons that are handled often.
+
+### Why do European perfume brands print their gift boxes in India?
+
+European perfume brands often print gift boxes in India because premium finishing, such as foil on dark board, embossing, rigid and magnetic boxes and hand-placed inserts, involves setup and hand work where lower labour and setup costs tend to show. Shipping, customs duty, import VAT, longer lead times and proof rounds offset that. Planned collections suit India, while small trial runs and urgent restocks are often better printed locally.

@@ -77,3 +77,17 @@ International quotes include shipping. Business buyers then pay customs duty acc
 ## Send us your list
 
 Share your item list, quantities and opening dates through our [international page](/international). Every file is checked by a person, and we reply to quote requests within one working day.
+
+## Frequently asked questions
+
+### What gym print is worth sourcing from India for a European fitness chain?
+
+A European fitness chain gets most value from sourcing repeatable, plannable print from India, such as brand posters, timetable frames, welcome packs, referral cards, waterproof stickers and merchandise transfers. Last-minute class changes, weekly timetable inserts and one-off event flyers are better printed locally or on site.
+
+### Do gym T-shirts sold in the EU need special labels?
+
+Gym T-shirts and other garments sold in the EU need fibre composition labelling under Regulation (EU) No 1007/2011, usually on a sewn-in label. Fitness accessories sold to consumers also fall under the General Product Safety Regulation, which asks for manufacturer details, a batch or serial identifier and, for non-EU makers, an EU-based responsible economic operator.
+
+### Do small top-up parcels of gym print from India attract EU customs charges?
+
+Small top-up parcels of gym print from India now attract EU customs charges, because the customs-duty exemption for low-value consignments ended on 1 July 2026 and import VAT applies regardless of value. Business buyers pay duty under the TARIC tariff for the HS code plus import VAT, usually reclaimable when VAT-registered. Confirm details with your customs broker.

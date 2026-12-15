@@ -59,3 +59,17 @@ If you sell into the EU, the General Product Safety Regulation expects consumer 
 ## Next steps
 
 Start with our [candle boxes](/products/candle-box), [candle labels](/products/candle-labels) and [warning labels](/products/warning-labels) for the base. For gift sets, look at [rigid collapsible boxes](/products/custom-collapsible-rigid-box). For the labelling detail, read [candle packaging and labelling rules, India vs EU](/blog/candle-packaging-and-labelling-rules-india-vs-eu-compared), then [request a quote](/quote).
+
+## Frequently asked questions
+
+### What kind of label stops fragrance oil staining a candle jar?
+
+A film label such as vinyl, or a paper label sealed with varnish or lamination, stops fragrance oil from staining a candle jar. Uncoated paper soaks up oil and leaves a dark stain that never comes out. Pair the label with an adhesive suited to glass and warmth, then test it by burning a labelled candle for a few hours.
+
+### Does a heavy glass jar candle need a rigid box?
+
+A heavy glass jar candle needs thicker board and an insert that holds the jar away from the walls, because a thin carton can bow at the base or tear at the tuck. A rigid box suits gift sets and premium ranges. For candles sold online, the retail box travels inside a corrugated mailer, so it can be lighter than one shipped alone.
+
+### Which finishes make a candle gift box look premium without looking busy?
+
+One or two finishes, such as soft-touch lamination with a hot foil logo, usually make a candle gift box look premium without looking busy. Spot UV and embossing also work well, but stacking foil, emboss, spot UV and soft-touch on one box tends to look crowded. Keep foil away from very fine lines, which can fill in.

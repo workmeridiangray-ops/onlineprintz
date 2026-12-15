@@ -86,3 +86,21 @@ Rules change, so confirm current requirements with your regulator or a complianc
 - Scan a printed test at actual size
 
 Our [artwork guidelines](/artwork-guidelines) cover file setup, and a person checks every file before printing. When your packs are ready, [request a quote](/quote) for boxes, labels or pouches.
+
+## Frequently asked questions
+
+### How big should a QR code be on a product label?
+
+The right QR code size on a product label depends on scanning distance, the amount of data in the link and the surface it sits on, so there is no single correct size. Print a test at actual size on the real stock and scan it with two or three phones in normal light. If any phone hesitates, go bigger or shorten the link.
+
+### Can I print a QR code in gold foil on my packaging?
+
+Printing a QR code in gold foil or on holographic material is risky, because the shine confuses phone cameras and scanning often fails. Scanners look for dark modules on a light background, so keep the code dark on a plain light area with a clear quiet zone. On transparent labels, back the code with white ink.
+
+### Should I use a static or dynamic QR code on packaging that stays in shops for a year?
+
+A dynamic QR code suits packaging that stays in shops for a long time, because you can change where it points after printing. The redirect depends on the service behind it, so use a short domain you own or control, or a lapsed subscription could break every pack. A static code never expires but cannot be changed.
+
+### Can a QR code replace the mandatory information on a food label?
+
+A QR code cannot replace the mandatory information on a food label in India or Europe, because the rules require it on the pack itself. A QR landing page can add extras such as recipes, more languages or recycling guidance. Confirm what must appear on the pack with your regulator or a compliance advisor.

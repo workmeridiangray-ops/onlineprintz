@@ -64,3 +64,17 @@ A barcode is not a legal declaration. Indian packs still need Legal Metrology de
 ## Next steps
 
 Plan your barcode panel alongside the rest of the back-of-pack text. See our [artwork guidelines](/artwork-guidelines) for file setup, browse [stickers and labels](/products?category=stickers-labels), and if you are shipping to Europe, [send an international brief](/international) with your SKU list.
+
+## Frequently asked questions
+
+### Can I use barcode numbers bought from a reseller on products sold in Indian or European stores?
+
+Barcode numbers bought from resellers are often rejected by retailers, because retail barcodes are meant to be built from a GS1 company prefix that you license yourself. In India that prefix comes from GS1 India, and in Europe from the national GS1 body in your country. Check with the retailer or marketplace you sell to before you print.
+
+### Does each flavour or pack size need its own barcode?
+
+Each product variant needs its own barcode number, so a 250 g pack and a 500 g pack of the same product get different numbers, as do different flavours, colours and sizes. List every SKU and pack format in one master spreadsheet before you assign numbers, because a mistake there ends up printed on thousands of boxes.
+
+### Why does my printed barcode fail to scan at the till?
+
+Barcode scanning problems are usually print problems rather than number problems. Common causes are red or pale bars, a border or fold cutting into the blank quiet zone, a barcode shrunk or cut short to fit the layout, or low contrast on kraft or brown board. Supply the barcode as vector art, put a white box behind it on dark stock, and scan a printed proof before a big run.

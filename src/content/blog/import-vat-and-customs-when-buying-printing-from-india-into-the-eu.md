@@ -71,3 +71,17 @@ Customs rules and tariffs change, and the interim low-value duty is explicitly t
 ## Where to go next
 
 Our [international ordering page](/international) explains how quotes and shipping work for overseas buyers. If you are buying regularly, the [printing for businesses page](/business) covers repeat orders. For country-specific detail, see our guides on [shipping and delivery](/shipping-policy) and browse [B2B bulk products](/products?category=b2b-bulk) that travel well.
+
+## Frequently asked questions
+
+### Who pays customs duty on printed packaging shipped from India to the EU?
+
+Customs duty and import VAT on printed packaging shipped from India to the EU are paid by the importer of record, which is usually your own company. Online Printz international quotes include shipping, while duty and import VAT are separate charges unless a different arrangement is agreed in writing when you request the quote. Couriers often pay on arrival and then invoice you.
+
+### Can a VAT-registered business reclaim import VAT on print bought from India?
+
+A VAT-registered business in the EU can usually reclaim the import VAT paid on print bought from India through its normal VAT return. That makes import VAT mainly a cash-flow timing cost, while customs duty and any broker or clearance fees are real additions to landed cost. Ask your accountant or customs broker to confirm how this works in your country.
+
+### How should the commercial invoice describe printed goods for EU customs?
+
+The commercial invoice should describe printed goods clearly, for example printed folding cartons in paperboard rather than simply packaging. Vague descriptions slow clearance and can lead to the wrong HS code being applied. If you order mixed items such as cartons and labels, ask for each product line to be listed separately, since different items can fall under different tariff codes.

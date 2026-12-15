@@ -66,3 +66,17 @@ We print what your approved artwork shows. Every file is checked by a person bef
 ## Where to go from here
 
 For the regulation in plain English, read [EU PPWR explained for brands that buy printed packaging](/blog/eu-ppwr-explained-for-brands-that-buy-printed-packaging). For the Indian side, see our guide to [India's plastic waste rules and EPR](/blog/indias-plastic-waste-management-rules-and-epr-what-brand-owners-must-know-about-packaging). If you export, send your pack list through our [international page](/international) for a quote with shipping included.
+
+## Frequently asked questions
+
+### Should a snack brand stop using barrier film to be more sustainable?
+
+A snack brand usually should not start with the barrier film that keeps namkeen or biscuits fresh, because food that goes stale or breaks wastes far more than a little packaging. The quicker sustainability wins are in multipack cartons, display trays, outer shippers and plastic windows around the primary pack.
+
+### Does a branded snack pouch still need a printed carton?
+
+A branded snack pouch that already carries the name, flavour and mandatory label may not need a printed carton on top, which can add cost and waste. Keep cartons where they do a real job, such as protecting fragile biscuits or carrying a gift message. Check that no information is printed twice on pouch and carton.
+
+### How should a food exporter prepare cartons for future EU sorting labels?
+
+A food exporter can prepare cartons for future EU sorting labels by leaving a clean, uncluttered area on cartons and shippers, since the PPWR brings harmonised labels that phase in over the coming years. A sorting label can then be added later without a full redesign. Confirm what applies to your packs with a compliance advisor.

@@ -81,3 +81,17 @@ Every file is checked by a person before printing, and packaging comes with a di
 ## Ready for your next show
 
 Browse [marketing and promotional print](/products?category=marketing-promo) to build your stand list, then [send an international brief](/international) with your show date, delivery point and quantities. We reply to quotes within one working day.
+
+## Frequently asked questions
+
+### What should I print in India for a trade show in Europe?
+
+Print the heavy, plannable trade show items in India, such as product catalogues, brochures, branded paper bags, sample boxes, giveaways and roll-up standees with your core brand message. Ship them early with a buffer for customs. Keep price lists, show-only offers and demo schedules for a local printer near the venue.
+
+### Where should printed exhibition material be delivered for a European fair?
+
+Printed exhibition material can go to your own European office or warehouse, to your freight forwarder for a consolidated delivery, or to the venue's official logistics partner. Many fairs require deliveries through a nominated handler with booking slots and labelling rules, so check the exhibitor manual early and include the delivery point in your quote request.
+
+### Do brochures shipped to a European trade fair pay customs duty?
+
+Brochures and branded bags shipped to a European trade fair are goods like any other, so a business shipment normally pays customs duty under the TARIC tariff for the HS code and import VAT, which VAT-registered businesses can usually reclaim. The UK applies its own customs and VAT. Confirm the current position with your customs broker before shipping.

@@ -66,3 +66,17 @@ A brand with eight flavours of whey does not need eight completely different lab
 ## Next steps
 
 Read our comparison of [supplement packaging and labelling rules in India and the EU](/blog/supplement-packaging-and-labelling-rules-india-vs-eu-compared) for the regulatory side. When your container sizes are final, send them with your artwork through [our quote form](/quote), or order standard labels online with instant prices.
+
+## Frequently asked questions
+
+### How do I add batch numbers and expiry dates to supplement labels without reprinting every run?
+
+Supplement brands avoid reprinting labels for every batch by printing a clearly marked, uncoated box where the batch, manufacture date and expiry are added at filling, using an inkjet coder, a stamp or a small printed sticker. Test that your coding method dries on the label material you choose, because some coatings make ink smear.
+
+### Which label shows a buyer that a protein tub has not been opened?
+
+A void tamper-proof label placed across the lid of a protein tub leaves a visible pattern when it is lifted, so a reseal is obvious. It works best as a second layer alongside a shrink band or induction seal from your container supplier. Position it so the lid cannot open without breaking the seal, and test it on a filled tub.
+
+### Are supplements in India labelled under food rules?
+
+Supplements sold in India are regulated as foods, so the FSSAI labelling framework applies, covering items such as the FSSAI logo and licence number, ingredients, nutrition information, the veg or non-veg symbol, allergens, net quantity, date marking and batch. Health supplements also have category rules on claims and warnings, so ask a regulatory advisor to check your panel.

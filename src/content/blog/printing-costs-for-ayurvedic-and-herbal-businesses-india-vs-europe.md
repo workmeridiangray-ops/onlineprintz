@@ -76,3 +76,17 @@ The practical cost lesson: when one market's rules change, a label is cheaper to
 ## Get a comparison
 
 Indian brands can see instant prices and bulk discounts on products such as [custom paper boxes](/products/custom-paper-boxes) and labels. European distributors can send their SKU list and quantities through our [international page](/international) for a quote with shipping included, and compare it with a local supplier on landed cost.
+
+## Frequently asked questions
+
+### Should an Ayurvedic brand exporting to Europe print its packaging in India?
+
+An Ayurvedic brand exporting finished goods to Europe should usually print its packaging in India, because cartons and labels travel inside the same shipment as the product and avoid a separate freight bill. If a European distributor repacks or relabels bulk material on arrival, printing that last step locally often makes more sense.
+
+### How can a herbal brand avoid wasting cartons when labelling rules change?
+
+A herbal brand avoids wasting cartons when rules change by printing attractive, mostly pictorial boxes in volume and carrying the dense regulatory text on a separate label. When one market's rules change, a label is cheaper to reprint than a fully printed carton. Sharing one box size across several products lowers cost further.
+
+### Is a herbal face oil treated as a cosmetic in the EU?
+
+A herbal face oil sold as a cosmetic in the EU falls under the EU Cosmetics Regulation (EC) No 1223/2009, which needs an EU responsible person, CPNP notification and labels with INCI ingredient names among other details. Claims on the pack can move a product into another category, so confirm the category and label content with a compliance advisor.

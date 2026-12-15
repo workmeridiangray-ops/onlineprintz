@@ -70,3 +70,17 @@ Before printing anything, ask one question: will this piece put the product in s
 ## Next steps
 
 For the full list of labels, pouches and boxes a spice brand uses, read [what every spice and dry fruit business needs to print](/blog/what-every-spice-and-dry-fruit-business-needs-to-print-a-complete-checklist). If you're planning festive gifting in volume, our [business page](/business) explains repeat ordering and bulk pricing at the quantity breaks shown on each product page.
+
+## Frequently asked questions
+
+### What marketing print actually helps a new masala brand win customers?
+
+The marketing print that helps a new masala brand most is print that gets the product tasted, such as sample sachets with a neat round sticker, single-recipe cards and simple tent cards at tastings and food fairs. Spices are a habit purchase, so a free sample breaks a habit better than a leaflet. Recipe cards suit unfamiliar regional blends especially well.
+
+### How early should a dry fruit company prepare its Diwali corporate gifting brochure?
+
+A dry fruit company should have its corporate gifting brochure ready well before Diwali, because HR and admin teams often lock in vendors weeks before the festival. Show three or four hamper options with clear contents and leave space for the client's own message on greeting cards. The brand with a clear brochure in hand usually gets the first conversation.
+
+### Can I say turmeric boosts immunity on my spice brand's flyers?
+
+Health claims such as saying turmeric cures something or that a blend boosts immunity should be kept off spice marketing print unless an advisor has approved them, because claims about food are regulated. Keep promotional text to taste, origin and use. Ask a food regulatory advisor before printing anything that sounds medical.

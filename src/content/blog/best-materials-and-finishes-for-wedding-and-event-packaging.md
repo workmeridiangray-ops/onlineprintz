@@ -77,3 +77,17 @@ A wedding often uses one palette across invitations, boxes, bags, stickers, tags
 Wedding print runs long because so many pieces depend on final names, dates and venues. Lock the guest count early and add a margin for extra guests, last-minute invitations and the odd damaged box. Families usually underestimate how many sweet boxes go to relatives, staff and neighbours, so count those separately.
 
 If you are a planner or gift studio handling several weddings a season, our [wedding and event print checklist](/blog/what-every-wedding-and-event-business-needs-to-print-a-complete-checklist) is a useful master list. When you're ready, send quantities and sizes through [/quote](/quote) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### What kind of box works best for an Indian wedding invitation with sweets inside?
+
+A rigid box with a fitted board insert works best for an Indian wedding invitation that holds sweets, dry fruits or a small gift, because it keeps its shape through courier and hand delivery. A collapsible rigid box ships and stores flat until assembly. A printed sleeve or band can carry the names and dates while the box stays general.
+
+### How do I stop turmeric stains ruining haldi favour packaging?
+
+Turmeric stains on plain light paper are permanent, so haldi favour packaging should use darker or patterned surfaces, or a coated finish that can be wiped. Kraft boxes and paper pouches with a monogram seal sticker suit the relaxed mood of the event. Avoid soft touch lamination near haldi, as it shows marks easily.
+
+### Which finish should I choose for wedding return gift bags?
+
+Matt lamination with one foil element is a reliable choice for wedding return gift bags, because it wipes clean, photographs without glare and still feels festive. For heavy gifts like steel or silverware, mention the weight in your brief and ask whether a board base can be added. Test one filled bag before approving the full quantity.

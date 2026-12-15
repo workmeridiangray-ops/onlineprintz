@@ -80,3 +80,17 @@ If you're ordering from outside India, finishes are one area where printing in I
 ## Choose with a sample in mind
 
 If you can't decide, pick one hero element and finish only that. A single foil logo on a matt card often looks more confident than three finishes competing on one face. Browse [business cards and stationery](/products?category=business-cards-stationery) to compare finish options, or [request a quote](/quote) for a combination that isn't listed.
+
+## Frequently asked questions
+
+### Is matt or gloss lamination better for business cards?
+
+Matt or velvet lamination usually suits business cards better than gloss, because it gives a soft, low-glare look and hides fingerprints reasonably well, while soft-touch has a suede-like feel people notice. Gloss makes colours richer and brighter, which suits colourful designs. Pairing a matt card with a single foil logo often looks more confident than stacking several finishes.
+
+### Is foil stamping worth it on flyers handed out at events?
+
+Foil stamping is rarely worth it on flyers for mass handouts, because a piece that is thrown away within minutes seldom pays back the cost of a premium finish. Foil earns its place on items that are kept, displayed or photographed, such as business cards, thank-you cards in parcels and gift boxes. Save the money for print people hold on to.
+
+### How should I set up my artwork file for spot UV and foil?
+
+Spot UV, foil and embossing should each sit on a separate layer in your artwork as solid shapes, so the printer knows exactly where they go. Avoid very thin lines and tiny text in those areas, and leave a little room between a foil area and any fold or cut line. If you combine finishes, include a simple mock-up of what goes where.

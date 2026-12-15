@@ -64,3 +64,17 @@ If you run more than one salon, colour drift becomes a real problem. A menu prin
 ## Next steps
 
 For the labelling rules behind own-label products, read our [salon and spa labelling rules comparison](/blog/salon-and-spa-packaging-and-labelling-rules-india-vs-eu-compared). When you're ready to refresh your menus, cards and vouchers, send your list through our [quote page](/quote), and we'll reply within one working day.
+
+## Frequently asked questions
+
+### Should a salon print its prices on the service menu?
+
+A salon is usually better off printing its service menu with descriptions only and putting prices on a separate insert or counter tent card, because rates change often and price stickers over old figures look careless. A single-leaf foam board menu on the reception wall is another option that is easy to update when you revise rates.
+
+### How can a spa stop its gift vouchers being copied?
+
+A spa can make gift vouchers harder to copy by numbering every voucher, recording the numbers and adding a feature that is difficult to reproduce, such as foil or a textured stock. Print a clear validity date and short terms on the back to avoid disputes over old vouchers. Plain vouchers with only a value are easy to photocopy.
+
+### What do own-label salon products need on their labels in India?
+
+Own-label shampoos, oils, scrubs and masks sold as cosmetics in India come under the Drugs and Cosmetics Act and the Cosmetics Rules, 2020, and labels need manufacturer details, licence number, batch, dates and ingredients among other items. Avoid claims such as permanent repair or wrinkle removal. Confirm current requirements with a regulatory advisor, since the content is your responsibility.

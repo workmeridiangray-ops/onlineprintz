@@ -55,3 +55,17 @@ If you sell packed sweets or chocolates through retail or online, the label itse
 ## Putting it together
 
 Start with [seal stickers](/products/custom-seal-stamp-sticker) and [food box sleeves](/products/food-box-sleeves-f-and-b) for every order, then add a [tri-fold brochure](/products/tri-fold-brochure) for the festive and corporate season. If you are weighing up where to print, our guide to [printing costs for sweets and confectionery businesses](/blog/printing-costs-for-sweets-and-confectionery-businesses-india-vs-europe) explains what drives the price. For large festive orders, [get a quote](/quote).
+
+## Frequently asked questions
+
+### Which printed items matter most for a mithai shop's gift boxes?
+
+For a mithai shop, the most useful print travels with the sweets: a seal sticker on every box, a small card naming what is inside, and a reorder line with your phone number, WhatsApp or website. Most sweets are bought as gifts, so this print is your only chance to introduce yourself to the person who eats them.
+
+### How can a sweet shop avoid leftover printed boxes after each festival?
+
+A sweet shop can avoid leftover festival stock by using one plain box and dressing it with printed sleeves or seals for Diwali, Raksha Bandhan, weddings and Eid. This avoids holding several fully printed box designs that go out of date once each festival ends.
+
+### When should sweet shops print their corporate Diwali gifting catalogue?
+
+Print the festive gifting catalogue six to eight weeks before the festival, because corporate gifting decisions are made early. A short bi-fold or tri-fold brochure listing gift boxes by size, contents and lead time, with a simple bulk order panel, suits corporate buyers. Send a PDF of the same brochure as well.

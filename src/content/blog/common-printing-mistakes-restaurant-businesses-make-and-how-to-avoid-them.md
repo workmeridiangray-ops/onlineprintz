@@ -72,3 +72,17 @@ Keep one shared folder with the master logo, brand colours written as CMYK value
 ## Where to go next
 
 Our guide to [restaurant packaging and labelling rules in India and the EU](/blog/restaurant-packaging-and-labelling-rules-india-vs-eu-compared) covers the regulatory side in more depth. Labels such as [food service labels](/products/food-service-labels) can be ordered online with instant prices. For multi-outlet packaging programmes or custom-printed containers, send a brief through [our quote form](/quote) and we will reply within one working day.
+
+## Frequently asked questions
+
+### How many menus should a restaurant order at a time?
+
+A restaurant should order menus to match its price revision cycle rather than the biggest bulk discount, so if you review prices every quarter, order roughly a quarter's worth plus spares for damage. Keeping prices and specials on a separate insert or tent card lets you reprint those cheaply while the main menu lasts longer.
+
+### What delivery seal shows a customer that their food bag was not opened?
+
+A tamper-evident seal, such as an edge seal sticker across the fold of the bag, shows a customer that their delivery bag was not opened, while an ordinary sticker that peels off cleanly reassures nobody. Test the seal on the exact bag you use before ordering a large run.
+
+### Do restaurant sauces sold through a shop need FSSAI labels?
+
+Restaurant sauces, pickles or ready-to-eat items sold packed through a shop or marketplace fall under the FSSAI labelling regulations, which typically ask for the FSSAI logo and licence number, ingredients, the veg or non-veg symbol, allergens, net quantity, date marking and manufacturer details. Rules change, so confirm with FSSAI or a compliance advisor before you approve artwork.

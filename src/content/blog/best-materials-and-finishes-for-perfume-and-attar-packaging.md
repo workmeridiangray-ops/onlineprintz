@@ -68,3 +68,17 @@ Remember the panel space too. Cosmetic labels in India need details such as manu
 ## Putting your range together
 
 Sort your products into tiers, measure each bottle, then choose structure, board and finish in that order. For a fuller picture of the regulations, read [perfume and attar labelling rules in India and the EU](/blog/perfume-and-attar-packaging-and-labelling-rules-india-vs-eu-compared). When you're ready, send your range through the [quote page](/quote) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### Do roll-on attars need the same box as a luxury perfume?
+
+Roll-on attars and luxury perfumes rarely need the same box, so choose packaging by price tier first. Everyday 3 ml to 12 ml roll-ons suit a small folding carton or shared display box, while gift and collector sets suit a collapsible rigid box. Deciding product by product stops entry items looking overdressed and hero items looking cheap.
+
+### What foil colour should I use on a perfume box?
+
+The best foil colour for a perfume box is the one that matches the bottle's cap or collar, so gold foil goes with a gold cap and silver with silver. Use one foil colour per range rather than mixing several. Keep foil lines bold, because very fine lines and tiny text can fill in.
+
+### How do I stop perfume bottles rattling inside their boxes?
+
+A fitted insert stops perfume bottles rattling, whether that is a die-cut board insert gripping the shoulder of a single spray or a cavity insert with one slot per roll-on in a set. Measure the actual bottle with its cap on and share those measurements before the dieline is drawn, then check the fit on the digital proof.

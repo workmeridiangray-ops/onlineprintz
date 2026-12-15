@@ -79,3 +79,17 @@ Our international quotes include shipping, and we reply within one working day. 
 ## Next steps
 
 If you want a real number rather than a rule of thumb, send your specification through [international orders](/international). For larger or recurring programmes, see [printing for businesses](/business), and browse [B2B and bulk](/products?category=b2b-bulk) to get a sense of the product range before you ask.
+
+## Frequently asked questions
+
+### Why is printing often cheaper in India?
+
+Printing is often cheaper in India because setup and labour costs are lower, a wide range of finishes such as foil, embossing and spot UV is available, and paper and board are competitively priced. The advantage grows with run length, since setup cost is shared across every piece. Buyers abroad then need to add shipping, duty and import VAT.
+
+### When is it better to print locally in Europe instead of India?
+
+Printing locally in Europe is usually better for short runs where setup dominates, urgent jobs with fixed event or launch dates, bulky light items where you would mainly pay to ship air, and work that needs several rounds of colour approval on press. If a missed delivery date would cost more than the print saving, stay local.
+
+### Which print items travel best from India to a European business?
+
+The print items that travel best from India to a European business are dense products that pack flat, such as labels, stickers, hang tags, flat cartons and printed bags, ordered in mid-to-large runs of the same design. Repeat orders scheduled weeks ahead, and several products combined into one shipment, also suit printing in India. Assembled rigid boxes cost more to move.

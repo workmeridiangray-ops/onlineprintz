@@ -73,3 +73,17 @@ For younger children, avoid putting small stickers on items they may chew, and k
 - Keep one logo file and colour reference so every sticker matches
 
 If you run several branches, our guide to [school and coaching printing needs](/blog/what-every-school-and-coaching-business-needs-to-print-a-complete-checklist) covers the full list. Most stickers can be ordered online with instant prices for delivery in India, and bulk or multi-branch orders can go through [/quote](/quote).
+
+## Frequently asked questions
+
+### What kind of name labels should a school order for student notebooks?
+
+A school should order name labels on uncoated or matte paper, printed with the school logo and spaces for name, class and section, because ballpoint and gel pens write cleanly on them. Glossy labels look nice but ink smudges. Order name labels and kit labels before admissions open, not in the first week of term.
+
+### How can a coaching institute show that exam envelopes have not been opened?
+
+A coaching institute can seal exam envelopes with void tamper-proof labels, which leave a visible pattern if someone lifts them. Number the seals so each envelope can be logged, and apply them to a clean, dry surface rather than over tape. Keep unused seals in a locked cupboard, because a blank seal is only as secure as its storage.
+
+### What labels last on school lab equipment and library books?
+
+Lab equipment, IT devices and library books last longest with durable vinyl or high-adhesive labels, because paper wears out on items handled daily or wiped with cleaning liquids. Print the institute's name and an asset number, plus a barcode or QR code if you track stock digitally. For library books, a film label with the accession number outlasts paper.

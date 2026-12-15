@@ -88,3 +88,17 @@ If you sell both, keep the brand consistent across both ranges. A shared logo, c
 Boxes and bags come with a digital proof or dieline, so check that your largest necklace and smallest ring both fit the inserts you plan. Every file is checked by a person before printing, and bulk discounts apply at the quantity breaks shown on each product page. Add your GSTIN at checkout for a GST invoice.
 
 If you supply several stores or run a wholesale business, see our [business page](/business) for regular bulk orders.
+
+## Frequently asked questions
+
+### How should a jewellery brand package necklaces and rings for courier delivery?
+
+A jewellery brand should ship online orders in plain outer courier packaging that does not advertise valuable contents, with a printed inner box or mailer carrying the branding. Add tamper-evident seals on the inner box, packaging tape that shows if the parcel has been opened, and a thank-you card covering returns, exchanges and care.
+
+### Can a jeweller print purity or hallmark details on its own certificates?
+
+A jeweller can print certificates of purchase or authenticity, but any grading, purity or hallmark details must come from the relevant testing body, not from a designer. Every detail should be accurate and match your records. Online Printz prints what your approved artwork shows, so check the wording carefully before approving the proof.
+
+### What packaging does a fashion jewellery brand need compared with a fine jeweller?
+
+A fashion jewellery brand usually needs simple tuck boxes or printed display cards, printed paper bags and price tags, ordered in high volumes and reordered often. A fine or bridal jeweller typically uses rigid boxes with sleeves, foil or premium paper bags with ribbon, and certificates for larger purchases. A shared logo and colour lets stickers and ribbon serve both.

@@ -65,3 +65,17 @@ Before you print anything for a new product, make sure the product itself can be
 ## Next steps
 
 For the full list of boxes, labels and inserts an electronics brand uses, see [what every electronics business needs to print](/blog/what-every-electronics-business-needs-to-print-a-complete-checklist). For regular orders of labels, stickers and dealer material, our [business page](/business) explains repeat ordering and bulk discounts at the quantity breaks shown on each product.
+
+## Frequently asked questions
+
+### What should go in the box with a gadget like earphones or a power bank?
+
+A gadget box usually needs only a short, visual quick-start guide, a warranty card with a QR code and serial number field, and a small support card with your helpline and WhatsApp number. The full manual can live online behind a QR code. Ten leaflets in a box for a simple cable makes a brand look disorganised.
+
+### Which print helps sell electronics accessories in mobile shops?
+
+Mobile shops and accessory counters respond to counter cards beside demo units, danglers above the accessories wall and roll-up standees for store launches, along with dealer price lists and scheme flyers. Print price lists and scheme flyers in small quantities because they date quickly, and keep prices off danglers and counter cards so they can run longer.
+
+### Do I need BIS registration before printing packaging for an electronics product in India?
+
+Many electronics need BIS registration under the Compulsory Registration Scheme before they can be sold in India, and registered products carry specific markings, so check this before printing packaging for a new product. Packaged goods also carry Legal Metrology declarations such as MRP and consumer care details. Confirm current requirements with a compliance advisor, since rules change.

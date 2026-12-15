@@ -75,3 +75,18 @@ Every file is checked by a person before printing, which catches the common prob
 Standard sizes and quantities are listed on our [posters page](/products/posters), with instant prices for delivery in India and bulk discounts at the quantity breaks shown. For complete drawing sets, mixed sheet sizes, mounted boards or anything you don't see listed, send the details through [request a quote](/quote) and we'll reply within one working day.
 
 Add your GSTIN at checkout to get a GST invoice for your project accounts. If you also print tender documents or reports, browse our [documents range](/products?category=documents).
+
+
+## Frequently asked questions
+
+### What size is an A0 print, and is it the same size in Europe?
+
+An A0 sheet measures 841 x 1189 mm and is the largest everyday size in the ISO 216 series. India and Europe use the same ISO 216 sizes, so an A0 drawing set up in India matches an A0 sheet used by a consultant in Europe. Each A size is exactly half the one above it, so artwork scales cleanly between A0, A1 and A2.
+
+### How do I make sure my architectural drawing prints to scale on A0?
+
+To print a drawing to scale, export the PDF with the page set to the true sheet size and make sure nothing in the export says fit to page. Add a drawn scale bar so measurements stay honest if the sheet is ever reduced or enlarged, and keep the title block complete with the scale shown. Thicken very fine lines that could break up in print.
+
+### Is a roll-up standee better than a large poster for an event stall?
+
+A roll-up standee is often a better choice than a large poster for events and lobbies, because it packs into its own case, stands without a wall and can be reused. A poster suits a fixed wall or notice board. Either way, set the file up in CMYK with bleed, keep the headline big and short, and supply the sharpest original images you have.

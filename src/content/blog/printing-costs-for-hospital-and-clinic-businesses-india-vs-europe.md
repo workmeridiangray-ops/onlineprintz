@@ -72,3 +72,17 @@ Never include patient names, records or any personal health information in files
 - Keep urgent and changing items with a local supplier.
 
 Hospitals and clinics in India can set up regular orders through our [printing for businesses page](/business), with a GST invoice when you add your GSTIN. Browse [documents and stationery printing](/products?category=documents), or for international delivery send your list through [international orders](/international) and we'll quote with shipping included within one working day.
+
+## Frequently asked questions
+
+### Which clinic print items are worth ordering in bulk?
+
+Clinic print worth ordering in bulk is stable, high-volume stationery such as branded letterheads and prescription pads without personal names, appointment cards, patient leaflets on common procedures, discharge folders and training certificates. Items that change often or are needed fast, such as health camp flyers, belong with a local printer. Hospital groups often find the bulk pile is larger than they expected.
+
+### Can a European clinic reclaim import VAT on printing ordered from India?
+
+Whether a European clinic can reclaim import VAT on printing from India depends on its VAT position, and many healthcare providers have a different VAT position from ordinary traders. If import VAT cannot be reclaimed, it becomes a real cost in the comparison. Check current treatment with your accountant, customs broker or tax advisor before ordering.
+
+### Should patient names go into files sent for printing?
+
+Patient names, records and any personal health information should never go into files sent for printing. Print the template and fill in patient details inside your own systems, which is safer and keeps the print run identical, and therefore cheaper. A common design with space to write or stamp the doctor's name also cuts versions and waste.

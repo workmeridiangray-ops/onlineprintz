@@ -74,3 +74,17 @@ The EU Packaging and Packaging Waste Regulation, Regulation (EU) 2025/40, applie
 Get a quote from both sides for the same specification and quantity. Compare landed cost, lead time and the effort of managing an overseas supplier. Start with one product line rather than your whole range.
 
 Browse [boxes and packaging](/products?category=boxes-packaging), then [send an international brief](/international) with your specification and deadline. Shipping is included in our quote, and we reply within one working day.
+
+## Frequently asked questions
+
+### Is it cheaper for a European brand to print boxes in India?
+
+Printing boxes in India can be cheaper for a European brand on mid-size and large runs with a settled design and a flexible deadline, because setup, die-making and manual finishing cost less. Compare landed cost, adding shipping, customs duty, import VAT and clearance to the print price. Short, urgent or changing runs usually favour a local printer.
+
+### Are boxes printed in India lower quality than boxes printed in Europe?
+
+Box quality depends on the supplier, the specification and how carefully you approve proofs, not on whether the boxes are printed in India or Europe. Ask for the board specification in writing, supply colour references, check the dieline and a folded sample, and agree what you will inspect on arrival.
+
+### Which box styles are best to import from India?
+
+Flat-packed folding cartons, tuck top boxes and corrugated mailer boxes are good box styles to import from India at volume, because they ship densely. Rigid gift boxes can also work well since they are labour-intensive to make, but choose collapsible designs to keep shipping sensible. Small event runs and boxes with frequent artwork changes suit local printing.

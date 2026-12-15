@@ -78,3 +78,17 @@ European buyers often want "Made in India" shown clearly, and for imported goods
 ## Ordering
 
 We print what your approved artwork shows and can leave space for required details. We do not check content for compliance. Every file is checked by a person before printing, and boxes come with a digital proof and dieline. For delivery to Europe, [send us an international brief](/international) with sizes, quantities and your shipping address.
+
+## Frequently asked questions
+
+### What details must be printed on shoe boxes sold in India?
+
+Prepacked footwear sold in India carries Legal Metrology declarations, including the manufacturer, packer or importer's name and address, the common name of the product, net quantity, month and year of manufacture or import, MRP inclusive of all taxes, unit sale price and consumer care details. Some footwear categories may also fall under BIS quality requirements, so check with an advisor before printing.
+
+### Do leather wallets and belts exported to the EU need a responsible person in Europe?
+
+Leather goods sold to consumers in the EU fall under the General Product Safety Regulation, which asks for manufacturer details, a type, batch or serial identifier and, for non-EU manufacturers, an EU-based responsible economic operator. These details can appear on the product, its packaging or an accompanying document. Confirm current requirements with a compliance advisor, since rules change.
+
+### How can a footwear brand avoid reprinting shoe boxes for every size and colour?
+
+Print one shoe box design in larger runs and put the size, colour and style code on a small end label printed per batch. This keeps box costs down and avoids waste when ranges change. Keep the end label clear and high in contrast, because retail staff and warehouses read it more than anything else on the box.

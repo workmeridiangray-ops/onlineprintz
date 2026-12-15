@@ -72,3 +72,18 @@ Rules on environmental claims and packaging change, and some PPWR obligations ph
 ## Where to start
 
 Browse our [boxes and packaging range](/products?category=boxes-packaging) to see paper-based options, and read the [artwork guidelines](/artwork-guidelines) before you add any logos to your files. For export orders, our [international page](/international) explains how to request a quote with shipping included.
+
+
+## Frequently asked questions
+
+### Can I put the FSC logo on my box if the paper itself is FSC certified?
+
+The FSC logo can only go on a box if every link in the chain of custody is certified, from the forest and the mill to the merchant and the printer that converts the board. Buying certified stock and printing it at an uncertified converter breaks the chain. Online Printz does not claim FSC or PEFC certification and will not print either logo unless the supply chain supports the claim.
+
+### What is the difference between FSC and PEFC certification?
+
+FSC and PEFC are separate forest-certification schemes with their own organisations, logos and rules, and both certify forest management and the flow of wood fibre to the finished product. Either logo is a claim about where the board fibre came from and how it was tracked. Neither says anything about the inks, coatings or glue used on your pack.
+
+### Will a European supermarket ask my Indian brand for certified packaging?
+
+A European supermarket or department store buyer may well ask about certified packaging in a supplier questionnaire, though requirements vary by buyer. Ask whether they need the logo on pack or only proof of sourcing, as those are different requests. If certified material is not available, honest alternatives include unbleached kraft, right-sized boxes and factual on-pack wording instead of broad green claims.

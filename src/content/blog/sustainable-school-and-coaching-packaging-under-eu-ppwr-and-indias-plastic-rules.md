@@ -69,3 +69,17 @@ Parents notice when a school moves to paper bags and fewer wrappers, and student
 ## Next steps
 
 For what printed items and labels must carry, see our [school and coaching packaging rules comparison](/blog/school-and-coaching-packaging-and-labelling-rules-india-vs-eu-compared). Send your kit list and student numbers through [/quote](/quote), or, if you're a European institution, through [/international](/international) for a quote with shipping included.
+
+## Frequently asked questions
+
+### Can a coaching institute in India still hand out books in plastic bags?
+
+A coaching institute in India can only hand out books in plastic carry bags that are at least 120 microns thick, a rule since 31 December 2022, which rules out the thin bags many institutes once used. Printed paper carry bags with handles strong enough for a full set of books are the common replacement.
+
+### What can replace poly mailers for posting distance-learning modules?
+
+Kraft paper mailer envelopes can replace plastic poly mailers for posting most flat distance-learning modules and test papers. Test the weight before switching, because a full year's set of modules is heavy. Combining modules into fewer, thicker books also cuts the number of sleeves and envelopes you need.
+
+### Does plastic EPR apply to a school or coaching institute in India?
+
+Plastic EPR may apply to a school or coaching institute in India if it places plastic packaging under its own brand, such as branded poly mailers for distance-learning material, with registration on the CPCB portal. It depends on what you do and how much plastic packaging you place on the market, so ask a compliance advisor and check again from time to time.

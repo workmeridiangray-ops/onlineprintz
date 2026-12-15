@@ -74,3 +74,17 @@ Check with your advisor whether any quality certification applies to your produc
 ## Get your kit printed
 
 You can order labels, hang tags and courier bags online with instant prices, and every file is checked by a person before printing. For shoe boxes and rigid boxes you get a digital proof and dieline first. If you also sell to Europe, read our [footwear and leather rules comparison](/blog/footwear-and-leather-packaging-and-labelling-rules-india-vs-eu-compared), and for custom box sizes or large runs, [request a quote](/quote).
+
+## Frequently asked questions
+
+### Should I print shoe sizes on the shoe box or on a label?
+
+Shoe sizes, style codes and colours are usually better on a printed end label than printed onto the shoe box itself. A plain or lightly branded box with a separate end label is far easier to manage, because one box design serves every size and style while the small label is reprinted for each production batch.
+
+### What does a shoe box sold in India need to show?
+
+A shoe box for prepacked footwear sold in India carries Legal Metrology declarations, including the manufacturer, packer or importer's name and address, the generic name, net quantity, month and year of manufacture, MRP inclusive of all taxes, unit sale price and consumer care details. Check with your advisor whether any quality certification also applies before printing.
+
+### What should an online shoe brand include in each parcel?
+
+An online shoe brand should include a size exchange card with clear steps and a QR code to its returns page in each parcel, since shoes often come back for a different size. A thank-you card or discount for the next pair, a suitable courier bag or mailer, and a clear address label complete the dispatch kit.

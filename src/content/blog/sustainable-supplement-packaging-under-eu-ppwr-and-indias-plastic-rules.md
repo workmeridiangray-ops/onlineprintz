@@ -63,3 +63,17 @@ We print what your approved artwork shows and can leave space for sorting labels
 ## Next steps
 
 List every layer of your current packs, note its material and its job, and mark the ones that only present the product. Then send the formats you want to change through [/quote](/quote) for delivery in India, or through [/international](/international) if your packaging needs to reach Europe, with shipping included in the quote.
+
+## Frequently asked questions
+
+### Can supplement brands switch from plastic tubs to paper packaging?
+
+Supplement brands usually cannot swap the protective core of a pack for paper, because capsules, tablets and powders are sensitive to moisture and air, and protein tubs need a seal that survives months of scooping. The realistic path is to keep the bottle, tub or pouch and strip out layers that only present the product, such as oversized cartons and shrink sleeves.
+
+### Does a supplement brand need EPR registration if a contract manufacturer fills the product?
+
+A supplement brand selling tubs, bottles, pouches or blister packs under its own name will very likely count as a brand owner under India's Plastic Waste Management Rules, even if a contract manufacturer fills the product. Brand owners carry Extended Producer Responsibility for plastic packaging and register on the CPCB portal. Speak to your EPR consultant, especially before changing pack formats.
+
+### What can replace a plastic shrink band as a tamper seal on a supplement bottle?
+
+A printed tamper-evident label across the cap or carton flap can replace a plastic shrink band on a supplement bottle, and a void label leaves a visible pattern when peeled, so customers can see if the pack was opened. Test it on your actual cap before switching, since some caps are too narrow or textured for a clean seal.

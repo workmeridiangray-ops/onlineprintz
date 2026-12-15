@@ -77,3 +77,17 @@ Most of the money should sit where the customer sees the product. A sensible spl
 ## Getting it printed
 
 Browse [boxes and packaging](/products?category=boxes-packaging) for cake boxes, pastry boxes and cups, then add labels and seals in the same order where you can. Bulk discounts are shown on each product page, and a person checks every file before it prints. For a full launch list with several sizes and items, send it through [/quote](/quote) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### How far ahead should a bakery start planning print for a new cake or cookie range?
+
+A bakery should start planning launch print about six to eight weeks ahead, fixing product sizes first and placing the packaging order around five weeks out. Labels, seals and menu boards follow once names and prices are final, and flyers and loyalty cards come last. If the launch falls near Diwali or Christmas, move the whole plan about two weeks earlier.
+
+### Which details must go on the label of a boxed cake or cookie pack sold in India?
+
+A prepacked bakery item in India needs the label details set by the FSSAI Labelling and Display Regulations, 2020, including the FSSAI logo and licence number, food name, ingredients, nutrition information, veg or non-veg symbol, allergens, net quantity, date marking, batch and manufacturer details. MRP and consumer care contact come from the Legal Metrology rules. Confirm your final label with a food safety consultant, since FSSAI applies new changes from 1 July each year.
+
+### How many boxes should a café order for a new dessert launch?
+
+A café should order enough boxes for the steady daily sales it expects until the next reorder, plus a one-off quantity for the launch spike and a margin for damage and staff mistakes. If the total is close to the next quantity break, rounding up usually lowers the unit price. Seasonal items such as Christmas cake boxes are best ordered for the whole season in one go.

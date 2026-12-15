@@ -73,3 +73,17 @@ A useful test: if the item is in a customer's hand for less than an hour, spend 
 ## Next steps
 
 Order a small run of your two most troublesome items, usually the sleeve for your oiliest dish and the label for your coldest dessert, and test them on a real delivery route. For a full list of what a restaurant prints, read [what every restaurant business needs to print](/blog/what-every-restaurant-business-needs-to-print-a-complete-checklist). When you are ready, browse [boxes and packaging](/products?category=boxes-packaging) or send your menu and order volumes through [/quote](/quote).
+
+## Frequently asked questions
+
+### What packaging works best for oily curries sent out on delivery?
+
+Oily curries and gravies are best packed in a leak-resistant container first, with printed paper working around it rather than holding the liquid. A printed food box sleeve then carries your brand, the dish name and a reorder QR code. For grease-prone spots on boxes, water and oil proof labels hold up better than plain paper.
+
+### Are plastic carry bags still allowed for restaurant takeaway in India?
+
+Plastic carry bags in India must be at least 120 microns thick, and certain single-use plastic items such as some cutlery and straws have been banned since 1 July 2022. That is why many restaurants now use paper bags by default for takeaway. Check the current Plastic Waste Management Rules with your compliance advisor before you order.
+
+### Is it worth paying for lamination on restaurant delivery boxes?
+
+Lamination on an everyday restaurant delivery box is rarely worth it, because the box is in the customer's hand for minutes. A light varnish is a sensible default for boxes and sleeves. Save matte lamination, foil and embossing for items people hold longer, such as the dine-in menu, party boxes and festive gift packs.

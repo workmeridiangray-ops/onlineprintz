@@ -88,3 +88,18 @@ Printed follow-ups turn a single sale into a relationship.
 - **Add your GSTIN at checkout** to get a GST invoice for your accounts
 
 Every file is checked by a person before printing. Browse the [stickers and labels range](/products?category=stickers-labels) for jar labels, or [request a quote](/quote) for custom gift boxes and larger runs.
+
+
+## Frequently asked questions
+
+### What information should a candle label include?
+
+A candle label usually carries the brand and scent name, fragrance notes, net weight or burn time, your business name, address and contact details, and a batch number so you can trace any issue back to a pour. Candles sold as prepacked goods in India may also need Legal Metrology details such as MRP and month and year of manufacture, so check with your advisor.
+
+### Where should safety warnings go on a candle jar?
+
+Candle safety warnings fit well on a separate warning sticker on the base of the jar or tin, which keeps the front label clean. Typical messages your advisor may recommend include never leaving a burning candle unattended and keeping it away from children, pets and anything flammable. Wick-trimming and first-burn instructions can go on a small care card.
+
+### How can a small candle brand save on labels across many scents?
+
+A small candle brand can save by standardising jar sizes so one box and one label size serve several scents, and by using a base label plus a small scent sticker for small-batch scents. Order festive stock early for Diwali, Christmas and wedding gifting. Test labels on a warm jar, because labels near a burning candle need to stay put.

@@ -73,3 +73,17 @@ It is also worth being careful with claims. Printing "plastic free" or "fully re
 ## Where to go next
 
 Our guide to [bakery and café labelling rules in India and the EU](/blog/bakery-and-cafe-packaging-and-labelling-rules-india-vs-eu-compared) covers what goes on the label. When you are ready to price new boxes, bags or trays, send your sizes and quantities through [/quote](/quote), or use [/international](/international) if you are ordering for delivery in Europe. Every file is checked by a person, and box orders come with a digital proof or dieline before printing.
+
+## Frequently asked questions
+
+### What is the most sustainable cake box a bakery can use?
+
+The most sustainable cake box is usually a plain paperboard box sized to the cake, with no plastic window, closed with a paper seal sticker. This helps under both India's plastic rules and the EU packaging regulation. A printed photo of the cake can replace the window, though customers then cannot see the actual cake inside.
+
+### Do plastic carry bags at a café counter in India need to meet a thickness rule?
+
+Plastic carry bags in India must be at least 120 microns thick, a rule in force since 31 December 2022, and certain single-use plastic items have been banned since 1 July 2022. Many cafés have moved to printed paper bags for takeaway instead. Check the small extras you hand out, such as stirrers and picks, against the current banned list.
+
+### Can I print plastic free on my bakery boxes?
+
+Printing plastic free or fully recyclable on bakery boxes is a claim customers and regulators may hold you to, so it must be true for the whole pack, including any coating or lining. FSC and PEFC logos also need a certified chain of custody. Ask what the stock and coating are, and check the claim with a compliance advisor.

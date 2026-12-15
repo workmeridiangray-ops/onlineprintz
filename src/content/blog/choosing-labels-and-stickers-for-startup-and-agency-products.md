@@ -73,3 +73,17 @@ Our guide to [choosing sticker material](/blog/choosing-sticker-material) goes d
 ## Next steps
 
 When you know the jobs and quantities, get pricing through our [quote page](/quote), or order standard sizes online with instant prices for delivery in India. We reply to quote requests within one working day.
+
+## Frequently asked questions
+
+### What sticker material lasts on a developer's laptop?
+
+Vinyl is the sticker material that lasts on a developer's laptop, because it copes with heat, handling and the odd spill far better than paper. A logo cut to its own outline also looks better than a logo on a white rectangle. Design something people would choose to display, since swag stickers only work when they end up somewhere visible.
+
+### Can a hardware startup launch with plain boxes and printed labels?
+
+A hardware or D2C startup can launch with plain stock boxes and a printed label, which is a sensible way to test a product before committing to fully printed packaging. A large product label or seal sticker brands a plain kraft mailer quickly. The label still needs the required declarations, so check them with a compliance advisor before the first run.
+
+### Can an agency order client stickers under its own GST invoice?
+
+An agency can order stickers for a client in its own name and receive a GST invoice by adding the agency's GSTIN at checkout, because the invoice goes to whoever places and pays for the order. Decide with the client up front whether the agency or the client should be the buyer. Keep one master file per client so reorders match exactly.

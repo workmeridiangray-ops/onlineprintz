@@ -71,3 +71,18 @@ Rules change. Confirm current requirements with your regulator, food safety advi
 ## Getting hotel print ordered
 
 Standardise in-room collateral across properties where you can, and keep regulated items such as toiletry labels on a separate, carefully versioned file. Send your list through our [quote page](/quote) and we'll reply within one working day.
+
+
+## Frequently asked questions
+
+### Are hotel shampoo and body wash bottles regulated as cosmetics?
+
+Hotel toiletries such as shampoo, body wash and lotion are treated as cosmetics in both India and the EU, whether you buy branded bottles or have a supplier fill bottles under your hotel's name. In India they come under the Cosmetics Rules, 2020, and in the EU under Regulation (EC) No 1223/2009. Ask your supplier in writing who holds the manufacturer or responsible person role before you print.
+
+### Do cookies packed in our hotel kitchen for the minibar need food labels?
+
+Cookies and snacks packed for the minibar or welcome tray are prepacked food, so they follow FSSAI labelling in India and Regulation (EU) No 1169/2011 in the EU. If your own pastry kitchen packs them, the hotel may be the food business responsible for that label. Check with your food safety advisor before printing the labels.
+
+### Can a hotel in India keep using plastic laundry bags?
+
+Plastic laundry bags in an Indian hotel fall under the Plastic Waste Management Rules, which set a minimum thickness of 120 microns for plastic carry bags and bring plastic packaging under Extended Producer Responsibility. Certain single-use plastic items have also been banned since July 2022. Many hotels now use paper or fabric laundry bags instead, and current rules should be confirmed with a compliance advisor.

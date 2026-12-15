@@ -65,3 +65,17 @@ Online Printz prints exactly what your approved artwork shows. We don't write la
 ## Order or ask for a quote
 
 Bakeries in India can order online with instant prices and a GST invoice when you add your GSTIN. For EU-bound packaging or larger runs, send your specification through [request a quote](/quote) or [international orders](/international).
+
+## Frequently asked questions
+
+### Does an eggless cake box in India need a different label from a cake made with eggs?
+
+An eggless cake sold prepacked in India carries the green dot in a green square, while a cake made with eggs carries the brown triangle in a brown square under the FSSAI labelling rules. Many bakeries print separate labels or boxes for each version rather than marking them by hand, because a wrong symbol is a mistake customers notice.
+
+### Do biscuits exported from India to France need a French-language label?
+
+Prepacked biscuits sold in the EU need their mandatory food information in a language easily understood where they are sold, which is usually the official language of that country, so for France that normally means French. Many Indian bakery brands keep one box design and add a separate market-specific label for the EU text. Confirm current requirements with the national food authority or a compliance advisor.
+
+### Can Online Printz check whether my bakery label meets FSSAI or EU rules?
+
+Online Printz prints what your approved artwork shows and does not write label content or confirm compliance, so the legal text should come from your food safety advisor. A person checks every file before printing, boxes come with a digital proof or dieline, and we can leave a blank area for date and batch details you add yourself.

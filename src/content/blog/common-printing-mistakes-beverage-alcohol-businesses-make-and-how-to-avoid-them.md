@@ -76,3 +76,17 @@ Bars, taprooms and tasting rooms use plenty of print: coasters, table cards, pos
 ## Ready to order
 
 Fix the approvals and the roll details first, since they cause the most expensive delays. Then order labels online with instant prices and bulk discounts at the quantity breaks shown, or send bottle sizes, positions and applicator details through [/quote](/quote). A person checks every file before printing.
+
+## Frequently asked questions
+
+### Should a craft brewery print a full year of labels before state approval in India?
+
+A craft brewery should not print labels in volume before the design is approved for each state where it will be sold, because a requested change can send the whole stock to the bin. Requirements differ between states and product types. While waiting, print only short runs for samples and tastings if your advisor confirms that is acceptable.
+
+### Which beer labels survive hours in an ice bucket?
+
+Beer labels that survive an ice bucket are made from a material built for wet conditions, such as waterproof vinyl or a wet-strength paper. Ordinary paper labels absorb water, lose their grip and slide off. Test before ordering by leaving a labelled bottle in an ice bucket overnight and checking it in the morning.
+
+### Where should a winery or distillery print the vintage year and batch number?
+
+A winery or distillery should keep the vintage year and batch number off the main label and put them on a small neck label, a batch sticker or a blank area that is stamped or written in. That way the main label can be printed in larger quantities at a better price break. Printing changing details into fixed artwork leaves leftover stock with every new vintage or batch.

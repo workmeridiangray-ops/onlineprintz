@@ -71,3 +71,17 @@ When you compare suppliers, add up the full cost: print, shipping (included in o
 ## Next step
 
 Send your product list, materials and any certification needs through our [international page](/international). We reply to quotes within one working day, and every file is checked by a person before printing.
+
+## Frequently asked questions
+
+### Can an organic food brand put an FSC logo on boxes printed in India?
+
+An organic food brand can only use an FSC or PEFC logo on boxes printed in India if there is a certified chain of custody through the supply chain. Raise it at the quote stage, never at the artwork stage. Organic certification marks are a separate matter, governed by your certification body's own rules on where and how they appear.
+
+### Do small farm-shop jam jars sold in the EU need full food labelling?
+
+Farm-shop jam jars sold prepacked in the EU still follow Regulation (EU) No 1169/2011, including the food name, ingredients with allergens emphasised, net quantity, durability date, storage conditions, operator details and usually a nutrition declaration. Text must meet the minimum x-height, which affects your label size. Confirm current rules with your regulator or a compliance advisor.
+
+### When should an organic brand order Christmas hamper boxes from India?
+
+An organic brand should order Christmas hamper boxes from India well before the gifting season, allowing for proof rounds, production, shipping and customs clearance. Seasonal peaks such as honey after harvest or hampers before Christmas belong in your order plan from the start. Very short one-off seasonal labels are often better printed locally.

@@ -66,3 +66,17 @@ Teams spread across India and Europe often ship kits both ways. Lighter, smaller
 Online Printz prints what your approved artwork shows. Boxes and bags come with a digital proof or dieline, every file is checked by a person, and we can leave space for marks and labels your client needs. Compliance decisions stay with you, your clients and their advisors.
 
 For the labelling side, read [startup and agency packaging and labelling rules in India and the EU](/blog/startup-and-agency-packaging-and-labelling-rules-india-vs-eu-compared). Printed [packaging tape](/products/custom-packaging-tape) is a simple way to brand a plain box. For kits shipped to Europe, [request an international quote](/international).
+
+## Frequently asked questions
+
+### How can a startup make its new-hire welcome kit less wasteful?
+
+A startup can make its welcome kit less wasteful by first cutting the items nobody uses after the first week, then packing the rest in a right-sized mailer with paper fill and no individual plastic sleeves. A full print corrugated mailer with the brand inside the lid often gets reused as desk storage. One welcome card with a QR link can replace several leaflets.
+
+### What should an agency ask a client before designing packaging for the EU market?
+
+An agency designing packaging for a client selling in the EU should ask for the product's real dimensions and weight and which obligations of the EU Packaging and Packaging Waste Regulation apply to it. The client's compliance advisor should confirm that, since details phase in and change. Plan space for sorting labels and regulatory panels in the dieline from the start.
+
+### Do small swag parcels sent to team members in Europe attract customs charges?
+
+Small swag and kit parcels sent from India to team members in the EU now attract customs duty as well as import VAT, because since 1 July 2026 the EU no longer exempts low-value consignments from customs duty. Lighter kits with fewer items cost less to send and simplify the paperwork. Check your position with a customs broker.

@@ -69,3 +69,17 @@ If you also sell packed products such as sauces, pickles or frozen items, the la
 ## Where to go next
 
 Browse [tent cards](/products/tent-cards) for your next special, and read our guide to [printing costs for restaurant businesses](/blog/printing-costs-for-restaurant-businesses-india-vs-europe) if you are budgeting for a new outlet. For larger runs across several branches or brands, [request a quote](/quote).
+
+## Frequently asked questions
+
+### What printed material brings the most repeat orders for a cloud kitchen?
+
+A cloud kitchen gets the most from a thank-you or menu card in every delivery bag, printed with its top dishes and a direct order line or QR code. Add a branded seal on the bag and a monthly offer card so regulars have a reason to read it. If you run several brands from one kitchen, keep each brand's inserts visibly different.
+
+### Are table tent cards worth printing for a restaurant?
+
+Table tent cards are often the hardest-working print in a restaurant dining room, because guests see them while they are already eating. Use each one for a single item, such as this month's special, a weekday lunch combo or a dessert people forget to order. They cost little per piece and can be changed every few weeks.
+
+### Do door hangers work for a new restaurant that delivers nearby?
+
+Door hangers can work for a new outlet that delivers within a tight radius of housing societies, especially with a first-order offer. Test a small batch in two or three societies before printing thousands. Mass flyer drops and newspaper inserts rarely earn their cost, and if you try one, use a code only that piece carries so you can count results.

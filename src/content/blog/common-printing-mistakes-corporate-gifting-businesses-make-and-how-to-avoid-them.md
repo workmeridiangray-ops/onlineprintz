@@ -76,3 +76,17 @@ Kits often go to many offices or employees' homes. Addresses that arrive the day
 ## Next steps
 
 Every file sent to Online Printz is checked by a person, and boxes and bags come with a digital proof and dieline, which gives you a natural point to bring the client in. For label ideas specific to gifting, see [choosing labels and stickers for corporate gifting products](/blog/choosing-labels-and-stickers-for-corporate-gifting-products). To plan a season's kits, send your specifications through [/quote](/quote) or read how we work with business buyers at [/business](/business).
+
+## Frequently asked questions
+
+### What logo file should I ask a corporate client for before printing gift boxes?
+
+Ask the client's marketing team for a vector logo file and their brand colour references at the brief stage, before the order is confirmed. Logos saved from a website or email signature are made for screens and print blurred or jagged on a box lid or foil card, with colours that drift from the brand.
+
+### How do I avoid misspelt employee names on personalised gift kits?
+
+Get a final, locked name list from the client in a spreadsheet and have them confirm it in writing before printing. Design for the longest name on the list, print the names in the same order as your packing list, and pack in batches by department or location so cards do not end up in the wrong kit.
+
+### When should the gift box design be approved for a corporate hamper?
+
+Approve the box dieline only after the item list is frozen and you have physical samples of every product. A kit quoted for three items often grows to four, and a perfectly printed rigid box is useless if the new item does not fit. Measure the actual items in their own packaging before signing off.

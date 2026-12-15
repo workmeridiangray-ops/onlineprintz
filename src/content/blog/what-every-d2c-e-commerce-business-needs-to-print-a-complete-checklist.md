@@ -86,3 +86,17 @@ Count consumption per hundred orders. If every order uses one mailer, one card a
 ## Get started
 
 Every file is checked by a person before printing, and boxes and bags come with a digital proof and dieline. Add your GSTIN to get a GST invoice for input tax credit. See our [business page](/business) for regular bulk ordering, or browse [marketing and promo](/products?category=marketing-promo) for inserts and campaign material.
+
+## Frequently asked questions
+
+### What should a new D2C brand print for its first few hundred orders?
+
+A new D2C brand can start with branded poly bags or plain mailers with branded tape, labels on stock containers, one thank-you card and one sticker design for its first few hundred orders. Upgrade to fully printed mailers, custom boxes and segmented inserts once volumes justify the minimum order quantities.
+
+### What should I put on the insert card in my e-commerce parcel?
+
+An e-commerce insert card works best with one clear request, such as a QR code that goes straight to your review page or a reorder code with an expiry date. Five requests on one card dilute the message. Change the insert every few months and track which version brought back more customers before reprinting.
+
+### How do I work out how much packaging to reorder for my online store?
+
+Work out online store packaging reorders by counting consumption per hundred orders. If every order uses one mailer, one card and one sticker, reorder quantities follow directly from your order volume. Bulk discounts apply at the quantity breaks shown on each product page, so ordering a little ahead can lower the unit price.

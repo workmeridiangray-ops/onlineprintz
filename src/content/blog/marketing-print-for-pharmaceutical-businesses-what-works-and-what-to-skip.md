@@ -74,3 +74,18 @@ Marketing print often sits next to packaging. Cartons, inserts and labels for me
 ## Bringing it together
 
 Start with the representative's bag: what does each person need for the next quarter? Then the chemist counter, then distributors. Keep runs modest for anything that might change, and save premium finishes for pieces people keep. Pharma teams ordering across territories can start on our [business page](/business), or send a full kit list through [/quote](/quote).
+
+
+## Frequently asked questions
+
+### What printed material works best for medical representatives visiting doctors?
+
+Medical representatives get most from short, approved visual aids or detailers, leave-behind cards on thick stock and clear business cards, because a doctor gives a representative only a few minutes. A bi-fold brochure suits a single brand, and a heavier booklet suits a portfolio. Every claim, comparison or clinical reference must be cleared by your medical and regulatory reviewers before printing.
+
+### Should pharma companies print price lists in large runs?
+
+Pharma price lists and scheme leaflets should be printed in modest runs, because prices and schemes change often. A simple leaflet printed quarterly is usually better value for distributors than a glossy catalogue that goes out of date within a month. Save premium finishes for pieces people keep, such as approved visual aids and leave-behind cards.
+
+### Can a pharmacy chain in India use plastic carry bags?
+
+A pharmacy chain in India can use paper carry bags, or plastic ones that meet the 120-micron minimum thickness for plastic carry bags. For prescription-only medicines, check with your compliance team before producing any material meant for display in a pharmacy. Rules change, so confirm current requirements with your regulatory team or a compliance advisor.

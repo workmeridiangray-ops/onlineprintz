@@ -73,3 +73,17 @@ Not everything belongs on paper. Price lists that change monthly, product roadma
 Ask one question before printing: will this still be true in six months? If not, keep it digital or print a short run.
 
 For a stage-by-stage list of what to print, read our [startup and agency print checklist](/blog/what-every-startup-and-agency-business-needs-to-print-a-complete-checklist). When you're ready, send your list through [/quote](/quote) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### How many business cards should a startup founder order at first?
+
+A startup founder should order business cards in the smallest sensible quantity during the first year, because titles, addresses and logos often change. Keep the details simple, with a name, a role that describes the work, an email and a phone number. A QR code that leads to a page you can edit saves reprinting when things move.
+
+### Why do my screen brand colours look flat when printed?
+
+Screen brand colours look flat or muddy in print because they were built in RGB for glowing displays, and paper cannot reproduce them the same way. Ask your designer for print versions of the colours defined in CMYK, and check them on a printed proof before ordering anything large. Keep a one-page brand sheet of print colour values.
+
+### What should an agency check before sending a client brochure to print?
+
+An agency should check that a client brochure has bleed on every edge, images at print resolution, fonts embedded or outlined, colours in CMYK and text kept inside the safe margin. Get the client's written sign-off on the final proof. Every file is checked by a person before printing, but a print-ready file moves much faster.

@@ -31,3 +31,17 @@ Food and cosmetic labels often need ingredients, net quantity, batch and expiry 
 Order a small quantity first and test the labels on real containers: in the fridge, in the shower, or in a courier box. Then scale up at a better quantity break.
 
 Browse [stickers and labels](/products?category=stickers-labels), or [request a quote](/quote) for custom shapes.
+
+## Frequently asked questions
+
+### What label material should I use for products kept in the fridge?
+
+Products kept in the fridge or freezer, and oily products, usually need vinyl or another durable label stock rather than paper. Dry goods in boxes or pouches can normally use paper or kraft labels, and glass jars suit transparent or white vinyl depending on the look you want. Test a small batch on real containers before scaling up.
+
+### How do I measure a curved bottle for a product label?
+
+To measure a curved bottle for a product label, measure the flat area of the container rather than its full height, and leave a little room so the label does not wrinkle on the curve. A tapered jar may need a custom-shaped label. Testing a few labels on the actual container shows whether the size works.
+
+### Which details should I leave space for on a food or cosmetic label?
+
+A food or cosmetic label often needs space for ingredients, net quantity, batch and expiry details, and the maker's details, plus a clear area for any batch or date added after printing. The exact rules depend on your product and the country you sell in, so check them with your regulatory advisor before finalising the design.

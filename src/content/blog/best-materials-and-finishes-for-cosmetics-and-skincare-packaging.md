@@ -72,3 +72,17 @@ Cosmetics in India are regulated under the Drugs and Cosmetics Act and the Cosme
 ## Next steps
 
 Pick one hero product, order a sample carton in two finishes, and put the real bottle inside. Compare them in daylight and under shop lighting. Then send your range and quantities through [/quote](/quote), or browse [boxes and packaging](/products?category=boxes-packaging).
+
+## Frequently asked questions
+
+### What is the best label material for a face cream or serum used in the bathroom?
+
+Film labels are the best choice for creams, oils and serums that meet water, steam and product-covered fingers, because paper absorbs oil and stains. White film suits most tubes and bottles, clear film gives a printed-on look on glass when backed with white ink, and metallic film suits lipsticks and festive editions.
+
+### When is a rigid box worth the extra cost for a skincare brand?
+
+A rigid box is worth it for gift sets, festive or bridal kits and hero products, where customers expect a substantial feel and the margin can carry the cost. For everyday and mid-range skincare, a folding carton in good white board with a matte finish and one accent usually looks premium at a more sensible cost.
+
+### Can I put foil or embossing over the ingredients list on a cosmetics box?
+
+Foil, embossing and texture should be kept away from the ingredients list, which belongs on a plain, flat area of a cosmetics box. Indian cosmetics labels need items such as manufacturer details, licence number, batch, dates and ingredients, so readability matters as much as looks. Confirm current requirements with a cosmetics compliance advisor.

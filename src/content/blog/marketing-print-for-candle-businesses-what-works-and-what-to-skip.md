@@ -60,3 +60,17 @@ Everything above supports one piece of print that every customer sees: the label
 ## Plan around the candle calendar
 
 Diwali, Christmas, Valentine's Day and the wedding season drive most candle sales in India. Order scent cards and care cards in larger runs, since they rarely change, and order seasonal sleeves and stickers closer to each season in smaller runs. For a full inventory of what to print, see our [candle business print checklist](/blog/what-every-candle-business-needs-to-print-a-complete-checklist), then send your list through [/quote](/quote).
+
+## Frequently asked questions
+
+### What print should a candle maker bring to a weekend market stall?
+
+A candle maker's market stall works best with a tent card for each scent showing its name, notes and burn time, one clear price board with sizes and bundle offers, and a small handout card with a QR code to reorder online. Skip a large vinyl banner unless you trade at many markets.
+
+### What should I put in the box with an online candle order?
+
+An online candle order is a good moment to add a burn care card explaining wick trimming and the first burn, a thank-you card with a code for the next order, and a small scent sample with a sticker naming it. The care card also reduces complaints about tunnelling.
+
+### Are printed catalogues worth it for a small candle brand?
+
+Large printed catalogues are rarely worth it for a small candle brand, because a range of ten or twenty scents that changes each season dates them quickly. For corporate and wedding buyers, a short PDF catalogue is often enough, with a small printed run only for in-person meetings and printed label samples to show personalisation.

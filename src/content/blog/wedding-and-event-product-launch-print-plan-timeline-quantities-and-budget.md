@@ -71,3 +71,17 @@ Illustrative example, not a quote: a planner offering a 200-room welcome bag mig
 ## Next steps
 
 To compare costs if you also serve couples abroad, see [printing costs for wedding and event businesses in India and Europe](/blog/printing-costs-for-wedding-and-event-businesses-india-vs-europe). For a combined price on your showcase kit or a first booking, send the item list through our [quote page](/quote), and we'll reply within one working day.
+
+## Frequently asked questions
+
+### How many welcome bags should a wedding planner print for a destination wedding?
+
+A wedding planner should size welcome bags from the guest list rather than the invitation count, because invitations go to households while bags may go to every adult, couple, family or hotel room. Ask the family which unit they want, then add a modest buffer for late additions and damage. A small buffer costs far less than an urgent reprint just before the functions begin.
+
+### When should hamper boxes and favour boxes be ordered for a wedding booking?
+
+Hamper and favour boxes for a wedding booking are best ordered about three to four weeks before the date, after the family has approved names, colours and details in writing. Order boxes and bags first because they take longest, then tags, cards, stickers and ribbon. Allow extra transport time for destination weddings or venues in another city.
+
+### How can a wedding business keep personalised print costs down?
+
+A wedding business keeps personalised print costs down by stocking generic branded items, such as plain ribbon, tissue paper, bags and thank-you cards, in bulk across many weddings and printing only small personalised pieces per couple. A personalised tag, welcome card or seal sticker on a stock bag still feels custom. Keeping foil to the monogram and offering tiered box styles also helps.

@@ -76,3 +76,17 @@ Remember that goods shipped into the EU attract customs duty and import VAT. VAT
 ## Get your stationery ready
 
 Indian teams can order cards and letterheads online with instant prices and a GST invoice when you add your GSTIN. If you need a set delivered to a European office, send the list through our [international quote form](/international) and we will reply within one working day with shipping included. For a larger rollout across several staff, the [business page](/business) explains how we handle repeat orders.
+
+## Frequently asked questions
+
+### Can an Indian company use the same letterhead size in Europe?
+
+An Indian company can keep the same letterhead size in Europe, because India and Europe both use ISO 216 A4 paper and the same GSM weights. What usually changes is the detail: the legal entity name, registered address, phone format and any registration details your local adviser recommends. Test that a folded A4 letter shows the address in your envelope window.
+
+### What should change on business cards for staff working in Europe?
+
+Business cards for staff working in Europe should show phone numbers in international format, a European address and email if you have them, and a role title a European buyer will recognise. A bilingual reverse can help in markets such as Germany, France or Spain. Order separate cards for Europe-based staff and travelling staff so nobody crosses out details by hand.
+
+### Is it cheaper to ship stationery from India to Europe in one parcel or several small ones?
+
+Shipping stationery from India to the EU in one combined parcel is often cheaper than several small ones, because since 1 July 2026 the EU no longer exempts low-value consignments from customs duty. Import VAT also applies, though VAT-registered businesses can usually reclaim it. Confirm the current position with your customs broker, and remember the UK has separate rules.

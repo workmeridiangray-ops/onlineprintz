@@ -72,3 +72,18 @@ Avoid "compostable" or "plastic-free" unless the whole pack truly is, and only u
 ## Next steps
 
 Compare the labelling side in our [tea and coffee packaging and labelling rules for India and the EU](/blog/tea-and-coffee-packaging-and-labelling-rules-india-vs-eu-compared). If you supply cafés or retailers in Europe, request a quote with shipping included through our [international page](/international).
+
+
+## Frequently asked questions
+
+### Can tea and coffee be packed in paper instead of plastic pouches?
+
+Tea and coffee rarely move entirely to paper, because aroma escapes and moisture spoils leaves and beans, so the inner pack usually still needs a barrier layer. The gains come around it: fewer layers, right-sized pouches, cartons without window film and paper wherever the product does not need a barrier. A lined paper pouch can suit slower-selling teas, but test shelf life first.
+
+### Will EU packaging rules affect a small tea caddy in a large gift box?
+
+A small tea caddy inside a much larger gift box is exactly the kind of empty space the EU Packaging and Packaging Waste Regulation is designed to reduce, with obligations phasing in after it applies from 12 August 2026. Size the box to the caddy and leave space on the back panel for harmonised sorting marks. The EU food label must still fit at the minimum x-height.
+
+### Does a coffee pouch with a plastic layer count under India's EPR rules?
+
+A coffee pouch with a plastic layer counts as plastic packaging under India's Plastic Waste Management Rules, as do film-wrapped tea boxes and poly courier bags, even if the brand looks kraft on the shelf. Producers, importers and brand owners register on the CPCB portal under Extended Producer Responsibility. Confirm current requirements with the CPCB portal or a compliance advisor.

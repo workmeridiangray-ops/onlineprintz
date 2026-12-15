@@ -35,3 +35,17 @@ Many brands ship in a printed mailer and add a branded paper bag or tissue insid
 - Order at the quantity break that covers a few months of sales.
 
 Browse [boxes and packaging](/products?category=boxes-packaging) to compare options.
+
+## Frequently asked questions
+
+### Should an online clothing brand ship orders in paper bags or courier mailers?
+
+An online clothing brand should usually ship in courier mailers, because they are light, water-resistant and tamper-evident, which keeps shipping costs down and protects soft goods in transit. Printed paper bags are made for handing over in person, at a store, an event or as a gift.
+
+### Can I use a branded paper bag inside a courier mailer?
+
+A branded paper bag or tissue inside a printed courier mailer is a common way to create an unboxing moment while the mailer handles the shipping. Many brands also add a thank-you card and a seal sticker to finish the parcel. Keep the outside design simple, with one strong logo.
+
+### What size of paper bag or mailer should I order?
+
+Order the paper bag or courier mailer size that fits your most common order, not your largest one. A good quantity is the break that covers a few months of sales, so you benefit from bulk pricing without tying up too much stock. Compare options in the boxes and packaging range before ordering.

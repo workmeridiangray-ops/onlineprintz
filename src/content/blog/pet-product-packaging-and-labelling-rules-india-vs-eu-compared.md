@@ -72,3 +72,17 @@ Rules change, and this is a summary, not legal advice. Confirm current requireme
 - **Right-sized mailers.** One or two mailer sizes chosen to fit your bestsellers cut empty space for both markets.
 
 If you are a European brand thinking about printing in India, our [pet product sourcing guide](/blog/how-european-pet-product-brands-can-source-printing-and-packaging-from-india) covers ordering, lead times and a sensible first order. For export print runs, send your formats and quantities through our [international page](/international).
+
+## Frequently asked questions
+
+### Does pet shampoo follow the same labelling rules as human shampoo?
+
+Pet shampoo does not automatically follow the cosmetics rules for human shampoo, because the EU Cosmetics Regulation and India's Cosmetics Rules, 2020 are framed around products for people. Pet grooming products may be classified differently, and some may fall under veterinary or chemical rules, so get a classification from your advisor before you design the label.
+
+### What does an Indian maker of dog leads need to sell them in the EU?
+
+An Indian maker of dog leads or other pet accessories selling in the EU needs the packaging, product or an accompanying document to show manufacturer details and a type, batch or serial identifier under the General Product Safety Regulation. Because the maker is outside the EU, an EU-based responsible economic operator must also be named, so arrange one before printing EU packaging.
+
+### Can one pet product box work for both India and Europe?
+
+One pet product box can serve both India and Europe if you keep the front the same and print a market-specific back panel, or add a sticker carrying MRP and Legal Metrology details for India or GPSR details for the EU. Hang tags on soft goods can also hold fibre composition, care notes and the EU operator's details.

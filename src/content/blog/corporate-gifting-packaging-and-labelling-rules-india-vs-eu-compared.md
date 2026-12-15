@@ -60,3 +60,17 @@ Rules change. Confirm current requirements with the regulator, your customs brok
 ## Ordering for gifting programmes
 
 Every file is checked by a person before printing, and boxes come with a digital proof and dieline. Corporate buyers get an invoice with every order, and a GST invoice when they add a GSTIN. For regular programmes, see our [business page](/business). We print what your approved artwork shows and can leave space for required panels. We do not check gift contents or labels for compliance.
+
+## Frequently asked questions
+
+### Does a sealed corporate gift hamper need MRP on it in India?
+
+A sealed corporate gift hamper sold as a prepacked product in India falls under the Legal Metrology (Packaged Commodities) Rules, 2011, and MRP inclusive of all taxes is among the required declarations. Many gifting companies place these details discreetly on a small label on the base. Confirm current requirements with a compliance advisor before printing.
+
+### Can the same gift box design go to clients in India and Europe?
+
+A gift box designed for India may need resizing before it goes to Europe, because the EU Packaging and Packaging Waste Regulation, applying from 12 August 2026, focuses on minimising packaging weight, volume and empty space. Deep inserts and loose fill draw scrutiny there, so a box sized closely to its contents with a fitted insert suits both markets better.
+
+### Who is responsible for labelling the food inside a corporate hamper?
+
+Food inside a corporate hamper is labelled item by item, so sweets, dry fruits, tea and chocolates follow FSSAI labelling in India or Regulation (EU) No 1169/2011 in the EU. If you repack food yourself rather than buying labelled packs, that labelling becomes your responsibility. Rules change, so confirm current requirements with a compliance advisor.

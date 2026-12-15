@@ -78,3 +78,17 @@ We print what your approved artwork shows and can leave clear space for the food
 ## Next steps
 
 Browse the [stickers and labels range](/products?category=stickers-labels) for jar and pouch labels, or read our side-by-side guide to [EU and FSSAI food labelling](/blog/eu-food-labelling-regulation-1169-2011-vs-fssai-labelling-a-side-by-side-guide). For delivery to Europe, send your brief through [international orders](/international).
+
+## Frequently asked questions
+
+### Does an organic food product need the same label details as ordinary food?
+
+An organic food product needs every detail an ordinary food label requires, because being organic does not exempt it from general food rules. In India that means the FSSAI and Legal Metrology details, and in the EU the particulars of Regulation (EU) No 1169/2011. The organic claim is a separate layer controlled by your certification body.
+
+### Can an Indian organic logo be printed on packs sold in the EU?
+
+An Indian organic certification and an EU one are not interchangeable, so a logo approved for India should not simply be reused on packs sold in the EU. Get the logo files and written guidance on size, placement and any code number from your certifier for each market, and keep proof of approval with your print records.
+
+### What labelling mistakes do organic food brands make most often?
+
+Organic food brands most often print a large organic logo and squeeze the mandatory food panel into tiny type, reuse one pack for India and the EU without the veg symbol and MRP or the right language, leave an expired certification code on reprints, or use farm imagery that implies more than the certificate covers. Planning the mandatory food panel before the logo, and checking each artwork version against your current certificate, avoids most of them.

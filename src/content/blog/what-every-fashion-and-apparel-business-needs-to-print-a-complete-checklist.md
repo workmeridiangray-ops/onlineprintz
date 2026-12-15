@@ -67,3 +67,17 @@ Exporting brands meet extra requirements. In the EU, textiles carry fibre compos
 ## Getting it printed
 
 Settle your brand colours across board, paper and fabric before ordering, as each prints colour differently. Plan quantities around your collection calendar. Tags and stickers for a new season are best ordered once the size breakdown is final, while bags, tissue and mailers can be bought in larger runs that last several collections. Every file is checked by a person before printing, and you get a digital proof for bags. Bulk discounts apply at the quantity breaks shown on product pages. Browse [shop by industry](/products?category=shop-by-industry) or [request a quote](/quote) for a full collection kit.
+
+## Frequently asked questions
+
+### What printed items does a new clothing brand need for its first collection?
+
+A new clothing brand's first collection needs swing tags, care details and either shopping bags or courier bags as the must-haves, with tissue paper and seal stickers as useful extras. First online sales add thank-you and return cards, and first wholesale accounts add a lookbook or line sheet, carton labels and letterheads.
+
+### How can one swing tag design work for every size in a range?
+
+One swing tag design can work for every size in a range when the size and price go on a small sticker on the back of the tag rather than into the design. Tags can then be ordered in larger runs that last, while size stickers are ordered once each season's size breakdown is final.
+
+### How do fashion brands keep bags, tags and tissue the same colour?
+
+Fashion brands keep bags, tags and tissue looking consistent by writing down their brand colours as specific references and giving the same references for every item. Board, paper and fabric each print colour differently, so settle colours across materials before ordering and expect them to match as closely as the materials allow.

@@ -55,3 +55,17 @@ Keep your colours consistent across every piece. If your box is a deep green, yo
 ## Getting started
 
 For the full list of packaging and print a jewellery business uses, see our [jewellery print checklist](/blog/what-every-jewellery-business-needs-to-print-a-complete-checklist). When you are ready to order, use [/business](/business) to set up repeat orders for bags, boxes and cards across your stores. Bulk discounts apply at the quantity breaks shown on each product page, and every file is checked by a person before printing.
+
+## Frequently asked questions
+
+### What printed items should a jewellery shop hand over with each purchase?
+
+A jewellery shop gets the most value from print that goes home with the piece: a simple box and bag, a certificate or product card describing the metal, stones and purity details, a care card, and a warranty or exchange card if you offer buyback or repairs. Customers keep these, so they carry your name long after the sale.
+
+### How can a jeweller make printed gift vouchers harder to copy?
+
+A jeweller can make printed gift vouchers harder to copy by numbering each one, printing a clear expiry and terms, and adding a security feature such as a foil element. Vouchers suit jewellery because gift buyers are often unsure of size or taste, and a voucher brings a second customer into the store.
+
+### What should a jewellery certificate card say?
+
+A jewellery certificate card usually describes the piece, its metal, its stones and its purity details, which many buyers keep for insurance and resale. The wording must match what the piece actually carries, so check it with your hallmarking centre, certifying lab or a compliance advisor, and review it whenever you reprint.

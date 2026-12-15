@@ -82,3 +82,17 @@ International quotes include shipping. Business buyers then pay customs duty acc
 ## Next step
 
 Send your list, quantities and number of locations through our [international page](/international). Every file is checked by a person, and we reply to quote requests within one working day.
+
+## Frequently asked questions
+
+### Can a European salon order its own-label shampoo labels from India?
+
+A European salon can source own-label shampoo and oil labels from India, but only once the regulatory text is final, because these products are cosmetics under the EU Cosmetics Regulation. Agree in writing who is the EU responsible person before designing the label, and get the final wording approved before it goes to print. Labels with frequently changing batch details are better kept local.
+
+### How should a spa handle printed gift vouchers safely?
+
+Printed spa gift vouchers should be numbered, carry an expiry line and have a clear way of being validated, and unused stock should be kept locked away, because a voucher is close to cash. Planned annual runs suit sourcing from India, with emergency top-ups printed locally. Order seasonal voucher sleeves early so they arrive before Christmas or Mother's Day.
+
+### Are salon treatment menus worth printing abroad?
+
+Salon treatment menus are worth printing in planned runs from India if prices are printed separately, so the menu does not go out of date when prices change. If your prices change often, local printing is usually the better fit. A rigid foam board menu props up well on a shelf or trolley in a treatment room.

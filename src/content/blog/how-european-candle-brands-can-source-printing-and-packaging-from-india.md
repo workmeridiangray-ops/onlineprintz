@@ -74,3 +74,17 @@ International orders are quoted through [our international page](/international)
 - **Through the year:** reprint scent labels locally if a new scent sells out fast.
 
 Start by sending a vessel list and your annual quantities. Every file is checked by a person before printing, and we reply to quotes within one working day.
+
+## Frequently asked questions
+
+### What should a European candle brand send an Indian printer before asking for box prices?
+
+A European candle brand should send the outer height and diameter of each vessel including the lid, the shape of the sides, the surface type, the flat labelling area and whether the candle ships in its own box. Sending a few empty vessels is even better, because the box dieline can be drawn around the real object and labels tested on the actual surface.
+
+### How do I test candle labels before ordering a full run?
+
+Candle labels should be tested on filled, cured candles rather than empty jars, with a few burned through a full cycle and the edges checked for lifting. Store a boxed candle in a warm room for a week to check the box for marking. Warm glass and scented oils are harder on labels than most products.
+
+### When should candle brands order Christmas packaging from India?
+
+Candle brands should order Christmas boxes and labels well before autumn, because October to December is both their busiest selling period and every printer's busiest time. A simple pattern is to approve dielines in spring, order boxes and mailers in early summer, and order gift sets and sleeves in late summer. Scent labels that sell out fast can be reprinted locally.

@@ -76,3 +76,17 @@ If you want your own forwarder to collect, say so in your brief and include thei
 ## Start with a brief
 
 Send your product list, quantities and delivery plan through our [international page](/international). We reply to quotes within one working day, and every file is checked by a person before it goes to print.
+
+## Frequently asked questions
+
+### Do I need a freight forwarder to import printed packaging from India?
+
+You do not always need a freight forwarder for printed packaging from India, because an Online Printz international quote includes shipping. A forwarder makes sense when you import regularly, consolidate print with other goods, ship by sea or pallet, or deliver to a fulfilment centre with booking slots. For a single carton of labels, a forwarder is usually overkill.
+
+### What documents will my forwarder need for a print shipment from India?
+
+A forwarder usually needs a commercial invoice, a packing list with carton counts, weights and dimensions, HS codes for each product type, India as the country of origin, the agreed Incoterm, the delivery address and contact, and your import registration details. Have these ready before the order is packed, since delays often start with one missing detail.
+
+### Why is freight for flat-packed boxes often charged on volume?
+
+Freight for flat-packed boxes is often charged on volume because the boxes are light for the space they take up. Ask for carton dimensions early so your forwarder can quote accurately once they know the cube. If the shipment travels by sea, also ask about pallet wrapping and moisture protection, since paper goods dislike damp.

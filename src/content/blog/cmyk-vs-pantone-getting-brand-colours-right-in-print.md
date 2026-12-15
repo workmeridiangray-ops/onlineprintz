@@ -84,3 +84,18 @@ Every file is checked by a person before printing. If artwork arrives in RGB, or
 ## Ready to print
 
 For most brands, full-colour CMYK on the right stock is enough. Browse [stickers and labels](/products?category=stickers-labels) or [business cards and stationery](/products?category=business-cards-stationery) to start. If your project needs a specific Pantone match, [ask for a quote](/quote) and tell us the reference so we can confirm what's possible.
+
+
+## Frequently asked questions
+
+### Why does my logo colour look different in print than on my screen?
+
+A logo colour looks different in print because screens mix red, green and blue light, while printers build colour from ink on paper that reflects light. Some bright screen colours, such as electric blues, neon greens and vivid oranges, cannot be reproduced with standard inks. Judge print colour from a printed sample in daylight, never from a phone screen.
+
+### When is a Pantone spot colour worth paying for?
+
+A Pantone spot colour is worth it when your brand guidelines name a Pantone reference, when one logo must match across many products, or when you print large flat areas where small shifts show. It adds an extra ink to set up, which can be a large part of a short run's price. Not every product supports spot colours, so ask first.
+
+### Will my brand colour look the same on kraft paper as on white board?
+
+A brand colour will not look the same on kraft as on coated white board, because kraft is brown and every colour sits on a brown base. Pale pastels can almost vanish on kraft, so bold, dark colours work best there. Matt lamination also slightly mutes colours while gloss makes them pop, so name your stock and finish when you brief the printer.

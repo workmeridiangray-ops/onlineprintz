@@ -67,3 +67,17 @@ For boxes and bags, we send a digital proof on the dieline before anything is pr
 ## Start with the right style
 
 Browse our [boxes and packaging range](/products?category=boxes-packaging) to pick a style and size, or send a [quote request](/quote) if you need a custom size or an unusual structure and we'll come back to you within one working day.
+
+## Frequently asked questions
+
+### Can I reuse the same dieline for a different box style of the same size?
+
+A dieline cannot be reused for a different box style, even at the same size, because each style is cut, folded and glued differently. A tuck top box is glued along a side seam, a corrugated mailer usually folds together without glue, and a collapsible rigid box is built from board wrapped in printed paper. Start from the dieline for the exact style you are ordering.
+
+### Why does the text on my printed box look broken at the corners?
+
+Text that crosses a crease or fold line looks broken because the board compresses where it bends. Keep text and logos inside the safe area, clear of folds and glue flaps, and avoid thin borders close to the cut line. Dark solid colours on folds can also show a pale cracked line on some boards, so ask about this if your design uses heavy solids.
+
+### How can I check which way up my artwork will sit on the folded box?
+
+Print the dieline at actual size on plain paper, cut it out, fold it and write front, top and back on the panels. This quick mock-up shows where each panel ends up, which matters because lids and tuck flaps that look upside down when flat are often right way up once folded. Then review the digital proof panel by panel as if it were folded.

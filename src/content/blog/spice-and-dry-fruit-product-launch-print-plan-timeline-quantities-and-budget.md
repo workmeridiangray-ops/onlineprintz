@@ -78,3 +78,17 @@ Rules change, so confirm current requirements with FSSAI, your Legal Metrology o
 ## Getting it moving
 
 Fill in the SKU grid, mark your festival deadline and count back ten weeks. For a fuller view of costs, see [printing costs for spice and dry fruit businesses](/blog/printing-costs-for-spice-and-dry-fruit-businesses-india-vs-europe). When your list is ready, send it through the [quote page](/quote) and we will reply within one working day.
+
+## Frequently asked questions
+
+### How many label designs does a new masala brand need for its first range?
+
+A new masala brand needs one label design for every product in every pack size, so ten masalas in three pack sizes means thirty labels. List every product and pack size in a simple grid before anyone opens a design file. The grid shows how much artwork must be checked and where a shared plain pouch could replace separate printed designs.
+
+### Should a spice brand start with printed pouches or plain pouches with labels?
+
+Many spice brands launch the full range on plain pouches or jars with printed labels, then move their two or three best sellers to fully printed pouches once they know they sell. With labels, each new spice costs only a new label design and a price change means reprinting a small label. Each printed pouch design is a separate order with its own minimum.
+
+### When should a dry fruit brand start its Diwali gift box artwork?
+
+A dry fruit brand should lock content about ten weeks before corporate gifting buyers need samples in hand, not ten weeks before Diwali itself, because those buyers choose weeks earlier. Artwork and compliance checks follow, then filling tests on samples, then the main run. Order gift boxes to confirmed and likely orders with a modest buffer, since unsold festive boxes rarely suit next season.

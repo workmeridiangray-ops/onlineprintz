@@ -87,3 +87,17 @@ Courier bags and stretch film are plastic packaging. Under the Plastic Waste Man
 | Sales | Business cards, rate card | Brochure, vehicle branding |
 
 Add your GSTIN at checkout for a GST invoice that supports input tax credit. For regular volumes across several sites, look at [B2B and bulk printing](/products?category=b2b-bulk) or [request a quote](/quote) for a consolidated order.
+
+## Frequently asked questions
+
+### Which labels stay on warehouse racking and in cold storage?
+
+Industrial high-adhesive labels stay on powder-coated racking and in cold areas better than standard paper labels. Rack and bin labels should show aisle, bay, level and position with a barcode or QR code your scanners read. Pick one location format and use it across every site, because switching formats causes pick errors for months.
+
+### Do warehouse location barcodes need GS1 numbers?
+
+Warehouse location and pallet barcodes do not need GS1 numbers, because they belong to your own internal system, but they should follow one consistent format. Retail product barcodes are different and need a GS1 company prefix, issued in India by GS1 India. Print barcodes in solid black on a light background with a clear margin, and test them with your scanners.
+
+### Who holds EPR obligations for courier bags a 3PL buys for its clients?
+
+A third-party logistics business that supplies plastic courier bags or stretch film to clients should agree with each client who holds which Extended Producer Responsibility obligation. Under India's Plastic Waste Management Rules, producers, importers and brand owners of plastic packaging register on the CPCB portal. Rules change, so confirm current requirements with the CPCB or a compliance advisor.

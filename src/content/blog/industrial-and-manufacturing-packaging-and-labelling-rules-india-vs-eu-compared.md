@@ -75,3 +75,17 @@ We print what your approved artwork shows and can leave space for the marks and 
 ## Next steps
 
 Order durable labels and warning stickers online with instant prices for delivery in India. For export cartons, manuals and labels shipped to European plants or customers, send your specification through our [international page](/international).
+
+## Frequently asked questions
+
+### Does a machine part sold only to factories need consumer labelling in the EU?
+
+A machine part sold only to factories may sit outside the EU General Product Safety Regulation, which covers consumer products, but a tool set sold to the public through a DIY store sits inside it. If a product line goes to both trade buyers and retail, design the label for the stricter case and ask your compliance advisor where each line falls.
+
+### What marks do electrical products need for India and the EU?
+
+Many electrical and electronic products need BIS registration under the Compulsory Registration Scheme before sale in India, while in the EU they carry CE marking and the crossed-out wheeled bin symbol for WEEE. Rating labels for these products usually need durable materials that hold up on metal housings, painted surfaces and warm or oily parts. Confirm current requirements with your compliance advisor.
+
+### Do stretch film and bubble wrap count under India's plastic EPR rules?
+
+Stretch film, poly bags and bubble wrap count as plastic packaging under India's Plastic Waste Management Rules, where Extended Producer Responsibility applies to producers, importers and brand owners who register on the CPCB portal. Check with a compliance advisor whether your manufacturing business needs to register for the transport packaging it uses.

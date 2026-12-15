@@ -77,3 +77,17 @@ Items that are dense and pack flat usually give the best value after shipping: [
 ## Next step
 
 Work through the checklist, then send your details through [international orders](/international). We reply within one working day with a quote that includes shipping. For a regular supply programme, read about [printing for businesses](/business).
+
+## Frequently asked questions
+
+### Can an Austrian business order printed packaging from India?
+
+An Austrian business can order printed packaging from India and receive it as an EU import, paying customs duty set by each item's HS code and import VAT on arrival. VAT-registered businesses can usually reclaim the import VAT. Online Printz quotes international orders with shipping included. Confirm current rules with your customs broker or the Austrian customs authorities.
+
+### Can one German-language label serve both Austria and Germany?
+
+One German-language label design may serve both Austria and Germany, since EU rules ask for text in a language easily understood where the product is sold, which in Austria usually means German. Ask your compliance advisor whether any national differences apply to your product. Online Printz prints exactly what your approved artwork shows and can leave space for extra panels.
+
+### Which printed items are best value to ship from India to Austria?
+
+Dense items that pack flat usually give the best value when shipped from India to Austria, such as paper boxes delivered flat, labels on rolls or sheets, custom packaging tape and hang tags. Bulky assembled rigid boxes and very light items cost more to ship relative to their print value. Keep urgent or very small top-ups with a local printer.

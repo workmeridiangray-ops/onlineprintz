@@ -75,3 +75,17 @@ Buyers collect dozens of catalogues at a fair. Yours is remembered if it is easy
 ## Make the plan
 
 List your print by where the customer meets it: on the product, in the box, in the store, at the fair. Fund the product-side pieces first. For box and tag materials, read our guide to [footwear and leather packaging materials](/blog/best-materials-and-finishes-for-footwear-and-leather-packaging), and send your list through [/quote](/quote) for a reply within one working day.
+
+## Frequently asked questions
+
+### What should a swing tag on leather shoes say?
+
+A swing tag on leather shoes or bags should say what the product is made of, where it was made and why it costs what it does, with the story on one side and size, material and a care symbol on the other. Thick board makes the tag feel as considered as the product, and string or a small eyelet avoids scratching the leather.
+
+### Are care cards worth printing for leather goods?
+
+Care cards are worth printing for leather goods, because a short card explaining how to clean, condition and store the product reduces returns and complaints. Keep it to five or six points, add a QR code to a care video or your shop, and print it in the languages your customers read. A business-card size fits inside a shoebox or bag pocket.
+
+### What print does a footwear brand need for a trade fair with retail buyers?
+
+A footwear brand at a trade fair needs line sheets showing photo, article number, sizes, colours, MOQ and wholesale price for each style, a slim catalogue in a modest quantity, business cards for the sales team and one roll-up standee. Buyers remember the catalogue that is easiest to use, with clear article numbers, real photos and a tear-out price list.

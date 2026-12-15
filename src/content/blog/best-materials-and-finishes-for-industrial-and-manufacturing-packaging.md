@@ -72,3 +72,17 @@ Prepacked goods sold in India carry Legal Metrology declarations, such as manufa
 ## Next steps
 
 Pick the label that fails most often in your plant and test two alternatives on the real part. Browse our [B2B and bulk range](/products?category=b2b-bulk) or send specifications through [/quote](/quote).
+
+## Frequently asked questions
+
+### Why do labels keep falling off painted or powder-coated machinery?
+
+Labels on painted or powder-coated machinery usually fall off because the adhesive was not right for the surface. Industrial high-adhesive labels in durable film grip harder surfaces and survive cleaning better. The reliable check is to stick a sample on a real part, wipe it with the cleaning agent your customers use and leave it for a few days.
+
+### Do cartons for industrial parts need full-colour printing?
+
+Cartons for industrial parts rarely need full-colour printing. A one- or two-colour print with the logo, part description and handling symbols is usually enough, and for low volumes a plain carton with a printed label works well. Board strength, a close fit and protection from humidity matter far more than decoration.
+
+### Which finish helps barcodes on factory labels scan reliably?
+
+A matte finish helps barcodes and text on factory labels read reliably, because it reduces glare under bright plant lights. Lamination over the label also protects text and barcodes from abrasion and oil. Foil, embossing and spot UV belong on dealer catalogues, trade fair brochures and branded gift packs, not on carton walls.

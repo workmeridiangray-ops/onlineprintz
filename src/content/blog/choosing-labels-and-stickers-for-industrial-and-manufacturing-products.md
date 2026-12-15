@@ -77,3 +77,17 @@ Minimum order quantities and quantity breaks are shown on each product page, so 
 ## Next steps
 
 For the bigger compliance picture, read [industrial and manufacturing packaging and labelling rules in India and the EU](/blog/industrial-and-manufacturing-packaging-and-labelling-rules-india-vs-eu-compared). For multiple label types, custom sizes or large volumes, send your specs through [/quote](/quote) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### Why do labels keep peeling off our powder-coated machine panels?
+
+Labels often peel off powder-coated panels because some coatings have low surface energy, and dust, oil or release agent left on the part stops adhesion. Use a strong permanent adhesive tested on the actual finish, wipe the surface with a suitable cleaner and let it dry. Then press firmly across the whole label when applying it.
+
+### Which label works for a machine nameplate that must last for years?
+
+A machine nameplate that must stay legible for years needs a durable film label with a strong adhesive, because it may be the only record of model and serial number. Leave a blank area if serial numbers are printed or written individually. Test samples against the oils, heat and abrasion the machine will face.
+
+### Do industrial products exported to Europe need different labels?
+
+Industrial products exported to Europe may need different markings from the Indian version. Electrical goods carry CE marking and the WEEE crossed-out wheeled bin symbol, and consumer products fall under the General Product Safety Regulation. Purely professional equipment can fall under other EU rules, so confirm requirements with your importer or a compliance advisor before printing.

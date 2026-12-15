@@ -79,3 +79,17 @@ Do not forget the print that gets the product noticed. Tasting events, distribut
 ## Your next step
 
 Write down your launch date, count back twelve weeks and fill in the table above with your own dates. When the content is ready, send your pack list through the [quote page](/quote) for a combined price on pouches, labels and launch print, and we will reply within one working day.
+
+## Frequently asked questions
+
+### How early should a snack brand start planning packaging before launch?
+
+A snack brand should start planning packaging roughly ten to twelve weeks before stock must reach its first buyer. Most of that time goes on fixing the recipe and pack sizes, gathering label content and getting approvals, rather than on printing itself. Count back from your launch date and set dates for each stage.
+
+### Should a new food brand launch with printed pouches or plain pouches with labels?
+
+Plain pouches with product labels keep first spend small and let a new food brand change label content cheaply while flavours prove themselves. Fully printed pouches look better on a shelf but commit more money per design. Many brands launch with labels and move to printed pouches once a flavour sells steadily.
+
+### What must be settled before food label artwork can start?
+
+Four things should be fixed before food label artwork begins: the final recipe and pack sizes, your FSSAI licence or registration number, the net quantity per pack, and the MRP with the name and address you will print. If any of these is still moving, the pack design will move too. Check whether FSSAI changes due from 1 July affect your label if you launch near that date.

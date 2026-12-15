@@ -95,3 +95,17 @@ Every file is checked by a person before printing, and every order comes with an
 ## Next step
 
 If your team or agency orders print regularly, our [business page](/business) explains how bulk and repeat ordering works. Start with your business cards and stickers, and add the rest as each step arrives.
+
+## Frequently asked questions
+
+### What should a startup print in its first month?
+
+A startup only needs a few items in its first month: business cards for the founders with a QR code, a simple letterhead file for offer letters and agreements, one logo sticker design, and branded envelopes or a seal sticker for post. Print business cards in a smaller quantity first, because titles change fast early on.
+
+### What goes in a welcome kit for new startup employees?
+
+A startup welcome kit for new employees can include a printed note from the founders, notebooks or a desk organiser with the logo, a sheet of laptop stickers, business cards for customer-facing staff, a one-page guide to tools and holidays, and badges or keychains for team events. Keep the design generic so stock lasts a year.
+
+### Whose GSTIN should go on the invoice when an agency orders print for a client?
+
+When an agency orders print for a client, decide in advance whose name goes on the invoice. If the client is to claim input tax credit, the order needs the client's GSTIN. Agencies should also agree in writing who approves the final proof and keep each client's brand colours documented for reorders.

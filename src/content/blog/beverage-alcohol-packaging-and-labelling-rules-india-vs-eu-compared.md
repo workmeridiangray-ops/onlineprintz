@@ -56,3 +56,17 @@ Whatever the rules, a drinks label has to survive the real world: fridges, ice b
 If you are a European drinks brand buying printed labels from India, remember that you are importing labels, not alcohol. The labels travel as printed goods, so the duty and taxes on your drinks are a separate matter. Import VAT applies to goods imported into the EU regardless of value, and duty depends on the tariff code for the labels, so confirm the details with your customs broker. International orders from us are quoted through [/international](/international), with shipping included in the quote.
 
 For Indian producers, we print what your approved artwork shows. Every file is checked by a person before printing.
+
+## Frequently asked questions
+
+### Can a beer label approved in one Indian state be used in another state?
+
+A beer, wine or spirits label approved in one Indian state may need separate approval or changes before it is sold in another, because alcohol regulation in India involves more than one level of government. Ask a specialist advisor which approvals apply in each state you plan to sell in. Confirm this before you print a full run.
+
+### Can I use one wine label for both Germany and France?
+
+One wine label often cannot serve both Germany and France, because EU food information must be in a language easily understood where the drink is sold, usually that country's official language. Sector rules for wine and spirits and national rules can add further differences. Ask a regulatory advisor or your importer which languages and warnings each country needs before you approve artwork.
+
+### Do European drinks brands pay alcohol duty when they buy printed labels from India?
+
+A European drinks brand buying printed labels from India is importing labels, not alcohol, so the labels travel as printed goods and the taxes on your drinks are a separate matter. Import VAT applies to goods imported into the EU regardless of value, and duty depends on the tariff code for the labels. Confirm the details with your customs broker.

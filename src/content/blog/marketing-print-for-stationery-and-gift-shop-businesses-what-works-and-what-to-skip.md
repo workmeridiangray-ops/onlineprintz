@@ -71,3 +71,17 @@ Put a simple code or a QR link on vouchers, loyalty cards and corporate price li
 ## Where to go from here
 
 For bags, wrap, stickers and vouchers, you can order online with instant prices and bulk discounts at the quantity breaks shown on each product. If you are planning print for several shops or a large festive programme, [talk to us about business orders](/business).
+
+## Frequently asked questions
+
+### What printed marketing works best for a gift shop?
+
+The printed marketing that works best for a gift shop is the print that leaves with the customer, such as branded paper bags, printed gift wrap and a sealing sticker with your shop name. A gift is usually handed to someone else, so these pieces carry your name into homes and celebrations where your next customer is.
+
+### Are gift vouchers worth printing for a stationery shop?
+
+Gift vouchers are worth printing for a stationery or gift shop, especially around festivals and exam results, because they suit customers who cannot decide and bring in a new customer when someone redeems them. Adding a simple code or QR link to each voucher also shows you how many come back.
+
+### How should a stationery shop present bulk prices to offices and schools?
+
+A stationery shop selling to offices, schools and coaching centres usually does best with a double-sided sheet or small booklet listing its most-ordered items, bulk prices and delivery terms. Purchase managers want a clear, short price list and a simple way to order, so reprint it when prices change rather than printing a year's supply.

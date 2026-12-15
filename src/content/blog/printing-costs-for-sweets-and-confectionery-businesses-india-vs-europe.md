@@ -79,3 +79,17 @@ In the EU, prepacked confectionery follows Regulation (EU) No 1169/2011, with al
 ## Get a price
 
 Indian businesses can order with instant online prices and bulk discounts at quantity breaks. For larger or export jobs, [request a quote](/quote), or use our [international page](/international) for delivery to Europe.
+
+## Frequently asked questions
+
+### Which sweet shop packaging item saves the most when printed in India?
+
+Boxes are the biggest print cost for a sweet shop or chocolate brand and usually where printing in India saves the most, particularly rigid gift boxes that need hand assembly and wrapping. Labels and stickers are a smaller line, where the number of versions matters more than the country. Compare real quotes rather than relying on the general pattern.
+
+### How can a mithai shop change packaging for Diwali without reprinting every box?
+
+A mithai shop can use printed box sleeves and seal stickers to add Diwali, Christmas or Eid branding while keeping one large run of plain or lightly branded boxes. Sleeves are cheap to print and ship flat. Lock festive designs well before the season, and keep a small reserve of plain boxes for surprise demand.
+
+### Should confectionery ingredients and allergens be printed on the box or on a label?
+
+Confectionery ingredients and allergen details are best printed on a separate label rather than on the box, so a recipe change only needs a new label. A shop with many sweets runs many label versions, while the box can stay in large runs. Confirm current FSSAI or EU labelling requirements with the regulator or a compliance advisor before approving artwork.

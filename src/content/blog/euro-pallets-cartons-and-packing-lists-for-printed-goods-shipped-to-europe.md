@@ -87,3 +87,17 @@ Who pays and who arranges clearance depends on the agreed Incoterm. Our explaine
 ## Plan your shipment
 
 International orders from Online Printz are quoted through the [international page](/international), with shipping included in the quote. Tell us your preferred delivery address, whether you can receive pallets, and any carton weight limit your warehouse sets, and we will reply within one working day. If you are unsure whether air or sea suits your order, mention it in your request so the quote reflects your priority, cost or speed.
+
+## Frequently asked questions
+
+### What pallet size should printed cartons from India be packed on for a European warehouse?
+
+Printed goods shipped to European warehouses are best packed on the standard Euro pallet footprint of 1200 x 800 mm, with cartons sized so each layer fits inside without overhang. That lets pallets stack safely and slot straight into racking. Check any maximum pallet height with your warehouse or carrier, and ask your freight forwarder what wood treatment your pallets need.
+
+### What should a packing list show for a print shipment going to the EU?
+
+A packing list for a print shipment to the EU should show carton numbers, a description of goods per carton, quantities, net and gross weights, carton dimensions, the HS code, pallet numbers and the order and invoice references. It must match the commercial invoice line for line. Keep the goods description identical across quote, invoice, packing list and carton marks to avoid questions from the broker.
+
+### How do I stop printed boxes and board warping on a long sea shipment to Europe?
+
+Printed boxes and board stay flatter on a long sea journey when they travel in strong, well-sized cartons with stretch wrap and corner boards holding the load together, which also adds some protection from damp. Board absorbs humidity and can curl. On arrival, let board-based items rest in the warehouse before use if they came in cold or damp, and store them off the floor away from doors.

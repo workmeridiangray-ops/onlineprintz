@@ -77,3 +77,17 @@ Rules change, so confirm current requirements before approving artwork. We print
 ## Get a seasonal quote
 
 Send varieties, pack sizes, language versions and the date stock must arrive through [the quote form](/quote). We reply within one working day.
+
+## Frequently asked questions
+
+### How can a seed company reduce the cost of printing packets in several languages?
+
+A seed company can cut the cost of multilingual packets by printing one common packet design and adding a language sticker for each region. Two or three language leaflets work where regions overlap, and pictograms for sowing depth, spacing and season need no translation. Detailed crop advice can sit behind a QR code, leaving only the essentials in print.
+
+### When should a European garden brand order spring seed packets from India?
+
+A European garden brand printing seed packets in India should finalise varieties and packet text around four to five months before spring, allowing for proof rounds across time zones, sea freight and customs clearance. Keep buffer stock for transit delays. A cheaper quote that arrives after dealers have stocked up is no saving, so build the calendar around freight.
+
+### What labels last on fertiliser and seed sacks stored outdoors?
+
+Labels on fertiliser and seed sacks last longer when made from durable materials such as waterproof vinyl, because sacks get scraped, wet and sunbaked and paper labels on damp sacks fail quickly. Durable labels cost more per piece but avoid relabelling and returns. Plant tags left outside for weeks need the same thinking.

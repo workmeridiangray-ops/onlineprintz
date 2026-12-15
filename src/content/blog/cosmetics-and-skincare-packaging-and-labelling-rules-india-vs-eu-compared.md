@@ -82,3 +82,17 @@ If you want to use FSC or PEFC logos on cartons, remember these require a certif
 ### What we print
 
 We print what your approved artwork shows, check every file by eye, and send a digital proof or dieline for cartons and bags. For EU-bound stock, send your specifications through [international orders](/international) and we'll reply within one working day with a quote that includes shipping.
+
+## Frequently asked questions
+
+### Does a skincare brand need an EU responsible person before selling in Europe?
+
+A skincare brand selling in the EU needs an EU responsible person, whose name and address appear on the label, and its products must be notified on the CPNP portal under the Cosmetics Regulation (EC) No 1223/2009. In India the label instead carries manufacturer details and a licence number under the Cosmetics Rules, 2020. Confirm current requirements with a compliance advisor before printing.
+
+### How do I fit all the required details on a tiny lip balm or roll-on?
+
+On a tiny lip balm or roll-on, let the carton carry most of the required details while the container carries brand, product name, contents, batch and dates. Wraparound labels use the full circumference, and peel-back or fold-out labels add space on a jar. Ask your regulatory advisor before moving information onto a separate leaflet.
+
+### Can a cosmetics gift box carry the labelling for the products inside?
+
+A cosmetics gift box is presentation packaging, so each product inside usually still needs its own compliant label. Check with your regulatory advisor before relying on the outer rigid box to carry any required information. Seals and inserts are better used for branding, usage steps or a QR code to tutorials.

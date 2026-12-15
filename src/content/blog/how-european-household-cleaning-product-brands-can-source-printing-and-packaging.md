@@ -69,3 +69,17 @@ If you also sell in India, prepacked goods carry Legal Metrology declarations, i
 International quotes include shipping. Business buyers then pay customs duty according to the TARIC tariff for the HS code, plus import VAT, usually reclaimable for VAT-registered businesses. UK brands follow UK customs and VAT.
 
 Send your container types, label sizes, quantities and filling-line details through our [international page](/international). Every file is checked by a person, and we reply to quote requests within one working day.
+
+## Frequently asked questions
+
+### What label material holds up on a spray cleaner bottle?
+
+Synthetic, film-based labels hold up on a spray cleaner bottle far better than paper, because they resist water and many household chemicals. A laminate or varnish over the print keeps safety text readable after spills, and squeezable bottles need an adhesive that holds without wrinkling. Always test samples with your actual formula before ordering.
+
+### Who decides the hazard text on a cleaning product label?
+
+The hazard and safety text on a cleaning product label should come from your regulatory team or whoever prepares your safety documentation, because EU chemical and detergent rules can decide panel sizes, symbols and wording. Settle that content before design starts. The printer prints what your approved artwork shows and does not review formulas or classify products.
+
+### What should I tell a printer about labels for an automatic filling line?
+
+For labels used on an automatic filling line, tell the printer the roll core size, the winding direction and the maximum roll diameter your applicator takes. These details matter as much as the design, because a roll that does not fit the machine cannot be used. Share them in your quote request along with container types and label sizes.

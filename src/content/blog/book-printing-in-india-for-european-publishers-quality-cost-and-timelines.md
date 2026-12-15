@@ -83,3 +83,17 @@ Books sold to consumers in the EU fall under the EU General Product Safety Regul
 ## Next steps
 
 Browse our [books range](/products?category=books) to see formats we print. Then send your specification, quantity and delivery date through the [international quote form](/international). We reply within one working day with shipping included, so you can compare the full cost against your local quotes.
+
+## Frequently asked questions
+
+### Which books are worth printing in India for a European publisher?
+
+Books worth printing in India for a European publisher are usually backlist reprints with steady sales, full-colour children's and activity books, colouring books and journals, gift and art books, and catalogues on a fixed annual cycle. Urgent reprints, very short runs and titles with a tight embargoed publication date usually stay with a local printer.
+
+### Does a book printed in India for the EU need anything extra on the imprint page?
+
+Books sold to EU consumers fall under the General Product Safety Regulation, which requires manufacturer details, an identifier such as a batch or edition reference and, for a non-EU manufacturer, an EU-based responsible economic operator. Many publishers show these details on the imprint page. Confirm current requirements with your adviser or trade association, since rules change.
+
+### Should a European publisher ship books from India by sea or by air?
+
+Many European publishers ship the main run of books from India by sea, which is cheaper for heavy cargo but adds weeks, and send a small advance quantity by air for launch events and review copies. Build the schedule backwards from your warehouse date, allowing for proofs, printing, packing, transit, customs clearance and holidays in both countries.

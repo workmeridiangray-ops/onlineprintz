@@ -75,3 +75,17 @@ Price depends on a handful of decisions, most of which you control.
 ## Next steps
 
 For the regulatory picture in more depth, read our comparison of [Ayurvedic and herbal labelling rules in India and the EU](/blog/ayurvedic-and-herbal-packaging-and-labelling-rules-india-vs-eu-compared). When your list of printed parts is ready, send it through [our quote form](/quote) and we will reply within one working day with prices and dielines for the boxes.
+
+## Frequently asked questions
+
+### How far ahead should I start planning print for an Ayurvedic product launch?
+
+Ayurvedic and herbal brands should start print planning about ten weeks before the day stock must be packed. That leaves time to confirm the product's regulatory lane, brief a designer, check dielines against real containers, approve proofs with your advisor, and still finish production and delivery before filling begins.
+
+### Does a herbal hair oil need different label details from a herbal tea in India?
+
+A herbal hair oil sold as a cosmetic and a herbal tea sold as a food follow different rules, so their labels differ. Cosmetics come under the Drugs and Cosmetics Act and the Cosmetics Rules, 2020, while foods follow FSSAI labelling regulations. Ayurvedic medicines have their own requirements, so confirm your product's lane with a regulatory advisor before artwork starts.
+
+### How many cartons and labels should a new herbal brand order for its first run?
+
+A new herbal brand should size its first print run on what it can sell before the next likely change, not on the biggest discount. Labels are quick to reorder, so enough for two or three production batches is usually sensible. Cartons carry minimum quantities and setup, so size them against realistic sales for the first few months.

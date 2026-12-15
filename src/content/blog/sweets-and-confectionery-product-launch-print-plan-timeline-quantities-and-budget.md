@@ -72,3 +72,17 @@ Keep a simple record of what sold. By the next festival you will know which box 
 ## Plan your order
 
 Our guide to [printing costs for sweets and confectionery businesses](/blog/printing-costs-for-sweets-and-confectionery-businesses-india-vs-europe) explains what drives each line of the budget. If you supply corporate gifting or several outlets, see how bulk and repeat orders work on our [business page](/business).
+
+## Frequently asked questions
+
+### When should a sweet shop order boxes for Diwali?
+
+A sweet shop should finish its print orders for Diwali, Raksha Bandhan or wedding season roughly two months before the festival, not two weeks. Boxes need a dieline and a proof, labels need final ingredient lists, and other sweet shops are ordering at the same time. Plan for delivery about two weeks before launch so you can test-pack a full batch.
+
+### Should every mithai box size be ordered in equal numbers?
+
+Mithai box sizes should not be ordered in equal numbers, because sizes often sell very unevenly. Estimate how many of each size you expect to sell in the launch period, and save ribbon and printed tags for the gift sizes corporate clients buy. Check the minimum order quantity and quantity breaks on each product page before deciding.
+
+### Is a plain sweet box with a printed sleeve cheaper than a fully printed box?
+
+A plain sweet box with a printed sleeve per variety is often the better choice for small first runs, because the box can be ordered in one larger quantity and the sleeves in smaller runs. Once a variety proves itself, a fully printed box at a higher quantity break can make sense. Price both routes before you decide.

@@ -64,3 +64,17 @@ Our guide to [label adhesives](/blog/label-adhesives-explained-permanent-removab
 ## Seal your next batch
 
 Tell us the product, the surface and how many you pack each month through a [quote request](/quote), and we'll suggest a seal format. Every file is checked by a person before printing, and we print exactly what your approved artwork shows.
+
+## Frequently asked questions
+
+### Is a tamper-evident seal legally required on food jars in India?
+
+A tamper-evident seal is generally a choice rather than a legal requirement for food jars, because the label rules mainly cover what the label says, such as ingredients, batch, dates and manufacturer details. A seal running from the lid down the side still protects buyers and stops jars leaking open. Rules differ by product and change, so confirm with the regulator or a compliance advisor.
+
+### Which products in the EU must have an anti-tampering device?
+
+Prescription medicines sold in the EU must carry an anti-tampering device under the Falsified Medicines Directive, alongside a unique identifier in a 2D DataMatrix code. That device is usually designed into the carton and its seal by the pharmaceutical company and its packaging specialists. For most other products a seal is optional, so confirm current requirements with your regulatory team.
+
+### How do I test whether a tamper seal label really works?
+
+Test a tamper seal label by sticking a sample on your real pack, leaving it a full day, then trying to lift it slowly with a fingernail. A working seal tears or leaves a mark rather than peeling cleanly. Also test cold or damp storage and textured, kraft or coated board, and check the seal crosses the actual opening.

@@ -65,3 +65,17 @@ Run through this list on every new label or reprint.
 - Proof checked at 100% size, on paper if possible
 
 For chilled drinks, our [water and oil proof labels](/products/water-and-oil-proof-labels-packed-f-and-b) and [glass bottle labels](/products/glass-bottle-labels) are the usual starting points, and [tent cards](/products/tent-cards) cover the café counter. For the rules side in more depth, read [beverage packaging and labelling rules, India vs EU](/blog/beverage-packaging-and-labelling-rules-india-vs-eu-compared). Once you know your flavours and quantities, [request a quote](/quote).
+
+## Frequently asked questions
+
+### How do I stop drink bottle labels peeling off in a chiller?
+
+Drink bottle labels stay put in a chiller when they use a water- and oil-resistant stock or a vinyl face and go onto a dry, room-temperature bottle. Test by labelling a filled bottle, keeping it in a fridge overnight, letting it sweat and rubbing the label with a damp thumb. If your bottling area is humid, label before filling where you can.
+
+### Why does my juice bottle label wrinkle on one side?
+
+A juice bottle label wrinkles on one side when a rectangular label is applied to a tapered or shouldered surface. Measure the straight, flat band of the bottle and design inside it, or ask for a curved, fan-shaped label template if the bottle tapers. Sending the bottle dimensions with your order helps flag a size that will not sit flat.
+
+### Should a beverage brand print the MRP directly into its labels?
+
+A beverage brand whose price or batch details change often should leave a clear box on the label and add MRP, batch and dates with an overprint or a small secondary sticker. The main label can then be ordered in larger quantities, the variable part in shorter runs, and you avoid overstickering thousands of out-of-date labels.

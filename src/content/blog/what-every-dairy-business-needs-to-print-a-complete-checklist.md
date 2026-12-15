@@ -83,3 +83,17 @@ Dairies that supply hotels, cafés and retailers need a different kit:
 Start with the items that hold legal information: jar, pack and pouch labels. Then cover the shop and delivery round, then the B2B kit. Order items that share a material together to reach quantity breaks sooner. Bulk discounts are shown on each product page, and every file is checked by a person before printing.
 
 Browse [stickers and labels](/products?category=stickers-labels) to get started, or send a full product list through [/quote](/quote) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### Which label works on paneer and curd packs kept in the fridge?
+
+Paneer, curd and other chilled dairy packs need water-resistant label stock with an adhesive rated for chilled use, because packs sweat when taken out of the cold and get wiped with damp cloths. A label that lifts takes the mandatory details with it. Test a label on your actual container after a night in the cold room before ordering.
+
+### Do ghee jars need a tamper seal?
+
+A ghee jar benefits from a void tamper-proof label over the lid, which shows customers the jar has not been opened. The jar label itself should resist oil, and ghee jars often carry the most information on the least forgiving surface, so plan that label first. Keep clear space for date and batch details added at packing.
+
+### What should a dairy print for a doorstep milk delivery round?
+
+A doorstep milk delivery round usually runs on subscription cards, monthly bills, simple A4 route sheets for delivery staff, door hangers for announcements, leaflets for new apartment blocks and welcome cards in the first delivery. These are cheap, high-volume items. They keep regular customers informed about new products, holiday schedules and price changes without a phone call to every house.

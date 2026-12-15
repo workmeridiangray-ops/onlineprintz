@@ -76,3 +76,17 @@ Use the same brand colours, fonts and tone across tags, cards and labels. If you
 ## Next steps
 
 For the full set of labels, pouches and boxes a pet brand uses, see [what every pet product business needs to print](/blog/what-every-pet-product-business-needs-to-print-a-complete-checklist). If you supply multiple stores or clinics, our [business page](/business) explains repeat orders and bulk discounts at the quantity breaks shown on each product.
+
+## Frequently asked questions
+
+### What printed material should a pet food brand leave at a vet clinic?
+
+A pet food brand should leave calm, helpful print at a vet clinic, such as a small counter card explaining one product, take-home leaflets on topics like switching foods or tick season, and labelled sample packs. Keep branding modest, and have any health-related wording checked by an advisor, as an advert that looks like medical advice can backfire.
+
+### What should go inside a D2C pet food parcel?
+
+A D2C pet food parcel works best with one feeding guide card showing portions by weight, one thank-you card with a reorder code, and a sticker sealing the inner bag so it feels fresh. Owners keep a useful feeding card, while a stack of flyers usually gets thrown away.
+
+### Are door hangers a good idea for a dog walking or grooming service?
+
+Door hangers suit local pet services such as dog walking, home grooming or pet food delivery in a specific housing society, because they reach residents where they live. Always get the society's permission first. Use them only where you know pets live, since mass drops to every flat mostly reach people without pets.

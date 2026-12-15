@@ -75,3 +75,17 @@ Gold foil on a dark green or maroon label is common in this category and looks p
 ## Next steps
 
 If you sell abroad, our [India vs EU guide to ayurvedic and herbal labelling](/blog/ayurvedic-and-herbal-packaging-and-labelling-rules-india-vs-eu-compared) covers the differences. For mixed label orders across a full range, [request a quote](/quote).
+
+## Frequently asked questions
+
+### What label works on a bottle of ayurvedic hair oil or thailam?
+
+A film label with an oil-resistant varnish or laminate works best on ayurvedic hair oils and thailams, because paper wicks oil and turns translucent in patches. Start the label a little below the bottle's shoulder so drips pass over a smooth surface rather than catching on the edge. Test one filled bottle on a bathroom shelf for a week before ordering in bulk.
+
+### Is my herbal product labelled as a food, a cosmetic or an ayurvedic medicine in India?
+
+An ayurvedic or herbal product in India may be regulated as a traditional medicine, as a food such as a herbal tea or supplement, or as a cosmetic such as a herbal face wash, and each route has its own licensing and labelling rules. A regulatory consultant who works with ayurvedic manufacturers should confirm your category, since the printer does not decide it.
+
+### How can I fit dosage and Sanskrit ingredient names on a small ayurvedic bottle?
+
+Small ayurvedic bottles fit more readable text when you use split front and back labels, a wrap-around label with a small overlap, or move dosage and directions to a carton or folded leaflet where the rules allow. For roll-ons, keep the bottle label to essentials and put most of the information on the outer carton. Always check text size on the smallest bottle in the range.

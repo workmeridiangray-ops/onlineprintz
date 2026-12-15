@@ -96,3 +96,17 @@ These rules change, so confirm your label content with FSSAI guidance or a food 
 ## Where to start
 
 Our [shop by industry](/products?category=shop-by-industry) section groups useful items together, and every product shows instant prices with bulk discounts at each quantity break. For custom box sizes or a full opening kit in one go, send a [quote request](/quote) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### What does a new bakery need to print before opening day?
+
+A new bakery or café needs its menu, cake and pastry boxes, printed cups, paper bags and labels for any packaged food in place before opening, because it cannot trade properly without them. Loyalty cards, box seals, tent cards and tray liners can follow in the first month. Measure your products before ordering boxes.
+
+### Do the cookies and rusks I pack in my bakery need an FSSAI label?
+
+Packaged cookies, rusks, granola and cake jars sold by a bakery in India need labels under the FSSAI Labelling and Display Regulations, 2020, covering items such as the FSSAI logo and licence number, ingredients, nutrition information, veg symbol, allergens, net quantity, date marking and batch. Confirm your label content with FSSAI guidance or a food compliance advisor.
+
+### How can a café avoid reprinting its menu every time a special changes?
+
+A café can avoid frequent menu reprints by keeping core items and prices on a menu board it reprints rarely and putting changing specials, new flavours and combo offers on tent cards that are cheap to replace. Using one design system across everything means a reprinted card never looks out of place next to older items.

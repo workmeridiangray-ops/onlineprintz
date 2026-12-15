@@ -64,3 +64,17 @@ FSSAI has set 1 July each year as the date from which new labelling changes take
 ## Getting it right on the next order
 
 Pick the one mistake that cost you most last season and fix that first. Then order labels and pouches online with instant prices and bulk discounts at the quantity breaks shown, or send gift box sizes and quantities through [/quote](/quote). Every file is checked by a person before printing, and box orders come with a digital proof or dieline to sign off.
+
+## Frequently asked questions
+
+### Why do labels peel off kraft spice pouches?
+
+Labels peel off kraft spice pouches because the fibrous, uneven surface lets a thin paper label with standard adhesive grip only the high points, so the corners lift, especially in humid months. Use a stronger adhesive, press it down firmly and test on filled pouches in a warm room for several days. Printing directly on the pouch avoids the problem for steady ranges.
+
+### Which labels work best on cashew and almond packs?
+
+Cashew, almond and walnut packs need a coated or film label, because natural nut oils can leave dark patches on plain paper labels. The same applies to pouches handled by oily fingers at the packing table. Dry fruit labels made for food packs are designed for exactly this.
+
+### When should I order Diwali dry fruit gift boxes?
+
+Dry fruit gift boxes for Diwali should have artwork planned by August and quantities confirmed by mid-September, because festive boxes are one of the busiest jobs of the year for printers and box makers. Fill a prototype with the real product before approving the dieline, since different nuts take different space in each compartment.

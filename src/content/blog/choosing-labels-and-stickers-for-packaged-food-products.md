@@ -84,3 +84,17 @@ Keep the veg or non-veg symbol, the net quantity and the product name where they
 ## Next steps
 
 Our [labels and stickers range](/products?category=stickers-labels) shows instant prices and quantity breaks for each format. If you need several flavours, sizes or a roll format for a labelling machine, send a [quote request](/quote) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### What kind of label works on a plastic food tub that goes in the fridge?
+
+A film label such as BOPP or vinyl usually works better than paper on a plastic food tub, because paper can crease when the tub flexes. If the pack goes into a fridge or is handled with oily fingers, ask for an oil- and water-resistant film option and test it on the real container before a full run.
+
+### How should a small food brand handle batch numbers and packing dates on labels?
+
+A small food brand can handle changing batch numbers and packing dates by leaving a blank box on the label for a date stamp or inkjet coder, printing a small separate batch sticker, or printing short runs per batch. Whichever you choose, mention it when ordering so the label finish takes your stamp or coder ink.
+
+### When should a snack brand switch from labels to fully printed pouches?
+
+A snack brand often moves from labels to fully printed stand-up pouches once a product settles and sells steadily, because a printed pouch looks cleaner and saves labelling time. Labels still make sense for several flavours in the same container, small test runs and limited editions, and many brands use both side by side.

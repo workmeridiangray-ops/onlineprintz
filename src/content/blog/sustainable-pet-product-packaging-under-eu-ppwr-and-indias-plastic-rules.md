@@ -78,3 +78,17 @@ Pet owners respond strongly to green messaging, which makes it tempting to print
 ## Next steps
 
 Start with the accessories, where swaps are quickest. Send your new header cards, tags and boxes through [/quote](/quote) for India, or through [/international](/international) for delivery in Europe with shipping included in the quote.
+
+## Frequently asked questions
+
+### How can a pet toy brand replace plastic clamshell packaging?
+
+A pet toy brand can usually replace a plastic clamshell with a printed header card with a die-cut window or a simple card band around the toy. Pet owners can then touch and squeeze the toy, which they like to do. Test each swap in a real shop for a few weeks, since card has to stay intact through busy handling.
+
+### Can dog treats be packed in paper instead of a plastic pouch?
+
+Dog treats and chews usually need a barrier pouch to stay dry and safe, so swapping to paper without proper shelf-life testing risks spoiled product. You can still cut plastic by dropping an outer carton, sizing the pouch to the fill, and using one pouch design with a label per flavour. Ask your supplier whether a single-material pouch suits your product.
+
+### Does a pet brand in India count as a brand owner under the plastic rules?
+
+A pet brand selling under its own name in India is likely to be a brand owner under the Plastic Waste Management Rules, whether it manufactures or has products made for it, so EPR registration on the CPCB portal applies. Moving from clamshells to card can change the plastic you report, so tell your EPR consultant before switching.

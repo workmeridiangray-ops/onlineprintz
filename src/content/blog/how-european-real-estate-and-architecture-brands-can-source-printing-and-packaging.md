@@ -80,3 +80,17 @@ That split keeps the savings where volumes are predictable and keeps your deadli
 ## Next step
 
 Send your item list, sizes, quantities and target delivery date through [our international page](/international). We reply within one working day with a quote that includes shipping.
+
+## Frequently asked questions
+
+### Which property marketing print can a European developer order from India?
+
+A European developer can usually order planned, repeat print from India, such as development brochures, floor plan inserts, key handover boxes, branded keychains, welcome folders and annual stationery. Planning drawings, competition boards, price list updates and anything needed within about two weeks are better printed near the office, because freight and customs add weeks.
+
+### Are A1 and A0 architecture boards the same size in India and Europe?
+
+A1 and A0 boards are the same size in India and Europe, because both use ISO 216 paper sizes, and paper weight in GSM also means the same in both. Large flat boards are awkward to ship internationally, so posters and drawings that can be rolled usually travel better. Ask for a physical proof before a large run.
+
+### Can a brochure printed in India carry the FSC logo?
+
+A brochure printed in India can carry an FSC or PEFC logo only when it is produced through a certified supply chain, because using those logos requires chain of custody certification. Raise this at quote stage rather than after the artwork is final. Specify paper weight in GSM and send full-resolution, print-ready PDFs for the best result.

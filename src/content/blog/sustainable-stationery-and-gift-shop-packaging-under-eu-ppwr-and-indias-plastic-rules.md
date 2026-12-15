@@ -65,3 +65,17 @@ Use "plastic-free" only when it is true of the whole pack, and FSC or PEFC logos
 ## Next steps
 
 Compare the labelling requirements in [stationery and gift shop packaging and labelling rules for India and the EU](/blog/stationery-and-gift-shop-packaging-and-labelling-rules-india-vs-eu-compared). Exporters can request a quote with shipping included through our [international page](/international).
+
+## Frequently asked questions
+
+### What can I use instead of cello sleeves on greeting cards and shrink film on notebooks?
+
+Greeting cards can go in a paper band or a paper envelope sealed with a sticker instead of a cello sleeve, and notebooks can use a printed paper belly band instead of shrink film. A belly band also gives you an extra branding panel and space for barcode and maker details. Check that cards do not scuff on display racks.
+
+### Does a stationery brand need plastic EPR registration if its products are paper?
+
+A stationery brand can still fall under India's Extended Producer Responsibility for plastic packaging if it sells shrink-wrapped notebooks or cello-sleeved cards to retailers, because that plastic packaging counts even though the product is paper. Moving to paper packaging reduces what you have to account for. Confirm your obligations with a compliance advisor.
+
+### Is glitter or metallic gift wrap a problem for recycling?
+
+Glitter, heavy foil and plastic-coated gift wraps look festive but complicate recycling. Plain printed wrapping paper in your own pattern gives the same gift-shop feel, and if you want shine, a foil sticker or a single foil logo on the bag adds it without a fully metallic sheet.

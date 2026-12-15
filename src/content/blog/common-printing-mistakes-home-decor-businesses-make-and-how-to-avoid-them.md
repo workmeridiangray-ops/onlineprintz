@@ -75,3 +75,17 @@ Décor ranges change every season. Brands print a thick catalogue, then disconti
 ## Where to start
 
 Pick the mistake causing the most returns or complaints, usually colour or breakage, and fix that first. Then send your list of tags, inserts and boxes through [/quote](/quote). We send a digital proof and dieline for every box and bag before printing.
+
+## Frequently asked questions
+
+### Why do the colours in my printed catalogue not match my cushion covers?
+
+Printed catalogue colours drift from cushion covers because screens show colour in RGB while printers use CMYK inks, and rich blues, emerald greens and bright oranges shift the most. Supply artwork in CMYK or check the converted proof carefully, compare a small test run with the real fabric in daylight, and add an honest note that colours may vary slightly.
+
+### What care details should go on home décor tags and inserts?
+
+Home décor tags and inserts should carry short, specific care details for each product, such as wash method and iron setting for cushion covers, whether a wooden tray is dishwasher safe, whether a ceramic planter is waterproof, and whether a candle holder is heat-safe. Add material and origin too, printed on a thick board tag with a reinforced hole.
+
+### How should I pack ceramic and glass décor for courier delivery?
+
+Ceramic and glass décor should travel in a box that fits closely, with board inserts or dividers holding the piece still, inside a stronger outer box such as a corrugated mailer. Mark the outside with fragile or this-way-up labels, and send a packed item to yourself or a friend in another city before switching your whole range.

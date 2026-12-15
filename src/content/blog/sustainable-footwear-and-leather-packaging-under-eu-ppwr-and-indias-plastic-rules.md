@@ -69,3 +69,18 @@ Keep a clear, uncluttered panel on the box end for size, colour and these detail
 ## How to move forward
 
 We print what your approved artwork shows, check every file by hand and supply a digital proof and dieline for boxes, so you can size them to the product. For the regulation side, read our guide to [footwear and leather labelling rules in India and the EU](/blog/footwear-and-leather-packaging-and-labelling-rules-india-vs-eu-compared). Exporters can request a quote with shipping included through our [international page](/international).
+
+
+## Frequently asked questions
+
+### Can a shoebox double as the shipping box for online shoe orders?
+
+A shoebox can double as the shipping box for online orders if it is designed to survive a courier journey, with sturdier board or corrugated construction, a closure that stays shut and space for a shipping label that does not cover your branding. A full-print corrugated mailer can work for sandals, sneakers and flat shoes, removing the outer carton, tape, filler and much of the empty space.
+
+### What can replace plastic toe shapers and poly bags in shoe packaging?
+
+Crumpled paper or a folded card insert holds the shape of most casual shoes in place of a plastic toe shaper, and a paper sleeve or printed wrapping sheet can replace the poly bag around each shoe for many styles. Paper hang tags on cotton string can replace plastic ones. Test every change on a real shipment, especially for export, since leather can suffer from moisture.
+
+### How should leather wallets and belts be packed for sale in the EU?
+
+Leather wallets and belts sold in the EU should travel in packaging sized closely to them, because the EU Packaging and Packaging Waste Regulation aims to minimise empty space, weight and volume. A tightly fitted box with a printed card insert, or a kraft mailer envelope for belts and card holders, keeps a premium feel without excess. Confirm current requirements with your compliance advisor.

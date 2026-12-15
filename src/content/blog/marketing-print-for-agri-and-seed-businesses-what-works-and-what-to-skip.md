@@ -76,3 +76,17 @@ For packaging and labelling rules side by side for India and the EU, see our [ag
 ## Next steps
 
 Map your sowing windows by region, set a print deadline three to four weeks before each, and decide which languages each region needs. Then send your list through [/quote](/quote) so your print arrives before the season starts.
+
+## Frequently asked questions
+
+### When should a seed company get its leaflets to dealers before kharif sowing?
+
+Seed company leaflets should be with dealers before the monsoon arrives for kharif crops, and before the post-monsoon sowing window for rabi crops. Work backwards from each region's sowing window and allow time for translation, review, printing and distribution to villages. A practical rule is to set a print deadline three to four weeks before each window.
+
+### Should seed variety leaflets for farmers be printed in English or regional languages?
+
+Seed variety leaflets for farmers should be printed in the regional language of each area, because an English leaflet may be read by the dealer but rarely by the farmer. Keep the same layout across versions so each one is only a text change. Use photos of the crop and the pack, simple sowing tables or icons, and a large helpline number.
+
+### What kind of signs hold up at crop demonstration plots?
+
+Laminated or vinyl boards cope best at demonstration plots, because paper posters in open fields do not survive sun and rain. A weatherproof board naming the variety and sowing date, plus handouts for visitors, covers most field days. Practical giveaways such as branded keychains or badges are kept far longer than another leaflet.

@@ -67,3 +67,17 @@ On a [roll-on bottle label](/products/roll-on-bottle-labels), space is tight. Ma
 - Combine items into one international shipment to make freight go further.
 
 Brands in India can order online with instant prices and a GST invoice when they add a GSTIN. For a custom box with several finishes, [request a quote](/quote). European brands can send their list through [international orders](/international) for a quote with shipping included, usually within one working day.
+
+## Frequently asked questions
+
+### Why does a perfume box cost more than the perfume label?
+
+A perfume box costs more than the label because buyers expect foil, embossing and a satisfying lift-off lid, and each added finish brings its own setup and handling, on top of board, inserts and construction. Finishes are the biggest cost lever, so use them where they earn their keep rather than across every surface.
+
+### Should a European perfume house print limited-edition boxes in India?
+
+A European perfume house usually does better printing limited-edition boxes locally, because small batches designed late and needed by a fixed date leave little room for shipping or extra proof rounds. India suits core scent boxes, labels and tester cards ordered in larger, less frequent runs, where lower setup costs and a wide choice of finishes add up.
+
+### What label details does a perfume sold in the EU need?
+
+A perfume sold in the EU is a cosmetic under Regulation (EC) No 1223/2009, so its label shows the EU responsible person's name and address, nominal content, a durability date or period-after-opening symbol, precautions, batch number and INCI ingredients list. On tiny roll-ons, many brands keep the full text on the box. Confirm requirements with a compliance advisor.

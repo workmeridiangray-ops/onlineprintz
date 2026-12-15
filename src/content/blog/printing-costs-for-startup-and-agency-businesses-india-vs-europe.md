@@ -70,3 +70,17 @@ Rules change, so confirm customs and VAT treatment with your customs broker or a
 ## Next steps
 
 Startups in India can order online for delivery across the country. For welcome kits, client packaging or anything shipping to Europe, see our [business page](/business) or send a brief through our international page. Quote replies come within one working day, and every file is checked by a person before printing.
+
+## Frequently asked questions
+
+### Why do startups spend so much on small print orders?
+
+Startups overspend on print because dozens of small, rushed orders each carry fixed work such as file checks, press setup, proofing and packing, which makes up most of the price on a short run. Planning print by quarter rather than by request spreads that setup over more pieces. Agencies get the same benefit by grouping client jobs that share a format.
+
+### Is it worth ordering employee welcome kits from India for a European startup?
+
+Employee welcome kits from India can save a European startup money when ordered once for the year, because rigid boxes, stickers, badges and keychains benefit from lower labour and setup costs. The saving only holds if someone forecasts hiring, stores the stock and accepts a fixed design for twelve months. With uncertain headcount plans, small local batches may still be better.
+
+### Who acts as importer when an agency orders client print from India?
+
+When an agency orders client print from India, the agency and the client should agree with their customs broker who acts as importer before the goods ship. Since 1 July 2026 the EU has removed the customs-duty exemption for low-value consignments, so even small parcels carry duty. The UK has its own customs and VAT, so confirm treatment with your broker or accountant.

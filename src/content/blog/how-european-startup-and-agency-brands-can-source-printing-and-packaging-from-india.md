@@ -75,3 +75,17 @@ India is ahead of most of Europe by several hours, which can work in your favour
 ## Get started
 
 Send your list of items and quantities through [our international page](/international). We reply within one working day with a quote that includes shipping to your office.
+
+## Frequently asked questions
+
+### Is it worth a European startup ordering laptop stickers and swag from India?
+
+A European startup gets good value ordering laptop stickers, badges and onboarding kits from India when it batches them, for example six months of swag in one shipment to the main office. Ordering one sticker sheet at a time across that distance does not make sense, because shipping, customs paperwork and lead time outweigh the saving.
+
+### How should a design agency manage client approvals when printing in India?
+
+A design agency should share the printer's digital proof or dieline with the client and get written approval before confirming any order. Name every file with client, item and version so jobs never cross over, and agree colour expectations up front. Only the client can confirm their copy, prices and legal text.
+
+### Do small sticker parcels from India to the EU still pay customs charges?
+
+Small sticker parcels from India to the EU now carry customs charges, because the EU removed the duty exemption for low-value consignments from 1 July 2026 and import VAT applies regardless of value. Many small parcels mean more paperwork than one consolidated shipment. A customs broker can confirm how printed matter and stickers are classified.

@@ -76,3 +76,17 @@ Keep the winners and reprint them at a better quantity break. Drop the rest with
 ## Where to go from here
 
 If you're setting up from scratch, our [complete bakery and café print checklist](/blog/what-every-bakery-and-cafe-business-needs-to-print-a-complete-checklist) covers every item area by area. For chains, cloud kitchens or franchise groups that order for several outlets, our [business page](/business) explains how bulk and repeat orders work.
+
+## Frequently asked questions
+
+### What is the best marketing print for a small bakery on a tight budget?
+
+The best marketing print for a small bakery is its own packaging, such as printed cups, cake boxes with a phone number for custom orders and a logo seal sticker. These go home with customers and get photographed at birthdays. In a small run, a plain box with a good logo sticker often beats a fully printed box.
+
+### Do table tent cards actually sell more in a café?
+
+Table tent cards work well in a café because a seated customer with a coffee has a few minutes to read. Feature one new item per card rather than five, so the message lands. To check whether they sell more, try two versions, one with a photo and one with text only, and see which brings orders.
+
+### Are door-to-door flyers worth it for a café or bakery?
+
+Door-to-door flyer drops rarely pay off for a café or bakery, because they reach people who are not in the mood for cake and have never tasted your bakes. Flyers work better handed to existing customers who might pass one to a neighbour. Gift vouchers and loyalty cards usually bring in new and repeat customers more reliably.

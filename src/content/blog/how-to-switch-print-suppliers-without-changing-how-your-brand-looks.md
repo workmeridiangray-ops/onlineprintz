@@ -77,3 +77,17 @@ A few practical points reduce risk:
 ## Talk to us about a switch
 
 Send your spec sheets and master samples, or just a list of items and quantities. Indian buyers can request a quote at [/quote](/quote). Overseas buyers can use [/international](/international) for a quote with shipping included. We reply within one working day.
+
+## Frequently asked questions
+
+### What should I give a new printer so my boxes look exactly the same as before?
+
+A new printer needs a written print spec for each item, covering finished size, board or paper type and GSM, Pantone references, finish, construction and, for labels, adhesive, core size and wind direction. Add a physical master sample from a good recent run, marked where colour must match. Without these, a new supplier fills the gaps with its own defaults and the look drifts.
+
+### How do I stop my brand red looking orange with a new print supplier?
+
+Brand colours stay consistent with a new supplier when you specify Pantone references rather than only CMYK values, and name the material alongside the colour, because the same ink looks different on white board, kraft and uncoated paper. For anything brand-critical, approve colour on a physical proof or sample, not only on screen.
+
+### Should I move all my packaging to a new printer at once?
+
+Moving all your packaging to a new printer at once is risky, so start with a parallel order of one or two items in a modest quantity. Compare size, colour, finish and stiffness against your master samples, and test labels on your packing line. Keep a few weeks of stock from the old supplier until the new one has delivered a matching run.

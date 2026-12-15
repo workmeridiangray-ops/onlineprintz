@@ -68,3 +68,17 @@ Our [hotel packaging and labelling rules guide](/blog/hotel-packaging-and-labell
 ## Next steps
 
 Print one sample of each bathroom item and leave it in a guest bathroom for a week before ordering in volume. Then send your full list of rooms, items and quantities through [/business](/business) or [/quote](/quote).
+
+## Frequently asked questions
+
+### What label material survives shower steam on hotel amenity bottles?
+
+A vinyl or film label with a protective lamination survives shower steam on hotel amenity bottles far better than paper, which wrinkles after a few hot showers. Use a permanent adhesive that grips once the bottle is wet. For refillable wall dispensers cleaned often with bathroom cleaners, durable vinyl handles the wear well.
+
+### How thick should hotel key card sleeves be?
+
+Hotel key card sleeves work best on thick board, often 300 GSM or more, so they stay flat and crisp in a wallet or pocket from check-in to check-out. Thinner stock bends and looks tired quickly. Match the sleeve's finish to the door hangers and other room print so the brand feels consistent.
+
+### Can an eco resort print the FSC logo on its hotel packaging?
+
+An eco resort can print the FSC or PEFC logo only when the paper comes through a certified supply chain, so check this with your printer before adding the logo to artwork. Kraft board, recycled-look papers, minimal ink and string ties are other honest ways to signal an eco approach. Keep that look consistent across every printed item.

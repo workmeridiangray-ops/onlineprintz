@@ -80,3 +80,17 @@ Build time for proofs into your plan. The Netherlands is several hours behind In
 ## Get your quote
 
 Tell us the products, sizes, quantities and delivery city on our [international order page](/international). For more on the overall process, see our guide to [shipping and delivery](/shipping-policy), or browse [B2B bulk products](/products?category=b2b-bulk) suited to repeat orders.
+
+## Frequently asked questions
+
+### Do I pay Dutch import VAT on packaging ordered from India?
+
+Dutch import VAT is charged on packaging imported from India regardless of value, along with customs duty based on the TARIC tariff for each item's HS code. A business registered for VAT in the Netherlands can normally reclaim the import VAT through its VAT return. Confirm the details for your goods with your customs broker or accountant.
+
+### Who handles customs clearance for a print order shipped from Kolkata to the Netherlands?
+
+Customs clearance for a print order shipped from Kolkata to the Netherlands is handled by the courier or your own customs broker, not by Online Printz. The importer pays duty and import VAT. Online Printz provides a quote with shipping included, checks every file, sends proofs, packs and dispatches the order, and issues an invoice.
+
+### Do product labels sold in Dutch shops need to be in Dutch?
+
+Food labels sold in the Netherlands need mandatory information in a language easily understood there, which usually means Dutch under Regulation (EU) No 1169/2011. If the same product also sells in Belgium, consider a Dutch and French label. Rules change, so check current requirements with your compliance advisor before approving artwork.

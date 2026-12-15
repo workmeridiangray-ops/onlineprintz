@@ -40,3 +40,17 @@ Inserts, windows, handles and ribbons add material and assembly. Plan them only 
 - Send your logo and brand colours if you don't have a dieline yet. We share the dieline and a digital proof before printing.
 
 Browse [boxes and packaging](/products?category=boxes-packaging) to see live prices, or [request a quote](/quote) for custom sizes and large runs.
+
+## Frequently asked questions
+
+### Why do 100 custom boxes cost so much more per box than 1,000?
+
+Custom boxes cost more per box in small runs because every print job has a fixed setup cost for file preparation, machine make-ready, die-cutting setup and checking. Spread over a few boxes that setup is a large share of each one, but over a large run it almost disappears. Product pages show the price at each quantity break, so you can see where the unit cost drops.
+
+### Can changing my box size make it cheaper to print?
+
+Changing the size of a custom box can lower its price, because bigger boxes use more board and fit fewer pieces on each printed sheet. Taking a few millimetres off one dimension can sometimes fit more boxes per sheet. If your product allows it, ask for the sheet layout to be checked in a quote request.
+
+### Which box finishes add the most to the cost of packaging?
+
+Every finish on a custom box, such as lamination, foil stamping, spot UV or embossing, adds a production step, so stacking several pushes the price up. Choose one finish that carries your brand rather than combining many. Inserts, windows, handles and ribbons also add material and assembly, so plan them only where they protect the product or improve the unboxing.

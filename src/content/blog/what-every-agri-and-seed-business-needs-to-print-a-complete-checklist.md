@@ -89,3 +89,17 @@ Print each piece in the language of the region where it will be used, and lean o
 - Add your GSTIN at checkout for a GST invoice to support input tax credit.
 
 Every file is checked by a person before printing, and boxes and bags get a digital proof and dieline. Browse [B2B and bulk printing](/products?category=b2b-bulk) or [request a quote](/quote) for seasonal pack runs.
+
+## Frequently asked questions
+
+### What label material suits seed packs stored in damp godowns?
+
+Seed packs stored in damp godowns or used in nurseries suit weatherproof labels such as premium waterproof vinyl, which hold up to moisture and handling. Test labels and pouches in the conditions they will face, such as humid storage and dusty transport, and keep lot numbers and dates on separate stickers so the main pack does not need reprinting.
+
+### Should seed company leaflets be printed in regional languages?
+
+Seed and agri-input leaflets work best printed in the language of the region where they will be used, with pictures carrying the instructions, because a single national leaflet in one language rarely works. Keep a master layout and swap only the text layer for each language, which keeps reprint costs down.
+
+### When should an agri business order print for the kharif and rabi seasons?
+
+An agri business should order print well ahead of both the kharif and rabi peaks, because processing and packing cannot wait for late labels. Packs, variety labels and instruction leaflets come first, before processing starts, while dealer posters, danglers and price lists should be ready before each sowing season.

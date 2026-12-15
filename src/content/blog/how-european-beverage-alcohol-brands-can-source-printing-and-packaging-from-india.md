@@ -58,3 +58,17 @@ Note that the EU has removed the €150 customs-duty exemption for low-value con
 Pick one taproom or bar item and one gift item for the coming season. Send dimensions, quantities, delivery address and target date through our international quote form, and you will hear back within one working day. Once the first order has arrived and you know your landed cost, add bottle labels to the plan.
 
 Look at our [collapsible rigid boxes](/products/custom-collapsible-rigid-box), [glass bottle labels](/products/glass-bottle-labels) and [disposable coasters](/products/disposable-coasters). For non-alcoholic ranges, see our guide for [European beverage brands sourcing from India](/blog/how-european-beverage-brands-can-source-printing-and-packaging-from-india). Then [request an international quote](/international).
+
+## Frequently asked questions
+
+### What should a European brewery or distillery order first from an Indian printer?
+
+A European brewery, winery or distillery is usually safest starting with taproom and bar print such as coasters, tent cards, menus and posters, then spirits gift boxes, neck tags and gift bags. These are planned ahead and not tied to a single batch. Bottle labels can follow once samples have been tested on your own bottling line.
+
+### How should I test beer or wine labels from a new supplier?
+
+Test beer, wine and spirits labels from a new supplier by applying samples, on the stock and adhesive you intend to use, to your own bottles, then putting them through what your product faces, such as a fridge for beer, an ice bucket for white wine or a damp cellar for reds. Also confirm roll direction and core size if you use an automated labeller.
+
+### Does Online Printz write the alcohol labelling text for EU markets?
+
+Online Printz does not write alcohol labelling text, because EU requirements differ between beer, wine and spirits and between member states, and some countries use tax stamps or excise marks. The text, symbols and declarations come from you and your advisor, and we print what your approved artwork shows, with clear space left for anything added locally.

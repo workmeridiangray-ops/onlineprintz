@@ -76,3 +76,18 @@ Keep that last reserve. Electronics launches nearly always find a small wording 
 - GST invoice details added at checkout for input tax credit
 
 Browse [boxes and packaging](/products?category=boxes-packaging) for retail boxes, or send the full launch list through [/quote](/quote).
+
+
+## Frequently asked questions
+
+### When should an electronics brand print its retail boxes for a new model?
+
+An electronics brand should print retail boxes and rating labels only after the model number, ratings and any registration details are final. Quick start guides, warranty text and retail danglers can be prepared in parallel and released once those details land. Approve a box proof and check a printed sample with the product physically inside before placing the main order.
+
+### Which labels show whether a gadget was opened before it was returned?
+
+Void tamper-proof labels across the box flap show whether a unit was opened before sale, because they leave a visible pattern if peeled, which helps when handling returns. Warranty void if removed stickers over screws discourage tampering inside the device. Rating and serial labels on the casing need a high-adhesive label that grips textured plastic through warm operating temperatures.
+
+### How do I avoid over-ordering boxes for earbuds sold in several colours?
+
+Earbuds or a power bank sold in several colours can share one box design, with a colour sticker on the end panel, which keeps box quantities high and lets you shift stock between colours as demand shows itself. For a new product, order boxes for the first production batch plus a small damage margin. Shared items such as quick start guides and seal labels can go in larger runs.

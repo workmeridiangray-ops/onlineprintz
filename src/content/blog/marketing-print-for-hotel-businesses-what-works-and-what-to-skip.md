@@ -67,3 +67,17 @@ The last impression decides whether a guest reviews you well and comes back.
 Guests notice when the key sleeve, the menu and the welcome letter all use slightly different colours and fonts. Set one template for colours, logo placement and fonts, and use it for every printed piece. When you reorder, ask for the same specifications so the colours stay steady.
 
 Our [hotel print checklist](/blog/what-every-hotel-business-needs-to-print-a-complete-checklist) lists every item a property typically needs, department by department. For hotel groups and properties ordering regularly, the [business page](/business) explains bulk and repeat orders, and most items can be priced online with instant prices for delivery in India.
+
+## Frequently asked questions
+
+### What can a hotel print on its key card sleeves?
+
+A hotel key card sleeve can carry the room number, Wi-Fi details and one offer, such as breakfast timings or a spa discount. Every guest receives one and carries it for the whole stay, so it is prime space for promoting something sold inside the property. Avoid wasting it on a generic welcome message.
+
+### Should a hotel still print a room directory for every room?
+
+A thick printed room directory is often not worth it, because it goes out of date as soon as a restaurant timing changes and many guests never open it. A short card with the essentials and a QR code to a web page you can update is usually better. Keep prices off long-lived printed items.
+
+### How can printed gift vouchers bring new guests to a hotel?
+
+Printed gift vouchers bring new guests because a current guest buys one for a friend or client who has never stayed with you, reaching people advertising struggles to reach. Offer vouchers for dinners, spa sessions or staycations at the front desk and spa. Print them on good board with clear terms on the back.

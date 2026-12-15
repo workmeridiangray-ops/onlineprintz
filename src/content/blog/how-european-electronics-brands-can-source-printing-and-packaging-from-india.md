@@ -69,3 +69,17 @@ Allow time for proof rounds across time zones, production and transit, and plan 
 ## Send a brief
 
 Share your box dimensions, insert layout, manual page count, label list and quantities through our [international page](/international). We reply to quote requests within one working day.
+
+## Frequently asked questions
+
+### Which parts of a gadget's packaging are worth printing in India for an EU brand?
+
+Dense, flat and stable parts of gadget packaging travel well from India, such as retail boxes at mid to large runs, inserts, manuals with frozen text, rating labels and tamper seals. Bulky shipping cartons are often cheaper to source near the assembly or packing site. Tell us the delivery address in your brief, as it changes the shipping in your quote.
+
+### What marks does an electronics box need for sale in the EU?
+
+Electrical goods sold in the EU carry CE marking and the WEEE crossed-out wheeled bin symbol. Consumer electronics also fall under the General Product Safety Regulation, which asks for manufacturer details, a type, batch or serial identifier and an EU-based responsible economic operator for non-EU makers. Confirm current requirements with your compliance advisor before artwork is final.
+
+### How do I avoid reprinting electronics manuals every time the firmware changes?
+
+Electronics manuals go out of date less often when safety and regulatory text sits in a separate leaflet from set-up steps, so one can change without the other. Point to an online manual through a QR code for anything that changes often. Print a version code on the back cover so your warehouse can tell old stock from new.

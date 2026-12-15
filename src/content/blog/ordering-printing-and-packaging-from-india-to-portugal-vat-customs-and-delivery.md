@@ -72,3 +72,18 @@ Put both options on one sheet: print price, shipping, customs duty, broker fees,
 ## Get a quote
 
 Send your sizes, quantities, materials and Portuguese delivery address through our [international page](/international). We reply within one working day with a quote that includes shipping.
+
+
+## Frequently asked questions
+
+### Do I pay import VAT on packaging ordered from India to Portugal?
+
+A business in Portugal pays import VAT on printing and packaging imported from India, because import VAT applies to goods imported into the EU regardless of value. Customs duty on business shipments is normally charged according to the TARIC tariff for the goods' HS code, and VAT-registered businesses can usually reclaim the import VAT. Confirm current requirements with your customs broker.
+
+### Do food labels printed in India for Portugal have to be in Portuguese?
+
+Food labels sold in Portugal must carry the mandatory EU information in a language easily understood where the food is sold, which for Portugal means Portuguese. The particulars include the name of the food, ingredients with allergens emphasised, net quantity, durability date, storage conditions, operator details and usually a nutrition declaration. Your compliance advisor confirms the wording, and we print your approved artwork.
+
+### How long should I allow for a print order from India to Portugal?
+
+A print order from India to Portugal takes the sum of its stages: quote, artwork and proof rounds, production, transit, customs clearance and final delivery, so write each stage down for every order. Quote requests get a reply within one working day, and because India is a few hours ahead, proofs often arrive at the start of your working day. Each proof round still adds a day.

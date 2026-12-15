@@ -72,3 +72,17 @@ If you sell your own products, check what information they need. In the EU, cons
 ## Get a quote
 
 Send your list of shop supplies and own-brand products through [our international page](/international), or order directly online for delivery in India.
+
+## Frequently asked questions
+
+### Should a European gift shop import its carry bags from India?
+
+A European gift shop usually saves little by importing carry bags from India, because they are bulky and freight takes a big share of the cost unless you order for several branches at once. Ribbon, gift tags and seal stickers are compact and ship cheaply, so they are better candidates for importing.
+
+### When should a gift shop order own-brand calendars printed in India?
+
+A gift shop should plan own-brand calendars from India backwards from the date they must be on the shelf, allowing for artwork, proofs, printing, freight and customs. Calendars lose most of their selling season if they arrive in December and are useless after January, so ordering months ahead is essential.
+
+### Which own-brand stationery is best printed in India?
+
+Own-brand stationery with good finishes in mid-sized runs is where India tends to be strongest, such as foiled notebook covers, illustrated calendars and boxed card sets. Very short runs of new designs that you are still testing often make more sense locally, until a design proves it sells.

@@ -69,3 +69,17 @@ Requirements are updated, so confirm what your bottle and box must show with a c
 ## Ready to plan?
 
 Send your bottle measurements and the layers in your packaging stack through a [quote request](/quote), and we'll reply within one working day with options for boxes, inserts and labels together.
+
+## Frequently asked questions
+
+### How early should packaging work start for a perfume or attar launch?
+
+Packaging work for a perfume or attar launch should start at least two to three months before you want stock in hand, because a box with a fitted insert needs exact bottle measurements, a dieline and a proof before anything is made. Labels settle faster, and a festive launch needs a few extra weeks on top.
+
+### Does each attar in a new range need its own printed box?
+
+Each attar in a new range does not need its own printed box. One shared brand box with a seal sticker or a small fragrance label on each bottle's box means one larger, cheaper run instead of several small ones, and you can move to individual boxes for your best-sellers later.
+
+### Where do the legal details go on tiny attar and roll-on bottles?
+
+On tiny attar and roll-on bottles, much of the required information usually sits on the carton rather than the bottle label. Prepacked goods in India generally carry Legal Metrology declarations, and cosmetics rules may also apply depending on classification, so confirm what the bottle and box must show with a compliance advisor before artwork is final.

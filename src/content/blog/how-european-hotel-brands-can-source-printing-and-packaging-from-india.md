@@ -84,3 +84,17 @@ The UK is outside the EU, so UK customs, UK VAT and UK rules apply to properties
 ## Start with a brief
 
 Send us your item list, sizes, quantities per property and delivery addresses through our [international enquiry page](/international). We reply within one working day with a quote that includes shipping, and every file is checked by a person before printing.
+
+## Frequently asked questions
+
+### Which hotel print items are worth ordering from India?
+
+Hotel print items that suit ordering from India are steady, repeatable stock such as key card sleeves, door hangers, amenity boxes, coasters, placemats, tray liners, letterheads and luggage tags. Daily or seasonal menus and event signage are usually better printed locally, because dates and names change. India tends to be cost-effective for mid-to-large, non-urgent runs.
+
+### Does splitting a hotel print order into small parcels avoid EU customs duty?
+
+Splitting a hotel print order into small parcels no longer avoids EU customs duty, because the EU removed its duty exemption for low-value consignments from 1 July 2026. Business importers normally pay duty according to the TARIC tariff for each HS code, plus import VAT that is usually reclaimable when VAT-registered. One consolidated shipment per country is simpler to clear.
+
+### Who is responsible for the label on branded hotel shampoo and soap?
+
+The label on branded hotel cosmetics such as soap, shampoo and body lotion is the responsibility of the hotel or its amenity manufacturer, not the printer. Under the EU Cosmetics Regulation the product needs an EU responsible person, CPNP notification and a label with details such as INCI ingredient names and a batch number. The printer prints the approved artwork and can leave space for these details.

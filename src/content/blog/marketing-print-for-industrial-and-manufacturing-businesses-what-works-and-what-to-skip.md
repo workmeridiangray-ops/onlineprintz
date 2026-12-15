@@ -75,3 +75,17 @@ Industrial marketing often mentions standards, test results and certifications. 
 ## Next steps
 
 For a fuller list of everything a plant needs, read [what every industrial and manufacturing business needs to print](/blog/what-every-industrial-and-manufacturing-business-needs-to-print-a-complete-checklist). For bulk and repeat orders across sites, see our [business ordering page](/business).
+
+## Frequently asked questions
+
+### What should a manufacturer take to an industrial trade fair?
+
+A manufacturer's trade fair kit usually works best with two roll-up standees, a tri-fold brochure as a compact company overview, datasheets for the products on display, plenty of business cards and a card or form with a QR code for capturing enquiries on the spot. Hand datasheets to qualified visitors only. Bulk giveaways for every passer-by rarely produce serious enquiries.
+
+### Should industrial product datasheets be printed in large runs?
+
+Industrial product datasheets are best printed in short runs, because specifications, certifications and contacts change often and a large run soon becomes outdated. Keep one double-sided page per product with a consistent layout so they read as a family. Print the general catalogue in larger quantities instead, with prices kept on a separate sheet.
+
+### Why put a service sticker on equipment after it is installed?
+
+A durable service sticker on installed equipment keeps your service number and website in front of the operators and maintenance teams who will order spares and recommend replacements. Choose high-adhesive industrial labels that cope with oil, dust and cleaning. Keep the service number large, because nobody reads small print on a machine that has stopped working.

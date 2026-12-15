@@ -70,3 +70,17 @@ We print what your approved artwork shows, and we can leave clear space on label
 ## Where to go from here
 
 List each layer on your best-selling SKU, mark which ones are print, and pick one to change on your next order. Order labels and cartons online for delivery in India, or send your formats through [/international](/international) if the packaging is for an EU launch, with shipping included in the quote.
+
+## Frequently asked questions
+
+### Is a shrink sleeve or a paper label better for recycling a juice bottle?
+
+A partial pressure-sensitive label usually uses less material than a full shrink sleeve, and leaves more of the juice bottle visible to recyclers. A plastic sleeve covering the whole bottle can make it harder to identify and process, and adds to your plastic count. Ask your recycler which label and adhesive combinations suit your bottle material.
+
+### Does a juice brand using a co-packer need EPR registration in India?
+
+A juice brand selling PET bottles under its own name in India should expect to be treated as a brand owner under the Plastic Waste Management Rules, even when a co-packer fills them. Brand owners register on the CPCB portal for Extended Producer Responsibility, and sleeves and shrink film usually count too. Have your EPR consultant review any format change.
+
+### Can I print plastic-free on my drinks label?
+
+A plastic-free claim on a drinks label can mislead if any layer, such as the cap or sleeve, is plastic. Describe what you have actually changed instead, for example label printed on paper or shipped in a box without plastic fill. The decision on claims stays with you and your advisors.

@@ -93,3 +93,17 @@ A printer prices a job partly on how much work the file needs. Tell us whether y
 ## Send it over
 
 Indian buyers can often skip the brief entirely: most products have instant prices online for delivery in India. For custom work, use the [quote request form](/quote). Overseas buyers can use our [international page](/international), where quotes include shipping. Either way, we reply within one working day.
+
+## Frequently asked questions
+
+### What information does a printer need to give me an accurate quote?
+
+A printer needs eight details for an accurate quote: what the item is, its finished size, the quantity, the material, the print colours, any finishes, the delivery destination and the date you need the goods in hand. Mention your artwork status too, because it affects how much work the file needs. Missing details lead to guesses or slow back-and-forth emails.
+
+### Should I give a printer the inside or outside size of a box?
+
+For a custom box, give the printer the internal length, width and depth, and say which dimension is the opening. Giving outside dimensions when the product needs the inside ones is a common gap in briefs. Say what goes in the box and how heavy it is, so the right board can be suggested.
+
+### Why should I ask for prices at more than one quantity?
+
+Asking for prices at two or three quantities shows how the price per piece falls as the run gets bigger, which helps you choose the right order size. It also makes it easier to compare suppliers on like-for-like jobs. If you are flexible on quantity, say so in the brief.

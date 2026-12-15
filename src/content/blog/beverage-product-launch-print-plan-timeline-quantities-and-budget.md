@@ -79,3 +79,17 @@ Keep the design consistent with the label so shoppers recognise the bottle in th
 ## Next steps
 
 Start with the label for your best-selling flavour and test it before you order the rest. For materials, read our guide to [beverage packaging materials and finishes](/blog/best-materials-and-finishes-for-beverage-packaging). When your flavour list and volumes are ready, send them through [/quote](/quote) for a combined price on labels, cases and launch print.
+
+## Frequently asked questions
+
+### How early should a new juice or soft drink brand finalise its bottle label?
+
+A new drinks brand should lock its label content about three months before the first dispatch, because the label is the one printed item that cannot change once bottles are filled. Measure the label panel on the actual bottle, then test sample labels on cold, wet bottles before ordering the main run. Cases, shelf material and sampling print can be built around the label afterwards.
+
+### How many labels should I order for a first beverage production run?
+
+Order labels for a first beverage run based on the bottles you will fill in that run, plus a margin for setup and spoilage. Each flavour needs its own label and its own count. Check the quantity breaks on each product page, and reorder for the next batch as soon as the first one sells through rather than waiting for the last roll.
+
+### How can a drinks brand with several flavours keep label setup costs down?
+
+A drinks brand keeps label setup costs down by using one bottle, one label size and one material across its flavours, changing only details such as the colour band and flavour name. That turns each new flavour into a short artwork change on a shared layout. Separate bottle shapes and label sizes for every flavour add setup and proofing work and make reorders harder.

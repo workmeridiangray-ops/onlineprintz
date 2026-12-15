@@ -74,3 +74,17 @@ Our [footwear and leather rules comparison](/blog/footwear-and-leather-packaging
 ## Comparing your own quotes
 
 Send the same brief to every supplier: box dimensions, board, finishes, quantity per style and delivery date. Browse [boxes and packaging](/products?category=boxes-packaging) for instant prices on Indian delivery, or send your specification through [our international page](/international) for a quote that includes shipping to Europe. We reply within one working day.
+
+## Frequently asked questions
+
+### Is it cheaper for a European footwear brand to print shoe boxes in India?
+
+Shoe boxes are where printing in India most often saves money for a European footwear brand, because they are bulky, labour-heavy and ordered in large numbers. The saving holds for large runs planned months ahead, once duty, import VAT, brokerage and stockholding are added. Small capsule batches and mid-season reorders often work out better locally.
+
+### How can a footwear brand cut the number of shoe box designs it prints?
+
+A footwear brand can cut the number of shoe box designs by using one box size for several styles and letting the end label carry the style, colour and size. Printing the lid in full colour with a plain base, combining care and returns details on one card, and ordering swing tags with the box run also bring the bill down.
+
+### What must shoe and leather goods packaging show for sale in the EU?
+
+Shoe and leather goods packaging for sale in the EU falls under the General Product Safety Regulation (EU) 2023/988, which asks for manufacturer details, a type, batch or serial identifier and, for non-EU manufacturers, an EU-based responsible economic operator. The packaging regulation applying from 12 August 2026 also pushes against oversized boxes. Confirm details with a compliance advisor.

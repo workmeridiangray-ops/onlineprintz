@@ -70,3 +70,17 @@ Picture a wooden toy brand in Europe with three steady sellers and a Christmas r
 ## Getting a fair comparison
 
 Send the same brief to every supplier: dimensions, board, finishes, quantities per variant, insert details and target delivery date. Our guide on [comparing quotes from India and Europe](/blog/how-to-compare-a-print-quote-from-india-with-one-from-europe) has a worksheet. Browse [boxes and packaging](/products?category=boxes-packaging) for Indian delivery prices, or [send an international brief](/international) for a quote with shipping included.
+
+## Frequently asked questions
+
+### Why do toy ranges with many variants cost more to print?
+
+Toy ranges with many variants cost more to print because each colour, character, age band or language version is a separate artwork, file and proof. Ten variants at a thousand each will usually cost more than one design at ten thousand, so using one box structure with different printed artwork helps keep costs down.
+
+### What safety marks do toy boxes need in India and the EU?
+
+Toys sold in India need BIS certification with the ISI mark under the toy Quality Control Order, while toys in the EU carry CE marking and safety warnings under the Toy Safety Directive 2009/48/EC. A new EU Toy Safety Regulation will apply in the coming years, so confirm current requirements with the regulator or a compliance advisor before printing.
+
+### Can one toy box serve several European countries?
+
+One toy box can serve several European countries if language-specific warnings go on a small label or leaflet rather than being printed into the box. Check on the digital proof and dieline that warnings sit on a visible panel, not under a flap, and keep batch and date information on a separate label or stamp.

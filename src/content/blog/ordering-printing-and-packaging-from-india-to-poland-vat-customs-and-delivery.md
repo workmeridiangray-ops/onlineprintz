@@ -71,3 +71,17 @@ When the delivery reaches your warehouse:
 ## Getting started
 
 Send your brief through our [international order page](/international) with your Polish delivery address, quantities and the date you need stock in the warehouse. Shipping is included in the quote, and we reply within one working day. For recurring volumes, read about our [business ordering](/business) options and browse [B2B and bulk printing](/products?category=b2b-bulk).
+
+## Frequently asked questions
+
+### How do I compare a print quote from India with a Polish printer?
+
+Compare a print quote from India with a Polish printer on landed cost and lead time, not print price alone. Landed cost is the print price plus shipping, customs duty and import VAT, minus any VAT you can reclaim. Our international quotes include shipping, and your customs broker can confirm duty for each HS code.
+
+### Do small sample parcels from India to Poland still travel duty-free?
+
+Small sample parcels from India to Poland no longer travel duty-free just because they are cheap, since the EU removed its customs-duty exemption for low-value consignments from 1 July 2026, and import VAT applies regardless of value. Confirm the current position with your customs broker before ordering samples or small test batches.
+
+### Does packaging sold in Poland need Polish-language text?
+
+Plain shipping mailers and tape usually do not need Polish text, but consumer product packaging often does. EU food labelling requires mandatory information in a language easily understood where the food is sold, which in Poland is usually Polish. A neutral printed box with a language-specific product label is a common middle path.

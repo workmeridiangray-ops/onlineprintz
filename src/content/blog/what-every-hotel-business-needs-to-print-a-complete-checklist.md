@@ -93,3 +93,18 @@ These items are rarely seen by guests but keep the property running.
 - **Add your GSTIN at checkout.** You get a GST invoice that supports input tax credit for your accounts.
 
 Every file is checked by a person before printing. For hotel groups ordering for several properties, or for standard kits reordered each month, our [business page](/business) explains how we handle repeat orders.
+
+
+## Frequently asked questions
+
+### What should a hotel get printed first?
+
+A hotel should get guest-facing print right first: key card sleeves, door hangers, in-room cards, menus and coasters. Back-office items matter too, but a guest will forgive a plain gate pass far sooner than a stained, outdated room service menu. Key card sleeves, coasters and door hangers are used every day, so they suit bulk orders at the quantity breaks shown.
+
+### How can a hotel avoid reprinting menus every time prices change?
+
+A hotel avoids constant menu reprints by separating permanent and changeable details, for example printing the room directory without prices and putting prices on a small insert or tent card. Table tent cards for buffets and offers can be swapped weekly without reprinting menus. Keep one master folder per item with the current version clearly named, so old menus do not reappear.
+
+### What printed items does a hotel need for banquets and conferences?
+
+Hotel banquets and conferences typically need roll-up standees for the entrance and directions, danglers and signage for ballroom and breakout areas, seating plans, table numbers, name badges and event menus printed for each booking. The sales team also needs banquet brochures and price packages. Order event signage before the wedding and holiday rush, not during it.

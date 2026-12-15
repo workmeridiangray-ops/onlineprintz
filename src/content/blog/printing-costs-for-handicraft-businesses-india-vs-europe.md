@@ -71,3 +71,17 @@ Rules change. Confirm current requirements with your compliance advisor or custo
 ## Get a comparison quote
 
 Send your list of tags, cards and boxes with sizes and quantities through [our international page](/international). Tell us whether the print should go to a workshop in India or to your address in Europe, and we will quote for that delivery.
+
+## Frequently asked questions
+
+### Can tags for handmade products be printed in India and attached at the workshop?
+
+Swing tags, story cards and kraft boxes for handmade products can be printed in India and delivered to the workshop, so they are attached before export and the goods reach Europe ready for the shelf. This shares freight with the goods and saves tagging labour on arrival. Tell us the workshop address when requesting a quote.
+
+### How can a craft brand with dozens of designs keep packaging costs low?
+
+A craft brand with dozens of designs in small quantities keeps packaging costs low by using generic boxes with design-specific stickers or tags rather than a separate printed box for each design. Size boxes from your largest piece to allow for handmade variation. A short multilingual story card with a QR code also avoids printing several language versions.
+
+### What should handicraft products sold in the EU show on their tags?
+
+Handicrafts sold to EU consumers need the details required by the General Product Safety Regulation, including manufacturer details, a type, batch or serial identifier and, for non-EU makers, an EU-based responsible economic operator, often shown on the swing tag. Textile crafts may also need fibre composition labelling. Confirm current requirements with your compliance advisor or customs broker.

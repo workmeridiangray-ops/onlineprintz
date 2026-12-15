@@ -69,3 +69,17 @@ Our international quotes include shipping, so you can compare the landed cost wi
 ## How to start
 
 Pick one item for your first order, usually workbooks for next term or a year's supply of certificates. Send the specification, quantities and the date you need them on site through our [international enquiry page](/international). We reply within one working day, and every file is checked by a person before printing.
+
+## Frequently asked questions
+
+### Can a European coaching centre print its course workbooks in India?
+
+A European coaching centre can print course workbooks in India when the content is fixed two or three months ahead, since dense, heavy, predictable runs suit that route. Agree a content cut-off date, put the edition and year on the imprint page, and order for expected enrolment plus a buffer. Exam papers that change late are better printed locally.
+
+### Will A4 workbooks printed in India match European paper specifications?
+
+A4 workbooks printed in India match European specifications, because India and Europe both use ISO 216 sizes such as A4 and A5 and both measure paper weight in GSM. Workbooks that students write in need an uncoated paper that takes pencil and ink, so state that clearly in your specification.
+
+### How should a school order certificates so the design can be reused each year?
+
+A school can reuse certificate stock by ordering templated certificates with its logo, border and signature lines, then adding each student's name and course on an office printer or by hand. Because the design rarely changes, certificates suit a yearly order. The same approach works for letterheads, report folders and thank-you cards.

@@ -88,3 +88,17 @@ Rules change. Confirm current requirements with FSSAI, the Legal Metrology depar
 ## Next steps
 
 Brands selling in India can order online with instant prices. Exporters can send packaging specs for each market through the [international quote form](/international), or set up bulk ordering through our [business page](/business). Browse [stickers and labels](/products?category=stickers-labels) for market-specific labels.
+
+## Frequently asked questions
+
+### Do snacks exported to Europe still need the green veg symbol?
+
+The green veg or brown non-veg symbol is an Indian FSSAI requirement and is not part of EU food labelling rules, so it is not needed on snacks sold in Europe. EU packs instead need allergens emphasised in the ingredients list, a minimum text size and text in a language easily understood where sold. Confirm details with a food compliance advisor.
+
+### Can one namkeen pouch be sold in both India and the EU?
+
+One namkeen or snack pouch rarely suits both India and the EU without compromise, because Indian packs carry an MRP, consumer care details and the veg symbol while EU packs need emphasised allergens and local-language text. Many exporters print a shared branded pouch with a clear panel and apply a market-specific label carrying the legal text.
+
+### How do I check the text size on a food label for the EU?
+
+To check text size on a food label for the EU, measure the x-height of the mandatory text, such as the ingredients list, at actual printed size. Regulation (EU) No 1169/2011 sets a minimum x-height of 1.2 mm, or 0.9 mm when the largest surface is under 80 cm². Have your compliance advisor sign off the final proof.

@@ -72,3 +72,17 @@ That last one catches many people. Some design software exports to the trim size
 You do not have to be perfect. Every file sent to us is checked by a person before printing. If the bleed is missing or a phone number is sitting on the trim line, we tell you what to fix before anything is printed. For boxes and bags we also send a digital proof and dieline so you can see your artwork on the actual shape.
 
 Our [print-ready file checklist](/blog/print-ready-file-checklist) covers the other common file issues, such as resolution and fonts, and the [artwork guidelines](/artwork-guidelines) list the formats we accept. When your file is ready, pick your product from the [full catalogue](/products), or [ask for a quote](/quote) for anything custom.
+
+## Frequently asked questions
+
+### How much bleed should I add to an A5 flyer?
+
+Add 3 mm of bleed on every side of an A5 flyer, which makes the document 154 x 216 mm instead of the 148 x 210 mm trim size. Backgrounds and photos should run to the outer bleed edge, while text, logos and phone numbers stay at least 3 mm inside the trim.
+
+### Why does my printed card have a thin white line along one edge?
+
+A thin white line along one edge of a printed card usually means the background stopped exactly at the trim line with no bleed. A stack of sheets can shift a fraction of a millimetre during cutting, so extending colour 3 mm past the trim lets the blade cut through artwork rather than bare paper.
+
+### Do I need to keep text away from the folds on a tri-fold brochure?
+
+Text on a tri-fold brochure should sit a few millimetres away from each fold as well as from the outer edge, or words can disappear into the crease. One panel is usually slightly narrower so it can tuck inside, so work from the product template rather than dividing the sheet into three equal parts.

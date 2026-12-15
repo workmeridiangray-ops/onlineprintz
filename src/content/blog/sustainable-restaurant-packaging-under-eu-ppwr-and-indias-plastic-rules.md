@@ -63,3 +63,17 @@ If you are an Indian brand supplying outlets in Europe, international orders go 
 ## Next steps
 
 Start with the items you send out most often. Our [paper food trays](/products/paper-food-tray) and [food box sleeves](/products/food-box-sleeves-f-and-b) suit most delivery menus, and [paper bags](/products/paper-bags) replace the plastic carrier. For the labelling side of the same question, read [restaurant packaging and labelling rules, India vs EU](/blog/restaurant-packaging-and-labelling-rules-india-vs-eu-compared). When you know your volumes, [ask for a quote](/quote).
+
+## Frequently asked questions
+
+### What is the quickest way for a restaurant to cut delivery packaging waste?
+
+The quickest way for a restaurant to cut delivery packaging waste is to send less out of the door: right-sized containers, one bag instead of two, and paper where plastic is used out of habit. Start with the highest-volume items, usually the main container, the carry bag and the seal. Printing the menu QR code on the bag can also replace a separate flyer.
+
+### Can a cloud kitchen still use plastic carry bags in India?
+
+A cloud kitchen in India can only use plastic carry bags that are at least 120 microns thick, under rules in force since 31 December 2022, and certain single-use plastic items have been banned since 1 July 2022. Many outlets have moved to paper bags with handles instead. Local enforcement varies, so confirm with your municipal body or a compliance advisor.
+
+### Are paper food trays and cups completely plastic-free?
+
+Paper food trays and cups are not always completely plastic-free, because grease-proof trays and paper cups usually need a barrier coating. Ask your supplier what the coating is and how it is collected where your customers throw it away, rather than assuming. Heavy plastic lamination on bags and boxes also makes them harder to recycle.

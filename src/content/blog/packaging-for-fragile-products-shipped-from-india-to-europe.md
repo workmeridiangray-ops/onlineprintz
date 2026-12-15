@@ -75,3 +75,18 @@ If your fragile products are made in Europe but the packaging is printed in Indi
 ## Start with a sample
 
 Send us the product dimensions, weight, how it is sold and how it ships through [/international](/international). We'll reply within one working day with options, a dieline to check and a quote with shipping included. Browse our full [boxes and packaging range](/products?category=boxes-packaging) to see formats.
+
+
+## Frequently asked questions
+
+### How do I stop ceramics breaking when they ship from India to Europe?
+
+Ceramics survive the trip from India to Europe when the packaging stops them moving inside the box, rather than when it piles on loose padding. Size the box to the product's real measurements, use die-cut inserts or partitions, and put the retail pack inside a strong corrugated shipping carton. Test a sample by packing a real item and dropping it from waist height a few times.
+
+### Does the EU packaging regulation change how I should pack fragile goods?
+
+The EU Packaging and Packaging Waste Regulation, which applies from 12 August 2026, sets rules on minimising packaging weight, volume and empty space, alongside recyclability and recycled content for plastics. For fragile goods it points the same way as good protection, towards close-fitting boxes and paperboard inserts instead of loose fill or oversized cartons. Confirm current requirements with your compliance advisor.
+
+### Should boxes printed in India travel flat or assembled to Europe?
+
+Boxes printed in India for products packed in Europe should travel flat wherever possible, because they make the journey empty. Flat-packed folding cartons and collapsible rigid boxes ship efficiently, while fully assembled rigid boxes take a lot of space and cost more to move. A collapsible rigid box stays sturdy in use and still folds flat for the journey.

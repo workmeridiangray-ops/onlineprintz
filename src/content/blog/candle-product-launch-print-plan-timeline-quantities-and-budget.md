@@ -78,3 +78,17 @@ Our comparison of [candle printing costs](/blog/printing-costs-for-candle-busine
 ## Start planning
 
 Send your scent list, vessel sizes and launch date through a [quote request](/quote), and we'll reply within one working day with options for labels, boxes and stickers together.
+
+## Frequently asked questions
+
+### How far ahead should a candle brand order print for a Diwali or Christmas launch?
+
+A candle brand should allow around eight to ten weeks for print before a Diwali, Christmas or Valentine's Day launch. Have the real jars and tins in hand first, approve proofs about six weeks out, and place main orders for labels, boxes and warning stickers about five weeks before launch. Marketing print such as flyers and scent cards can follow later.
+
+### How many labels should I order for a new candle range?
+
+A new candle range should be planned scent by scent and size by size rather than as one total, because six scents in two sizes already means twelve label designs. Give proven best-sellers the higher runs, seasonal scents a medium run and experimental scents a small test run. A shared front label with a small scent sticker keeps runs larger and more efficient.
+
+### Where should safety warnings go on a candle?
+
+Candle safety warnings usually go on a separate warning label on the base or side of the jar, which keeps the text apart from your main design. Typical wording covers never leaving a candle unattended, keeping it away from children, pets and anything flammable, and trimming the wick. Some markets and retailers specify wording or symbols, so check your final text with a compliance advisor.

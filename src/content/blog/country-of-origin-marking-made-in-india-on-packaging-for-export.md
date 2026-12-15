@@ -79,3 +79,17 @@ We print what your approved artwork shows and can leave space for required panel
 ## Next steps
 
 Before you approve export packaging, confirm the requirements for each destination with your customs broker or compliance advisor. Then [send us your brief](/international) with the destination country, product type and any multi-market needs, and browse [boxes and packaging](/products?category=boxes-packaging) for formats.
+
+## Frequently asked questions
+
+### Is Made in India mandatory on packaging for export to Europe?
+
+Whether Made in India must appear on export packaging depends on the destination country and the type of product, because the importing country's rules decide. What you control is keeping the printed origin consistent with your customs paperwork and placing it where inspectors expect it. Confirm the rule for each destination with your customs broker or a compliance advisor.
+
+### Can my export box show both my Indian address and an EU address?
+
+An export box sold in the EU often needs both, because the General Product Safety Regulation asks for manufacturer details and, for non-EU manufacturers, an EU-based responsible economic operator. Clear wording such as Manufactured by and EU responsible person helps buyers and inspectors tell the two addresses apart. Group all company details in one block on the back or base.
+
+### Should I print the country of origin on the box or use a separate label?
+
+Printing the country of origin directly on the box suits products always made in India and always sold into the same markets. A separate label suits packs where importer or EU responsible person details may change, where one design serves several markets, or where you are still confirming a new destination's requirements.

@@ -64,3 +64,17 @@ The jewellery itself rarely carries much text, but prepacked retail packs and ou
 ## Next step
 
 Order small trial runs of seals and logo stickers first, try them on your real boxes, then move to a higher quantity break once you're happy. For a full set of tags, seals, cards and box stickers in one go, send a [quote request](/quote) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### What kind of price tag works on rings and chains?
+
+A barbell or loop tag works best on rings and chains, because it wraps around the shank or link and sticks to itself, leaving two small flags for price and product code. Choose a thin synthetic stock that will not tear when wrapped around metal, with a matt surface staff can write on. Earrings and sets usually suit a card tag instead.
+
+### Can a holographic sticker prove my jewellery is genuine?
+
+A holographic sticker signals authenticity because its pattern is hard to copy cheaply, but it does not replace hallmarking, which is applied to the piece itself under its own rules. Place the sticker where opening the box breaks or disturbs it, not on a side panel. Check current hallmarking requirements with the relevant authority or a jewellery trade advisor.
+
+### Will a logo sticker stay on a velvet jewellery pouch?
+
+A logo sticker often will not sit flat or hold well on a velvet or suede jewellery pouch, because many textured fabrics do not take adhesive properly. A hang tag or a printed card usually works better on pouches. For boxes, print the sticker at actual size on plain paper first and try it on a real lid before ordering.

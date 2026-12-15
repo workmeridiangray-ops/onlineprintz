@@ -80,3 +80,17 @@ Smaller boxes also save money in transit. Freight is charged on space as well as
 - Keep the old box sizes only as long as existing stock lasts.
 
 For background on the wider regulation, read [EU PPWR explained for brands that buy printed packaging](/blog/eu-ppwr-explained-for-brands-that-buy-printed-packaging). When your sizes are ready, send them through [international orders](/international). We reply to quote requests within one working day, and shipping is included in the international quote.
+
+## Frequently asked questions
+
+### Do the EU's new packaging rules stop me shipping small items in big boxes?
+
+The EU Packaging and Packaging Waste Regulation, which applies from 12 August 2026, sets rules on minimising packaging weight, volume and empty space, so oversized boxes padded with fill are exactly what it aims to reduce. Several obligations phase in over the following years. Confirm the exact limits and exemptions for your formats with a compliance advisor.
+
+### How do I check how much empty space is in my shipping box?
+
+To check empty space in a shipping box, measure the box's internal length, width and height and the packed product's outer dimensions, then multiply each to get two volumes and compare them. Note how much fill you add too. If the product takes up only a small share of the box, that box is a candidate for resizing.
+
+### Do EU void space rules apply to boxes printed in India?
+
+EU empty-space rules apply to packaging placed on the EU market wherever it is made, so a mailer printed in India needs the same right-sizing work as one printed in Europe. Settle your box sizes before requesting a quote, since proof rounds cross time zones. Whether a size meets the rules for your product is a question for your advisor.

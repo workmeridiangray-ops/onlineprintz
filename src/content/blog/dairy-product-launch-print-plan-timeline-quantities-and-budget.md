@@ -84,3 +84,17 @@ Split the launch budget into three buckets and fund them in this order.
 - Photos of the final pack shared with retailers for their listings
 
 Bulk discounts are shown on each product page, and every file is checked by a person before it prints. For a launch with several items, sizes and quantities, send your list through [/business](/business) or [/quote](/quote) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### How do I test a dairy label before ordering in bulk?
+
+Test a dairy label by putting it on ten containers with real product inside, chilling them overnight, taking them out for an hour as a delivery van would, wiping them with a damp cloth and checking them the next day. Lifting corners, wrinkling or smudged dates usually mean you need a different adhesive or a film stock.
+
+### How many labels should a dairy order for a new product launch?
+
+A dairy launching a new product should order enough labels for the first two to three months of expected sales, rounded to a quantity break, because the recipe, pack size or MRP may change early on. Generic items such as shipper carton labels and branded tape can be ordered in larger runs, since they serve the whole range.
+
+### What should a curd or paneer label in India include?
+
+A curd or paneer label in India carries the details required by the FSSAI Labelling and Display Regulations, 2020, such as the FSSAI logo and licence number, name of the food, ingredients, nutrition information, veg symbol, allergens, net quantity, date marking and batch, plus Legal Metrology details like MRP. Have your food safety consultant sign off the text before design starts.

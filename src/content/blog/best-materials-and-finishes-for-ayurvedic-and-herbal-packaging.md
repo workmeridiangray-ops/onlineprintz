@@ -64,3 +64,21 @@ Ask your regulatory advisor how each product is classed before you finalise artw
 ## Getting samples right
 
 Before a full run, ask for a proof and test a few labels on filled bottles left in a warm room for a week. Check that the oil hasn't marked them and the colour on kraft is what you expected. Then send your range, sizes and quantities through [/quote](/quote), and we'll reply within one working day.
+
+## Frequently asked questions
+
+### Which labels stop hair oil from staining an ayurvedic bottle?
+
+Water and oil proof labels, or film labels and laminated paper, stop hair oil from staining an ayurvedic bottle. An uncoated paper label can look tired within a week if a little oil runs down the neck. You can still choose a matte finish, so the label keeps an earthy look instead of a glossy, synthetic one.
+
+### Is kraft board a good choice for herbal and ayurvedic boxes?
+
+Kraft board is a good choice for herbal outer cartons and sleeves because it reads as natural at a glance. Colours print darker and less vivid on brown stock, and fine text in light ink can disappear. Keep kraft away from anything that touches oil directly, and use a white label for detailed information if you need accurate colour.
+
+### What should a herbal tea label carry compared with an ayurvedic oil?
+
+A herbal tea is usually treated as prepacked food, so it follows the FSSAI Labelling and Display Regulations, 2020, while an ayurvedic medicine has its own licensing and labelling requirements. Herbal cosmetics such as face oils fall under the Cosmetics Rules, 2020. Ask your regulatory advisor how each product is classed before finalising artwork, since requirements change.
+
+### How can I test herbal oil labels before a full print run?
+
+Test herbal oil labels by applying a few to filled bottles and leaving them in a warm room for a week. Then check that the oil has not marked them and that colours on kraft look as you expected. Ask for a proof first, and only place the full order once the samples pass.

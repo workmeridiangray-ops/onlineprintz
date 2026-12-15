@@ -80,3 +80,17 @@ If you aren't sure, label a few products by hand with a test batch and use them 
 ## Order your labels
 
 Start with our [stickers and labels range](/products?category=stickers-labels) to compare materials and shapes, each with prices at set quantity breaks. If you need labels on rolls for an applicator, send the machine details through a [quote request](/quote) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### Should a home bakery use roll labels or sheet labels?
+
+A home bakery labelling jars or boxes by hand in small batches is usually better off with sheet labels, which lie flat, are easy to peel and can hold several designs on one sheet. Roll labels make more sense once you apply one design in large numbers every week with a dispenser, or use a label applicator.
+
+### What details does a label applicator need from a roll label supplier?
+
+A label applicator needs rolls that match its core size, maximum outer diameter, unwind direction, gap between labels and the orientation of the label on the product. Your applicator's manual or supplier will list these, so send them with your enquiry and the printer can confirm what it can supply for your machine.
+
+### Do roll labels and sheet labels use different materials?
+
+Roll labels and sheet labels can use the same materials, so the label itself can look identical either way, and the format only changes how it gets onto your product. Choose the material for the product's life, such as a water-resistant face for jars that go in the fridge or a tough film for glass bottles that are handled a lot.

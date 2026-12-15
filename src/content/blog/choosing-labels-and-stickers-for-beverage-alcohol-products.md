@@ -59,3 +59,21 @@ Alcohol labels in India often need approval or registration with the authorities
 ## Ordering your labels
 
 Start with a short run to test application, chilling and handling on real bottles, then scale up once approvals are in place. Order labels online with instant prices and bulk discounts at the quantity breaks shown, or send your bottle sizes and label positions through [/quote](/quote). Every file is checked by a person before printing.
+
+## Frequently asked questions
+
+### Should the front and back labels on a wine or spirits bottle use the same paper?
+
+Front and back labels on a wine or spirits bottle usually look best on the same stock and finish, unless you deliberately want contrast. A glossy back label beside a textured front one can look like an afterthought. Plan the back label size early, since alcohol labels carry more mandatory content than many brands expect.
+
+### How do I stop a neck label wrinkling on a tapered bottle?
+
+A neck label wrinkles when a straight rectangle meets a tapered neck, so the fix is a curved or fan-shaped label cut to follow the taper. Ask for a dieline based on your actual bottle and test-apply a few labels before you order in volume.
+
+### Should a craft brewery print labels before its state label approval comes through?
+
+A craft brewery or distillery should wait until a label is approved for a state before ordering a large run for that market, because alcohol labels in India often need approval or registration state by state. A short run to test application and chilling is fine meanwhile. Rules change, so keep an editable file ready and confirm requirements with your advisor.
+
+### What roll details does a bottle labelling machine need?
+
+Labels for a bottle applicator must match the machine's core size, unwind direction, gap between labels and the largest roll diameter it can hold. Get these details from your machine supplier or the operator's manual before ordering. If you label small batches by hand, sheet labels may be simpler.

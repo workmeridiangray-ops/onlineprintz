@@ -81,3 +81,17 @@ If all three answers are yes, compare an Indian quote. If any answer is no, keep
 ## Get prices
 
 Indian kitchens can check instant prices on our [boxes and packaging range](/products?category=boxes-packaging). European restaurant groups can send a consolidated list of items through our [international page](/international) for a quote with shipping included.
+
+## Frequently asked questions
+
+### Which restaurant print items are worth sourcing from India for a European restaurant?
+
+Restaurant print worth sourcing from India for a European operator is flat, stable, high-volume stock such as tray liners, placemats, coasters, food box sleeves, burger wraps and container labels. Menus, bulky pre-formed packaging, urgent promotions and very small runs usually stay local once freight, duty and time are counted. Designs that rarely change suit planned orders best.
+
+### Why are restaurant menus rarely worth ordering from overseas?
+
+Restaurant menus are rarely worth ordering from overseas, because prices and dishes change and waiting weeks for a reprint is not practical. The same goes for weekend offers that cannot wait for customs. A quick test for any item is whether the design stays the same for at least six months and whether you can order well before you run out.
+
+### Can cloud kitchens in India still use plastic carry bags?
+
+Plastic carry bags used by cloud kitchens in India must be at least 120 microns thick, certain single-use plastic items have been banned since 1 July 2022, and Extended Producer Responsibility applies to plastic packaging. Many kitchens have moved to paper bags and paper-based packaging partly for this reason. Rules change, so confirm current requirements with a compliance advisor.

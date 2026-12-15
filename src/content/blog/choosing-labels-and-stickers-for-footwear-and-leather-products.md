@@ -54,3 +54,17 @@ Footwear and leather goods sold prepacked in India generally fall under the Lega
 ## Putting the order together
 
 Start with the end label, since it affects your stockroom every day, then add sole stickers and hang tags. Order labels online with instant prices and bulk discounts at the quantity breaks shown, or send a full range of sizes and quantities through [/quote](/quote). Every file is checked by a person before printing.
+
+## Frequently asked questions
+
+### Can I put a price sticker directly on a leather shoe or bag?
+
+A price sticker should not go directly on leather uppers, suede, nubuck or a bag's leather surface, because adhesive can mark them. Put permanent labels on the box, hang tag or lining instead, and use only a small removable sticker on soles. Test that sticker on each sole material you sell, since rubber, EVA, PU and leather soles behave differently.
+
+### What should a shoebox end label show for a footwear brand?
+
+A shoebox end label should show the article number, colour, size and barcode clearly enough to read on a stacked rack, with the size in the same corner across the whole range. Large, bold size figures save time in busy sale periods. Retail barcodes need a GS1 company prefix, which GS1 India issues for brands in India.
+
+### Can I print "genuine leather" on my hang tags?
+
+Wording such as "genuine leather" on a hang tag is a material claim, and material and origin claims on leather goods are covered by rules in India and in export markets. Confirm the exact wording with a compliance advisor before printing. A thick matt card tag with a cotton string usually suits a leather brand's story, care and material details.

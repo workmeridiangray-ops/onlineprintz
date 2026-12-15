@@ -85,3 +85,17 @@ Rules change on both sides. Confirm current requirements with the regulator, you
 ## Ordering
 
 We print what your approved artwork shows and can leave space for any required panel. We do not review labels for compliance. Every file is checked by a person before printing, and boxes come with a digital proof and dieline. For EU delivery, [send an international brief](/international). For the wider cosmetics picture, read our comparison of [EU and Indian cosmetics labelling](/blog/eu-cosmetics-labelling-vs-indias-cosmetics-labelling-rules).
+
+## Frequently asked questions
+
+### Are attars and perfumes regulated as cosmetics in India?
+
+Perfumes and attars are regulated as cosmetics in India under the Drugs and Cosmetics Act and the Cosmetics Rules, 2020, overseen by CDSCO. Labels need manufacturer details, the licence number, batch, dates and ingredients among other items, and prepacked bottles also carry Legal Metrology declarations such as MRP and net quantity. Attar makers who fill loose to order should ask an advisor how the rules apply.
+
+### Can an Indian attar brand sell in the EU using only its Indian address on the label?
+
+An Indian attar brand cannot rely on its Indian address alone for EU sales, because the EU Cosmetics Regulation requires an EU responsible person whose name and address appear on the label. The product also needs CPNP notification before it goes on sale. Confirm the current requirements with a compliance advisor before printing.
+
+### How can one perfume box serve both Indian and European markets?
+
+One perfume box can serve both markets when the main print carries the universal elements and a small label on the base holds the market-specific block, such as the EU responsible person or Indian MRP and licence details. The bottle can keep the brand, fragrance name and volume for both. Check type size at actual size on the real pack.

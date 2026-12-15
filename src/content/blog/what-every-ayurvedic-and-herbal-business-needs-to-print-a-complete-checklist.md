@@ -77,3 +77,17 @@ Many herbal brands eventually sell to Europe. EU cosmetics follow Regulation (EC
 ## Order and reorder
 
 Every file is checked by a person before printing, and boxes come with a digital proof and dieline. Add your GSTIN to get a GST invoice. Explore [shop by industry](/products?category=shop-by-industry) for more options, or [request a quote](/quote) for custom carton sizes and inserts.
+
+## Frequently asked questions
+
+### Is a herbal hair oil regulated as a cosmetic or as food in India?
+
+A herbal hair oil sold as a cosmetic in India falls under the Drugs and Cosmetics Act and the Cosmetics Rules, 2020, overseen by CDSCO, while herbal teas and health drinks are often regulated as food under FSSAI rules. Ayurvedic medicines have separate licensing rules, so ask a regulatory consultant which category your product belongs to before designing the label.
+
+### Why do paper labels fail on ayurvedic oil bottles?
+
+Paper labels fail on ayurvedic and massage oil bottles because oil seeps into standard paper, making it translucent or causing it to peel. Water and oil proof labels hold up better, and it is worth testing a sample label with your actual oil before ordering thousands.
+
+### Can an Indian herbal cosmetics brand use the same label in Europe?
+
+An Indian herbal cosmetics label usually cannot be used unchanged in Europe, because the EU Cosmetics Regulation asks for an EU responsible person, CPNP notification and labels with INCI ingredient names, batch number, nominal content, a durability date or period-after-opening symbol and precautions. Designing your Indian pack with a separate back label lets you swap it for export later.

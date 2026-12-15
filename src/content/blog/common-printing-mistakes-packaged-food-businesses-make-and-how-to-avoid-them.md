@@ -83,3 +83,17 @@ Run through this before you approve any food label or pack.
 ## Next steps
 
 For a fuller comparison of what Indian and European food labels need, read our guide to [packaged food packaging and labelling rules in India and the EU](/blog/packaged-food-packaging-and-labelling-rules-india-vs-eu-compared). If you're planning a range of [food box and container labels](/products/food-box-container-labels) across several SKUs, send the list through our [quote page](/quote) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### Should I print the MRP and best-before date on my snack labels?
+
+Snack brands usually do better leaving a clear, uncoated panel for batch numbers, packing and best-before dates, and often the MRP, rather than printing them into the artwork. These details change with every run or price revision, so printed ones force a reprint or leave labels that do not match the product. Your team can add them with a stamp, a coder or a small sticker.
+
+### When is the wrong time to order a full year of food labels?
+
+Ordering a full year of food labels just before 1 July can be risky, because FSSAI has set 1 July each year as the date from which new labelling changes take effect. A brand that orders a large run in May may hold stock that needs updating weeks later. Check for announced changes before any big order placed in the first half of the year.
+
+### Can my designer recolour the veg symbol to match our pack design?
+
+The veg symbol should stay in its standard form, a green dot in a green square, and the non-veg mark a brown triangle in a brown square. Restyling them to match a brand palette or shrinking them into a corner is a common mistake. Keep the mark easy to see, and have the full mandatory text checked by your food safety consultant before approving the proof.

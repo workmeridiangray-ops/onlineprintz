@@ -68,3 +68,17 @@ Here they are, stage by stage, from manuscript to launch.
 ## Next for your book
 
 Work through the checklist with your designer before files leave your desk. Browse [book printing options](/products?category=books), or send your trim size, page count, paper and quantity through [/quote](/quote) for an accurate price.
+
+## Frequently asked questions
+
+### Why should I finalise page count and paper before designing my book cover?
+
+Page count and paper should be final before cover design because together they set the spine width, and if either changes the cover no longer wraps the book properly. The whole cover file then has to be redone, so confirm the final spine width with your printer before the designer sets the spine.
+
+### How can I make sure my book's ISBN barcode scans at bookshops?
+
+An ISBN barcode scans reliably when it is kept dark on a light, plain panel at a sensible size, rather than reduced too far, placed on a busy background or printed in a colour scanners cannot read. Barcode problems cause trouble with distributors and bookshops, so check it carefully on your printed proof copy.
+
+### How many copies should a debut author print in the first run?
+
+A debut author is usually better off with a smaller first run followed by reprints as the book sells, rather than a large run printed up front. Unsold copies tie up money and storage space, and they go out of date if you correct the text later. Cost per copy changes with quantity, so compare both approaches before you decide.

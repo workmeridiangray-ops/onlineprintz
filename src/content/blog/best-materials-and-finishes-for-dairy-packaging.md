@@ -70,3 +70,17 @@ It takes a little time, but it is far cheaper than relabelling a warehouse of st
 ## Next step
 
 Look through the [labels and stickers range](/products?category=stickers-labels) for instant prices at each quantity break. For mithai boxes, gift cartons or a mix of label sizes across your dairy range, send a [quote request](/quote) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### What kind of label stays on a paneer or curd pack in the fridge?
+
+Film labels with a water-resistant surface and a cold-tolerant adhesive stay on paneer, cheese and curd packs far better than paper, which absorbs condensation and wrinkles. Apply the label before the pack is chilled where you can, because a label put on a cold, damp container often won't bond properly. Test a few samples in a real fridge for a week before a bulk order.
+
+### How do I stop ghee from staining my jar labels?
+
+Ghee jar labels resist staining best when they are oil-resistant film labels with a firm adhesive and a gloss or matt lamination on top. Uncoated paper shows every drop that seeps along the jar thread and around the neck. Before ordering in bulk, wipe a labelled sample jar with an oily cloth to see how the label copes.
+
+### Is foil worth adding to mithai boxes and dairy gift cartons?
+
+Foil is worth adding to mithai boxes, Diwali ghee hampers and gift cartons, where the pack is part of the present and never goes into a fridge. It adds little on chiller packs, which sit behind fridge glass among dozens of others, so spend on legibility and lamination there instead. Matt lamination also gives gift cartons a premium feel.

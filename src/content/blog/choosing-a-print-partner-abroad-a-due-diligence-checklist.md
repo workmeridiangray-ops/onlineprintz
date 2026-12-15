@@ -91,3 +91,17 @@ A simple scorecard helps you compare two or three suppliers fairly. Rate each on
 If you are considering us, here is what you can check for yourself. International orders are priced by quote through our [international page](/international), with shipping included in the quote. We reply to quote requests within one working day. Every file is checked by a person before printing, boxes and bags come with a digital proof or dieline, and every order comes with an invoice.
 
 Ready to test us against your checklist? Send your specification through [request a quote](/quote) and ask us the questions above.
+
+## Frequently asked questions
+
+### What should I ask an overseas printer before placing a first order?
+
+Before a first order with an overseas printer, ask for the minimum order, the price breaks, whether shipping is included, which Incoterm applies, what happens if the print is wrong, and production and transit times given separately. Also confirm the legal company name, a named contact, and how artwork is checked and proofed.
+
+### Is a much cheaper print quote from abroad a warning sign?
+
+A print quote far below every other one, with no explanation, is a warning sign worth questioning. Printing in India can genuinely cost less through lower labour and setup costs and competitive board and paper, but a dramatically lower price usually means something has been left out, often the stock, the finish or the freight.
+
+### Who pays import duty and VAT when I buy printing from another country?
+
+When you buy printing from another country, you are usually the importer, so you or your customs broker handle the customs entry and pay any duty and import VAT. The agreed Incoterm decides who pays freight and import charges. Customs rules change, so confirm current requirements with your broker before you order.

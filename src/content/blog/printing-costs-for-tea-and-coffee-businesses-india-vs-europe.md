@@ -70,3 +70,17 @@ A simple split that works for many roasters and tea brands:
 - A stock buffer of at least one reorder cycle.
 
 To price your core items, send your list to [international orders](/international). We reply within one working day. Indian brands can order online with instant prices and a GST invoice when you add your GSTIN.
+
+## Frequently asked questions
+
+### Which tea and coffee print items save the most when printed in India?
+
+The tea and coffee print items that usually save the most when printed in India are those reordered constantly that pack flat, such as bag labels, tea cartons, sample sachets, hang tags for gift tins and branded tape. Urgent items and small seasonal batches, like a micro-lot label needed next week, are often better printed locally in Europe.
+
+### Can a coffee roaster use one bag label for India and Europe?
+
+A coffee roaster can share one front label across India and Europe by ordering the brand design in larger runs and adding a separate back label for each market's legal content. EU retail packs follow Regulation (EU) No 1169/2011, while Indian packs follow FSSAI labelling and Legal Metrology rules, so confirm the content with your advisor.
+
+### Are paper cups worth importing from India for a café in Europe?
+
+Paper cups from India suit high-volume European cafés with storage space, because cups are bulky and shipping takes a bigger share of their landed cost than it does for dense items like labels. Small cafés with limited storage usually do better buying locally. Add customs duty and import VAT to any Indian quote before comparing.

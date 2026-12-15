@@ -68,3 +68,17 @@ Not every sustainability gain is in the packaging. A few habits reduce waste in 
 ## Next steps
 
 When you are ready to rework your kits, send your item list, sizes and quantities through [/quote](/quote). For presentation sets and sample boxes delivered to Europe, use [/international](/international) and the shipping is included in the quote. Box orders come with a digital proof or dieline before printing.
+
+## Frequently asked questions
+
+### Does a real estate developer handing out brochure kits need EPR registration in India?
+
+Whether a real estate developer handing out brochure kits needs Extended Producer Responsibility registration in India is a question for your compliance advisor, because a developer is not a typical packaged-goods brand. EPR under the Plastic Waste Management Rules applies to producers, importers and brand owners of plastic packaging, who register on the CPCB portal.
+
+### What can replace plastic sleeves and foam in a property handover box?
+
+A property handover box can use a board rigid box with a board insert instead of a laminated box with foam, and a printed card pocket inside the folder instead of clear plastic sleeves for floor plans. A collapsible rigid box holding keys, documents and a welcome card is something buyers tend to keep.
+
+### How should an architecture studio send drawings to a client in Europe with less plastic?
+
+An architecture studio can send drawings to a client in Europe in a board tube or flat mailer instead of a plastic tube or bubble wrap. Size the pack closely to the contents, since the EU Packaging and Packaging Waste Regulation aims to minimise empty space. Large sheets may need folding or a flat pack.

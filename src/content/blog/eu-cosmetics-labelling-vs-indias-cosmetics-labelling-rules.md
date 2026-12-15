@@ -71,3 +71,17 @@ Online Printz prints exactly what your approved artwork shows. We don't write or
 ## Where to go from here
 
 Browse [stickers and labels](/products?category=stickers-labels) and cosmetic boxes for your India range, with instant prices for delivery in India. For EU-bound stock, send your specification through [international orders](/international) and we'll quote with shipping included, usually within one working day.
+
+## Frequently asked questions
+
+### Can I ship my Indian cosmetic carton to France without changing the label?
+
+An Indian cosmetic carton usually cannot go to France unchanged, because EU labels must show the name and address of an EU responsible person and the product must be notified on the CPNP portal. Labels also need to be in a language consumers understand where sold. Appoint your responsible person before finalising artwork, and confirm details with a compliance advisor.
+
+### Do EU cosmetic labels use INCI names for ingredients?
+
+EU cosmetic labels list ingredients using INCI names under the Cosmetics Regulation (EC) No 1223/2009, alongside nominal content, a date of minimum durability or period-after-opening symbol, precautions, batch number and function where not obvious. Indian cosmetic labels also require ingredients, so confirm the exact format for each market with your regulatory advisor.
+
+### How can one cosmetic box design work for both India and the EU?
+
+One cosmetic box design can serve India and the EU if the brand panels stay identical and only the regulatory back panel changes. Build artwork with a locked front and a separate legal layer, then order the same carton structure in two versions. Leave a clear area for batch and date, which fillers often add after printing.

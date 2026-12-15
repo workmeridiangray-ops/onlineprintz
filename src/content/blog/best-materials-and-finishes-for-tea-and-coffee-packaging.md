@@ -77,3 +77,17 @@ Printed pouches and cartons can pick up smells in a warehouse, and tea in partic
 ## Next steps
 
 If you sell abroad, read how [tea and coffee labelling compares in India and the EU](/blog/tea-and-coffee-packaging-and-labelling-rules-india-vs-eu-compared). For pouches, gift boxes or mixed orders, send your sizes and quantities through [/quote](/quote) and we will reply within one working day.
+
+## Frequently asked questions
+
+### What packaging keeps loose leaf tea fresh after opening?
+
+A stand-up zip pouch keeps loose leaf tea fresh after opening because it reseals and protects the aroma at home. Loose tea picks up smells easily and goes stale if air keeps reaching it. If your tea needs a liner or a particular barrier level, mention it in your quote brief so it can be confirmed before artwork.
+
+### Should a specialty coffee pouch be matt, gloss or kraft?
+
+A matt pouch usually suits specialty coffee, because it looks calm, photographs without glare and hides small shipping scuffs. Gloss brightens colours for busy supermarket shelves, and a kraft look signals small-batch craft. Dark matt pouches can show fingerprints, so test one before ordering in thousands.
+
+### How can a coffee roaster label different origins without reprinting pouches?
+
+A coffee roaster can keep one printed pouch for every lot and change only the origin label. That keeps the pouch order large enough to reach good quantity breaks while each origin still gets its own identity. Choose a coated label stock, as it resists the steam and wet hands common in kitchens and café counters.

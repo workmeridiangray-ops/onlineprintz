@@ -81,3 +81,18 @@ Our international quotes include shipping. When the goods arrive, business impor
 ## Send a specification
 
 Share your label list, sizes, surfaces, quantities and document page counts through our [international page](/international). Every file is checked by a person before printing, and we reply to quote requests within one working day.
+
+
+## Frequently asked questions
+
+### What kind of labels last on machinery in a European factory?
+
+Machinery labels last when the material, adhesive and finish are chosen for the operating environment, such as a durable synthetic with a strong adhesive for indoor housings and a weather-resistant laminated label for outdoor equipment. Textured or powder-coated surfaces need a high-tack adhesive tested on a sample first. Send a photograph of the surface and describe the conditions when you ask for a quote.
+
+### Can a European manufacturer print machine manuals and test certificates in India?
+
+Installation manuals, quick reference cards, test certificates and spare parts lists are dense, flat items well suited to printing in India in larger runs. Freeze the text before printing, because engineering changes are common. Add a revision code to every document and keep the previous version's stock separate, so old manuals do not ship with new machines.
+
+### Who pays customs duty on industrial labels shipped from India to Europe?
+
+The importing business normally pays customs duty on printed labels and packaging brought into the EU, according to the TARIC tariff for the HS code, plus import VAT that is usually reclaimable if VAT-registered. International quotes from Online Printz include shipping. Agree delivery terms in writing using a standard Incoterm, and check the details with your customs broker, as the UK handles customs and VAT separately.

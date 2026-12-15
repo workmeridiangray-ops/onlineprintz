@@ -81,3 +81,17 @@ If your café is in India, the same thinking applies without the import costs. O
 ## Get your café's print priced
 
 Browse our [shop by industry range](/products?category=shop-by-industry) for café and bakery items. Cafés in India can order online with instant prices. Cafés in Europe can send their full list through the [international quote form](/international) for a price that includes shipping.
+
+## Frequently asked questions
+
+### Which café print items make sense for a European café to order from India?
+
+For a European café, high-volume consumables such as paper cups, cake boxes, food trays, tray liners, box seals and sleeves are the print items most likely to make sense from India, because they are ordered in large quantities with designs that stay the same for months. Menus, event posters and anything urgent are usually cheaper and simpler from a local printer.
+
+### Why should a café combine its print into one larger order from India?
+
+A café ordering print from India benefits from combining consumables into one larger order because shipping, customs duty, import VAT and clearance fees weigh heavily on small parcels. The EU also removed its customs-duty exemption for low-value consignments from 1 July 2026, so several small mixed parcels now attract duty each time.
+
+### How can a bakery reach better quantity breaks on cake boxes?
+
+A bakery can reach better quantity breaks on cake boxes by keeping one standard box size per product family and using stickers or sleeves to personalise plain boxes for seasonal ranges. Ordering cups, boxes, trays and seals in bulk a few times a year and tracking monthly usage also helps reorders arrive before you run out.

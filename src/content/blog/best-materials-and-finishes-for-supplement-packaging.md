@@ -77,3 +77,17 @@ The material decision follows from this. If your 60-capsule bottle cannot fit th
 ## Next steps
 
 For the regulatory side in more depth, including Europe, read [supplement packaging and labelling rules for India and the EU](/blog/supplement-packaging-and-labelling-rules-india-vs-eu-compared). When you are ready to price a range, [request a quote](/quote).
+
+## Frequently asked questions
+
+### Should I sell my protein powder in a pouch or a tub?
+
+A printed stand-up zip pouch suits protein powder sold online because it is lighter to ship and stores flat, and it works well for packs from 250 g to 1 kg. Tubs feel more premium on a shop shelf and stack neatly, but they need a durable label. For tubs, a waterproof vinyl label holds up far better than paper against powder dust and damp scoops.
+
+### What label material works on a squeezable capsule bottle?
+
+Capsule bottles made of HDPE flex when squeezed, so they need a film label rather than paper, which creases. White film suits most supplement bottles, and clear film works on glass jars where you want the product seen. Many brands also put the bottle in a tuck top carton for pharmacies, which gives more room for information that does not fit on the bottle.
+
+### How do I show customers a supplement pack has not been opened?
+
+Supplement buyers expect visible proof that a pack is untouched. Induction seals under the cap are added at filling, while on the print side a void tamper-proof label across the cap or carton flap shows clearly if it has been lifted and also discourages counterfeit refills. Plan the seal position when you design the label or carton.

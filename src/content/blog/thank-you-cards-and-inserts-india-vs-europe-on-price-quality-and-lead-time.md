@@ -79,3 +79,17 @@ Another option is to keep the card timeless and put changing details behind a QR
 ## Compare it for yourself
 
 Browse [premium thank-you cards](/products/premium-thank-you-cards) to see stocks and finishes. For delivery to Europe, send your size, stock, finish and quantity through [international orders](/international) and we'll reply within one working day with a quote that includes shipping. Our guide to [comparing a print quote from India with one from Europe](/blog/how-to-compare-a-print-quote-from-india-with-one-from-europe) shows how to line the two up fairly.
+
+## Frequently asked questions
+
+### Is it worth printing thank-you cards in India for a European online shop?
+
+Printing thank-you cards in India is often worth it for a European online shop that orders a few months of stock at once, because the cards are flat, light and dense, so shipping is a small share of the cost, and foil and textured card are widely available. A local printer still suits small, urgent runs or cards whose message changes monthly.
+
+### How can I put a monthly discount code on thank-you cards printed abroad?
+
+A brand can keep a long-lasting thank-you card printed in India and add a monthly discount code locally with a small sticker, or put changing details behind a QR code and update the web page instead of the card. That way the finished card is bought once at a good price while the changing part stays flexible.
+
+### What should I check on a sample thank-you card before ordering in bulk?
+
+Check a sample thank-you card for colour against your actual packaging, crisp foil edges on fine lines and small text, enough stiffness to survive the post, even borders on all four sides and a writing surface your pen will not smear. Card sizes and paper weights mean the same in India and Europe, since both use ISO 216 and GSM.

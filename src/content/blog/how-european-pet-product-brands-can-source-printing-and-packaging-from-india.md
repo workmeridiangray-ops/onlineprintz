@@ -75,3 +75,17 @@ Pet packaging tends to be bright, friendly and picture-led. Full-colour printing
 ## Start a brief
 
 Tell us your range, quantities and delivery address through our [international page](/international). We reply to quotes within one working day.
+
+## Frequently asked questions
+
+### Which pet product packaging is easiest to start sourcing from India?
+
+Accessory packaging is the easiest place for a European pet brand to start sourcing from India, such as hang tags, header cards and thank-you cards for collars, leads and toys, followed by corrugated mailers and gift boxes. Treat and food pouches come last, because pet food has its own EU labelling framework and those packs touch food.
+
+### What details must pet accessory packaging show in the EU?
+
+Pet accessory packaging sold in the EU falls under the General Product Safety Regulation (EU) 2023/988, so the pack, label or an accompanying document should show the manufacturer's details, a type, batch or serial identifier and, for a maker outside the EU, an EU-based responsible economic operator. Fabric or toy-like items may have extra rules, so check with a compliance advisor.
+
+### Should a pet brand selling across Europe use one multilingual pack?
+
+A pet brand selling across several European countries should decide early whether one multilingual pack or separate language versions suits it better, because each version is a separate print file. Either way, keep a strong flat area on the back panel for regulatory text, so it can be updated without redesigning the bright, picture-led front.

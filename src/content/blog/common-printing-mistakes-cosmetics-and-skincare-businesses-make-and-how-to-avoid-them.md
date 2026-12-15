@@ -75,3 +75,17 @@ Our [artwork guidelines](/artwork-guidelines) cover bleed, safe zones and minimu
 ## Next steps
 
 For a side-by-side look at Indian and EU label requirements, read [EU cosmetics labelling vs India's cosmetics labelling rules](/blog/eu-cosmetics-labelling-vs-indias-cosmetics-labelling-rules). When your dielines and quantities are ready, send them through our [quote page](/quote) and we'll come back within one working day.
+
+## Frequently asked questions
+
+### Should I order cosmetic cartons before my serum bottle is final?
+
+Cosmetic cartons should be ordered only after the primary bottle or dropper is locked, because a carton a few millimetres off either crushes the product or lets it rattle. Ask for a dieline, print it at full size, fold it and put the real bottle inside. Check the tuck flaps, the dropper height and room for any leaflet.
+
+### Why does the label on my body oil turn see-through?
+
+Paper labels on body oils and serums absorb oil and turn translucent, so a film label is the better choice for oils and anything used in the shower. Weak adhesives also lift on curved or squeezable tubes. Test a sample label on a filled bottle in a real bathroom for a week before ordering the full run.
+
+### Can one skincare label work for both India and the EU?
+
+A single small skincare label covering both Indian and EU requirements often ends up unreadable, because each market asks for its own details, such as an EU responsible person and INCI ingredient names under the EU Cosmetics Regulation. A separate label or carton version for each market is usually cleaner. Have your regulatory consultant review each version before printing.

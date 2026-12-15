@@ -71,3 +71,17 @@ Invoices come with every order, which helps procurement teams match deliveries t
 ## Talk to us
 
 Healthcare groups and multi-site practices can set up regular orders through our [business page](/business). For a first quote with delivery to Europe, send your item list through [international orders](/international) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### Which clinic stationery is worth ordering from India for a European practice?
+
+The steady, predictable items are worth ordering from India: letterheads, appointment cards, patient information folders, certificates, branded paper bags, brochures and gift vouchers for aesthetic clinics. These are used in large quantities and rarely change. Urgent or changing print such as rota sheets and dated event flyers is better kept with a local printer or done in-house.
+
+### Can Online Printz print medicine labels or medical device labelling for my clinic?
+
+Online Printz does not print regulated medical labelling for clinics. Medicine packs in the EU carry Falsified Medicines Directive safety features, including a unique identifier in a 2D DataMatrix code, an anti-tampering device and the product name in Braille, and that work belongs to the manufacturer's approved packaging suppliers. Clinics can source their general stationery and patient materials instead.
+
+### How should a multilingual clinic in Europe order patient leaflets from India?
+
+Order every language version of a patient leaflet in the same run so the design stays consistent, and ask a native speaker on your team to check each version before approving. Keep phone numbers, opening hours and clinical details in a separate panel that is easy to update. The content check belongs to your clinical team, because only they know what is correct.

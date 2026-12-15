@@ -57,3 +57,17 @@ It is tempting to print "eco-friendly" or "plastic-free" on the new pack. Enviro
 Online Printz prints what your approved artwork shows, and we can leave clear space for sorting labels and required details. Boxes come with a digital proof or dieline so you can check the fit against your container. Compliance decisions stay with you and your advisors.
 
 Look at our [cosmetic boxes](/products/custom-cosmetic-boxes), [kraft product boxes](/products/kraft-paper-product-box) and [edge seal stickers](/products/edge-seal-stickers). For the labelling side, read [EU cosmetics labelling vs India's cosmetics labelling rules](/blog/eu-cosmetics-labelling-vs-indias-cosmetics-labelling-rules). If you sell in Europe and want to print in India, [start an international quote](/international).
+
+## Frequently asked questions
+
+### Can a skincare brand drop the outer carton to meet the EU's new packaging rules?
+
+A skincare brand can drop an outer carton only if the container itself can carry all the label details the EU Cosmetics Regulation requires, such as the responsible person, nominal content, durability date or period-after-opening symbol, batch and INCI ingredients list. Agree how those details will be carried with your EU responsible person before you change the pack.
+
+### What can replace cello wrap on a cosmetic box?
+
+A printed edge seal sticker or a void tamper-evident label can replace cello wrap on a cosmetic box, because it shows the box has not been opened without adding a film layer. Other common swaps include paperboard inserts instead of plastic trays and a carton sized to your actual container.
+
+### Can I print eco-friendly or plastic-free on my cosmetics packaging?
+
+Environmental claims such as eco-friendly or plastic-free on cosmetics packaging are increasingly regulated in both India and the EU, and vague wording can create problems. Keep claims specific and true, such as carton made from paperboard, and run them past an advisor. FSC and PEFC logos also need a certified chain of custody.

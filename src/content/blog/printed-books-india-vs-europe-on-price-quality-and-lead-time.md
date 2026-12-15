@@ -84,3 +84,17 @@ Many buyers don't choose one country for everything. A common approach:
 ## Get a book quote
 
 Send your page count, trim size, paper, binding, cover finish, quantity and delivery city through our [international quote form](/international) for delivery outside India, or [request a quote](/quote) for delivery within India. We reply within one working day, and international quotes include shipping.
+
+## Frequently asked questions
+
+### Is it cheaper to print a paperback in India for readers in Europe?
+
+Printing a paperback in India is often worth pricing against a European printer for a long run that is not urgent, because books are dense and ship efficiently and labour-heavy binding costs less. For a short run, an urgent reprint or a fixed launch date, a printer close to your readers usually wins once shipping, duty and import VAT are counted.
+
+### What makes the biggest difference to the price of printing a book?
+
+Page count is the biggest single factor in a book printing quote, because more pages mean more paper, press time and weight. Trim size, paper weight in GSM, colour or black-only interiors, binding style, cover finishes and quantity also move the price. Since India and Europe both use ISO 216 sizes and GSM, quotes compare like for like.
+
+### Should a publisher print a new title's launch run in India?
+
+A publisher with a fixed launch date often prints a short first run close to readers for launch, reviews and events, then orders a larger second run in India once demand is clearer. Work back from the date you need books in hand, allowing for proofs, production, transit and customs. If that timeline is tight, print locally first.

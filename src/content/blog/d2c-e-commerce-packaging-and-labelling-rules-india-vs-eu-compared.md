@@ -67,3 +67,17 @@ Rules in this area are moving fast. Confirm current requirements with your custo
 Every file is checked by a person before printing, and you get a digital proof or dieline for boxes and bags. We print what your approved artwork shows and can leave space for required panels. We don't handle compliance, registrations or customs on your behalf.
 
 For India orders, see our [business ordering options](/business). For delivery to European warehouses, [send an international brief](/international).
+
+## Frequently asked questions
+
+### Do plastic courier bags create EPR obligations for Indian D2C brands?
+
+Plastic courier bags bring Extended Producer Responsibility obligations under India's Plastic Waste Management Rules, so a D2C brand using them should register as a brand owner on the CPCB portal. For lightweight products, kraft paper mailer envelopes avoid plastic altogether. Confirm current EPR requirements with a compliance advisor, because the rules are updated.
+
+### Can one mailer box work for D2C orders in both India and Europe?
+
+One mailer box can serve D2C orders in India and Europe if the brand is printed on the box and the market-specific declarations go on a separate product label. That keeps box stock simple while each market gets the details it needs. Size the mailer closely to the product, because the EU packaging regulation targets excess empty space.
+
+### Do small parcels shipped from India to EU customers still pay customs duty?
+
+Small parcels shipped from India to EU customers no longer benefit from the old low-value duty exemption, which the EU removed from 1 July 2026, and an interim flat duty now applies until a permanent system is in place. Import VAT applies regardless of value. Rules in this area are moving fast, so confirm the details with your customs broker before pricing EU orders.

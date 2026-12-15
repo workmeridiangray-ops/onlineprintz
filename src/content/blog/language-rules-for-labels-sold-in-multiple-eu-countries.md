@@ -69,3 +69,17 @@ We print what your approved artwork shows and can leave space for every panel yo
 ## Next steps
 
 Read our [artwork guidelines](/artwork-guidelines) for minimum text sizes and safe zones on small labels, then browse the full [stickers and labels range](/products?category=stickers-labels). For orders shipping to Europe, request a quote on our [international page](/international). We reply within one working day with shipping included.
+
+## Frequently asked questions
+
+### Which language must a food label be in when I sell in Belgium?
+
+Food labels in Belgium must carry mandatory information in a language easily understood where the product is sold, under Regulation (EU) No 1169/2011, which usually means the country's official languages. Belgium has Dutch, French and German as official languages, so products sold across Belgium often carry at least Dutch and French. Confirm current requirements with a compliance advisor.
+
+### Is it better to use one multilingual label or a separate label for each EU country?
+
+A single multilingual label suits two or three languages on a large pack face, keeping one SKU for many markets. With five or more languages on a small bottle or jar, language-group labels or a fold-out label usually keep text readable. Separate importers per country often point towards country-specific back labels.
+
+### Can I use machine translation for the mandatory text on an EU label?
+
+Machine translation is risky for mandatory text on an EU label, because errors in ingredients, allergens and warnings are common. Ask a native speaker or professional translator to check each language before approving artwork. Responsibility for the wording sits with your brand, importer or compliance advisor, as Online Printz prints what your approved artwork shows.

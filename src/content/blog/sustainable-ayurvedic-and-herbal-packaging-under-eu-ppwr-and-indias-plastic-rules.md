@@ -68,3 +68,18 @@ Rules in both regions change over time. Confirm current requirements with the re
 ## Next steps
 
 Our [ayurvedic and herbal packaging and labelling rules guide](/blog/ayurvedic-and-herbal-packaging-and-labelling-rules-india-vs-eu-compared) compares the two markets in more detail. European importers can send specs and volumes through our [international page](/international) for a quote that includes shipping.
+
+
+## Frequently asked questions
+
+### Does the EU packaging regulation apply to an Indian ayurvedic brand?
+
+The EU Packaging and Packaging Waste Regulation applies to packaging placed on the EU market from 12 August 2026, wherever it was made or printed, so an Indian ayurvedic brand selling in the EU is affected. Who carries each obligation, the brand, the importer or the distributor, depends on how your trade is set up. Confirm that with your importer and a compliance advisor.
+
+### What can replace plastic packaging for herbal oils and churnas?
+
+Herbal brands can often swap a laminated windowed carton for a plain kraft product box, a film label plus shrink sleeve for a single oil-resistant label, a plastic gift tray for a board divider, and a poly mailer for a right-sized corrugated mailer. Herbal products are oily, powdery or moisture-sensitive, so test every swap with the real product over its shelf life.
+
+### Can I print eco-friendly packaging claims on my ayurvedic products?
+
+General phrases such as eco-friendly packaging should stay off an ayurvedic pack unless you can back them up in writing. Do not print FSC or PEFC logos unless your supply chain holds chain of custody certification for that material, and keep recycling instructions accurate for the country of sale. Leave room on the pack for the harmonised EU labels coming under PPWR.

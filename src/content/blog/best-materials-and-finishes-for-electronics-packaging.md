@@ -73,3 +73,17 @@ The exact marks and text depend on your product category and change over time. C
 ## Next step
 
 For mailers, rigid boxes and inserts made to your product's measurements, send a [quote request](/quote) with dimensions and quantities. We reply within one working day, and every box order includes a dieline and digital proof before production.
+
+## Frequently asked questions
+
+### Which box should I use to ship earbuds or a smartwatch straight to customers in India?
+
+For electronics shipped straight to customers, a corrugated mailer box is usually the right choice because it is strong, light and survives courier handling. Premium devices are often packed in a rigid box inside a plain shipper instead. Small accessories sold in shops can use folding cartons, but these need an outer shipper if they go by courier.
+
+### How do I stop a device rattling around and getting scratched inside its box?
+
+A die-cut insert built around the real device stops it moving in transit. Paperboard inserts suit small devices and accessories, corrugated inserts give more cushioning for heavier items such as speakers or routers, and layered inserts keep cables away from screens. Send the exact product and accessory sizes, including the coiled cable, so the dieline and proof can be checked before cutting.
+
+### What finish works best on tech packaging that gets handled a lot?
+
+Matt lamination is the most common finish for electronics boxes because it resists fingerprints and looks modern. Soft-touch suits premium rigid boxes, and spot UV adds contrast on a logo or product image. Gloss lamination shows scuffs and fingerprints on dark designs, so use it with care on boxes that travel loose in courier bags.

@@ -82,3 +82,17 @@ Often forgotten in a launch plan, but always needed:
 - Add your GSTIN at checkout to receive a GST invoice for input tax credit.
 
 You can order many of these items online with instant prices and tracked delivery across India from Kolkata. For multi-SKU carton programmes, inserts in several sizes, or export packs, [request a quote](/quote) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### What printed packaging does a pharma manufacturer need beyond medicine cartons?
+
+Beyond unit cartons, a pharma manufacturer typically needs bottle and container labels, package inserts, tamper-evident seals, caution and storage labels, dispatch cartons, shipping and handling labels, field force material for medical representatives, and office stationery and certificates. Planning by department works best, because each department owns different items and approvals.
+
+### Where should batch and expiry details go on a printed medicine carton?
+
+Leave a clear area free of varnish on the carton where the batch number, manufacturing and expiry dates and price will be printed or embossed on the packing line. Treat every packaging artwork file as a controlled document with a version number and approval record, and check the digital proof or dieline before printing.
+
+### How can a pharma company keep medical representatives' material consistent across regions?
+
+Order field force material centrally from one approved file and send stock to each region, rather than letting regions reprint their own visual aids. Regional reprints often drift in colours, logos and claims. Put a review date on every promotional piece so outdated claims are withdrawn on time.

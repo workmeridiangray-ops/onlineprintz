@@ -82,3 +82,17 @@ Tape artwork is long and narrow, and it repeats. Send vector artwork, keep text 
 ## Order or compare
 
 For delivery in India, order directly with instant prices on each tape product. For delivery to Europe, send your tape spec and annual quantity through the [international quote form](/international), ideally alongside other packaging you need, so everything ships together. Browse [boxes and packaging](/products?category=boxes-packaging) to build the full list.
+
+## Frequently asked questions
+
+### Is it worth importing branded packing tape from India to Europe?
+
+Importing branded packing tape from India to Europe is usually worth quoting for a year's supply ordered once or twice, and especially when the tape travels with a larger packaging order so shipping and clearance costs are shared. Tape is heavy for its value, so a few rolls for a pop-up or trial are usually better bought locally.
+
+### How should I test printed tape before ordering a large run?
+
+Test printed tape by applying sample rolls to your real cartons, including recycled or coated board, using your own dispenser or machine. Leave sealed cartons in the coldest and warmest corners of your warehouse for a few days, and check the print does not rub off. Change the tape type if any test fails.
+
+### Is clear or brown printed tape better for my shipping cartons?
+
+Transparent printed tape lets the print float over the carton colour, which suits brands wanting a subtle logo repeat, while brown printed tape gives a classic look often used for warehouses, B2B shipments and handling messages. Check how your design reads on both brown and white boxes before deciding.

@@ -91,3 +91,17 @@ If you plan to sell in the EU, the labelling list is different. The EU Cosmetics
 ## Order with confidence
 
 Browse our [shop by industry](/products?category=shop-by-industry) section for cosmetics-friendly products, with instant prices at each quantity break. For custom carton sizes or a full launch kit, send a [quote request](/quote) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### What labels does a new skincare brand need for its first launch in India?
+
+A new skincare brand needs front labels for each product and variant, back labels for regulatory text, small labels for roll-ons, droppers and minis, cap stickers and, if coded at filling, batch and date labels. Indian cosmetics labels follow the Cosmetics Rules, 2020 under CDSCO and Legal Metrology rules. Confirm the full content with a regulatory consultant before printing.
+
+### Will paper labels work on shampoo and face wash bottles?
+
+Paper labels on shampoo, face wash and other bathroom products can wrinkle and lift once they get wet, even if they look lovely on day one. Film label materials survive water, oil, steam and hands far better. Batch numbers are also best left out of the printed artwork and added at filling, so each batch does not force a new run.
+
+### Can an Indian cosmetics brand use the same label in the EU?
+
+An Indian cosmetics brand usually needs separate EU labels, because Regulation (EC) No 1223/2009 requires an EU responsible person, CPNP notification and labels with items such as nominal content, a durability date or period-after-opening symbol, and ingredients in INCI names. Many brands keep a shared design and print a separate EU label. Confirm details with an EU regulatory advisor.

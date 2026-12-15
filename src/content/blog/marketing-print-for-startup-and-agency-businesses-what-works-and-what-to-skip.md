@@ -69,3 +69,17 @@ Order kits in small batches matched to hiring plans. Large orders of branded mer
 Use your brand colours consistently across every item, ask for a proof when colour matters, and keep a single source file for your logo in print-ready format. Our [artwork guidelines](/artwork-guidelines) explain bleed, resolution and colour so files go through checking without delays. Every file is checked by a person before printing, and a GST invoice comes with your order when you add your GSTIN.
 
 When you're ready, browse our [business cards and stationery range](/products?category=business-cards-stationery), or teams ordering regularly can start from the [business page](/business).
+
+## Frequently asked questions
+
+### Does everyone at a startup need business cards?
+
+Not everyone at a startup needs business cards. Founders, sales leads and anyone who attends meetings, trade shows or investor events usually do, while engineers who rarely meet external people usually do not. Order small batches per person rather than large boxes, because titles and phone numbers change quickly in a young company.
+
+### Are laptop stickers worth printing for a tech startup?
+
+Laptop stickers are among the most effective print items a tech startup can buy, because developers, designers and students put them on laptops, bottles and notebooks and keep them for months. Use a die-cut shape people want to keep, a durable stock and no long tagline, and consider two or three designs so people collect them.
+
+### What should a startup leave behind after an investor meeting?
+
+A startup can leave a short printed overview of a few pages after an investor meeting, summarising the problem, traction and team, which helps when partners discuss the company later. Keep sensitive numbers in the digital deck rather than on paper.

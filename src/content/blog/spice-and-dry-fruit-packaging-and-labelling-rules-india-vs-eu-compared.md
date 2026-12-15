@@ -72,3 +72,17 @@ We print exactly what your approved artwork shows. We can set up a dieline, leav
 ## Next steps
 
 Indian brands can order labels and pouches online with instant prices. Exporters shipping to Europe can request a quote with shipping included through our [international page](/international). Read the [artwork guidelines](/artwork-guidelines) for small-text sizes before you send files.
+
+## Frequently asked questions
+
+### Does a spice pack exported from India to Europe need the FSSAI logo?
+
+A spice pack sold in the EU does not use the FSSAI logo or veg symbol, which are Indian requirements. EU labels instead follow Regulation (EU) No 1169/2011, with allergens emphasised in the ingredients, a durability date, storage conditions, the food business operator's details and a minimum text height. Confirm current requirements with a compliance advisor before printing.
+
+### Who is named as the food business operator on Indian spices sold in Europe?
+
+On Indian spices sold in Europe, the food business operator named on the label is often the importer or distributor rather than the Indian manufacturer. Agree this with your European partner before artwork is finalised, because the name and address must appear on the pack. Your compliance advisor can confirm what applies to your arrangement.
+
+### How can one spice pouch design work for both India and the EU?
+
+One spice pouch design can serve India and the EU if the printed pouch carries only the brand and a separate back label holds the market-specific text. The Indian label carries FSSAI and Legal Metrology details such as MRP, while the EU label carries the EU particulars in the local language. This avoids printing separate pouches for each market.

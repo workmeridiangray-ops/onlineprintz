@@ -72,3 +72,17 @@ For French-language text, ask a native speaker to read the final proof. Accents 
 Online Printz prints what your approved artwork shows and can leave space on packs for required panels. We don't take on legal compliance for your products or customs formalities in France. Customs and VAT rules change, so always confirm current requirements with your customs broker, carrier or accountant.
 
 When you're ready, send your specification through the [international quote form](/international). We reply within one working day. To browse first, start with [boxes and packaging](/products?category=boxes-packaging).
+
+## Frequently asked questions
+
+### Who pays customs duty when a French business orders packaging from India?
+
+A French business ordering packaging from India is usually the importer of record, so the customs duty and import VAT are its responsibility, while the carrier or customs broker lodges the declaration. Duty is normally charged according to the TARIC tariff for the HS code of each item. Confirm current rules with your customs broker.
+
+### Can a French business reclaim import VAT on print bought from India?
+
+A French business registered for VAT can usually reclaim the import VAT paid on print bought from India through its VAT return, so it mainly affects cash flow rather than the final cost. Import VAT applies to goods imported into the EU regardless of value, and your accountant can confirm how it is declared and recovered in your case.
+
+### Do cosmetic labels printed in India for France need to be in French?
+
+Cosmetic labels and cartons for the French market need their consumer information in French, because EU rules require it in a language easily understood where the product is sold. Ask a native speaker to read the final proof, and check accents such as é, è, ç and œ on the proof rather than assuming they came through correctly.

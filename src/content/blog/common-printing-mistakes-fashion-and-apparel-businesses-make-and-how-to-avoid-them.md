@@ -80,3 +80,17 @@ Deeply coloured tissue or wrapping paper can mark pale fabrics if a parcel gets 
 ## Next steps
 
 Every file we receive is checked by a person before printing, and boxes come with a digital proof, but a pre-season checklist on your side catches the problems only you can see. When your list is ready, send tags, stickers and packaging together through [/quote](/quote) so they can be planned as one order.
+
+## Frequently asked questions
+
+### Should a clothing brand print the collection name on its swing tags?
+
+A clothing brand is usually better off keeping its main swing tag evergreen, with brand, story and care tips, and putting the collection name, size and price on a small sticker or second tag printed each season. Tags that say a season or a dropped collection name look dated on leftover stock. Choose a heavier board so the tag does not curl or tear.
+
+### Why won't the barcode on my garment tags scan at the store till?
+
+Garment tag barcodes usually fail at the till because they are printed too small, too close to the edge, in a light colour on kraft, or with a number not issued under a registered GS1 company prefix. Use the correct code from your GS1 registration, keep it dark on a light background and at a sensible size. Test-scan a printed sample before the full run.
+
+### Can I use stickers for logos on T-shirts and kurtas?
+
+Logos that sit on the garment itself are better applied as heat transfers, such as DTF transfers for fabrics, than as adhesive stickers. Stickers on fabric leave residue and peel in the wash. Keep stickers for tags, bags and boxes, where they stay put and do the branding job well.

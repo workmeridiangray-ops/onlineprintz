@@ -67,3 +67,17 @@ Prepacked goods sold in India generally also carry Legal Metrology declarations,
 ## Ordering
 
 Order labels before the sowing season, not during it. Dealers want stock weeks ahead, and a delay in labels delays every packet. Price labels and stickers online with instant prices for delivery in India, or send sizes, materials and quantities through [/quote](/quote). Every file is checked by a person before printing.
+
+## Frequently asked questions
+
+### What labels stick properly to woven fertiliser or feed sacks?
+
+Woven fertiliser and feed sacks are the hardest surface for labels, because their texture and dust stop ordinary adhesives bonding well, so a durable film or high-adhesive label is usually the better choice. Always test a few labels on your actual bags before ordering in bulk.
+
+### Should seed packets in India be printed in regional languages?
+
+Printing key details such as the crop, variety and how to use the product in the regional language of the area you sell into, alongside English, helps the farmers who actually sow the seed. Separate label runs per language are often more practical than fitting three languages on one packet. Mandatory content should still come from your regulatory advisor.
+
+### How can an agri brand show farmers that a seed packet has not been opened?
+
+A tamper-evident seal across the opening of a seed packet or bottle cap shows farmers that the pack has not been opened, and a void label leaves a visible pattern if someone lifts it. Dealers and farmers can check it at a glance, which helps where fake or repacked seeds and inputs are a concern.

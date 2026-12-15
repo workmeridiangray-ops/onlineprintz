@@ -68,3 +68,17 @@ If the launch includes packaged items sold in the lobby, such as cookies, tea or
 ## Next steps
 
 Build your master list by zone, attach a quantity formula to each consumable item and lock the design system before the first proof. Send the full list through [/quote](/quote) for a pre-opening price, and see our [business page](/business) if you expect to reorder consumables regularly.
+
+## Frequently asked questions
+
+### How far ahead should a new hotel start planning its printed material?
+
+A new hotel should start planning printed material about ten weeks before opening, because it needs dozens of small items that each depend on a decision someone has to make. Working zone by zone through front office, rooms, food and beverage and marketing, with an owner and deadline for each item, keeps the list moving.
+
+### How many key card sleeves should a hotel order before opening?
+
+A hotel can work out key card sleeves at roughly one per check-in, by multiplying rooms by expected occupancy and by check-ins per room per month. That gives a monthly figure. Key card sleeves are small and cheap to store, so ordering a few months' worth at opening is a sensible approach.
+
+### Should a hotel restaurant print its full menu run before opening?
+
+A hotel restaurant is usually better off printing a short soft-opening menu run first, because dishes and prices change during trials. Print the full run once the menu has settled after the first few weeks of service. Coasters and tent cards without prices can be ordered in larger quantities from the start.

@@ -68,3 +68,17 @@ Rules change and toys and baby products are closely watched, so confirm your cur
 - Ask for a sample on your actual bottle or box before committing to a large quantity
 
 When you are ready, order labels online with instant prices for delivery in India, or send a brief with sizes and materials through [/quote](/quote). Every file is checked by a person before printing.
+
+## Frequently asked questions
+
+### Should labels go on the toy itself or on its packaging?
+
+For toys and baby products, most labels belong on the packaging rather than the product, because a sticker on a toy can be peeled, chewed or swallowed by a small child. A label on the box does its job and goes into the recycling. Decide which information truly must sit on the item and put everything else on the box, bag or tag.
+
+### What adhesive should I use for price stickers on toys bought as gifts?
+
+Price and offer stickers on toys should use a removable adhesive so they lift cleanly without tearing the box print, since many toys are given as gifts. Keep permanent adhesive for product labels and warnings. Ordering removable price stickers separately in smaller runs also makes it easier to change offers.
+
+### Can I print the ISI mark on my toy box before BIS certification comes through?
+
+The ISI mark should appear on a toy box only once BIS certification under the toy Quality Control Order is in place, and in the form your certificate allows. Warning wording and age guidance should likewise come from your compliance advisor or testing lab rather than being improvised. Online Printz prints what your approved artwork shows, so confirm current requirements before you print.

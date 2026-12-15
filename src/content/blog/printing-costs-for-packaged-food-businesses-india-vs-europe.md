@@ -76,3 +76,17 @@ Illustrative example, not a quote. A European granola brand needs 10,000 printed
 ## Get a quote
 
 Indian brands can order directly from our product pages, with a GST invoice when you add your GSTIN. For export to Europe, request a quote with shipping included through our [international page](/international). Browse [stickers and labels](/products?category=stickers-labels) for food-ready materials, or see [B2B bulk](/products?category=b2b-bulk) for larger runs.
+
+## Frequently asked questions
+
+### Is it cheaper for a European snack brand to print its pouches in India?
+
+Printing snack pouches in India is usually cheaper per unit for a European brand, especially on mid-to-large runs of stable designs. Shipping, customs duty, import VAT, longer lead times and proof rounds across time zones narrow the gap. Small, urgent or frequently changing runs are often better printed in Europe, so compare landed cost rather than the print price alone.
+
+### How can a food brand with many flavours cut its printing costs?
+
+A food brand with many flavours cuts printing costs by standardising pouch and box sizes and using one printed outer design with a smaller flavour label. Each separate design adds setup cost, which dominates when runs are small. Keeping regulatory text on a separate label also means a recipe or rule change only needs a cheap label reprint.
+
+### Should I order a large stock of printed food pouches if my label might change?
+
+Avoid ordering a large stock of fully printed food pouches if your label text might change soon, because every regulatory update or recipe tweak means reprinting and unused stock becomes waste. A plain or lightly printed pouch with a separate printed label is cheaper to update. In India, FSSAI labelling changes take effect from 1 July each year, so plan runs around that date.

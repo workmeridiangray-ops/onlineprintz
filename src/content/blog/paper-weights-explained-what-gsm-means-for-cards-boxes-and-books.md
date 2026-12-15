@@ -76,3 +76,17 @@ Since India and Europe both use ISO 216 sizes like A4 and A5, and GSM means the 
 ## Getting it right
 
 If you're still deciding, read our [artwork guidelines](/artwork-guidelines) before you finalise your file, and browse [business cards and stationery](/products?category=business-cards-stationery) to see the stock options on each product page. For a mix of papers in one job, or a large run, [request a quote](/quote) and a person will check your specification.
+
+## Frequently asked questions
+
+### What does GSM mean on a paper quote?
+
+GSM means grams per square metre, the weight of one sheet of paper measuring one metre by one metre, and a higher number usually means a thicker, stiffer sheet. The measure is the same in India and Europe, so it helps compare quotes from anywhere. Coating, fibre and density also change how a paper feels at the same GSM.
+
+### Can heavy card brochures crack when they are folded?
+
+Heavy card brochures can crack along the fold unless the sheet is scored first. For a premium tri-fold, choose a weight that folds cleanly and tell your printer so the fold is handled properly. Medium paper is often enough for flyers printed in thousands, which also keeps the cost down.
+
+### Is GSM enough to judge how strong a shipping box will be?
+
+GSM alone is not enough to judge a shipping box, because a corrugated mailer gets its strength from the fluted layer inside, not just the printed sheet. Folding cartons use paperboard, where heavier board makes the box more rigid. Think about product weight, handling, stacking and finish, and check the digital proof or dieline before printing.

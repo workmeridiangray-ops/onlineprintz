@@ -75,3 +75,17 @@ Bulk discounts at quantity breaks are real, and you'll see them on each product 
 ## Next steps
 
 Browse [boxes and packaging](/products?category=boxes-packaging) or [request a quote](/quote) for a planned run, and tell us how you store stock if you'd like advice on materials that suit it. Orders ship from Kolkata with tracked delivery across India.
+
+## Frequently asked questions
+
+### How do I stop flat-packed boxes warping in storage during the monsoon?
+
+Flat-packed boxes stay flat in the monsoon when they are kept in their original cartons, on pallets or shelves rather than the floor, in the driest room you have. Leave a gap from outside walls, keep stacks square and not too tall, and consider a dehumidifier in the stockroom during the wettest months.
+
+### Do self-adhesive labels lose their stick if stored too long?
+
+Self-adhesive labels have a working life, and their adhesive can dry out or lose grip if they sit for a very long time, especially in heat. Store rolls upright on their core in their bag and sheets flat in the packet. If you are unsure about an old batch, test a few on your real container before a big packing session.
+
+### Should I buy two years of packaging to get a bigger bulk discount?
+
+Buying two years of packaging for a bulk discount only works if you have a dry, stable place to keep it and your design will not change in that time. Older stock is the most likely to age, and artwork updates such as a new address can leave old cartons unusable. Rotate stock first in, first out.

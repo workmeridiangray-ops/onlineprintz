@@ -95,3 +95,17 @@ Corporates, schools and hospitals sometimes order newborn kits, return gifts or 
 - **Order festive stock early.** Diwali and Children's Day orders cluster in the same weeks.
 
 For a look at how toy print costs compare if you also sell in Europe, see our guide to [toy and baby printing costs in India and Europe](/blog/printing-costs-for-toy-and-baby-product-businesses-india-vs-europe). Browse [boxes and packaging](/products?category=boxes-packaging) for instant prices, or [request a quote](/quote) for custom structures.
+
+## Frequently asked questions
+
+### Do toy boxes sold in India need space for the ISI mark?
+
+Toys sold in India need BIS certification and the ISI mark under the toy Quality Control Order, so the box artwork must leave space for the mark and licence details as your certification allows. Prepacked toys also carry Legal Metrology declarations such as MRP and consumer care details. Confirm current requirements with the regulator or a compliance advisor.
+
+### Where should choking hazard and age warnings go on a toy pack?
+
+Choking hazard messages, age grading and adult supervision notes should sit on a visible panel of the toy pack, printed on the box or added as warning labels, never hidden under a flap. Check their placement and size on the digital proof and dieline at real size before approving. Keep batch and date details on a changeable sticker.
+
+### Are baby lotions and wipes labelled like toys in India?
+
+Baby lotions, oils, powders and wipes are not labelled like toys in India, because they are cosmetics under the Drugs and Cosmetics Act and the Cosmetics Rules, 2020. Their labels need manufacturer details, a licence number, batch, dates and ingredients, among other items. Confirm current requirements with the regulator or a compliance advisor before approving artwork.

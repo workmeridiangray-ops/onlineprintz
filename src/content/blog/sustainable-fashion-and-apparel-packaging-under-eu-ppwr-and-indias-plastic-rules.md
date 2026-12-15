@@ -73,3 +73,17 @@ We print paper bags, mailers, tags, wrapping and stickers to the artwork you app
 ## Next steps
 
 List your packaging layers, mark the plastic ones and pick one to change this season. European brands sourcing from India can send specifications through [/international](/international) for a quote that includes shipping.
+
+## Frequently asked questions
+
+### What is the quickest way for a clothing brand to cut packaging plastic?
+
+The quickest way for a clothing brand to cut packaging plastic is to count every layer around one garment and remove the ones that do nothing for the customer, such as a second poly bag inside the mailer. Then switch store bags to paper bags and single-item shippers to kraft paper mailer envelopes, testing handle strength and last-mile rain first.
+
+### Do garment poly bags count under India's EPR rules?
+
+Garment poly bags and courier mailers count as plastic packaging under India's Plastic Waste Management Rules, so Extended Producer Responsibility applies, with producers, importers and brand owners registering on the CPCB portal. Rules are updated from time to time, so check the current position on the CPCB portal or with a compliance advisor before planning a change.
+
+### Can I print recyclable or eco on my clothing hang tags?
+
+Avoid printing eco, green or recyclable on clothing hang tags unless your compliance advisor is comfortable with the basis for the claim. Use FSC or PEFC logos only if your supply chain has chain-of-custody certification. Keep the hang tag consistent with the fibre composition shown on sewn-in labels for EU sales.

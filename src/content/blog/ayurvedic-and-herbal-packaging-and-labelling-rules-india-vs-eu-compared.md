@@ -67,3 +67,17 @@ Ayurvedic brands often describe heritage and benefits with warm, expressive lang
 Every file is checked by a person before printing, and you get a digital proof or dieline for boxes. We print what your approved artwork shows and can leave space for required panels. We don't classify products or approve claims.
 
 When your label content is settled, browse [health and beauty labels](/products/health-and-beauty-labels), [request a quote](/quote) for orders in India, or [send an international brief](/international) for delivery to Europe.
+
+## Frequently asked questions
+
+### Is an Ayurvedic hair oil labelled as a cosmetic or a medicine when I sell it in Europe?
+
+An Ayurvedic hair oil is usually treated as a cosmetic when it is presented for care or appearance, but claims that it treats a condition can move it towards the medicine category. Classification depends on how you describe and position the product in each market. Settle it with a regulatory advisor before you design the label, because medicines follow separate and more demanding rules.
+
+### Do I need an EU responsible person to export herbal skincare from India?
+
+Indian brands exporting herbal skincare to the EU need an EU responsible person before they sell, and that person's name and address must appear on the label. The product also needs notification on the CPNP portal and an ingredients list using INCI names. It is the item Indian exporters most often miss, so arrange it early and confirm current rules with a compliance advisor.
+
+### What should a tulsi or kadha herbal tea label show in India?
+
+A herbal tea sold as food in India follows the FSSAI Labelling and Display Regulations, 2020, so the label carries the FSSAI logo and licence or registration number, ingredients, nutrition information, the veg symbol, allergen declaration, net quantity, date marking, batch and manufacturer details. Legal Metrology adds MRP, unit sale price, consumer care details and month and year of manufacture. Confirm current requirements with FSSAI or a compliance advisor.

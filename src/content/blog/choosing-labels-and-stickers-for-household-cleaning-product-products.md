@@ -75,3 +75,17 @@ If you offer refill pouches or refill stations, make sure refill labels carry th
 ## Next steps
 
 For the regulatory comparison, read our guide to [household cleaning product packaging and labelling rules in India and the EU](/blog/household-cleaning-product-packaging-and-labelling-rules-india-vs-eu-compared). When your labels have passed testing, order online with instant prices, or send your full range through [our quote form](/quote).
+
+## Frequently asked questions
+
+### What kind of label survives on a toilet cleaner or bathroom cleaner bottle?
+
+Toilet and bathroom cleaner bottles need a chemical-resistant film label, because acids and splashes soften paper and can dissolve some inks or cloud laminates. The right film depends on your formula, so test it with the actual liquid. Label a few filled bottles, pour product over the label, squeeze and wipe it, then check after a week for lifting edges and faded ink.
+
+### Where should safety warnings go on a household cleaning product label?
+
+The most important warning on a household cleaner, such as keeping it out of reach of children, should sit on the front or another clearly visible panel in large, high-contrast text. Keep first-aid advice short and use recognisable symbols. Hazard rules depend on the formula, so ask a compliance advisor which warnings apply before printing.
+
+### Do refill pouches for cleaning products need the same label details as the bottle?
+
+Refill pouches for cleaning products should carry the same essential information as the original bottle, so a customer refilling a spray at home still knows what is inside and how to use it safely. Prepacked products sold at retail in India also carry Legal Metrology declarations such as net quantity and MRP. Keep labels away from folds, because pouches flex in use.

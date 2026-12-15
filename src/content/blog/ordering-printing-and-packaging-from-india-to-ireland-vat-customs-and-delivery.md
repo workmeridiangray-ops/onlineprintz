@@ -62,3 +62,17 @@ Typical buyers are brands with steady, predictable demand: a coffee roaster that
 ## How to get started
 
 Send your specification, quantity and Irish delivery address through [international orders](/international). We reply within one working day. For regular programmes, see [printing for businesses](/business), and browse [stickers and labels](/products?category=stickers-labels) for label ideas.
+
+## Frequently asked questions
+
+### Does an Irish business pay import VAT on labels and boxes printed in India?
+
+Import VAT applies to goods imported into Ireland from India regardless of their value, because Ireland follows EU customs and VAT rules. Business shipments normally also pay customs duty based on each item's HS code. A VAT-registered Irish business can usually reclaim the import VAT, so confirm the position for your goods with your customs broker or Irish Revenue.
+
+### Can I use the same packaging for customers in Ireland and Great Britain?
+
+Packaging for Ireland and the UK may need different legal text, because Ireland is an EU member following EU rules while Great Britain uses UK customs, UK VAT and UK rules. Treat them as two separate markets for customs and consumer packaging requirements, and check the content for each with your advisor.
+
+### Which printed items are best value to ship from India to Ireland?
+
+Items that pack flat travel best from India to Ireland, so product labels, kraft mailer envelopes, flat cartons and hang tags usually give better value than bulky assembled boxes. Ordering from India suits Irish brands with steady, predictable demand who can plan repeat orders weeks ahead. If you need goods within days, printing locally is simpler.

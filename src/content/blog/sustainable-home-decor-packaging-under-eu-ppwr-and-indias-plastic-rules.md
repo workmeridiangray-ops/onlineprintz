@@ -70,3 +70,17 @@ Don't print "plastic-free" if a single bag remains inside, and don't add FSC or 
 ## Next steps
 
 For the labelling side, read our [home décor packaging and labelling rules comparison](/blog/home-decor-packaging-and-labelling-rules-india-vs-eu-compared). European buyers and Indian exporters can send carton sizes through our [international page](/international) for a quote with shipping included.
+
+## Frequently asked questions
+
+### How can I ship ceramic vases with less plastic and still avoid breakage?
+
+Ceramic vases ship safely with less plastic in a carton sized to the vase with die-cut board inserts, instead of a generic carton filled with foam chips. Board inserts hold the item firmly and can carry care instructions. Test the new pack on a real route before rolling it out, especially for export.
+
+### Why does carton size matter for home decor brands selling in the EU?
+
+Carton size matters because the EU Packaging and Packaging Waste Regulation, applying from 12 August 2026, aims to minimise packaging weight, volume and empty space. Oversized boxes need more fill and cost more to ship. Grouping your best-selling home decor products into a few well-fitted carton sizes helps on both counts.
+
+### Do cushion covers and throws sold in the EU need a fibre content label?
+
+Cushion covers and throws sold in the EU need their fibre composition shown under Regulation (EU) No 1007/2011. As consumer products, they also need manufacturer details and a type, batch or serial identifier under the General Product Safety Regulation, shown on the product, its packaging or an accompanying document. Confirm current requirements with a compliance advisor.

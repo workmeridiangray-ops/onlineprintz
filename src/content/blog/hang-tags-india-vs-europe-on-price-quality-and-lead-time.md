@@ -70,3 +70,17 @@ It also keeps your branding consistent. When tags, labels and packaging are prin
 ## Options to look at
 
 Our [garment and fashion hang tags](/products/hang-tags-garment-and-fashion) suit clothing labels, [foldable hang tags](/products/foldable-hang-tags) give you room for a short brand story or care information inside, and plain [hang tags](/products/hang-tags) work for gifts, candles and homeware. If you're outside India, send the specification for each design through [international orders](/international) and we'll reply within one working day with a quote that includes shipping.
+
+## Frequently asked questions
+
+### Is it worth printing hang tags in India for a European clothing brand?
+
+Printing hang tags in India often makes sense for a European clothing brand with a settled design and predictable volume, because tags are small, flat and dense, ship efficiently and come in a wide range of card stocks and finishes. Small, urgent or frequently changing orders are usually better printed locally in Europe.
+
+### Do hang tags shipped from India to the EU attract customs duty and VAT?
+
+Hang tags imported into the EU from India normally attract customs duty under the TARIC tariff and import VAT on arrival, which a VAT-registered business can usually reclaim. That makes timing and cash flow the main planning points, and a customs broker can confirm the current position for your shipment.
+
+### Does fibre composition need to go on the swing tag for clothes sold in the EU?
+
+Fibre composition labelling for clothes sold in the EU is required under Regulation (EU) No 1007/2011, but that information is often carried on a sewn-in label rather than the swing tag. Ask your compliance advisor where yours must appear before you finalise the tag artwork.

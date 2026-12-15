@@ -94,3 +94,17 @@ Rules change. Confirm current requirements with the Legal Metrology department o
 - Add your GSTIN at checkout for a GST invoice that supports input tax credit.
 
 Every file is checked by a person before printing. Browse [stickers and labels](/products?category=stickers-labels) for instant prices, or [request a quote](/quote) for pouches and cartons.
+
+## Frequently asked questions
+
+### What label material works on bottles of floor cleaner and dishwash liquid?
+
+Bottles of floor cleaner and dishwash liquid need water and oil proof labels or waterproof vinyl labels that do not peel or smudge when splashed with the product. Squeeze bottles also flex, so choose a material that bends with the bottle, and test a sample on a filled bottle by squeezing it a few dozen times before approving the run.
+
+### What must a household cleaning product label show in India?
+
+A retail household cleaning product in India is a prepacked good, so its label carries Legal Metrology declarations including manufacturer or packer details, common name, net quantity, month and year of manufacture, MRP, unit sale price and consumer care details. Some products also need hazard, precaution or first aid text, so get approved wording from your formulator or compliance advisor.
+
+### Do plastic refill pouches for detergent fall under EPR in India?
+
+Plastic refill pouches for detergent and other cleaning products are plastic packaging under India's Plastic Waste Management Rules, so producers, importers and brand owners carry Extended Producer Responsibility and register on the CPCB portal. Check your own obligations with an EPR consultant or compliance advisor, as the rules change over time.

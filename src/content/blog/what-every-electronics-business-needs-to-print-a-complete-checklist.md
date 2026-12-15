@@ -91,3 +91,17 @@ A mark should only appear on your box when your product holds the approval behin
 ## Getting it printed
 
 Every file is checked by a person before printing, and boxes come with a digital proof and dieline so you can check the insert fits your device. You can order labels and stickers online with instant prices for delivery in India. For retail boxes, inserts and multi-version runs, read our [electronics printing costs guide](/blog/printing-costs-for-electronics-businesses-india-vs-europe) and then [request a quote](/quote).
+
+## Frequently asked questions
+
+### What labels does an electronics brand need on each device and box?
+
+An electronics brand typically needs a rating label on the product showing model and input and output ratings, a serial number sticker on the unit with a matching one on the box, retail barcode labels, country of origin labels for imported goods and a compliance mark panel. Devices that get warm or are handled often need durable label stock such as high-adhesive or waterproof vinyl.
+
+### How do warranty and tamper labels help an electronics service team?
+
+Warranty labels and void tamper-proof labels placed over screws or casing joins show whether a returned device was opened, which makes warranty decisions faster and fairer. Warranty labels can also show the warranty period or a registration code. Matching serial stickers on the unit and the box let service staff check a claim without opening the pack.
+
+### Can I print the BIS or CE mark on my gadget packaging?
+
+A BIS or CE mark should only appear on gadget packaging when your product holds the approval behind it. Many electronics need BIS registration under the Compulsory Registration Scheme before sale in India, and electrical goods sold in the EU carry CE marking and the WEEE bin symbol. Rules change, so confirm with the regulator or a compliance advisor before printing.

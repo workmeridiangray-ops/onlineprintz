@@ -76,3 +76,17 @@ For packaging sold in the EU, the Packaging and Packaging Waste Regulation, Regu
 ## Next steps
 
 Browse [business cards and stationery](/products?category=business-cards-stationery) for everyday print, or [request a quote](/quote) if you need a specific recycled grade, a sample or a larger run. Quote replies come within one working day.
+
+## Frequently asked questions
+
+### Will my brand colours look different on recycled paper?
+
+Brand colours often print a little softer on uncoated recycled paper, because it absorbs more ink and fine detail can spread slightly. Deep, saturated colours can come out duller than on coated stock, and many recycled sheets have a grey, cream or warm tone. Approve colours on a proof that uses the same recycled paper.
+
+### Is recycled paper always cheaper for business printing?
+
+Recycled paper is not always cheaper for business printing, because the price depends on the grade's availability, the volume, any brightness treatment, certification and your run length. This applies in both India and Europe. Compare like with like, meaning the same GSM, the same finish and the same recycled content, before deciding which stock is better value.
+
+### Can I say my flyers and boxes are printed on recycled paper?
+
+A recycled content claim on flyers or boxes is only safe when your paper supplier confirms it for that exact stock and job. Keep the wording accurate and specific. Forest-certification logos are stricter, because the FSC and PEFC logos require a certified supply chain, known as chain of custody, not just certified paper at the mill.

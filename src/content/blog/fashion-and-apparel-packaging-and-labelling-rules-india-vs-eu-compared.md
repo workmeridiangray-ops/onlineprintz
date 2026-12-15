@@ -76,3 +76,17 @@ A Jaipur block-print brand sells kurtas in India and ships dresses to a boutique
 ## Start with your tags
 
 Browse [garment hang tags](/products/hang-tags-garment-and-fashion) and our wider [shop by industry](/products?category=shop-by-industry) range. For export runs, send your formats and quantities through our [international page](/international), and we'll quote with shipping included.
+
+## Frequently asked questions
+
+### Where should fibre composition go on clothes sold in the EU?
+
+Fibre composition on clothes sold in the EU is required under Regulation (EU) No 1007/2011, and brands usually put it on the sewn-in label so it stays with the garment for its whole life. Hang tags, polybags and boxes then carry other details, such as the product safety information required by the General Product Safety Regulation.
+
+### Do packed garments sold in India need MRP on the pack?
+
+Packed garments sold in India fall under the Legal Metrology (Packaged Commodities) Rules, 2011, which ask for MRP inclusive of all taxes along with manufacturer details, net quantity, month and year of manufacture and consumer care details. Brands usually print these on a sticker on the pack or on the tag. Confirm current requirements with the Legal Metrology department or an advisor.
+
+### Can one hang tag design work for clothing sold in both India and Europe?
+
+One hang tag design can work for clothing sold in both India and Europe if the front stays as brand design and the back becomes a compliance panel that changes by market. The Indian version can carry MRP and manufacturer details, and the EU version the responsible economic operator and batch details, so only the back needs a second print run.

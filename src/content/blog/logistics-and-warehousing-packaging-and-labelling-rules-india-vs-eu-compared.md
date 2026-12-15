@@ -79,3 +79,17 @@ We print what your approved artwork shows and can leave space for any required m
 ## Next steps
 
 Order address labels, printed tape and courier bags online with instant prices for delivery in India. For volume contracts or multi-client programmes, see our [business page](/business).
+
+## Frequently asked questions
+
+### Who is responsible for packaging rules when a 3PL packs for a brand?
+
+When a 3PL packs for a brand, the brand owner is usually responsible for the product's own label and retail pack, while the logistics provider is often responsible for the outer packaging it chooses and applies, such as courier bags, cartons and tape. Who counts as producer or brand owner can depend on contracts and whose name is printed, so agree it in writing with each client.
+
+### How do the EU's new packaging rules affect fulfilment centres?
+
+The EU Packaging and Packaging Waste Regulation, which applies from 12 August 2026, matters to fulfilment centres mainly through its rules on minimising empty space, because oversized boxes and generous void fill are common. Right-sizing your mailer box range to your clients' common orders reduces void fill and freight cost. Confirm how the rules apply to you with a compliance advisor.
+
+### Do bags handed out at a collection point in India need to be 120 microns thick?
+
+Plastic carry bags in India must be at least 120 microns thick, a rule in force since 31 December 2022, so ask your advisor whether any bag you hand to customers at a collection point counts as a carry bag. Courier bags bought in your own name may also bring Extended Producer Responsibility registration on the CPCB portal.

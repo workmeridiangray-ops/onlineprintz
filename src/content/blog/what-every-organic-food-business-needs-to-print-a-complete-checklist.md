@@ -86,3 +86,17 @@ If budget is tight, print in this order.
 ## Put your checklist into print
 
 Browse our [shop by industry](/products?category=shop-by-industry) section for food labels, pouches and boxes with instant prices for delivery across India. Add your GSTIN at checkout for a GST invoice. For a mixed order for a new range, [request a quote](/quote) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### Can I print an organic logo on my food packaging without certification?
+
+An organic logo should only appear on food packaging when your certifier allows it, in the exact form they specify, because organic certification has its own rules about which words and marks you may print. The same applies to FSC or PEFC logos on boxes, which need a certified supply chain. Confirm current requirements with your certifier or a compliance advisor.
+
+### What print does an organic brand need for a farmers' market stall?
+
+An organic brand at a farmers' market usually needs a stall banner or roll-up standee with the farm name, price boards or tent cards, labels for jars of honey, ghee and pickles, paper bags for produce, farm story cards and loyalty cards for regulars. Any prepacked food sold there still needs a compliant label.
+
+### Should a small organic brand start with printed pouches or plain pouches with labels?
+
+Many small organic brands start with plain pouches plus printed product labels, then move their best sellers to fully printed pouches once volumes settle. This keeps early costs and stock risk low while recipes, prices and range are still changing. The back label must still carry the full FSSAI and Legal Metrology content.

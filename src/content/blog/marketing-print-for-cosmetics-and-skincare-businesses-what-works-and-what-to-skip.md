@@ -62,3 +62,17 @@ Online Printz prints what your approved artwork shows. We don't review claims, s
 ## Bringing it together
 
 If you are building your full set of print, from cartons to labels, our [complete print checklist for cosmetics and skincare brands](/blog/what-every-cosmetics-and-skincare-business-needs-to-print-a-complete-checklist) is a good companion to this article. Browse [marketing and promotional print](/products?category=marketing-promo) for cards and counter displays, and send larger or repeat orders through [/business](/business).
+
+## Frequently asked questions
+
+### What printed inserts should a skincare brand put in online orders?
+
+A skincare brand gets the most from online order inserts by keeping them few and useful: a routine card showing the order to use your products morning and night, a short patch-test reminder, a thank-you card with a reorder code and one branded seal sticker. A thick brochure in every parcel is rarely read. Give each insert its own code or QR link so you can see which ones work.
+
+### Can I print dermatologist tested or clinically proven on my skincare flyers?
+
+Claims such as dermatologist tested or clinically proven should be checked with a regulatory advisor before they go on any skincare flyer, poster or card. Separate rules and codes govern what cosmetic advertising may claim, and rules change. Review claims each time you reprint, because the printer prints your approved artwork and does not review claims.
+
+### Are sample cards worth printing for a new skincare brand?
+
+Sample cards are one of the most useful print items for a new skincare brand, because they let people try a product before committing to a full size. A sachet or vial on a card with the product name, simple usage instructions and a way to buy fits neatly on salon, pharmacy or gym counters. Plain wording that says who the product suits helps shoppers decide.

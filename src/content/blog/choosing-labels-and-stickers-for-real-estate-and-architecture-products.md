@@ -69,3 +69,17 @@ If a sticker or label carries a project advertisement, an offer or a price, it m
 ## Next steps
 
 List where labels are used across sales, studio and site, then group them by indoor and outdoor. Browse our [stickers and labels range](/products?category=stickers-labels), or send your list and quantities through [/quote](/quote).
+
+## Frequently asked questions
+
+### What labels should an architecture studio use on tile and stone samples?
+
+An architecture studio should label tile, laminate and stone samples with small stickers carrying the product code, finish, supplier and project. Rough surfaces such as stone need a strong adhesive. Test one sample label on a real tile, stone chip or veneer before ordering for the whole sample library, because textured surfaces vary a lot.
+
+### Can paper stickers be used on a construction site hoarding?
+
+Paper stickers are rarely suitable on a construction site, where sun, rain and dust quickly ruin them. Use outdoor vinyl with lamination for hoarding additions and durable film for safety notices and meter labels. Replacing faded labels on site costs more than the material difference of ordering durable film from the start.
+
+### Do promotional stickers for a housing project need advertising disclosures?
+
+A promotional sticker for a housing project that carries an offer, price or advertisement may need the same disclosures as the rest of your property advertising. India has specific rules on how real estate projects are advertised, so it is safer to assume they apply to a small sticker too. Check with your legal or compliance advisor before printing.

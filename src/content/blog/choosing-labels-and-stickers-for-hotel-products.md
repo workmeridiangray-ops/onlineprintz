@@ -80,3 +80,17 @@ Order event stickers as short runs per event, rather than stocking them.
 Group your labels by environment: wet, cold, dry and decorative. Order film for the first two and paper for the rest, and keep one brand sheet so colours match across all of them. Use the quantity breaks on each product page for the high-volume items, such as amenity and kitchen labels, and order event stickers as you need them.
 
 For packaging materials in hospitality, read our guide to [hotel packaging materials and finishes](/blog/best-materials-and-finishes-for-hotel-packaging). Hotel groups ordering for several properties can read how we work with business buyers on our [business page](/business).
+
+## Frequently asked questions
+
+### What labels work on hotel shampoo bottles in a steamy bathroom?
+
+Hotel shampoo, conditioner and lotion bottles need film labels, because steam, wet fingers and soap residue break down paper labels quickly. Clear labels with white ink under the text let the bottle colour show while staying readable. Refillable dispensers need a laminated or varnished label that survives being wiped every day.
+
+### How can a hotel tell if a minibar item has been opened?
+
+A hotel can show whether a minibar item has been opened by putting a small seal sticker over the cap or lid. A void tamper-proof label is a low-cost option, because peeling it leaves a visible pattern behind. For chilled room water bottles, choose film labels that cope with condensation.
+
+### Which labels should a hotel kitchen use for food rotation?
+
+A hotel kitchen should use day dot or rotation labels showing product name, prep date and use-by date, often colour-coded by day. Container labels need to stick to tubs in the fridge and freezer and come off cleanly when washed. Packaged deli items sold to guests are prepacked food and need FSSAI and Legal Metrology details.

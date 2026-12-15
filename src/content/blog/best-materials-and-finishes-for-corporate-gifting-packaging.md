@@ -79,3 +79,17 @@ If any gifts are going overseas, for example to clients in Europe, the shipping 
 ## Planning the order
 
 Corporate gifting is seasonal and deadlines are fixed. Order boxes with custom inserts well before the festive season, leave time for a proof round, and confirm final quantities with the client before printing personalised items. For repeat corporate programmes, our [business page](/business) explains bulk ordering, and every box order comes with a digital proof or dieline before production.
+
+## Frequently asked questions
+
+### Which finish makes a corporate gift box feel premium without looking crowded?
+
+Soft-touch matte lamination paired with a foil logo is a classic choice for a premium corporate gift box. Pick one main finish and one accent, because foil, embossing and spot UV together on one small lid usually look crowded. Embossing or debossing works especially well on uncoated or soft-touch board.
+
+### How should I show both the client's logo and the gifting company's logo on a hamper?
+
+A co-branded hamper works best when the client's logo leads on the lid or the bag and the gifting company's mark stays small on the base or the card. Match the client's brand colours from their guidelines, ideally with Pantone references, and ask for a printed proof for colour-critical logos rather than relying on a screen proof.
+
+### What packaging do corporate gifts need when they are couriered to employees' homes?
+
+Corporate gifts couriered to home addresses travel best with the presentation box packed inside a plain or lightly branded corrugated shipper sized closely to the gift. Avoid finishes that scuff easily on the outer layer, and add a printed seal sticker or tape so the recipient can see the parcel has not been opened.

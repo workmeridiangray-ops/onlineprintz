@@ -79,3 +79,17 @@ Start with items that are easy to get right and compact to ship: [custom packagi
 ## Get a quote
 
 Send us your item list, monthly usage and warehouse address through our [international page](/international). International quotes include shipping, and we reply within one working day.
+
+## Frequently asked questions
+
+### Which packaging should a European online shop source from India first?
+
+A European online shop should start sourcing from India with items that are easy to get right and compact to ship, such as custom packaging tape and flat thank-you cards. Once you have seen the quality and the lead time, move your main shipper, such as a printed corrugated mailer box, after approving its dieline and proof.
+
+### How much buffer stock of mailer boxes should a D2C brand hold when ordering from India?
+
+A D2C brand should hold enough mailer boxes to cover weekly usage multiplied by the full weeks from order to stock on the shelf, plus a safety margin. Count proof approval, production, transit, EU customs clearance and delivery to the warehouse. Fast-growing brands should review the buffer every quarter.
+
+### Can packaging printed in India be delivered straight to my 3PL warehouse in Europe?
+
+Packaging printed in India can be delivered straight to your third-party logistics warehouse, and that is often better than your office. Before the first shipment, ask your 3PL for its receiving address and hours, carton labelling rules, units per carton, pallet requirements and paperwork, and include these in your brief so the quote reflects real delivery.

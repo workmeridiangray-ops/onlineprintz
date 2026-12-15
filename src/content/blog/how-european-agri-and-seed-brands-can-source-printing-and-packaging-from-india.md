@@ -82,3 +82,17 @@ Allow for proofs across time zones, production, transit and customs. Internation
 ## Get a quote
 
 Send your item list, quantities and packing dates through our [international page](/international). We reply to quote requests within one working day.
+
+## Frequently asked questions
+
+### Can a European seed company print its seed packets in India?
+
+A European seed company can print seed packets, pouches and plant labels in India at a good landed cost, provided artwork is locked early enough to allow for proofs, production, transit and customs before the packing period. Mandatory seed and plant health content should come from your regulatory or quality team as part of the approved artwork, because Online Printz prints exactly what that artwork shows.
+
+### What label holds up on plant pots kept outdoors?
+
+Plant pot and stake labels kept outdoors need a water-resistant label with a strong adhesive for plastic pots, plus a laminated finish where sunlight might fade the print. Labels on fertiliser and compost bags face the same damp and handling. Ask for a sample and leave it outside for a while before approving a full run, because outdoor conditions are hard to simulate on a desk.
+
+### Which seed packaging should arrive first before the sowing season?
+
+Seed packets and pouches should arrive first, because the product cannot be packed without them, followed by outdoor and pot labels before plants go on sale. Garden centre display print and dealer catalogues carry a medium risk if late, while trade fair material has a fixed date. Plan backwards from your packing period and leave room for customs clearance.

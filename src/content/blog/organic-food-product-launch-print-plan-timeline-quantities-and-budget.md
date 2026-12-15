@@ -73,3 +73,17 @@ Shoppers in this category read. They want to know the farm, the process and why 
 ## Ready to plan your run?
 
 Send your SKU list, pack sizes and launch date through [/quote](/quote) and we'll suggest quantities and formats. Every file is checked by a person before printing, and you get a GST invoice when you add your GSTIN. For ideas on materials, read our guide to the [best materials for organic food packaging](/blog/best-materials-and-finishes-for-organic-food-packaging).
+
+## Frequently asked questions
+
+### When should an organic food brand start planning its launch print?
+
+An organic food brand should start planning launch print about ten weeks before launch, beginning with the label rather than the brochure. The label carries the food safety details, the organic claim and the brand story, and it is the item most likely to need a second round of changes after a compliance check.
+
+### Can I print an organic logo on my food label without certification?
+
+An organic certification mark can only be printed on a food label if your product and supply chain are certified for it, because organic logos and claims have their own certification rules. Get written guidance from your certification body or a food compliance advisor on exactly which marks and wording you may print before design is final.
+
+### Should a new organic brand use printed pouches or plain pouches with labels?
+
+A new organic brand often prints its two or three best sellers on custom stand-up pouches and uses plain pouches or jars with labels for the rest. Printed pouches carry the design directly but bring a minimum quantity per design, while labels are cheap per piece and suit many products in small quantities.

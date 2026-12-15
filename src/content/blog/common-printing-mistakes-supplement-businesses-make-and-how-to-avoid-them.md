@@ -64,3 +64,17 @@ That last check catches a common slip: a carton printed months earlier that stil
 ## Before your next reorder
 
 Run through the checklist with one label you already sell, and you will usually find at least one item to fix. Then order labels and cartons online with instant prices for delivery in India, or send a full range through [/quote](/quote). A person checks every file before printing, and boxes come with a digital proof or dieline to approve.
+
+## Frequently asked questions
+
+### Why won't the barcode on my protein tub scan?
+
+A barcode on a protein tub often fails because it wraps around the curve, sits across the label overlap seam or was shrunk to fit. Turn it so the bars run vertically, parallel to the tub's height, keep it clear of the seam and leave quiet space on both sides. Retail barcodes also need a GS1 company prefix.
+
+### How do I stop customers mixing up supplement flavours?
+
+Customers mix up supplement flavours when every pack shares one design with only the flavour name changed. Give each flavour a distinct colour band or a large icon in the same position on every tub. Check the colours side by side on a printed proof, because two shades that look different on screen can match on paper.
+
+### Who should check the regulatory wording on a supplement label in India?
+
+Regulatory wording on a supplement label in India should be checked by a regulatory advisor who knows the category, because supplements sit under food law with category-specific rules on contents, descriptions, warnings and health claims. FSSAI uses 1 July each year as the start date for new labelling changes, so build review time into every reprint.

@@ -83,3 +83,17 @@ Early packaging changes often: a new address, a revised claim, a new licence num
 - Use [custom round stickers](/products/custom-round-sticker) to brand plain mailers while volumes are low.
 
 When you are ready, browse the [stickers and labels range](/products?category=stickers-labels) for instant prices, or [request a quote](/quote) for custom boxes and pouches.
+
+## Frequently asked questions
+
+### Who is responsible for label compliance when an agency orders packaging for a client?
+
+Label compliance stays with the brand when an agency orders packaging for a client, even if the agency places the order and approves the proof. The gap between the print buyer and the brand owner is where errors creep in. Agencies should get regulatory text in writing from the client's compliance contact and send the proof to that person as well.
+
+### Does a startup selling in plastic pouches need EPR registration in India?
+
+A startup selling its own branded product in plastic packaging in India should check before launch whether it counts as a brand owner under the Plastic Waste Management Rules. Producers, importers and brand owners carry Extended Producer Responsibility and register on the CPCB portal. Rules change, so confirm your position with an EPR or compliance advisor.
+
+### How can a startup avoid reprinting boxes every time its label details change?
+
+A startup can avoid reprinting boxes by using a plain or simply branded box and putting the regulatory text on a separate product label. Print the batch, date and MRP on another small sticker so each run does not need new box artwork. Early details such as addresses, claims and licence numbers often change, so keep them off the expensive print.

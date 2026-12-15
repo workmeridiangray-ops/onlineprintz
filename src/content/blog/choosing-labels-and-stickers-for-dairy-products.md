@@ -65,3 +65,17 @@ Beyond the main labels, a few small stickers make daily work easier:
 Order your fixed brand labels in larger quantities to benefit from the quantity breaks on each product page, and keep the changing content, like dates, off them. Order a smaller first batch of any new stock and test it in your own chiller before committing.
 
 When you are ready, browse [labels and stickers](/products?category=stickers-labels) or send a full container list through our [quote page](/quote). Every file is checked by a person before printing, and quotes come back within one working day.
+
+## Frequently asked questions
+
+### What label should I use on a ghee jar so oil does not stain it?
+
+A ghee jar needs a film label with an oil-resistant surface, because a small drip of ghee soaks into a paper label and leaves a dark patch customers notice. This matters even more if you fill the jars hot. For festive gifting, a wrap-around label or a separate foil seal over the lid can lift a plain jar without changing the container.
+
+### How do I label returnable glass milk bottles that are washed and refilled?
+
+Returnable glass milk bottles work best with either a removable or washable label that comes off cleanly in the bottle wash, or a durable brand label with the date added on a small separate sticker each day. A water-resistant film copes better with chiller condensation than plain paper. A permanent label with a printed date forces you to scrub bottles or reuse them with old dates.
+
+### How should a dairy print expiry dates on paneer and curd packs that change daily?
+
+Paneer and curd labels are best printed with the fixed content only, leaving a clear blank area where you add the date and batch each day with a stamp, a small printer or a sticker. This avoids wasting labels every time the date changes. Choose a flexible film with a cold-suited adhesive, and test samples on chilled packs before a large order.

@@ -37,3 +37,17 @@ Import duties and taxes in your country are set by your customs authority and ar
 - Tell us if your product has labelling rules in your market, so the artwork leaves space for them.
 
 Start with the [international order form](/international), or browse the [catalogue](/products) to pick products and sizes.
+
+## Frequently asked questions
+
+### How do I get a printing quote from India for delivery abroad?
+
+International printing orders from India start with a brief sent through the international order form, giving the product, size, material, finish, quantity, deadline and destination city. Online Printz replies within one working day with the print price, shipping to your door and a timeline. Attach your artwork or a reference if you have one.
+
+### Who pays customs duty when printed goods from India arrive in my country?
+
+Import duties and taxes on printed goods from India are set by your own customs authority and are normally paid by the receiver when the parcel arrives. If you need a different arrangement, mention it in your quote request. Confirm current rules for your country with your customs broker.
+
+### Should my first international print order from India be a small run?
+
+A small first run is a sensible way to start an international print order from India, because it lets you check colour and material before scaling up. Allow extra time for shipping and customs on top of the production time shown on each product page. Tell us about any labelling rules in your market so the artwork leaves space for them.

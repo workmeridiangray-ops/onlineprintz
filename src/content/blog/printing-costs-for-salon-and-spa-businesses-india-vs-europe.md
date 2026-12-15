@@ -72,3 +72,17 @@ A wrong label costs the whole run, so get the text right before comparing prices
 ## Getting prices
 
 Send your service print and product range in one brief through [the quote form](/quote), with quantities and delivery address. We reply within one working day.
+
+## Frequently asked questions
+
+### Should a European salon print its service menus in India?
+
+A European salon is usually better off printing service menus, loyalty cards and seasonal posters locally, because runs are small, prices change and waiting several weeks rarely makes sense. The exception is a salon group with many branches using identical vouchers, cards and bags, ordered in bulk once or twice a year.
+
+### How can a salon stop wasting menus every time prices change?
+
+A salon can stop wasting menus by printing the service menu without prices and adding a small price insert or tent card that is cheap to replace. A menu with prices printed on it becomes waste the day prices rise, so this is the simplest saving most salons can make.
+
+### When does printing own-brand spa product labels in India make sense?
+
+Printing own-brand spa product labels and cosmetic boxes in India often makes sense for a European spa once the range is stable and ordered in larger runs, especially with foil or rigid gift boxes. Get the regulated label text right first, because a wrong cosmetics label costs the whole run, and compare landed cost including duty and import VAT.

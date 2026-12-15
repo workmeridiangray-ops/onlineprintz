@@ -56,3 +56,17 @@ A few things should never be weakened to save material:
 ## What to do next
 
 Start with an inventory of the second and third piles and ask suppliers which items can move to paper or board. Our guide to [hospital and clinic labelling rules in India and the EU](/blog/hospital-and-clinic-packaging-and-labelling-rules-india-vs-eu-compared) explains the legal side. For bags, folders and envelopes, send quantities and sizes through [/quote](/quote). Every file is checked by a person, and a GST invoice is issued when you add your GSTIN.
+
+## Frequently asked questions
+
+### Can a hospital pharmacy switch from plastic carry bags to paper bags?
+
+A hospital pharmacy can often switch from plastic carry bags to printed paper bags carrying the pharmacy name, which also does a branding job a plain plastic bag does not. Liquids and cold packs may still need another solution. In India, any plastic carry bags still used must meet the thickness rule under the Plastic Waste Management Rules, so check current stock.
+
+### Which hospital packaging can be made more sustainable without clinical risk?
+
+Patient-facing, non-sterile packaging and admin or logistics packaging can usually be made more sustainable without clinical risk, such as pharmacy bags, report folders, discharge kits, maternity gift boxes and shipping cartons. Sterile barrier packs, medicine packs and device packaging should only change through your quality, regulatory and clinical teams, not the purchasing desk.
+
+### Does the EU packaging regulation override safety features on medicine packs?
+
+The EU Packaging and Packaging Waste Regulation does not override safety features on medicine packs. Prescription medicines in the EU still carry Falsified Medicines Directive features, a unique identifier in a 2D DataMatrix code and an anti-tampering device, and packs show the product name in Braille. Confirm current requirements with your regulator or a compliance advisor before changing any medicine pack.

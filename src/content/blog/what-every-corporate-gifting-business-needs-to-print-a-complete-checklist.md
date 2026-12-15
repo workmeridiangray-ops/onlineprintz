@@ -88,3 +88,17 @@ A practical approach is to keep a stock of plain premium boxes and print client-
 Every file is checked by a person before printing, and each order comes with an invoice. Add your GSTIN at checkout to get a GST invoice that supports input tax credit, which matters when you resell gifts to corporate clients. Bulk discounts apply at the quantity breaks shown on each product page.
 
 For repeat programmes and larger festive volumes, see our [business page](/business) or send a brief through [the quote form](/quote).
+
+## Frequently asked questions
+
+### How can a corporate gifting company brand one gift box for many different clients?
+
+A corporate gifting company can brand one standard gift box for many clients by adding client-specific printed sleeves or belly bands, cards and seal stickers per order. Keeping a stock of plain premium boxes means a rush order only needs the small items printed quickly. A collapsible rigid box also ships flat and saves storage space.
+
+### Do sweets and dry fruits in a Diwali corporate hamper need FSSAI labels?
+
+Sweets, dry fruits, chocolates and tea in a Diwali corporate hamper are food and need FSSAI labelling, including the FSSAI logo and licence number, ingredients, nutrition, the veg or non-veg symbol, allergens, net quantity, date marking, batch and manufacturer details. If you repack food, check who is responsible for the label with a compliance advisor first.
+
+### When should a gifting business start printing for Diwali orders?
+
+A gifting business should start Diwali print around two to three months before the festival, since box designs, card messages and sweets labels usually change each year. New Year gifting typically needs six to eight weeks. Starting early leaves time to check dielines against the actual hamper contents before approving proofs.

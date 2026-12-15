@@ -36,3 +36,17 @@ Every order on our site comes with a downloadable invoice from your account page
 This article is general information, not tax advice. Your accountant or CA can confirm what your business can claim.
 
 Ready to order? Start with [business cards and stationery](/products?category=business-cards-stationery) or [request a bulk quote](/quote).
+
+## Frequently asked questions
+
+### Can I claim input tax credit on printing and packaging I buy for my business?
+
+GST-registered businesses can usually claim input tax credit on business printing such as packaging, labels, stationery and marketing material, provided the invoice is correct. That means the invoice must carry your GSTIN and registered legal name. Your accountant or CA can confirm exactly what your business can claim.
+
+### Why does my printing invoice show IGST instead of CGST and SGST?
+
+A printing invoice shows IGST when the seller and your billing address are in different states, and CGST plus SGST when both are in the same state. The total tax is the same either way. Which one applies depends on the place of supply, worked out from the state you choose at checkout.
+
+### What happens if I forget to add my GSTIN when ordering print online?
+
+An order placed without your GSTIN produces a normal retail invoice, which your accountant cannot use for input tax credit. Enter your business GSTIN and the legal name it is registered under at checkout, before you pay, so the tax invoice is generated with those details from the start.

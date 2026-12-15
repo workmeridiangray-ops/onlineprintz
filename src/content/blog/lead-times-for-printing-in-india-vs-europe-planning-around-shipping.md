@@ -70,3 +70,17 @@ Illustrative example, not a quote. If your shop needs new boxes on the shelf in 
 ## Getting a real timeline
 
 Every job is different, so the only accurate lead time is the one on your quote. Send your product, size, quantity and delivery city through our [international quote page](/international) and we will reply within one working day with price, shipping and timing. If you print with us regularly, our [business page](/business) explains how repeat orders work. You can also check our [shipping policy](/shipping-policy) for how dispatch and tracking work.
+
+## Frequently asked questions
+
+### Why does printing in India take longer to reach Europe than local printing?
+
+Printing in India takes longer to reach Europe mainly because of international transit, customs clearance and proof rounds across time zones, not because the press itself is slower. Printing and finishing take a similar time in both places. Planning for those extra stages up front lets an Indian order arrive as reliably as a local one.
+
+### How can I cut proof delays when ordering print from India?
+
+Proof delays on print ordered from India shrink when you send print-ready files that follow the artwork guidelines, approve the dieline before final artwork goes on it, and gather all comments into one reply. Nominate one person with authority to approve. Kolkata is several hours ahead of most of Europe, so each extra proof round can lose a working day.
+
+### What print should a European business keep with a local printer?
+
+A European business should keep urgent reprints, event material with last-minute date changes, a handful of business cards for a new starter, and anything likely to need a late artwork change with a local printer. Planned, mid-to-large runs such as seasonal packaging, labels in rolls, catalogues and hang tags suit ordering from India. Many buyers use both.

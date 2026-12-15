@@ -76,3 +76,17 @@ Rules change. Confirm current requirements with your regulator, customs broker o
 - Store printed stock flat, dry and away from kitchens. Our guide to [storing printed packaging](/blog/how-to-store-printed-packaging-so-it-stays-usable) explains how.
 
 Hotels in India can order online with instant prices. European groups can send a yearly consumables list through our [international page](/international) for a quote with shipping included.
+
+## Frequently asked questions
+
+### Which hotel print items are worth ordering from India?
+
+Hotel items worth ordering from India are the high-volume, stable consumables, such as key card sleeves, door hangers, disposable coasters and amenity cartons, ordered on a planned annual or twice-yearly basis. These pack densely and reach better quantity breaks. Bar menus, event menus and weekly promotions are usually cheaper and safer to print close to the property.
+
+### How often should a hotel reorder key card sleeves and coasters?
+
+A hotel can reorder key card sleeves, coasters and door hangers twice a year rather than monthly to reach better quantity breaks. Use one design across every property, keep Wi-Fi passwords and prices off long-run items, and store printed stock flat, dry and away from kitchens so it stays usable.
+
+### Do hotel amenity boxes fall under packaging rules in the EU and India?
+
+Hotel amenity boxes placed on the EU market fall under the Packaging and Packaging Waste Regulation from 12 August 2026, and in India plastic packaging carries Extended Producer Responsibility. The toiletries themselves are usually cosmetics, labelled by your amenity supplier. Confirm current requirements with your regulator or a compliance advisor.

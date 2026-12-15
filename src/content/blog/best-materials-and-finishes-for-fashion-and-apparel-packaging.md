@@ -72,3 +72,17 @@ Pick one hero finish per item. A tag with foil, emboss, spot gloss and soft-touc
 ## Next steps
 
 Garment labels have their own content rules, which differ between India and Europe. Our guide to [fashion and apparel labelling rules in India and the EU](/blog/fashion-and-apparel-packaging-and-labelling-rules-india-vs-eu-compared) covers that side. When you know your formats, price tags, bags and boxes online with instant prices for delivery in India, or send a full packaging brief through [/quote](/quote). Box orders come with a digital proof or dieline before printing.
+
+## Frequently asked questions
+
+### What is the best mailer for shipping kurtas and T-shirts during the monsoon?
+
+Courier poly bags are the usual choice for shipping T-shirts, kurtas, denim and loungewear online, because they are light, water resistant and inexpensive to ship. Kraft paper mailer envelopes suit flat items such as scarves and shirts but cope less well with heavy rain. Brands using plastic courier bags under their own name should check their EPR position with a compliance advisor.
+
+### How thick should a hang tag be for an expensive dress or jacket?
+
+A hang tag for an expensive garment should feel thicker and more tactile than one for basics, so heavy board with soft-touch matte and a foil logo suits premium western wear. Thin tags on costly pieces undercut the price. Leave space for a price sticker or barcode rather than printing the price, so one run of tags survives price changes.
+
+### Can dark printed tissue paper stain light-coloured clothes?
+
+Very dark inks on uncoated tissue can transfer slightly onto pale garments in humid weather, so test your wrapping with your lightest-coloured product before a full order. A simple one-colour logo on white or kraft tissue looks considered and carries less risk. Gloss lamination on a card that sits against fabric adds nothing, so skip it.

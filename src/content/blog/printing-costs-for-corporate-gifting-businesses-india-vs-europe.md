@@ -80,3 +80,18 @@ Gift contents bring their own labelling rules, from food to candles to gadgets. 
 ## Next steps
 
 Send us your box sizes, quantities, finishes and delivery dates through our [quote page](/quote). We check every file by hand, send a digital proof and dieline for boxes and bags, and reply to quote requests within one working day.
+
+
+## Frequently asked questions
+
+### What is the biggest print cost in a corporate gift hamper?
+
+The gift box, with its inner tray or insert, is usually the biggest print cost in a corporate hamper, while personalisation is the cost people most often underestimate. Sleeves, ribbon, seal stickers, message cards and tags are small per piece but multiply quickly across hundreds of recipients. One good finish on the lid often looks better than several competing ones.
+
+### How can a gifting company personalise boxes for many clients without high costs?
+
+A gifting company keeps personalisation affordable by printing the box in its own brand or a neutral premium design, then adding each client's identity with a sleeve, a belly band or a foil sticker on the lid. Individual names go on the message card rather than the box. Every client logo printed on the box itself becomes a separate file with its own setup.
+
+### Is it cheaper for a European gifting company to source rigid boxes from India?
+
+Rigid gift boxes from India are often better value for a European gifting company when ordered in mid to large runs ahead of a season, because labour-intensive finishing tends to cost less. The saving is offset by shipping, customs duty, import VAT, longer lead times and proof rounds across time zones. Small, late or recipient-personalised jobs usually come out ahead in Europe.

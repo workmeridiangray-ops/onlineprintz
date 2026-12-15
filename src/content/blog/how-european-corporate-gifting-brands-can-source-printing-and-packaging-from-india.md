@@ -72,3 +72,17 @@ International orders are quoted with shipping included. Business imports into th
 ## Send a season plan, not single items
 
 The best first quote covers your house layer for a full year and a sample set of client-layer items. Tell us styles, sizes, finishes and expected volumes through our [international page](/international), and we'll reply within one working day.
+
+## Frequently asked questions
+
+### When should a European gifting company order year-end hamper boxes from India?
+
+A European gifting company should order its year-end house packaging from India in bulk by late summer, then collect client logos and approve client-layer artwork in early autumn. Last-minute top-ups are better kept local. Planning this way lets the standard boxes travel well ahead of the December rush.
+
+### How can a gifting company manage proofs for a dozen client logos at once?
+
+A gifting company can manage many client logos by using one fixed sleeve or card template, so only the logo and message change per client. Collect vector logos and colour references first, name files by client and item, send them as one batch, and approve every proof yourself before it reaches a client.
+
+### Does food inside a corporate hamper need its own EU label?
+
+Prepacked food inside a corporate hamper needs its own labelling under Regulation (EU) No 1169/2011, including allergens emphasised in the ingredients list, net quantity and date marking, in a language easily understood where it is sold. Cosmetics and other consumer products in the box carry their own rules too. Confirm current requirements with a compliance advisor.

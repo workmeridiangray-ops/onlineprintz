@@ -65,3 +65,17 @@ The printing mistake here is designing the carton first and finding the space fo
 ## Products and next steps
 
 We print [pharma boxes](/products/custom-medicine-and-pharma-box), labels, leaflets and [warning labels](/products/warning-labels) to the artwork you approve, with a digital dieline for every box. For the label side in detail, read [choosing labels and stickers for pharmaceutical products](/blog/choosing-labels-and-stickers-for-pharmaceutical-products). For multi-SKU or repeat orders, send your specs through [/quote](/quote).
+
+## Frequently asked questions
+
+### Why does batch and expiry coding smudge on medicine cartons?
+
+Batch and expiry coding smudges on medicine cartons when the area it is printed on is covered in colour or varnish, so the coding ink cannot dry properly. Agree the size and position of a plain, uncoated overprint block with your production team before artwork starts. Leaving that block on the dieline prevents the problem on every reorder.
+
+### How can a pharma brand stop pharmacists picking the wrong strength from the shelf?
+
+A pharma brand reduces wrong-strength picks by giving each strength a clearly different colour band or panel and keeping the strength large and close to the product name. Look-alike packs often come from applying one master design to a whole range. Check the full set side by side before approval, not one carton at a time.
+
+### When should a medicine exporter plan space for DataMatrix codes and Braille on cartons?
+
+A medicine exporter should plan the code area, the Braille position and the tamper seal on the dieline from the start, not after the carton is designed. EU prescription medicines carry a 2D DataMatrix unique identifier, an anti-tampering device and the product name in Braille, while export packs from India have DGFT track-and-trace barcoding requirements. Confirm current rules for each destination with your regulatory team or a compliance advisor.

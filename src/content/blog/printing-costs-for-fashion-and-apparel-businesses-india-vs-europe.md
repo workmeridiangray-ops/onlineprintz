@@ -69,3 +69,17 @@ On the product side, textiles sold in the EU need fibre composition labelling un
 ## Next step
 
 Start your parcel sheet, then get the India column filled in properly. Indian brands can order online with instant prices and bulk discounts at the quantity breaks shown on each product page. Buyers outside India can send the full list through [international orders](/international) for one combined quote with shipping included, usually within one working day.
+
+## Frequently asked questions
+
+### How should a European clothing brand compare packaging quotes from India and Europe?
+
+A clothing brand should compare packaging quotes per parcel rather than per item, adding up the courier bag, tissue, seal sticker, tags and inserts that go into one order. For the India column, add a share of shipping, customs duty and import admin, and note the lead time. That landed cost per parcel shows the real difference better than a headline price.
+
+### Which fashion packaging items are worth printing in India?
+
+Fashion packaging used in every parcel and ordered in large, predictable volumes is usually worth printing in India, especially dense flat items such as stickers, cards, tags, tissue and flat mailers. Premium finishes like foil cards and embossed tags also tend to suit India. Limited drops, small test runs and bulky assembled boxes are often better printed locally.
+
+### Do garments sold in the EU need special labels for fibre content?
+
+Textiles sold in the EU need fibre composition labelling under Regulation (EU) No 1007/2011, so garments must show what fibres they are made from. This applies to the clothing itself rather than the outer packaging. Rules change, so confirm current requirements with your compliance advisor before you print garment labels or tags.

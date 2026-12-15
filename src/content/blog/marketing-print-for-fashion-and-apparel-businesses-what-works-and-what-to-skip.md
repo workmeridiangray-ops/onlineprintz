@@ -66,3 +66,17 @@ Fashion brands can track print more easily than they think. Add a discount code 
 ## Plan your next order
 
 For the full list of items a fashion brand needs, see our [fashion and apparel print checklist](/blog/what-every-fashion-and-apparel-business-needs-to-print-a-complete-checklist). If you order tags, bags and packaging for several stores or a manufacturing unit, our [business page](/business) explains bulk and repeat ordering.
+
+## Frequently asked questions
+
+### What makes a clothing hang tag look premium to shoppers?
+
+A premium garment hang tag usually comes from a heavier card, a clean typeface and a single finish such as a foil logo, which signal quality before the shopper reads the price. If you run several lines, such as handloom, festive and everyday, keep the tag size and string the same so stock stays easy to manage.
+
+### Is a printed lookbook worth it for a fashion boutique?
+
+A printed lookbook earns its cost with trade buyers such as multi-brand stores and wholesalers, who decide on a whole collection in one sitting. For walk-in boutique shoppers who can already see the clothes, a thick lookbook mostly gets flicked through, and a single fold card with the season's story often does the same job.
+
+### How can a fashion brand tell which printed items actually bring sales?
+
+A fashion brand can track print by adding a discount code to the thank-you card, a QR link on the hang tag to a styling page, or a checkout question asking how the customer heard about you. After one season, you will know which items to reprint and which to drop.

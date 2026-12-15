@@ -100,3 +100,17 @@ A practical first step looks like this:
 ## Next steps
 
 Send your specifications through [international orders](/international). Quote replies come within one working day, with shipping included.
+
+## Frequently asked questions
+
+### Can a European pharma company have medicine cartons printed in India?
+
+A European pharmaceutical company can have folding cartons, labels and leaflets printed in India, provided the regulatory work stays with the brand and the printer works strictly to approved artwork. Volume items under formal artwork control suit this best, while urgent short runs after a sudden artwork change are usually better kept local.
+
+### How does a carton printed in India leave room for the EU unique identifier?
+
+A carton printed in India for an EU prescription medicine usually needs a reserved area of the right size for the 2D DataMatrix unique identifier, kept free of varnish, foil and dark backgrounds and away from folds and glue flaps. The code itself is normally applied during packing, because it is specific to each pack.
+
+### Is a congress brochure a good first trial order for a pharma brand?
+
+A congress brochure or similar promotional print is a good low-risk first trial for a pharmaceutical brand, because it has a simpler approval chain than regulated packaging. It lets you check quality, proof handling and delivery times, and run the goods through your normal incoming quality checks before you move cartons or labels.

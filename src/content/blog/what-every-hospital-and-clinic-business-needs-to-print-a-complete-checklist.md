@@ -101,3 +101,17 @@ Every file is checked by a person before it goes to print, and if you add your G
 ## Next step
 
 If your hospital or clinic group orders print for many departments or locations, our [business page](/business) explains how regular bulk ordering works. Start with the forms and labels you reorder most often, and build the rest of the list around them.
+
+## Frequently asked questions
+
+### What should a hospital print on patient appointment cards?
+
+A hospital should print the helpline and main department extensions on the back of every wallet-size appointment card, because patients keep the card long after throwing away leaflets. The front can carry the next appointment, written in by hand. Follow-up reminder cards at discharge work the same way.
+
+### What material should hospital ward and lab labels be printed on?
+
+Hospital ward and lab labels that are wiped down daily, kept in fridges or used near sinks should be printed on a waterproof material rather than paper. Match the label material to the cleaning routine and storage conditions, so specimen labels, store room labels and oxygen point warnings stay readable.
+
+### How can a hospital group keep track of outdated printed forms?
+
+A hospital group can track outdated forms by putting a version code in the footer of every form and pad, so old stock is easy to spot. Have clinicians review patient leaflets before each reprint, and update names and phone numbers on stationery before every run. One central order can serve several branches at better quantity breaks.

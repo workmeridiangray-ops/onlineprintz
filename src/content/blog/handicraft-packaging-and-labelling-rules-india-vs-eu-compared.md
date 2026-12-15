@@ -79,3 +79,17 @@ Craft production is rarely uniform, so build flexibility into your print.
 ## Next steps
 
 Order hang tags, stickers and kraft packaging online for delivery in India, with every file checked by a person before printing. For export cartons, importer-branded tags or delivery to Europe, [send an international brief](/international).
+
+## Frequently asked questions
+
+### What label details does a packed handicraft need when sold in India?
+
+A prepacked handicraft sold in India needs the Legal Metrology declarations: the name and address of the manufacturer, packer or importer, the common or generic name, net quantity, month and year of manufacture, MRP inclusive of all taxes, unit sale price and consumer care details. A small separate sticker for MRP and month of manufacture keeps the main story tag reusable across batches. Confirm current rules with a compliance advisor.
+
+### Whose name goes on the tag when an Indian artisan sells crafts to EU shoppers?
+
+Under the EU General Product Safety Regulation, a craft sold to EU consumers must show the manufacturer's details, a type or batch identifier and, for a maker outside the EU, an EU-based responsible economic operator. For many Indian artisans that operator is the European importer or retailer. Agree whose name and address goes on the tag before printing, and confirm current requirements with your advisor or customs broker.
+
+### Can I print the FSC logo on handicraft tags because the paper is eco-friendly?
+
+The FSC logo can only go on a handicraft tag when the paper comes through a certified supply chain, known as chain of custody. A paper that feels sustainable is not enough. Every claim on a craft tag, from natural dyes to handmade, should be something you can back up if a buyer asks, since the printer prints your approved artwork and does not check claims.

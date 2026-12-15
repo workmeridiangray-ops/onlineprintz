@@ -65,3 +65,17 @@ Marketing only helps if the book looks right. The ISBN barcode, imprint page and
 ## Next steps
 
 For the full list of what a publisher prints, from covers to cartons, read [what every book publishing business needs to print](/blog/what-every-book-publishing-business-needs-to-print-a-complete-checklist). If you publish regularly and want repeat orders of bookmarks, posters and sell sheets, see our [business page](/business).
+
+## Frequently asked questions
+
+### What is the most useful printed giveaway for a book launch?
+
+Custom bookmarks are usually the most useful printed giveaway for a book launch, because readers actually use them and they sit inside a book for weeks. Give one with every copy sold, with the cover and the author's handle, and print the next title on the back if it is in the works. They cost far less than mugs or tote bags.
+
+### What should a small publisher send bookshops to get a title stocked?
+
+A small publisher should send bookshops a one-page sell sheet for each title, with the cover, blurb, author bio, format, page count, price, ISBN, publication date, how to order and terms. It is the single most useful piece of print for a small press. A lean catalogue helps if you have several titles, updated once or twice a year.
+
+### Is it worth posting flyers to promote a new novel?
+
+Mass flyer distribution rarely sells a new novel, because readers seldom buy a book after a leaflet arrives. The money usually works harder on review copies with a printed insert, advance reader postcards and bookmarks handed out at launches and festivals. Print only what you need for the next few events, since prices and formats can change between editions.

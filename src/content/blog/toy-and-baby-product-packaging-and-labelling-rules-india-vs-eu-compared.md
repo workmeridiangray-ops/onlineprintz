@@ -76,3 +76,18 @@ Rules change on both sides. Confirm current requirements with the regulator, you
 ## Next steps
 
 For the cost side of children's packaging, read our [toy and baby printing costs guide](/blog/printing-costs-for-toy-and-baby-product-businesses-india-vs-europe), and see [what's coming with digital product passports](/blog/digital-product-passports-and-packaging-whats-coming-in-the-eu). For boxes and labels delivered to Europe, [send an international brief](/international).
+
+
+## Frequently asked questions
+
+### What marks does a toy box need for sale in India and in the EU?
+
+A toy box sold in India needs BIS certification and the ISI mark under the toy Quality Control Order, plus Legal Metrology declarations, while toys sold in the EU carry CE marking and safety warnings under the Toy Safety Directive. A new EU Toy Safety Regulation with a digital product passport will apply in the coming years. Confirm current requirements with the regulator or a compliance advisor.
+
+### Can one toy box design be used for both India and Europe?
+
+One toy box design can work for both markets if you reserve a plain regulatory panel and apply market-specific details with a label, such as MRP and Legal Metrology details for India and the EU responsible operator's address for Europe. Ask your advisor which languages your warnings need in each country. Keep warnings visible, never under a flap or a price sticker.
+
+### Is baby massage oil labelled under cosmetics rules or toy rules?
+
+Baby massage oils, lotions, shampoos and rash creams are baby cosmetics, so they follow the Cosmetics Rules, 2020 in India and the EU Cosmetics Regulation in Europe, not toy rules. Borderline products, such as a soft rattle or a bath book, should be classified by your compliance advisor before you print, because the classification decides which marks and warnings belong on the pack.

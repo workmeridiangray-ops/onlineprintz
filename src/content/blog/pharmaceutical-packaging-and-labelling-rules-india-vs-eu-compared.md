@@ -87,3 +87,17 @@ If you're an Indian manufacturer ordering cartons and labels from us, delivery w
 ## Next steps
 
 Browse our [custom medicine and pharma boxes](/products/custom-medicine-and-pharma-box), or send your dieline, artwork and quantity through [request a quote](/quote). For export programmes and repeat volumes, see our [business page](/business) or the [international quote form](/international). Always confirm current requirements with your regulator or a regulatory affairs specialist.
+
+## Frequently asked questions
+
+### What safety features must prescription medicine cartons carry in the EU?
+
+Prescription medicine packs sold in the EU must carry the Falsified Medicines Directive safety features, which are a unique identifier in a 2D DataMatrix code and an anti-tampering device. EU medicine packs also carry the product name in Braille. The carton artwork needs space for all three, so plan them with your regulatory affairs team before design starts.
+
+### How should pharma carton artwork handle serialisation codes added on the packing line?
+
+Pharma carton artwork should reserve clear, correctly sized zones for serialisation codes, kept free of varnish, foil, folds and dark backgrounds. EU unique identifiers and India's DGFT track-and-trace codes for export packs are usually applied at packing, so the printed carton only carries the blank zone. Verifying that the applied codes scan stays with your team.
+
+### Does the printer take responsibility for medicine label compliance?
+
+Medicine label content is set by drug regulators and approved as part of a product's authorisation, so your regulatory affairs team owns the text and layout. A printer reproduces approved artwork accurately and can leave space for codes and panels, but Online Printz does not take on regulatory compliance for medicines. Confirm current rules with your regulator or a regulatory affairs specialist.

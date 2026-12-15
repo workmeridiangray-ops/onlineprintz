@@ -71,3 +71,18 @@ Spice ranges grow fast. Ten blends in two sizes is twenty versions, and two lang
 ## Start your quote
 
 Read our [spice and dry fruit rules for India and the EU](/blog/spice-and-dry-fruit-packaging-and-labelling-rules-india-vs-eu-compared) for the side-by-side detail, then send your pack list through [international orders](/international). Tell us which route you're using and where the packaging should be delivered.
+
+
+## Frequently asked questions
+
+### Should printed spice pouches go to Europe or to my packer in India?
+
+Printed spice pouches should go wherever your goods are packed. If you blend, roast or fill in Europe, the packaging travels to you as an international shipment. If your Indian exporter fills retail packs, the print can be delivered within India to their packing unit and reach Europe as part of the finished goods. Ask your customs broker how each route affects duty and VAT.
+
+### How small can the text be on a spice or saffron label sold in the EU?
+
+Food labels sold in the EU need a minimum x-height of 1.2 mm under Regulation (EU) No 1169/2011, or 0.9 mm when the largest surface of the pack is under 80 square centimetres. Small saffron or cardamom packs reach that limit quickly, especially when two languages are needed. Confirm current requirements with your regulator or compliance advisor before finalising artwork.
+
+### Can one spice pack carry both FSSAI and EU label details?
+
+Indian marks such as the FSSAI logo, the veg symbol and MRP apply to products sold in India, while packs for Europe follow EU food information rules, so a brand selling in both markets should plan separate artwork. To keep many versions affordable, use one printed pouch per size with a product label on top, or a shared back label where only the variable text changes.

@@ -86,3 +86,17 @@ Our [shop by industry](/products?category=shop-by-industry) section groups usefu
 - Add your GSTIN at checkout to receive a GST invoice that supports input tax credit.
 
 Ready to start? Order labels and pouches online with instant prices for delivery anywhere in India, or [request a quote](/quote) for multi-SKU launches and large runs.
+
+## Frequently asked questions
+
+### Should a new snack brand use printed pouches or plain pouches with labels?
+
+A new snack brand should choose between printed pouches and plain pouches with labels mostly on quantity. Fully printed pouches look more polished, while plain pouches with a printed label let you run several flavours at small quantities on the same pouch. Order the minimum quantity first for any new pack format.
+
+### Does a packaged food brand need a GS1 barcode to get into retail stores?
+
+A packaged food brand often needs a GS1 barcode to get into retail stores, because retailers may ask for one, and retail barcodes need a GS1 company prefix from GS1 India. Check your target retailers' requirements early, supply the barcode as a file in your artwork, and print a test and scan it before the full run.
+
+### What must a packaged food label in India show under FSSAI rules?
+
+A packaged food label in India shows, under the FSSAI Labelling and Display Regulations, 2020, the FSSAI logo and licence number, name of the food, ingredients, nutrition information, the veg or non-veg symbol, allergens, net quantity, date marking, batch and manufacturer details. Legal Metrology adds MRP and consumer care details. Confirm current rules with FSSAI or a compliance advisor.

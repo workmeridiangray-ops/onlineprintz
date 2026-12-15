@@ -70,3 +70,17 @@ Rules change on both sides. FSSAI sets 1 July each year as the date from which n
 ## Next steps
 
 If you are preparing both versions now, our [artwork guidelines](/artwork-guidelines) cover bleed, safe zones and minimum line weights for small text. Browse all [stickers and labels](/products?category=stickers-labels) for material options. For an export run delivered to Europe, send your sizes and quantities through our [international quote form](/international) and we will reply within one working day with shipping included.
+
+## Frequently asked questions
+
+### Can I sell my FSSAI-labelled snacks in Europe with the same label?
+
+An FSSAI label usually cannot be used unchanged in Europe, because EU food labels follow Regulation (EU) No 1169/2011, which has its own requirements on language, minimum text size and allergen emphasis. Most exporters keep the front panel the same and swap the back panel for each market. Confirm current requirements with your importer or a compliance advisor before printing.
+
+### How small can the text be on a food label sold in the EU?
+
+Mandatory text on a food label sold in the EU needs a minimum x-height of 1.2 mm, or 0.9 mm when the largest surface of the pack is under 80 cm². That can push a small sachet or narrow jar label onto a bigger format. Measure your current Indian label before you send artwork for Europe.
+
+### Whose name and address go on an Indian food product sold in Europe?
+
+An EU food label names the food business operator responsible for the food information, and for an Indian exporter that is often the importer or distributor in Europe. Get their name and address before you finalise artwork. The FSSAI logo, veg symbol and MRP block are Indian requirements, and they mostly take space you need for translations on an EU pack.

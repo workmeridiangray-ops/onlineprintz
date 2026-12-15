@@ -82,3 +82,18 @@ Rules change. Confirm current requirements with your customs broker or advisor.
 - Order admission brochures before the season, not during it.
 
 Indian institutes can browse [documents](/products?category=documents) and books for instant prices. Overseas schools can send specifications through our [international page](/international) for a quote with shipping included.
+
+
+## Frequently asked questions
+
+### What makes study material for a coaching institute expensive to print?
+
+Page count is the largest single driver of study material cost, followed by colour, paper weight, binding, run length and how often the content is revised. Many institutes keep costs down with colour covers and black and white insides, and stapled booklets are the cheapest binding. Fixing content for a full academic year and printing once also lowers the cost per copy.
+
+### Should a language school in Europe print its course books in India?
+
+A language school in Europe can save by printing course books in India when the books are page-heavy, reprinted each year without changes and ordered in long runs. Books are heavy, so shipping weighs more in the comparison, and customs duty, import VAT and longer lead times must be added. Short runs, late changes and weekly worksheets belong with a local printer.
+
+### How can a school print certificates for many students without overspending?
+
+A school can print certificates economically by ordering a blank base design in bulk and adding each student's name later on a desktop printer. One run can then cover course completion, prizes and toppers. Standardising on A4 or A5 and ordering before admission or exam season, when every printer is busy, also helps keep costs down.

@@ -76,3 +76,17 @@ Low cost does not mean low quality. A clean cover design, a well-set interior an
 ## Get your book printed
 
 Browse our [book printing options](/products?category=books) for instant prices and delivery across India, or [request a quote](/quote) if your specification is unusual. We reply to quote requests within one working day. You receive an invoice with every order, and a GST invoice if you add your GSTIN.
+
+## Frequently asked questions
+
+### Should I use digital or offset printing for 100 copies of my book?
+
+Digital printing is usually the better choice for 100 copies of a book, because it has very little setup cost. Offset printing spreads its setup costs across the run, so at only 100 copies each book carries too much of that cost. Offset tends to make more sense for larger runs.
+
+### How can I lower the cost of printing my book without cutting any content?
+
+Reducing the page count is the biggest saving for a black and white book, and you can often do it without cutting a word. Have a designer set the text at a proper book size, trim the margins slightly, start chapters on the next page rather than the next right-hand page, and remove leftover blank pages from templates.
+
+### Is it cheaper to print my book's photos in colour or black and white?
+
+Printing the whole interior in black and white, with photos converted to greyscale, is the cheapest option. If some images need colour, grouping them into one section means only those pages print in colour. Full-colour interiors cost the most and are only worth it if colour runs throughout the book, as in a children's picture book.

@@ -67,3 +67,17 @@ Also check the barcode scans through the curve of the bottle. A barcode that wra
 ## Where to go next
 
 For the rules side in more depth, including what changes if you export, read our [beverage labelling rules for India and the EU](/blog/beverage-packaging-and-labelling-rules-india-vs-eu-compared). Browse [bottle and jar labels](/products/bottle-and-jar-labels) for standard formats, or send your bottle sizes, quantities and a photo of the bottle through [/quote](/quote) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### What kind of label survives a juice bottle sitting in a chiller?
+
+A film label with a strong adhesive survives a juice bottle in a chiller, because film does not absorb the condensation that soaks paper. Paper labels dull, curl and tear after a day or two in a cooler. If you can, apply labels to warm, dry bottles before chilling, as they behave better than labels stuck onto bottles that are already sweating.
+
+### How do I make text readable on a clear label on coloured juice?
+
+A white ink underlay behind the text keeps a clear label readable on coloured juice. Without it, text can disappear against beetroot red or spinach green. Ask for white ink labels when you order clear film, and keep the label shape below any curved shoulder on a glass bottle.
+
+### How can a small drinks brand fit all the FSSAI details on a 200 ml bottle?
+
+A small drinks brand can fit the FSSAI and Legal Metrology details on a 200 ml bottle by using front and back labels, or one wrap-around label with the information panel opposite the logo. Leave a blank box for batch, date and MRP if you print those with a line coder. Check the panel with a food safety consultant before each big order.

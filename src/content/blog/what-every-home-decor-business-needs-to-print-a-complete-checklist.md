@@ -79,3 +79,17 @@ Rules change, so confirm current requirements with the regulator or a compliance
 ## Ordering your print
 
 Labels, hang tags and bags can be ordered online with instant prices for delivery in India, and bulk discounts apply at the quantity breaks shown on each product page. Boxes come with a digital proof and dieline so you can check fit before the full run. If you plan to sell abroad, our [home décor rules comparison](/blog/home-decor-packaging-and-labelling-rules-india-vs-eu-compared) covers what changes in the EU. For catalogues, custom inserts or larger runs, [request a quote](/quote).
+
+## Frequently asked questions
+
+### What labels does a home décor brand need to sell cushions and lamps in India?
+
+A home décor brand selling prepacked cushions, lamps or tableware in India needs Legal Metrology declarations such as the manufacturer or packer's name and address, generic name, net quantity, month and year of manufacture, MRP and consumer care details. Electrical lighting may also need BIS registration before sale. Rules change, so confirm current requirements with a compliance advisor.
+
+### How can I reduce breakage when shipping ceramics and glassware?
+
+Breakage in shipped ceramics and glassware drops when boxes are sized so the item cannot move, inserts hold pieces apart and cartons carry clear fragile marking on at least two sides. Fragile and this-side-up warning labels cost little. A damage-claim card listing the photos you need from the customer also speeds up any claim.
+
+### What print helps a décor brand sell to interior designers and hotels?
+
+Interior designers, hotels and retailers respond to a trade catalogue with photographs, dimensions, materials and style codes, plus swatch or finish cards showing fabric colours, wood tones or glaze options. Business cards that feel like your product, trade fair standees and wholesale carton labels with style code and quantity per carton complete the kit.

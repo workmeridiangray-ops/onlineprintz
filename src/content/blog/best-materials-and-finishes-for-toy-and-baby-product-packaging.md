@@ -65,3 +65,18 @@ Baby care products such as lotions and oils may count as cosmetics, which brings
 ## Choosing your first run
 
 Pick the board for your best-selling product, request a digital proof or dieline, and check one sample box with the real toy inside before ordering at volume. You can order standard boxes online with instant prices, or send your range through [/quote](/quote) for custom sizes.
+
+
+## Frequently asked questions
+
+### What box material is best for a jigsaw puzzle or board game?
+
+Puzzles and board games suit a rigid box or a lid-and-base construction, because they are opened again and again and need corners that stay square. A tuck-end carton wears out far sooner. White board shows bright characters and primary colours at their best, so it is a common surface for game boxes.
+
+### Which finish holds up best on toy boxes that children handle?
+
+Matt lamination is a safe default for toy and baby boxes because it resists fingerprints and small tears and gives a calm look. Gloss lamination makes colours pop on shelves and wipes clean easily. Keep spot UV to small areas so the box stays easy to grip, and avoid metal staples or sharp fittings on packs for young children.
+
+### Do I need to leave space for the ISI mark and CE marking on toy boxes?
+
+Toy boxes should reserve clear panels for mandatory marks, such as the ISI mark for toys sold in India under the BIS toy Quality Control Order, and CE marking with safety warnings for toys sold in the EU. A new EU Toy Safety Regulation will apply in the coming years. Confirm current requirements with your certification body or compliance advisor before finalising artwork.

@@ -73,3 +73,17 @@ From 1 July 2026 the EU removed the 150 euro customs-duty exemption for low-valu
 ## Next steps
 
 If you sell in Europe, our guide on [how European pet brands can source from India](/blog/how-european-pet-product-brands-can-source-printing-and-packaging-from-india) covers rules and a sensible first order. For pouches, cartons and mailers delivered to Europe with shipping included, [send an international brief](/international). Quotes come back within one working day.
+
+## Frequently asked questions
+
+### How can a pet treat brand cut the number of pouch designs it prints?
+
+A pet treat brand can cut the number of pouch designs by printing one base design on its pouches and adding the flavour or size with a label, instead of printing a separate artwork for every flavour and pack size. Standardising two or three pouch sizes across the range also helps reach better quantity breaks.
+
+### Is it cheaper for a European pet brand to print treat pouches in India?
+
+Printing treat pouches in India is often cheaper for a European pet brand ordering steady volumes, once you compare the cost per finished pack on your warehouse shelf rather than the unit price alone. Add freight, customs duty and import VAT, and weigh the need to hold more stock and approve proofs earlier. Small seasonal or urgent runs usually suit Europe better.
+
+### Do flat pouches or assembled gift boxes ship better from India?
+
+Flat pouches and flat-packed cartons ship far better from India than assembled boxes or rigid gift sets, because they are dense and travel well, while assembled boxes ship a lot of air. That makes freight from India most attractive for pet brands buying pouches, folding cartons and mailers in volume.

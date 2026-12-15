@@ -60,3 +60,18 @@ Even fitness accessories need the right information on the pack when sold prepac
 ## Choosing your next order
 
 List your products in the table above, decide what each pack has to survive, then choose the finish. For packaging ideas across the range, see our [gym and fitness print checklist](/blog/what-every-gym-and-fitness-business-needs-to-print-a-complete-checklist), and send your list through the [quote page](/quote) for a combined price.
+
+
+## Frequently asked questions
+
+### What labels last on gym shaker bottles that get washed every day?
+
+Shaker and water bottles need film labels made for wet conditions, such as waterproof vinyl, because paper labels wrinkle and peel within days of sweat and splashing. A logo sticker on the bottle itself that faces regular dishwashing may still wear over time. Printing the logo on the pack instead is often the more durable option.
+
+### How should I pack dumbbells and kettlebells for courier delivery?
+
+Dumbbells and kettlebells ship best in strong corrugated cartons sized tightly to the item, with board inserts to stop movement. A carton that is too large lets a heavy weight slide, crush its corners and split the box in transit. Lighter accessories such as resistance bands and skipping ropes can go in a printed mailer box instead.
+
+### Does gym merchandise sold in India need MRP and manufacturer details on the pack?
+
+Fitness accessories sold prepacked in India generally carry Legal Metrology details, such as the manufacturer or packer's name and address, the common name, net quantity, month and year of manufacture, MRP and consumer care details. Supplements sold at a gym counter carry food labelling rules as well. Rules change, so confirm current requirements with the Legal Metrology department or a compliance advisor.

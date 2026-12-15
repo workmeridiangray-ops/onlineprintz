@@ -81,3 +81,17 @@ A standard box in your brand colour, dressed up with a festive sleeve or seal st
 ## Next steps
 
 Our [jewellery print checklist](/blog/what-every-jewellery-business-needs-to-print-a-complete-checklist) lists every item a showroom or online brand might need. When you're ready to price a set of boxes, bags and tags together, send the details through our [quote page](/quote).
+
+## Frequently asked questions
+
+### Why does my thin jewellery logo look broken in foil?
+
+A thin jewellery logo looks broken in foil because hairline strokes can fill in or break up, especially on a small box lid. Ask your designer for a foil-ready version with slightly heavier strokes, keep foil text above a comfortable minimum size, and print secondary text in ink. Very fine detail also softens when embossed or debossed.
+
+### Should an online jewellery brand put its logo on the shipping box?
+
+Many online jewellery brands keep the outer shipping box plain or lightly branded, because a parcel covered in a logo tells everyone in the delivery chain that something valuable is inside. Save the full branding for the inner box. Sealing that inner box with a tamper-evident label lets the customer see it has not been opened on the way.
+
+### How many of each jewellery box size should I order before Dhanteras?
+
+Order jewellery boxes by last season's sales for each product type rather than the same quantity for every size, since ring and earring boxes usually run out first. Place the order several weeks before Dhanteras or wedding season to avoid rushed proofs. A standard box with a festive sleeve or seal sticker avoids leftover seasonal stock.

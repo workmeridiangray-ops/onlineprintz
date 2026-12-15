@@ -65,3 +65,17 @@ Labels for beer, wine and spirits are subject to rules specific to alcoholic dri
 ## Next steps
 
 Pick one stable item, usually your gift box or core-range label, and request a landed quote. Our guide on [how to compare a print quote from India with one from Europe](/blog/how-to-compare-a-print-quote-from-india-with-one-from-europe) explains a fair comparison. Browse our [glass bottle labels](/products/glass-bottle-labels), then send specifications through [/international](/international).
+
+## Frequently asked questions
+
+### Is it cheaper to print spirits gift boxes in India for a European distillery?
+
+Spirits gift boxes are often among the best items for a European distillery to print in India, because rigid boxes involve wrapping, inserts and finishing, where India's lower labour and setup costs show most clearly. A collapsible rigid box ships flat, which helps with freight. Compare on a landed basis, adding freight, duty, import VAT and broker fees.
+
+### Should a craft brewery print its beer labels in India?
+
+A craft brewery may find India worthwhile for core-range beer labels in large, stable runs planned well ahead, but limited editions and one-off brews are usually better printed locally. Labels are needed on bottling day, so a delayed shipment can stop a bottling line. Plan buffer stock if you source labels from abroad.
+
+### Can my printer tell me what health warnings to put on wine and spirits labels?
+
+A printer cannot tell you which health warnings, alcohol content statements or other mandatory text your wine, beer or spirits labels need, because alcohol labelling rules differ between Indian states and between EU countries. Work with a compliance advisor or your importer and confirm requirements before each run. The printer prints what your approved artwork shows.

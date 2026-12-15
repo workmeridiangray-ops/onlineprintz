@@ -74,3 +74,17 @@ For Indian buyers ordering domestically, adding your GSTIN gets you a GST invoic
 ## Next steps
 
 Browse our [books category](/products?category=books) for binding styles and [business cards and stationery](/products?category=business-cards-stationery) for matching items like [letterheads](/products/letterheads). Then [request a quote](/quote) for India delivery or [send an international brief](/international) with your quantities and delivery date.
+
+## Frequently asked questions
+
+### Is it worth printing corporate calendars in India for an office in Europe?
+
+Printing corporate calendars in India is often cost-effective for European buyers ordering in quantity, provided artwork can be locked early and the order goes in well ahead of the year end. A calendar that arrives after the year starts is worthless. If your approvals usually run late, a local printer's shorter lead time is worth paying for.
+
+### Which branded notebooks save the most when printed in India?
+
+Branded notebooks with plenty of hand finishing, such as case-bound covers in fabric with ribbons, elastic closures and pockets, usually save the most when printed in India. Lower labour and setup costs matter most on that kind of work. A simple stapled notepad has little hand work, and its weight makes freight a bigger share of the landed cost.
+
+### Does one desk calendar design work for staff in Germany, Spain and India?
+
+One desk calendar design rarely works for staff in Germany, Spain and India, because each country has different public holidays and may need month names in a different language. Decide whether you need one version or several before artwork starts. Lock the holiday data with the final artwork, then approve one consolidated round of proof changes.

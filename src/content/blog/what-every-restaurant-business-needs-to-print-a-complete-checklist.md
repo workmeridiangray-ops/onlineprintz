@@ -83,3 +83,17 @@ Keep a reorder list taped inside the storeroom door, with the date you last orde
 ## Getting it printed
 
 Every file is checked by a person before printing, and boxes and bags come with a digital proof. Add your GSTIN to your order to get a GST invoice for input tax credit. Browse [shop by industry](/products?category=shop-by-industry) for more food service items, or if you run several outlets and want regular bulk orders, see our [business page](/business). For custom sizes, [request a quote](/quote).
+
+## Frequently asked questions
+
+### What print does a cloud kitchen need that a dine-in restaurant does not?
+
+A cloud kitchen needs most of its print in the delivery bag, since the bag is its only shopfront. That means branded bags, container labels showing dish name and veg or non-veg status, tamper-evident seals and a reorder card. Menus, tent cards, placemats and coasters are usually unnecessary.
+
+### How often should a restaurant reprint its menus?
+
+A restaurant should order menus in smaller quantities and reprint about once a year, or when a big change happens, because prices and dishes change. Put daily specials and combos on tent cards instead, so you change the tent card and keep the menu.
+
+### How much takeaway packaging should a restaurant order at once?
+
+A restaurant should track how many cups, sleeves, labels and bags it uses each week, then order enough for several weeks to reach a better quantity break. Order consumables a few weeks before festivals and wedding season, when a run of cups or bags can disappear in a week.

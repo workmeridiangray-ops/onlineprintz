@@ -29,3 +29,17 @@ Above the minimum, the price is set at fixed quantities, such as 100, 250, 500 a
 Need several designs in one order, a quantity that isn't listed, or more than the largest break? Send a [quote request](/quote) and we'll price it as one job.
 
 See how it works on [Business pricing](/business).
+
+## Frequently asked questions
+
+### Why does an online printer have a minimum order quantity?
+
+An online printer sets a minimum order quantity because every print job has setup work, such as preparing the file, setting up the press, cutting and checking, that costs the same for a small or large run. The MOQ is the smallest run where that setup still makes sense for you and for the printer. Each product page on Online Printz shows its minimum.
+
+### Should I order the next quantity break up to get a lower price per piece?
+
+Moving up to the next quantity break makes sense when the total is only a little higher and you will use the extra pieces in the next three to six months. Above the minimum, setup cost is shared across more pieces, so each piece usually costs less. Avoid overbuying items that may change soon, such as seasonal designs or cards with a phone number you may replace.
+
+### Can I combine several designs or a custom quantity in one print order?
+
+Several designs in one order, a quantity that is not listed, or a run larger than the biggest break can be priced as one job through a quote request. Send the details through the quote page and the team will reply within one working day. Listed quantities on each product page show the total and the price per piece.

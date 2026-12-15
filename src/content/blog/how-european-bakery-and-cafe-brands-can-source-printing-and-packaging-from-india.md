@@ -96,3 +96,17 @@ For boxes, you'll receive a digital proof or dieline to check against your produ
 ## Next steps
 
 Send your item list through [international orders](/international) and we'll reply within one working day with a quote that includes shipping to your bakery or warehouse.
+
+## Frequently asked questions
+
+### Which bakery packaging is worth ordering from India for a café in Europe?
+
+The bakery packaging worth ordering from India is stable, repeat-order stock such as cake and pastry boxes, paper cups and sleeves, tray liners, coffee bag labels, box seals and loyalty cards. These ship flat or small and rarely change artwork. Weekly menus, event flyers and urgent reprints are better printed near your café.
+
+### Do paper cups and cake boxes printed in India need food-contact documents for the EU?
+
+Paper cups, cake boxes and other packaging printed in India that will touch food should come with documentation on food-contact suitability for the specific material. Check what your local food authority expects, and ask your compliance advisor to confirm what applies in your country before you place the order.
+
+### How should a European bakery time its Christmas packaging order from India?
+
+A European bakery should plan its Christmas packaging order from India first, working backwards from the shop launch date, because late festive stock hurts most. Allow for proof rounds across time zones, shipping and customs, and order seasonal items such as stollen boxes and gift labels alongside a core restock so one shipment covers both.

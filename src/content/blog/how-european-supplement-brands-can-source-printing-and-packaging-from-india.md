@@ -60,3 +60,17 @@ International orders are quoted through our international page with shipping inc
 ## How do we start?
 
 Send your SKU list with pack sizes, materials, languages and annual quantities through [/international](/international). We reply within one working day with a quote that includes shipping.
+
+## Frequently asked questions
+
+### Which supplement packaging items should a European brand source from India first?
+
+A European supplement brand should start with high-volume items that rarely change, such as stand-up pouches for powders, tub and jar labels, folding cartons, tamper-evident seals, leaflets and mailer boxes. Keep language-specific information labels and urgent top-ups in Europe. Order a sample run of the key items and check them on your filling line first.
+
+### Can one protein pouch be sold in several EU countries with different languages?
+
+One protein pouch can often serve several EU countries with a multilingual back panel covering two to four languages for a regional cluster, such as the Nordic or Benelux markets. Where space runs out, a market-specific information label applied in Europe keeps the main print run universal. Your regulatory consultant decides which languages each market needs.
+
+### Who pays customs duty on supplement packaging imported from India into the EU?
+
+The importer normally pays customs duty on supplement packaging entering the EU, based on the TARIC tariff for the HS code, plus import VAT that VAT-registered businesses can usually reclaim. Your courier or customs broker files the declaration. Online Printz quotes international orders with shipping included, and the UK runs its own customs and VAT separately.

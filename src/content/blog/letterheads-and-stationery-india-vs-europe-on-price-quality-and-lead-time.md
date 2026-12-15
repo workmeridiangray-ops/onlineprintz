@@ -77,3 +77,17 @@ Printing in India for a European office means production plus international tran
 ## Next steps
 
 Browse the full [business cards and stationery range](/products?category=business-cards-stationery). If you are outside India and planning a bulk stationery order, send your list through our [international page](/international) for a quote with shipping included.
+
+## Frequently asked questions
+
+### Is an A4 letterhead the same size in India and Europe?
+
+An A4 letterhead is the same size in India and Europe, because both use ISO 216 paper sizes, and paper weight is measured in GSM in both markets, so templates work in either place without conversion. If letterheads will go through an office laser printer, say so when ordering, so the stock copes with the heat without curling or smudging.
+
+### Should a European company order its letterheads and business cards from India?
+
+A European company should consider India for stationery only for large, planned batches with a design that will not change for a year, such as a group restocking several branches at once. Paper is heavy, so freight per sheet adds up, and duty and import VAT apply. Small or urgent orders, like cards for a new starter, are better printed locally.
+
+### How do I get a GST invoice for letterheads printed in India?
+
+Indian businesses get a GST invoice for letterheads and other stationery by adding their GSTIN at checkout. Every order comes with an invoice, and the GSTIN turns it into a tax invoice that supports input tax credit. Letterhead and certificate product pages also show instant prices with bulk discounts at the listed quantity breaks.

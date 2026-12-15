@@ -68,3 +68,17 @@ Plan where each of these goes. A tag is often the neatest place.
 ## Next steps
 
 For a fuller comparison of labelling, read [handicraft packaging and labelling rules in India and the EU](/blog/handicraft-packaging-and-labelling-rules-india-vs-eu-compared). Exporters and European buyers can send their packing list through our [international page](/international) for a quote with shipping included, and we'll reply within one working day.
+
+## Frequently asked questions
+
+### How can I ship terracotta and ceramic crafts to Europe without foam or straw?
+
+Terracotta and ceramic crafts can travel to Europe in die-cut board cradles inside a snug carton instead of loose straw or foam in an oversized box. Fragile items need real protection on a long export journey, so send a few test cartons along a real route before switching your whole range. Print the artisan story on the insert so it doubles as the leaflet.
+
+### Can an Indian handicraft exporter print packed without plastic on its boxes?
+
+A handicraft exporter should print packed without plastic only if it is true of every part of the pack, because on packaging words like eco-friendly, natural and sustainable are claims. Say exactly what you did rather than using vague green wording. FSC or PEFC logos should appear only if your paper supply chain is certified.
+
+### Where should fibre content and maker details go on handmade textiles sold in the EU?
+
+Handmade textiles sold in the EU need fibre composition under Regulation (EU) No 1007/2011, plus manufacturer details and a type, batch or serial identifier under the General Product Safety Regulation, and a hang tag is often the neatest place for both. Non-EU makers also show an EU-based responsible economic operator. Confirm requirements with your importer or a compliance advisor.

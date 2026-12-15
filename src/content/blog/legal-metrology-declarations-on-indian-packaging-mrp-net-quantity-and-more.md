@@ -79,3 +79,17 @@ Rules change, and amendments do get notified. Confirm current requirements with 
 ## Getting your packs printed
 
 Once the declaration block is settled, the rest is choosing the right pack. Browse [boxes and packaging](/products?category=boxes-packaging) or [stickers and labels](/products?category=stickers-labels), and read our [artwork guidelines](/artwork-guidelines) for bleed and safe-area rules. For large or repeat runs, [request a quote](/quote) and tell us how many SKUs share the same base design.
+
+## Frequently asked questions
+
+### What declarations must a prepacked product carry under Legal Metrology rules in India?
+
+Prepacked products in India must carry the name and address of the manufacturer, packer or importer, the common or generic name, net quantity, month and year of manufacture or import, MRP inclusive of all taxes, unit sale price and consumer care details, plus country of origin for imported goods. These come from the Legal Metrology (Packaged Commodities) Rules, 2011. Confirm current requirements with the Legal Metrology department or an advisor.
+
+### Should I print the MRP directly on my boxes or add it later?
+
+Printing the MRP directly into box artwork works only if your price will stay the same for the whole run. If the price might change, leave a blank panel or a small sticker area and add the MRP, unit sale price and manufacture date with a batch coder or label printer. Otherwise a price change can leave thousands of unused boxes needing stickers.
+
+### Is a brand name enough as the generic name on Indian packaging?
+
+A brand name alone is not enough for the common or generic name on Indian packaging. Legal Metrology rules expect a plain description of what the product actually is, placed close to the brand name rather than hidden. Check the current rules or ask a compliance advisor before you sign off artwork.

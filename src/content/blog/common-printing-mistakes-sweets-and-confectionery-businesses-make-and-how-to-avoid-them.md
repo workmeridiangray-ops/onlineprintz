@@ -86,3 +86,17 @@ Ingredients set in tiny grey type on a patterned background will not be readable
 ## Next steps
 
 See our range of [custom paper boxes](/products/custom-paper-boxes) for mithai and chocolate gift packs, and read the [India vs EU labelling rules for sweets and confectionery](/blog/sweets-and-confectionery-packaging-and-labelling-rules-india-vs-eu-compared) if you plan to export. For festive volumes, [get a quote](/quote).
+
+## Frequently asked questions
+
+### How early should a sweet shop order Diwali mithai boxes?
+
+A sweet shop should finalise its mithai box artwork in the off-season and place the order six to eight weeks before Diwali. Ordering in the last fortnight means competing with every other shop for proof approvals and delivery slots. Keep a note of how many boxes you ran out of, or had left over, last year to set the quantity.
+
+### How do I stop ghee and syrup staining my sweet boxes?
+
+Ghee and syrup stains on sweet boxes are best prevented with a coated or varnished board, a food-safe liner or butter paper inside, or a tray that holds oily sweets before they go into the box. Uncoated cartons can show grease spots within a day. Fill a sample with your actual product for two days before approving the full order.
+
+### Why does the gold on my printed sweet box look brown?
+
+Gold artwork printed with ordinary inks usually comes out as a flat mustard or brown, even though it looks metallic on screen. If you want real shine on a sweet box, ask for foil stamping or a metallic finish. On a tighter budget, design with a strong colour such as maroon or deep green and keep gold for small accents.

@@ -78,3 +78,17 @@ Packaging nearly always takes the largest share because it scales with every ord
 - Reorder point noted for each packaging item
 
 For a full list of what a food business typically prints, see [what every restaurant business needs to print](/blog/what-every-restaurant-business-needs-to-print-a-complete-checklist). When your list is ready, send it through [/quote](/quote) and we will reply within one working day with prices for the whole launch.
+
+## Frequently asked questions
+
+### When should a new restaurant order its packaging and menus?
+
+A new restaurant should start ordering print about eight weeks before opening, once the menu is locked. Packaging needs the longest lead, around five to six weeks out, because boxes need dielines and proofs. Menus, tent cards and flyers can wait until three to four weeks out, leaving room to tweak offers after a soft launch.
+
+### How many takeaway boxes should a cloud kitchen order for its first month?
+
+A cloud kitchen should size its first takeaway box order from the expected daily orders that use that box, multiplied across the month, plus a buffer of about a fifth for damage, packer errors and busy weekends. That covers the period until you have reliable sales data, after which you can reorder at a better quantity break.
+
+### Can one box size serve several delivery brands from the same kitchen?
+
+One plain box size can serve several delivery brands from the same kitchen when each brand gets its own printed food box sleeve. The approach is popular with kitchens running two or three delivery brands from one space, and using one seal design across all of them keeps sticker costs down too.

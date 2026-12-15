@@ -73,3 +73,17 @@ A barcode that looks fine on screen can still fail at the dock. Keep these in mi
 If you're printing in India for a European customer, the time difference means every misunderstanding costs a day. Send the relevant manual pages with your brief, list every label type and its size, and say which details change per batch, such as dates and lot numbers. Many suppliers print the fixed design in bulk and add variable details on their packing line.
 
 We print what your approved artwork shows, and every file is checked by a person before printing. Send your label list through [international orders](/international) and we'll quote with shipping included, usually within one working day.
+
+## Frequently asked questions
+
+### What does a European supermarket want printed on a supplier's outer cartons?
+
+A European retailer usually wants outer carton labels showing the supplier name and code, product code and description, quantity per carton, batch or lot number, a carton barcode, country of origin and handling marks. Exact sizes and positions come from the retailer's supplier manual, so read it before designing. Labels on dusty or cold corrugated board grip better with a high-adhesive material.
+
+### Why do barcodes on supplier labels fail at a European distribution centre?
+
+Barcodes on supplier labels fail at goods-in when quiet zones are missing, bars are red or low-contrast, a gloss laminate causes glare, the code is shrunk too far, or it sits near carton edges and seams. Use dark bars on a light background, a matt finish and the size your GS1 guidance and the manual allow.
+
+### How should an Indian supplier brief its printer for a European retailer's label rules?
+
+An Indian supplier should send the printer the relevant pages of the retailer's manual, list every label type and size, and say which details change per batch, such as dates and lot numbers. The time difference means every misunderstanding costs a day. Many suppliers print the fixed design in bulk and add variable details on their packing line.

@@ -71,3 +71,21 @@ Third-party manufacturers and marketing companies often run dozens of brands. Mi
 ## Ordering
 
 Every file is checked by a person before printing, and you get a digital proof to sign off. With a GSTIN on your order, you get a GST invoice. For a multi-SKU label order with coding areas and tamper seals, send your list and artwork specs through [/quote](/quote) and we'll reply within one working day.
+
+## Frequently asked questions
+
+### How are batch and expiry details added to pharma labels?
+
+Batch numbers, manufacturing dates and expiry dates on pharma labels are usually added on the packing line by an inkjet or hot-foil coder, into a clear, unvarnished box left in the artwork. Printing them into the design would need a new run for every batch. Test that your coder's ink dries and stays on the chosen label stock.
+
+### Which tamper seal works on medicine cartons and bottle caps?
+
+A void tamper-proof label suits medicine cartons, bottle caps and doctor sample packs, because it leaves a visible pattern on the pack if someone peels it. That makes interference obvious to pharmacists and customers. Apply it across carton flaps or over the closure.
+
+### What do medicine export packs from India need on the label?
+
+Medicines exported from India must meet DGFT track-and-trace barcoding requirements for export packs, so the label or carton needs a correctly sized, high-contrast space for codes printed during packing. Packs bound for the EU also carry a 2D DataMatrix, an anti-tampering device and the product name in Braille. Confirm current rules with your regulatory affairs team.
+
+### How can a third-party manufacturer avoid label mix-ups across many brands?
+
+Third-party pharma manufacturers can cut label mix-ups by putting an artwork version code on every label, using a different colour band for each strength of a molecule, and reordering against a signed proof kept for every SKU. Ordering labels for similar products in separate, clearly marked packs helps too.

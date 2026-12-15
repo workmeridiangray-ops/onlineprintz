@@ -58,3 +58,17 @@ Here is where things usually go wrong, stage by stage.
 ## Planning your next event
 
 Build a simple print calendar for each wedding with two waves and one approver per item, and you'll avoid most of the problems above. For ideas on what to include, see our [wedding and event print checklist](/blog/what-every-wedding-and-event-business-needs-to-print-a-complete-checklist). Planners handling several events a season can start from our [business page](/business), or send a full list through the [quote page](/quote).
+
+## Frequently asked questions
+
+### When should wedding place cards and luggage tags with guest names be printed?
+
+Wedding place cards, luggage tags and welcome kit labels with guest names should be the last items printed, after the RSVP list closes. Until then, keep blank or generic versions designed and ready. Order a few spares of every personalised format and a small stock of blanks you can write on by hand for last-minute guests.
+
+### How do I stop Hindi or Bengali text breaking on printed wedding invitations?
+
+Regional script text on wedding invitations stays intact when you send print-ready PDFs with all fonts embedded, because fonts that look fine on a designer's screen can swap or join characters incorrectly when opened elsewhere. Ask someone who reads the script to check the proof before approval. This applies to any mix of English with Hindi, Bengali, Gujarati, Tamil or other scripts.
+
+### Is gold ink the same as gold foil on wedding stationery?
+
+Gold ink and gold foil are not the same, and gold ink will not give the shine many couples expect. If the client wants a reflective finish, choose a foil option where the product offers one, such as foil stickers on envelopes or favour boxes. Show a sample or proof before approval so expectations match the printed result.

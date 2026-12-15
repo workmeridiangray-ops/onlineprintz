@@ -67,3 +67,17 @@ Many salons have their own-brand products made by a licensed contract manufactur
 ## Next steps
 
 For a fuller comparison of what salon and spa products need in India and Europe, read [salon and spa packaging and labelling rules](/blog/salon-and-spa-packaging-and-labelling-rules-india-vs-eu-compared). To price a mixed set of labels across your range, [request a quote](/quote).
+
+## Frequently asked questions
+
+### What label material lasts on massage oil bottles in a spa treatment room?
+
+Massage oil bottles in a spa treatment room last best with a waterproof vinyl or oil-resistant film label that is laminated or varnished. These cope with steam, oily hands and daily disinfectant wipes. A simple test is to stick a sample on an empty bottle by the basin for a week and wipe it daily, then check for lifting edges.
+
+### Does a salon's own-brand hair oil need a cosmetics label in India?
+
+A salon's own-brand hair oil sold to clients is likely to be treated as a cosmetic in India, which falls under the Drugs and Cosmetics Act and the Cosmetics Rules, 2020. Labels then need manufacturer details, licence number, batch, dates and ingredients among other items, plus Legal Metrology details. Confirm where the line falls with a regulatory advisor.
+
+### How should a salon label decanted back-bar products?
+
+A salon should label decanted back-bar products with a waterproof film or vinyl label showing the product name large enough to read in a dim room. Leave a writable panel or add a small sticker for the decanting date, and colour-code by treatment type so therapists do not pick up the wrong oil mid-service.

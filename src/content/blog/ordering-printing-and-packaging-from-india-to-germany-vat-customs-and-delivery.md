@@ -73,3 +73,17 @@ India tends to be most cost-effective for mid-to-large runs of items that pack f
 ## Ready to price your order?
 
 Browse the [B2B and bulk](/products?category=b2b-bulk) range and the [boxes and packaging](/products?category=boxes-packaging) category for ideas, then send your specification through [international orders](/international). If you plan regular orders, read about [printing for businesses](/business).
+
+## Frequently asked questions
+
+### Can a German business reclaim the import VAT on packaging printed in India?
+
+A VAT-registered German business can normally reclaim the import VAT paid on packaging and printing imported from India, though it affects cash flow until the claim is processed. Customs duty is a separate charge based on the TARIC tariff for each item's HS code. Your accountant handles the reclaim, and your customs broker should confirm the codes.
+
+### Who clears customs when printed boxes from India arrive in Germany?
+
+The German buyer, as importer, or their customs broker usually handles the import declaration, customs duty and import VAT when printed boxes from India arrive. Online Printz prints to the approved artwork, arranges shipping as quoted in the international quote and provides the invoice. Confirm current requirements with your broker or the German customs authorities before shipping.
+
+### Does packaging sold to German consumers need German text?
+
+Packaging for food sold to German consumers must give the mandatory information in a language easily understood where sold, which in Germany usually means German. Consumer packaging also falls under the EU Packaging and Packaging Waste Regulation from 12 August 2026 and the General Product Safety Regulation. Ask your compliance advisor about any national German rules before approving artwork.

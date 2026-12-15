@@ -59,3 +59,17 @@ Cleaning brands often add products quickly: a floor cleaner, then a toilet clean
 ## Next steps
 
 For the full list of labels, cartons and inserts a cleaning brand needs, read [what every household cleaning product business needs to print](/blog/what-every-household-cleaning-product-business-needs-to-print-a-complete-checklist). If you supply hotels, offices or distributors on a regular basis, our [business page](/business) explains repeat orders.
+
+## Frequently asked questions
+
+### How can a new floor cleaner brand get households to try it?
+
+A new floor cleaner or dishwash brand gets households to try it through small trial packs, door hangers in housing societies with permission, and shelf danglers at kirana stores. Families buy cleaning products out of habit, so print that only announces the brand struggles. A how-to-use card inside the pack helps with concentrates and refills that work differently.
+
+### What print helps a cleaning supplier win hotel and office contracts?
+
+A product data sheet, a bulk price and pack list, and a clear wall chart for housekeeping staff help a cleaning supplier win hotel, office and school contracts. The wall chart often wins the account, because colour-coded products and pictures help staff use the right product correctly. Facility managers buy in bulk and want facts rather than glossy brochures.
+
+### Can I call my cleaning product chemical-free or all natural in my marketing?
+
+Claims such as chemical-free, all natural or kills all germs in cleaning product marketing can be inaccurate or misleading, and you may be asked to prove them. Describe honestly what the product does and what it is made from instead. Marketing should never contradict the hazard information or Legal Metrology details on the label, so confirm wording with a regulatory advisor.

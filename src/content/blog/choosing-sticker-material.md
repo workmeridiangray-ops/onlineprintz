@@ -46,3 +46,17 @@ A natural brown paper look that suits handmade, organic and eco brands.
 - Shelf appeal for a premium product: foil or holographic.
 
 Browse all [stickers and labels](/products?category=stickers-labels) to compare prices by size and quantity.
+
+## Frequently asked questions
+
+### Which sticker material should I use on a water bottle or a fridge?
+
+Vinyl is the sticker material to use on a water bottle, a fridge or anything else that gets wet, cold or handled a lot. It is waterproof, tear-resistant and flexible, so it copes with bathrooms, kitchens and transit. Paper stickers tear and do not like water, so keep them for dry, indoor uses.
+
+### Are paper stickers good enough for sealing gift boxes and envelopes?
+
+Paper stickers are good enough for sealing gift boxes and envelopes, and they are the most affordable sticker material. They suit box seals, thank-you stickers, giveaways and short-term promotions on dry products kept indoors. Choose vinyl instead if the sticker will meet water or heavy handling.
+
+### How do I get a no-label look on a glass jar?
+
+A transparent sticker gives a glass jar a no-label look, because the clear film lets the product show through and the design appears printed straight onto the glass. Use white ink behind any colours that need to stay bright. Transparent stickers also suit candles and clear plastic packaging.

@@ -67,3 +67,17 @@ Ordering everything together usually reaches better price breaks, and our produc
 ## Next steps
 
 Collect your colour references, monogram file and guest list, then send all sticker designs as one request through [/quote](/quote). Every file is checked by a person before printing, which is useful when a name or initial must be exactly right.
+
+## Frequently asked questions
+
+### How many favour stickers should we order for a wedding?
+
+Wedding favour stickers should be counted from the number of favours per function, per guest or per family, plus a healthy margin for late additions, families who take extra and spoilt stickers. Thank-you stickers deserve an even more generous margin, since they end up on items nobody planned for. Ordering all designs together usually reaches better price breaks.
+
+### Should the wedding date be printed on favour labels?
+
+Leaving the date off wedding favour labels is often wiser, because wedding dates shift more often than people expect. Initials and a short line age better than a printed date. Size the monogram for the smallest item it goes on, or order it in two sizes.
+
+### Do sweets packed by a caterer for a wedding need an FSSAI label?
+
+Sweets that a caterer, sweet shop or favour company packs to sell or supply for a wedding count as prepacked food and need an FSSAI label with items such as the licence number, ingredients, allergens, net quantity, date marking and the veg or non-veg symbol. Homemade sweets packed by family as a private gift are different. The supplier should confirm current rules with FSSAI or a compliance advisor.

@@ -66,3 +66,17 @@ Rules change in both regions. Confirm current requirements with FSSAI, the relev
 - **Keep versions tidy.** Name artwork files by market, product and date, so a Hindi-English India label never ships to Europe by mistake.
 
 Online Printz prints what your approved artwork shows. We can leave space on a dieline for required panels, but confirming the wording is for you and your advisor. Our guides to [allergen labelling in India and the EU](/blog/allergen-labelling-in-india-and-the-eu-what-to-print-and-how) and [EU food labelling vs FSSAI](/blog/eu-food-labelling-regulation-1169-2011-vs-fssai-labelling-a-side-by-side-guide) go deeper. When your artwork is ready, [request a quote](/quote) and we will reply within one working day.
+
+## Frequently asked questions
+
+### Do Indian sweets exported to the EU need the green veg symbol?
+
+The green veg symbol is not a mandatory particular on Indian sweets sold in the EU, although it is required on prepacked food in India. Some brands keep it on export labels for customers who look for it. Ask your advisor before adding any extra marks to an EU label.
+
+### How should allergens be shown on a box of mithai sold in Europe?
+
+Allergens on a box of mithai sold in Europe must be emphasised within the ingredients list, for example in bold, under Regulation (EU) No 1169/2011. Many Indian sweets contain milk and nuts, and some contain wheat or sesame. A festival edition with a changed recipe needs its own label. Confirm wording with your compliance advisor.
+
+### Can I use the same printed sweet box for India and Europe?
+
+The same printed sweet box can work for India and Europe if it carries only your brand, and a market-specific back label adds the legal text for each market. Name artwork files by market, product and date so an India label never ships to Europe by mistake. Confirm each market's current requirements with an advisor.

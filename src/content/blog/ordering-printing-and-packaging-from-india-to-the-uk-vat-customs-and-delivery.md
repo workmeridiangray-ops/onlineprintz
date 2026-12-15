@@ -77,3 +77,17 @@ If you sell into both, consider splitting the order into two consignments so eac
 ### Next steps
 
 Send your product list, sizes, quantities and delivery postcode through our [international quote page](/international). We reply within one working day with print price, shipping and timeline. For regular orders, see our [business page](/business), and browse [B2B bulk products](/products?category=b2b-bulk) for items that travel well.
+
+## Frequently asked questions
+
+### Do EU import rules apply to print shipped from India to the UK?
+
+EU import rules do not apply to print shipped from India to the UK, because the UK is outside the EU and has its own customs, VAT and product regulations. Changes such as the EU's removal of its low-value duty exemption or the EU packaging regulation should not be assumed to apply. Check UK rules with a customs broker or the relevant UK regulator.
+
+### Will a UK business pay import VAT on packaging printed in India?
+
+A UK business importing packaging printed in India can expect a customs declaration, possible customs duty based on the UK tariff classification, UK import VAT and courier or broker clearance fees. A VAT-registered business may be able to recover the import VAT through its VAT return. Rules and rates change, so ask your customs broker before ordering.
+
+### Should a brand selling in the UK and EU split its print order into two shipments?
+
+A brand selling in both the UK and the EU should usually split its print order into two consignments, so each one clears in its own market with the right documents. The UK and EU use different customs systems and VAT, and some labels may need two versions. Check the label rules for each market separately before approving artwork.

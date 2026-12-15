@@ -58,3 +58,17 @@ Many gyms sell water bottles, merchandise and supplements. Merchandise is straig
 ## Where to start
 
 Most gyms start with [posters](/products/posters) and [premium vinyl stickers](/products/premium-vinyl-water-proof-and-durable) for the floor, [standard business cards](/products/standard-business-cards) on heavy stock for memberships, and [flyers and leaflets](/products/flyers-and-leaflets) for outreach. For everything a gym prints, see [what every gym and fitness business needs to print](/blog/what-every-gym-and-fitness-business-needs-to-print-a-complete-checklist). For multi-branch orders, contact our [business team](/business).
+
+## Frequently asked questions
+
+### What kind of poster survives sweat and cleaning spray in a gym?
+
+Laminated posters or wipeable vinyl stickers survive sweat, humidity and cleaning spray in a gym far better than plain paper posters, which curl, fade and tear within weeks. Vinyl can be wiped with the same spray used on the machines. Size the text so members can read it from where they actually stand, not from a desk.
+
+### How can a gym stop its offer flyers going out of date?
+
+A gym can stop offer flyers going out of date by keeping the main flyer timeless and putting the dated offer on a smaller insert, sticker or tent card that changes each month. Bulk flyers printed with a deadline become waste the day the offer ends. Add one clear invitation, such as a free trial session, so the flyer gives people a reason to visit.
+
+### Can a gym sell its own-label protein powder with a simple sticker?
+
+A gym selling its own-label protein powder or pre-workout needs a full product label, not a simple logo sticker, because packaged food and health supplements in India carry FSSAI labelling and Legal Metrology requirements. Health supplements also have additional rules of their own. Involve a food regulatory advisor before designing the label, since Online Printz prints what your approved artwork shows.

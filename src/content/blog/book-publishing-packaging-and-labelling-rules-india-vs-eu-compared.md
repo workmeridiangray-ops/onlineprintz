@@ -59,3 +59,17 @@ The same caution applies to words like "recyclable" or "plastic-free" on a maile
 - Leave room on the imprint page for an EU operator's details before typesetting is locked.
 
 Online Printz prints exactly what your approved files show and checks every file by eye before printing. Browse [books](/products?category=books) for binding options, and for export runs or large editions send your details through [international orders](/international). We reply within one working day.
+
+## Frequently asked questions
+
+### Do self-published books sold in the EU need product safety details?
+
+Books sold to consumers in the EU may fall under the General Product Safety Regulation, which since 13 December 2024 asks for manufacturer details, a type, batch or serial identifier and, for non-EU manufacturers, an EU-based responsible economic operator. The imprint page is a natural place for these details. Ask your advisor how the rules apply to your titles before typesetting is locked.
+
+### Is an ISBN barcode the same as a GS1 retail barcode?
+
+The barcode on a book's back cover encodes its ISBN, and you get the file from your ISBN record or your distributor. Separate GS1 barcodes, issued by GS1 India or national GS1 bodies in Europe, need a GS1 company prefix and are used for retail products more generally, such as branded merchandise sold alongside the book. Test-scan the proof either way.
+
+### Can I print one edition of my book for both India and Europe?
+
+One print run can often cover both markets if the content is identical, keeping the cover the same and changing only the imprint page and barcode area for each market edition. Leave room on the imprint page for an EU operator's details, and order bookmarks and inserts at the same time to share setup and shipping. Confirm current requirements with a compliance advisor, since rules change.

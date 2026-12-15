@@ -75,3 +75,21 @@ When you [request an international quote](/international), shipping is included 
 - Whether you work with your own freight forwarder.
 
 Browse [B2B and bulk printing](/products?category=b2b-bulk) to see what ships well, and read [how international orders work](/international) before you send your brief.
+
+## Frequently asked questions
+
+### Should I ship my first packaging order from India by air or by sea?
+
+A first packaging order from India is usually better sent by air, especially for a new design. Airing a smaller first batch lets you check the boxes or labels in your own warehouse before you commit to volume. Once the design is proven and demand is steady, larger repeat runs of flat-packed items can move to sea freight.
+
+### Why is sea freight not cheaper for just a few cartons of boxes?
+
+Sea freight carries fixed charges for port handling at both ends, documentation and transport from the port to your warehouse, on top of the ocean leg. For a few cartons, those fixed costs outweigh any saving on the freight itself. Sea freight starts to pay off on large, heavy, planned orders of dense or flat-packed packaging.
+
+### Does choosing sea freight lower the import duty on printed packaging in the EU?
+
+The transport mode does not change the customs duty or import VAT owed on printed packaging. EU business shipments normally pay duty based on the TARIC tariff for the product's HS code, plus import VAT that VAT-registered businesses can usually reclaim. Rules change, so confirm the current position with your customs broker before you book.
+
+### How can I stop cardboard boxes getting damp on a long sea voyage?
+
+Cardboard boxes on a long sea voyage are best protected by good packing, such as inner wrapping, sturdy outer cartons and palletising for larger loads, because container temperature swings can cause condensation. Ask how your goods will be packed before shipping. When the shipment lands, open a few cartons straight away and check for damp, crushing and warping.

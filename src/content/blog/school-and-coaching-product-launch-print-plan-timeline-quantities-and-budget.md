@@ -64,3 +64,17 @@ A note on claims: rules on how education providers advertise results, rankings a
 ## Where to start
 
 Most institutes begin with [flyers and leaflets](/products/flyers-and-leaflets), a [tri-fold brochure](/products/tri-fold-brochure) as a course guide and a [roll-up standee](/products/custom-roll-up-standees) for the entrance. For a complete list of what institutes print, see [what every school and coaching business needs to print](/blog/what-every-school-and-coaching-business-needs-to-print-a-complete-checklist). For larger multi-branch orders, [get a quote](/quote).
+
+## Frequently asked questions
+
+### How far ahead should a coaching institute plan print for a new batch?
+
+A coaching institute should plan print for a new batch about ten weeks before the date enquiries peak, such as a demo class weekend or the week after board results. Order the prospectus and admission forms first, around seven weeks out, then flyers and posters. Order workbooks only after enrolment closes, for the confirmed number of students.
+
+### How many admission brochures should a school print for an open day?
+
+A school should print admission brochures based on the number of serious enquiries it expects, plus a margin for walk-ins, rather than one for every household nearby. Base admission forms on expected applications plus spoiled copies. Printing fees and batch timings on a loose insert lets the main brochure be reused next season.
+
+### Can a coaching centre print toppers' results on its flyers?
+
+A coaching centre should check its wording with an advisor before printing selection numbers, rankings or toppers' photos on flyers, because rules on how education providers advertise results and guarantees exist and can change. Keep flyers to a single sheet of key facts with a QR code, and save the detail for the prospectus.

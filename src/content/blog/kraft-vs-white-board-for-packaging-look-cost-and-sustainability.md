@@ -84,3 +84,18 @@ A few honest pairings:
 ## Get it right first time
 
 Every file is checked by a person before printing, and boxes and bags come with a digital proof or dieline for you to approve. If you're unsure which material suits your artwork, mention it in your order notes or [ask for a quote](/quote) for both. Browse the full [boxes and packaging range](/products?category=boxes-packaging), or see the material options listed on [paper bags](/products/paper-bags).
+
+
+## Frequently asked questions
+
+### Is kraft packaging cheaper than white board?
+
+Kraft packaging is not automatically cheaper than white board, because the price of a printed box depends more on board thickness, size, layout, print coverage, finishes, quantity and how easily the exact grade can be sourced. A one-colour kraft box uses less ink than a full-flood white box. The fair test is to price the same box in both materials at the same quantity and finish.
+
+### Why does my pastel design look muddy when printed on kraft?
+
+A pastel design looks muddy on kraft because ink is partly see-through and every colour sits on a brown base, shifting darker and warmer. A lilac can come out grey-mauve and light fine type can disappear. Kraft works best with one or two strong, dark colours, bold type, simple line illustrations and plenty of brown left showing.
+
+### Is a kraft box more eco-friendly than a white box?
+
+A kraft box is not automatically more eco-friendly than a white box, because the look and the environmental reality are separate questions. A plastic film laminate, a plastic window or a foam insert affects recyclability whatever the board colour, and a right-sized box uses less material. Only print FSC or PEFC logos when a certified chain of custody supports them.

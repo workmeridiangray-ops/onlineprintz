@@ -79,3 +79,17 @@ Agencies should agree with clients up front whether reprints caused by late copy
 ## Getting the launch moving
 
 Start with the PR kit, because it has the longest lead time and sets the look for everything else. For multi-item launches, send the full list through our [business ordering page](/business) or request a quote, and we will reply within one working day. Every file is checked by a person before printing.
+
+## Frequently asked questions
+
+### What goes into a PR or influencer kit for a product launch?
+
+A PR or influencer kit usually includes a presentation box, often a collapsible rigid box that ships flat, a fitted insert holding the product, a personal note card on branded stationery, a few stickers or small extras, and a shipping carton with branded tape. It is typically the most complex print item in a launch. Order for the recipient list plus a small spare.
+
+### How far ahead should launch event standees and posters be ordered?
+
+Launch event standees, posters and table cards should be locked about two weeks before the event, leaving room for one round of corrections. Order anything showing the venue name or date last, once details are fixed. Leaving dates off standees means they can be reused at later events.
+
+### Where does most of a startup's launch print budget usually go?
+
+Most of a startup's launch print budget usually goes on PR kits, because the custom box and fitted insert cost the most, followed by event print, then swag and stationery. If kit costs come in high, the usual savings are a folding carton instead of a rigid box, a simpler insert or fewer extras. Agencies should agree up front who pays for reprints caused by late copy changes.

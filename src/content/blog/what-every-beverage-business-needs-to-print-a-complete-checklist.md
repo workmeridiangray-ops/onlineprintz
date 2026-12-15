@@ -96,3 +96,17 @@ Some items run out weekly, others last a year. Keep a simple reorder list: cups 
 ## Get started
 
 Browse the [food and beverage labels](/products?category=stickers-labels) in our sticker and label range, then order online with instant prices and a GST invoice when you add your GSTIN. For a full launch kit or a bulk order across several flavours, use our [quote page](/quote).
+
+## Frequently asked questions
+
+### Why do labels peel off juice bottles in the fridge?
+
+Labels peel off juice bottles in the fridge mostly because they were applied to cold, damp bottles, so apply them to dry, room-temperature bottles before chilling. Choose a material made for cold and wet, such as water and oil proof labels for bottles that sit in ice or chillers. Unprotected paper labels wrinkle and lift once condensation forms.
+
+### What must a packaged juice label show in India?
+
+A packaged juice or beverage label in India must show what the FSSAI labelling regulations require, including the FSSAI logo and licence number, name of the food, ingredients, nutrition information, the veg symbol, allergens where relevant, net quantity, date marking, batch and the manufacturer's details. Legal Metrology adds MRP and consumer care details. Confirm current requirements with a food compliance advisor.
+
+### What print does a new juice bar need before opening?
+
+A new juice bar needs bottle labels for every flavour and size, printed cups and sleeves if it serves over the counter, tamper-evident seal labels for delivery orders, a menu board or price list, founder business cards and letterheads for supplier orders. Tent cards, loyalty cards and posters help sell at the counter once trading starts.

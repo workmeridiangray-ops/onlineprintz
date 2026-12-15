@@ -79,3 +79,17 @@ Keep claims on marketing print consistent with the approved label wording. The s
 ## Before you lock the dates
 
 Rules for supplements change and vary by product category, so confirm current requirements with FSSAI or a regulatory advisor. We print what your approved artwork shows and can leave a clear area for batch and date coding. For a material guide, see [best materials and finishes for supplement packaging](/blog/best-materials-and-finishes-for-supplement-packaging), then send your parts list through the [quote page](/quote).
+
+## Frequently asked questions
+
+### How long does a supplement launch take from label draft to stock in hand?
+
+A supplement launch typically takes around ten to twelve weeks from first label draft to stock in hand, with content approval alone taking four to six weeks if claims need review. After the content, proof and line-testing gates, the main run, packing and dispatch usually take two to three weeks. Plan the whole schedule around getting the label text approved early.
+
+### How many labels should I order for each whey protein flavour?
+
+Supplement brands usually order labels for the expected best-selling flavour in a quantity that reaches a better price break, provided the content is final, and keep slower flavours at the minimum quantity until sales show which way to go. One tamper seal design can usually serve every flavour, and one label size across container sizes keeps the design system simple.
+
+### Can gym posters for a supplement make different claims from the label?
+
+Claims on gym posters, sell sheets and other supplement marketing print should match the approved label wording, because the same rules apply to what you say on a poster as on the pack. Run any new claim past your regulatory advisor before printing. Supplements in India are regulated as foods, with extra requirements for health supplements and nutraceuticals.

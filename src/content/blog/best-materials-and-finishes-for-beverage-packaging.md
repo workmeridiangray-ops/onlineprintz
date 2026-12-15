@@ -75,3 +75,17 @@ Packaged drinks sold in India are prepacked food, so the FSSAI labelling regulat
 ## Next step
 
 Order a short run of two or three materials, label a few real bottles and put them through a night in the fridge and an hour in ice water. The winner is usually obvious the next morning. Send your bottle size, quantity and conditions through [/quote](/quote).
+
+## Frequently asked questions
+
+### What label material works best on juice bottles that go into a fridge?
+
+Chilled juice bottles are best labelled with a water-resistant film such as white vinyl or BOPP, finished with lamination or varnish and stuck with an adhesive made for cold, damp bottles. Paper labels wrinkle and stain once condensation reaches them. Test a short run of two or three materials on real bottles overnight in the fridge before you commit.
+
+### Why do my drink labels peel off cold glass bottles?
+
+Drink labels usually peel off cold glass because the adhesive was not made for bottles that are already chilled and damp when labelled. A standard permanent adhesive can fail in those conditions, while adhesives made for chilled or frozen use grab better. Also say whether your glass is returnable and needs a wash-off label, or single-use and needs one that never comes off.
+
+### How do I keep colours bright on a clear label for a glass bottle?
+
+Colours on a clear label stay bright when a white ink layer is printed underneath them. Without that white layer, the colours look weak against the drink behind them. Whatever finish you choose, keep the ingredients and nutrition panel on a plain background, because foils and textures behind small type make it hard to read.

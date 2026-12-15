@@ -74,3 +74,17 @@ For tamper evidence that's added as a label, [void tamper-proof labels](/product
 ### Getting a quote
 
 Domestic orders can be placed online with instant prices and a GST invoice when you add your GSTIN. For export programmes, larger runs or multiple carton versions, send your specification through [request a quote](/quote) or [international orders](/international). We reply within one working day.
+
+## Frequently asked questions
+
+### What safety features must a prescription medicine carton carry in the EU?
+
+An EU prescription medicine carton carries the Falsified Medicines Directive safety features, a unique identifier in a 2D DataMatrix code and an anti-tampering device, and EU medicine packs carry the product name in Braille. Rules change, so confirm current requirements with the relevant regulator or a compliance advisor before you finalise artwork.
+
+### Do Indian medicines need track-and-trace barcodes for export?
+
+Medicines exported from India must meet DGFT track-and-trace barcoding requirements for export packs, which help trace product through the export supply chain. Domestic packs follow separate Indian medicine labelling rules that your regulatory team will hold. Many manufacturers therefore keep a domestic carton and one or more export cartons for the same molecule.
+
+### Should serial numbers be printed on the carton or added on the packing line?
+
+Unique serial numbers, batch and expiry are usually added on the packing line, because each pack is different, while brand, product name and fixed text are printed on the carton sheet. Leave a clean area for line-printed codes and keep lamination or varnish off it if your coder needs a bare surface. Ask your line equipment supplier what surface they need.

@@ -89,3 +89,17 @@ Some European businesses print the core catalogue in India in one big annual run
 ## Get a comparable quote
 
 Have a look at our [books range](/products?category=books) and [marketing and promo range](/products?category=marketing-promo) for formats, then send your page count, size, paper, binding and delivery address through our [international page](/international). Our quotes include shipping, which makes your landed-cost worksheet easier to complete.
+
+## Frequently asked questions
+
+### Is it cheaper for a European company to print its product catalogue in India?
+
+Printing a product catalogue in India can be cost-effective for a European company when the run is large, planned well ahead and not urgent. Shipping on a heavy load, customs duty, import VAT, broker fees and longer lead times all offset the print price. Compare suppliers on landed cost per copy and the date you would have the catalogues in hand.
+
+### What makes a printed catalogue heavier and more expensive to ship from India?
+
+Catalogue shipping weight is set mainly by page count, paper weight in GSM and the cover, with a hardback adding the most. Shipping is charged by weight or volume, whichever is greater, so the paper itself drives the freight cost. Decide these three specifications before comparing quotes, and dropping a step on interior paper weight can make a real difference across a run.
+
+### Should I print urgent event brochures in India or in Europe?
+
+Urgent brochures for an event next week are almost always better printed in Europe, close to where they are needed. India suits the heavy, planned pieces such as a large annual catalogue. Many businesses split the work, printing the core catalogue in India in one big run and printing short inserts, price lists and event flyers locally.

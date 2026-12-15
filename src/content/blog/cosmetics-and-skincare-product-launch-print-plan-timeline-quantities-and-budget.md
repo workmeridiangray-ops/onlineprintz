@@ -81,3 +81,18 @@ The print around the product helps a new brand get noticed. A few items earn the
 ## Next steps
 
 Our guide to [cosmetics labelling rules in India and the EU](/blog/cosmetics-and-skincare-packaging-and-labelling-rules-india-vs-eu-compared) is useful if you plan to sell abroad later. When your parts list is ready, send it through our [business page](/business) or the [quote page](/quote) for a combined price on cartons, labels and launch print.
+
+
+## Frequently asked questions
+
+### How early should a skincare brand start planning its launch packaging?
+
+A skincare brand should start launch print planning about fourteen weeks before launch, beginning with formula and pack lock, then content gathering, design and dielines, compliance review and a sample run. The main print of cartons, labels and inserts usually comes in the last few weeks, with PR kits close to launch. Hold the real bottle against each printed dieline before approving it.
+
+### How many cartons and labels should I order for my first skincare batch?
+
+For a first skincare batch, order cartons for that production batch plus a small spoilage margin, and labels for the batch plus a larger setup margin, because filling lines waste labels on setup. Cartons take storage space and become useless after a wording change such as a reformulation. Inserts and thank-you cards with general content can safely be ordered in larger runs.
+
+### Can I print cosmetic labels before my licence and manufacturing details are final?
+
+Cosmetic labels in India need items such as manufacturer details, licence number, batch, dates and ingredients under the Cosmetics Rules, 2020, so the main run should wait until your manufacturing or import arrangements are settled. You can prepare designs and dielines meanwhile and leave a batch and date area for filling. Confirm current requirements with CDSCO or a cosmetics compliance advisor, as rules change.

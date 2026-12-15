@@ -74,3 +74,17 @@ The largest costs usually come from the number of separate packaging designs, ca
 ## Next steps
 
 For a detailed look at the rules, read [salon and spa packaging and labelling rules in India and the EU](/blog/salon-and-spa-packaging-and-labelling-rules-india-vs-eu-compared). When your print list is ready, send it through [our quote form](/quote) and we will reply within one working day.
+
+## Frequently asked questions
+
+### How many labels should a salon order for its first own-brand products?
+
+A salon should size its first label order from its appointment book, estimating how many regular clients might try each product in the first two or three months, plus stock for the treatment room. Labels are quick to reorder, while cartons have higher minimum quantities. After the first month, compare what sold with what you printed and adjust.
+
+### When should a spa start printing packaging for a new product range?
+
+Start about eight to ten weeks before launch by finalising products, container sizes and label content with your manufacturer. Approve proofs around five weeks out, test a small sample batch of labels on filled containers in a steamy treatment room, and place the main packaging order about four weeks before launch.
+
+### Does a salon's own-brand hair oil count as a cosmetic in India?
+
+Salon products such as hair oils, shampoos, masks and massage oils are cosmetics in India, regulated under the Drugs and Cosmetics Act and the Cosmetics Rules, 2020, administered by CDSCO. Their labels need the manufacturer's details, licence number, batch, dates and ingredients among other items. Confirm the full content with your manufacturer and a regulatory advisor before design begins.

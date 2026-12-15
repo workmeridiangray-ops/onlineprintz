@@ -76,3 +76,17 @@ Chocolate and confectionery brands often look at [custom collapsible rigid boxes
 ## Get a quote
 
 Send your full specification, including which languages appear on each item, through the [international quote form](/international). If you're still exploring, browse [boxes and packaging](/products?category=boxes-packaging) first.
+
+## Frequently asked questions
+
+### Which languages should packaging sold in Belgium carry?
+
+Packaging sold across Belgium often needs text in Dutch and French, and sometimes German, because EU rules ask for information in a language easily understood where the product is sold. Extra languages need bigger panels and careful proofreading by a native reader. Confirm the requirement for your product type with a compliance advisor before you design.
+
+### Does a Belgian business pay import VAT on printing ordered from India?
+
+A Belgian business importing printing from India pays import VAT on the goods whatever their value, along with customs duty based on the TARIC tariff for each item's HS code. If the business is VAT-registered in Belgium, the import VAT is usually reclaimable, so it mainly affects cash flow. Ask your accountant or customs broker how it is declared.
+
+### Is it still duty-free to import small print parcels from India into Belgium?
+
+Small print parcels from India are no longer duty-free in Belgium, because the EU removed its customs-duty exemption for low-value consignments on 1 July 2026. An interim flat duty now applies per item category in a low-value e-commerce parcel until a permanent system is in place. Combining items into one shipment rather than several small parcels usually helps.

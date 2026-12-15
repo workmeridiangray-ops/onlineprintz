@@ -84,3 +84,17 @@ Supplements can also fall under specific rules beyond these, so read our [supple
 ## Next step
 
 Send your list, quantities per site and delivery addresses through [the quote form](/quote). We reply within one working day.
+
+## Frequently asked questions
+
+### Should a single gym in Europe print its flyers in India?
+
+A single gym in Europe rarely saves money by printing flyers and timetables in India, because most of its print is local marketing that needs to go out quickly and changes with each offer. Fitness chains ordering standard signage packs, membership kits and merchandise for many sites at once are the ones most likely to benefit.
+
+### What makes gym signage and print cheaper per piece?
+
+Gym print gets cheaper per piece when you order more copies of the same design and keep the number of versions down, because each branch with a different timetable, address or offer adds a version. Templates with one changeable section help, and long-life zone signs justify better materials while short-life flyers should stay simple.
+
+### What labelling rules apply to a gym's own-brand protein powder?
+
+A gym's own-brand protein powder is a food product, so in India it needs FSSAI labelling such as the licence number, ingredients, nutrition information, allergens and the veg or non-veg symbol, while in the EU it falls under Regulation (EU) No 1169/2011. Supplements can also have specific rules of their own, so check with a regulatory advisor before approving artwork.

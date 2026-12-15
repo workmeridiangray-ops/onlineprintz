@@ -72,3 +72,17 @@ A plain, accurate line such as "Box and insert made from paperboard" is usually 
 - For Europe, re-measure box sizes against contents
 
 When you are ready to price new boxes, inserts or bags, send your sizes and quantities through [/quote](/quote), or use [/international](/international) for delivery to Europe with shipping included in the quote. Every file is checked by a person, and box orders come with a digital proof or dieline.
+
+## Frequently asked questions
+
+### Can a mithai box work without a plastic tray?
+
+A mithai box for dry sweets such as kaju katli, barfi or laddoos can usually drop the plastic tray, using a paperboard box with paper dividers, a printed board insert and a paper seal. Syrupy sweets like rasgullas and gulab jamun still need a sealed container that will not leak, so cut the outer layers around them instead.
+
+### Is a sweet box with a film window plastic free?
+
+A sweet box with a film window or a plastic tray inside is not plastic free, so it should not carry that claim. A plain, accurate line such as box and insert made from paperboard is usually safer than a big green badge. FSC or PEFC logos also need a certified chain of custody before they appear on your pack.
+
+### How should an Indian sweets exporter size gift boxes for Europe?
+
+An Indian sweets exporter should measure the sweets against the box and choose a size that fits the pieces snugly, with a printed insert to hold them, because the EU PPWR looks at empty space. Avoid false bottoms and oversized trays, and keep a clear area for sorting labels that may be required later.

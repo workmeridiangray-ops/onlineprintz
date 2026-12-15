@@ -85,3 +85,17 @@ Rules change. Confirm current requirements with the regulator, your customs brok
 ## Next step
 
 Send box sizes, label sizes and the number of market versions through [the quote form](/quote). Every file is checked by a person before printing, and boxes come with a digital proof and dieline.
+
+## Frequently asked questions
+
+### Which symbols and markings must a gadget box carry for the European market?
+
+An electronics product sold in the EU carries CE marking and the WEEE crossed-out wheeled bin symbol, usually repeated on the box and leaflet. The General Product Safety Regulation also requires manufacturer details, a type, batch or serial identifier and, for non-EU makers, an EU responsible economic operator. Confirm current requirements with a compliance advisor before approving artwork.
+
+### Do gadgets sold in India need BIS registration on the packaging?
+
+Many electronics categories need BIS registration under the Compulsory Registration Scheme before sale in India, and registered products carry the related marking as the scheme requires. The pack also carries Legal Metrology declarations such as manufacturer details, net quantity, month and year of manufacture, MRP and consumer care details. Confirm with an advisor whether your product falls in a notified category.
+
+### Can one electronics box work for both India and Europe?
+
+One electronics box can serve India and Europe if it shares brand, imagery and common details, with a market sticker or a reserved market panel for Indian declarations or EU responsible operator details. Separate boxes per market give the cleanest result but more versions to manage. Never print a CE or BIS mark your product does not actually hold.

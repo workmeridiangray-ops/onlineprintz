@@ -66,3 +66,18 @@ If you sell your own-brand notebooks, diaries or gift sets in retail packs, prep
 ## Getting help with your range
 
 For a wider look at what a shop needs, read our [stationery and gift shop print checklist](/blog/what-every-stationery-and-gift-shop-business-needs-to-print-a-complete-checklist). When you're ready, send your list through the [quote page](/quote) and we'll reply within one working day.
+
+
+## Frequently asked questions
+
+### Why do my greeting cards crack along the fold?
+
+Greeting cards crack along the fold when heavy card stock is folded without a proper score, which shows white fibres through the print. Ask for scoring on every folded card, and keep dark solid colours away from the fold line where possible. Check envelope sizes before fixing a custom card size, since standard A sizes have matching envelopes, such as C6 for an A6 card.
+
+### How do I keep notebook and diary colours consistent across reorders?
+
+Notebook colours stay consistent across reorders when you keep the same paper stock and finish for a product line and reuse your final approved files rather than editing old versions. Keep a printed reference copy from each run to compare against. Ask for a proof whenever you change the stock, finish or design, because colour can shift between papers and finishes.
+
+### Do I need a GS1 barcode to sell own-brand stationery through large retailers?
+
+Own-brand stationery sold through large retailers generally needs barcodes built on a GS1 company prefix from GS1 India, because barcodes created without one may not be accepted. Retail packs in India also need Legal Metrology details such as the manufacturer or packer's name and address, net quantity, MRP and consumer care details. Confirm current requirements with the Legal Metrology department or a compliance advisor.

@@ -70,3 +70,17 @@ If your salon sells its own creams, oils or shampoos, those labels carry legal d
 ## Next steps
 
 For a full list of what a salon or spa usually prints, from signage to product labels, see the [salon and spa print checklist](/blog/what-every-salon-and-spa-business-needs-to-print-a-complete-checklist). When you know which pieces you want, send them through [/quote](/quote).
+
+## Frequently asked questions
+
+### What printed items help a salon get clients to rebook?
+
+Appointment cards with the next date written in, loyalty cards stamped per visit and aftercare cards are the printed items that most help a salon get clients to rebook. The payment counter is the key moment, because that is when a client decides whether to book again. Even with digital reminders, a card in a wallet works as a prompt.
+
+### How should a spa print and manage its gift vouchers?
+
+A spa should number each gift voucher, print an expiry date and terms on the back, and keep a register of vouchers sold and redeemed. Presenting the voucher with an envelope helps it sell around festivals, anniversaries, Mother's Day and the wedding season. Vouchers are paid for in advance and often bring in first-time clients.
+
+### Should a salon print prices on its service menu?
+
+A salon is better off keeping prices off the main service menu and putting them on a separate insert or a board it can update. That way a price change does not mean reprinting the whole menu. Glossy brochures with full prices are among the first things to drop, because prices change and brochures do not.

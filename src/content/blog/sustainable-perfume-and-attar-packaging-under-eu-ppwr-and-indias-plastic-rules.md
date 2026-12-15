@@ -60,3 +60,18 @@ We print what your approved artwork shows, and we can leave space for sorting la
 ## Planning the change
 
 Take your best-selling gift pack apart on a table and sort the pieces into paper, plastic and mixed. Pick the layer that is easiest to replace and change it on the next order. For export packaging, share your sizes and quantities through [/international](/international), and the quote will include shipping.
+
+
+## Frequently asked questions
+
+### What can replace cellophane overwrap on perfume boxes?
+
+A printed paper seal across the box opening can replace cellophane overwrap on perfume boxes, because it still shows the pack has not been opened without wrapping it in plastic. Check how the box handles scuffing in transit and on display before dropping the overwrap. A well-printed, tightly fitted box with a good finish often feels more considered than a heavily wrapped one.
+
+### How should a small attar bottle be boxed without wasted space?
+
+A small attar bottle of a few millilitres should go in a box sized to the bottle with the cap on, rather than a large box filled with padding. A well-fitted perfume and attar box with a printed inner flap can carry your story without the empty space. A die-cut paperboard insert can grip the bottle in place of foam, so test it with a drop from table height.
+
+### Do perfume caps and roll-on fittings count under India's plastic EPR rules?
+
+Plastic in a fragrance pack, including caps, roll-on fittings, cellophane, inserts and tester pouches, may count towards a brand owner's Extended Producer Responsibility obligations under India's Plastic Waste Management Rules. Producers, importers and brand owners register on the CPCB portal. List every plastic component before you speak to your EPR consultant, and confirm current rules with them.

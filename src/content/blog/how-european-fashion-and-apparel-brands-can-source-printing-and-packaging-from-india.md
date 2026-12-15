@@ -86,3 +86,17 @@ Send one brief that covers the season, not one item at a time:
 - The date you need everything in hand
 
 Every file is checked by a person before printing, and boxes and bags get a digital proof and dieline. We reply to quotes within one working day. To compare our figure fairly with a local printer, use our guide to [comparing print quotes from India and Europe](/blog/how-to-compare-a-print-quote-from-india-with-one-from-europe), then [send your season brief](/international).
+
+## Frequently asked questions
+
+### Which fashion packaging is worth printing in India for a European label?
+
+Evergreen fashion packaging is worth printing in India for a European label, meaning items that repeat every season and rarely change artwork. Garment hang tags, foldable tags, kraft mailers, mailer boxes, printed tape, wrapping paper, carry bags and thank-you cards all fit well. Price stickers, lookbooks, capsule runs and event print with late changes usually stay with a local printer.
+
+### When should a fashion brand order hang tags from India for a new season?
+
+A fashion brand should order hang tags and other evergreen packaging from India when it places production orders for the season, not the week before a drop. Production, international transit, customs clearance and proof rounds across time zones all add weeks. Ordering with the production plan gets the saving without a rush fee from a local printer.
+
+### Can hang tags be delivered straight to a garment factory in India?
+
+Hang tags can be delivered straight to a garment factory in India through the online checkout, with tracked delivery from Kolkata, so the tags arrive before packing and travel with the garments. This suits European brands whose clothing is already made in India. Agree in advance who receives and stores the tag stock, and who attaches the tags.

@@ -76,3 +76,17 @@ The EU Packaging and Packaging Waste Regulation, Regulation (EU) 2025/40, applie
 ## Start your order
 
 Browse our [boxes and packaging](/products?category=boxes-packaging) and labels ranges for ideas, then send your brief through the [international page](/international). We'll come back with a quote that includes shipping to your Spanish address.
+
+## Frequently asked questions
+
+### Do I pay import VAT on packaging shipped from India to Spain?
+
+Import VAT applies to packaging shipped from India to Spain regardless of the shipment's value, and it is usually reclaimable for VAT-registered businesses through the normal VAT return. Business shipments normally also pay customs duty according to the TARIC tariff for the goods' HS code. Confirm the current position with your customs broker before ordering.
+
+### What language should food labels printed in India for the Spanish market use?
+
+Food labels printed in India for sale in Spain must show the mandatory information in a language easily understood where the food is sold, usually the official language or languages of the country, under Regulation (EU) No 1169/2011. Plan the Spanish text first, and ask your advisor whether any regional languages should also appear.
+
+### Which printed items are worth ordering from India for a shop in Spain?
+
+Printed items worth ordering from India for a Spanish shop are those you know you will need, in decent volume, without a rush, such as a year's supply of mailer envelopes, branded tissue and wrapping paper, or labels for a product range. Short urgent runs and designs that change every few weeks are usually better printed in Spain.

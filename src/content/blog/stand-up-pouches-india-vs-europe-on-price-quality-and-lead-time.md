@@ -76,3 +76,17 @@ Rules change, so confirm current requirements with a compliance advisor. We prin
 ## Ordering pouches from Online Printz
 
 Brands in India can order pouches online with instant prices, minimum order quantities and quantity breaks shown on each product page. Every file is checked by a person before printing. For European delivery, send your size, material, features and quantity through [international orders](/international) and we'll quote with shipping included, usually within one working day.
+
+## Frequently asked questions
+
+### Why do many pouch designs cost more per pouch than a few large runs?
+
+Conventional pouch printing needs cylinders or plates for each design, and that setup costs the same for a small run or a large one. Spreading it over many small designs raises the price per pouch. Digital pouch printing avoids most setup and suits short runs, though at a higher cost per piece.
+
+### How do I test sample stand-up pouches before a big order?
+
+Test sample stand-up pouches on your own product by filling and sealing a few, then squeezing and dropping them. Check the zip closes cleanly after repeated opening, the pouch stands steadily, fine print is sharp, and the pouch suits your filling machine. Keep a filled sample for a few weeks if your product is moisture or air sensitive.
+
+### Do EU packaging rules affect plastic stand-up pouches imported from India?
+
+Plastic stand-up pouches sold in the EU fall under the Packaging and Packaging Waste Regulation (EU) 2025/40, applying from 12 August 2026, with rules on recyclability, minimising packaging, recycled content for plastics and harmonised labels phasing in over the following years. Pouch structures may need to change, so confirm requirements with a compliance advisor.

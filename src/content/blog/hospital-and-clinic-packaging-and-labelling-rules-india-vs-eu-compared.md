@@ -61,3 +61,17 @@ Rules change. Confirm current requirements with the regulator, your compliance a
 ## Ordering for hospitals and clinics
 
 We print what your approved artwork shows and can leave space for any required panel. We do not check clinical or regulatory content. Every file is checked by a person before printing, and you get an invoice with every order, a GST invoice when you add your GSTIN. Hospital groups ordering regularly can use our [business ordering page](/business).
+
+## Frequently asked questions
+
+### Do hospital letterheads and appointment cards have to follow packaging rules?
+
+Hospital letterheads, appointment cards, prescription pads and wayfinding posters are ordinary print, mostly governed by your own standards and record-keeping policies rather than packaging rules. Regulated rules apply to medicine packs, medical devices and products sold or given to patients. Sorting each printed item into the right group is the first step.
+
+### Can a hospital pharmacy in India hand out plastic carry bags?
+
+Plastic carry bags handed out by a hospital pharmacy in India must be at least 120 microns thick, a requirement in force since 31 December 2022. Paper pharmacy bags avoid that question altogether. Rules change, so confirm current requirements with your compliance advisor.
+
+### What labels do wellness products sold in a hospital shop need?
+
+Wellness products sold in a hospital shop follow general consumer rules. In India, prepacked goods carry Legal Metrology declarations such as manufacturer details, net quantity, MRP and consumer care details, and food items follow FSSAI rules. In the EU, the General Product Safety Regulation asks for manufacturer details and a type, batch or serial identifier, so confirm current requirements with your compliance advisor.

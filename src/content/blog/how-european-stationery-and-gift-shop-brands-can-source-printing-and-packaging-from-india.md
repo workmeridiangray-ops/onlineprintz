@@ -73,3 +73,17 @@ Work backwards from each date, allowing time for proofs, production, transit and
 ## Send your range
 
 Tell us which products, designs and quantities you have in mind through our [international page](/international). International quotes include shipping, and we reply within one working day.
+
+## Frequently asked questions
+
+### Can a gift shop in Europe source its stickers and greeting cards from India?
+
+A European gift shop can source stickers, greeting cards, bookmarks, badges and wrapping paper from India, and for paper goods the print is often the product itself. That means sourcing in India can lower the cost of what you sell, not just the bags around it. Each design has its own setup and minimum order, so reorder bestsellers in bulk and test new designs in smaller runs.
+
+### Do stickers sold in EU shops need manufacturer details on the pack?
+
+Stickers and other stationery sold to consumers in the EU need manufacturer details and a type, batch or serial identifier under the General Product Safety Regulation, plus an EU-based responsible economic operator for non-EU makers. On small items like stickers this usually goes on the backing card or the bag. Sticker activity packs for children may count as toys, so check with a compliance advisor.
+
+### Should a stationery brand send many small parcels from India or fewer big shipments?
+
+A stationery brand importing from India into the EU is usually better planning fewer, larger shipments, because since 1 July 2026 the EU no longer exempts low-value consignments from customs duty. Business importers pay duty under the TARIC tariff for the HS code, plus import VAT, usually reclaimable if VAT-registered. Work back from each gift season to allow for proofs, transit and customs.

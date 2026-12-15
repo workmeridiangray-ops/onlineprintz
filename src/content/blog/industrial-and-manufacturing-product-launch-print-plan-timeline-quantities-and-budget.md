@@ -69,3 +69,17 @@ Base quantities on what you can actually count, not on optimism.
 Manuals and cartons usually take the biggest share because every unit needs them. Durable labels cost more per piece than paper but are small. Marketing print varies most and is the easiest place to save by printing in stages.
 
 For a full inventory of print a manufacturer typically needs, see the [industrial and manufacturing print checklist](/blog/what-every-industrial-and-manufacturing-business-needs-to-print-a-complete-checklist). Send your launch list through [/quote](/quote), or see how we work with business buyers on repeat orders at [/business](/business).
+
+## Frequently asked questions
+
+### When should a manufacturer order rating labels for a new machine or component?
+
+A manufacturer should order final rating labels and plates only after testing and approvals are complete, because that is when ratings and the certification marks you are entitled to use are fixed. Draft layouts can start at design freeze and label sizes after the pilot batch. Apply sample labels to a pilot unit and run your own tests before ordering the full quantity.
+
+### Which labels hold up on painted or powder-coated industrial equipment?
+
+Industrial high-adhesive labels in a durable film hold up best on painted, powder-coated and textured equipment, where they face heat, oil, solvents, vibration and years of cleaning. Warning labels in durable film keep their colours and symbols readable. A label that peels near a hot motor makes a poor first impression with dealers, so test samples first.
+
+### How many manuals and brochures should I print for an industrial product launch?
+
+An industrial launch should print manuals and product labels for the first production batch plus spares for scrap and rework, while brochure quantities come from the number of dealers multiplied by a realistic amount each, plus trade show handouts. Order cartons for the first few batches only, since they are bulky, and keep price lists to small runs.
