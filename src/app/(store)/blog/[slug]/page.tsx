@@ -55,7 +55,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const industryHub = post.industry !== "General" ? { name: post.industry, path: `/blog/industry/${slugify(post.industry)}` } : null;
   const topicHub = { name: post.category, path: `/blog/topic/${slugify(post.category)}` };
   const market = marketHub(post.market);
-  const marketHubLink = { name: `${market} guides`, path: `/blog/market/${slugify(market)}` };
+  const marketHubLink = { name: market === post.category ? `${market} (all markets)` : `${market} guides`, path: `/blog/market/${slugify(market)}` };
   const crumb = industryHub ?? topicHub;
   const url = `${SITE_URL}/blog/${post.slug}`;
 
@@ -111,7 +111,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
       {lead && (
         <div id="quick-answer" className="mt-8 rounded-2xl border border-electric/25 bg-electric/5 p-6">
-          <p className="text-xs font-bold uppercase tracking-wider text-electric">Quick answer</p>
+          <p className="text-xs font-bold uppercase tracking-wider text-electric">In short</p>
           <div className="mt-2 text-[17px] leading-relaxed text-navy"><BlogBody body={lead} /></div>
         </div>
       )}
