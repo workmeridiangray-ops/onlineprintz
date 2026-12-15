@@ -55,7 +55,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const industryHub = post.industry !== "General" ? { name: post.industry, path: `/blog/industry/${slugify(post.industry)}` } : null;
   const topicHub = { name: post.category, path: `/blog/topic/${slugify(post.category)}` };
   const market = marketHub(post.market);
-  const marketHubLink = { name: market === post.category ? `${market} (all markets)` : `${market} guides`, path: `/blog/market/${slugify(market)}` };
+  const marketHubLink = { name: market === post.category ? `${market} market guides` : `${market} guides`, path: `/blog/market/${slugify(market)}` };
   const crumb = industryHub ?? topicHub;
   const url = `${SITE_URL}/blog/${post.slug}`;
 
