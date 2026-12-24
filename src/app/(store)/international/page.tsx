@@ -18,11 +18,11 @@ export default function InternationalPage() {
         <h1 className="mt-3 text-4xl font-extrabold tracking-tight md:text-5xl">Print in India, delivered to your country</h1>
         <p className="mt-4 text-lg leading-relaxed text-muted">
           Brands, publishers and agencies abroad order packaging, labels, books and marketing print from us. Online checkout is for Indian addresses for now, so
-          overseas orders start with a quote: tell us what you need and where it goes, and we&apos;ll reply within one working day with the price, shipping and timeline.
+          overseas orders start with a quote: tell us what you need and where it goes, and we&apos;ll reply within one working day with the price, shipping and timeline. You can accept the quote online, then upload artwork and track the order from your own page.
         </p>
         <ul className="mt-10 space-y-6">
           {[
-            [IconChat, "Quote with shipping included", "We price the print run and the courier or freight to your door, so you see the full landed cost before you pay."],
+            [IconChat, "Quote with shipping included", "We price the print run and the courier or freight to your door, so you see the full price before you pay. Quotes can be in your own currency."],
             [IconFileCheck, "Proof before printing", "Every file is checked by hand, and you approve a digital proof before anything prints."],
             [IconTruck, "Courier or your forwarder", "Small orders go by international courier. Large runs can be handed to your freight forwarder in India."],
           ].map(([I, t, d]) => {

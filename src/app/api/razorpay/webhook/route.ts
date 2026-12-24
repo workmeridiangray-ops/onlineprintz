@@ -1,9 +1,10 @@
 import { NextResponse } from "next/server";
 import { verifyWebhookSignature } from "@/lib/server/razorpay";
+import { markQuotePaidByLink } from "@/lib/server/quotes";
 import { markPaid } from "@/lib/server/orders";
 
 // Razorpay Dashboard → Webhooks → https://<your-domain>/api/razorpay/webhook
-// Events: payment.captured, order.paid. Set RAZORPAY_WEBHOOK_SECRET.
+// Events: payment.captured, order.paid, payment_link.paid. Set RAZORPAY_WEBHOOK_SECRET.
 // Backstop for customers who pay but close the tab before the browser confirms.
 export async function POST(req: Request) {
   const raw = await req.text();
@@ -20,7 +21,8 @@ export async function POST(req: Request) {
   if (event.event === "payment_link.paid") {
     const link = event.payload?.payment_link?.entity;
     const paymentId = event.payload?.payment?.entity?.id ?? null;
-    if (link?.reference_id) {
+    const quoteOrder = link?.id ? await markQuotePaidByLink(link.id, paymentId) : null;
+    if (link?.reference_id && !quoteOrder) {
       const order = await markPaid({ number: link.reference_id }, paymentId);
       // Payment Links are only used by the WhatsApp bot (browser checkout uses
       // Razorpay Orders + Checkout.js instead) — tell the bot so it can confirm

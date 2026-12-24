@@ -1,6 +1,5 @@
 import Link from "next/link";
-import { redirect } from "next/navigation";
-import { isAdmin } from "@/lib/server/admin-auth";
+import { requirePerm } from "@/lib/server/admin-auth";
 import { productionSheet } from "@/lib/server/orders";
 import { STATUS_LABEL } from "@/lib/server/schema";
 import { PrintButton } from "@/components/admin/PrintButton";
@@ -12,7 +11,7 @@ export const dynamic = "force-dynamic";
 // e.g. run every "Standard Business Cards" job together regardless of which
 // order it came from.
 export default async function ProductionSheetPage() {
-  if (!(await isAdmin())) redirect("/admin/login");
+  await requirePerm("orders");
   const groups = await productionSheet();
   const total = groups.reduce((n, g) => n + g.rows.length, 0);
 

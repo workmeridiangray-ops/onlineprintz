@@ -13,6 +13,9 @@ import { loadCatalog, toPublic } from "@/lib/server/store";
 // just returns a Razorpay Payment Link instead of an Order+key for Checkout.js,
 // since the bot has no browser to run that JS in.
 export async function POST(req: Request) {
+  // Placing an order here texts a payment link to the phone number given, so lock it to the bot when a key is set.
+  const key = process.env.PUBLIC_ORDER_KEY;
+  if (key && req.headers.get("x-api-key") !== key) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   const body = await req.json().catch(() => null);
   const cart = sanitizeCart(body?.cart);
   const customer = body?.customer as Customer;

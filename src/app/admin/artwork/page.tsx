@@ -1,6 +1,5 @@
 import Link from "next/link";
-import { redirect } from "next/navigation";
-import { isAdmin } from "@/lib/server/admin-auth";
+import { requirePerm } from "@/lib/server/admin-auth";
 import { listArtworkIssues } from "@/lib/server/orders";
 import { STATUS_LABEL } from "@/lib/server/schema";
 
@@ -10,7 +9,7 @@ export const dynamic = "force-dynamic";
 // either nothing was ever uploaded, or it was uploaded and rejected at file
 // check. One place to chase customers instead of hunting through every order.
 export default async function ArtworkTrackerPage() {
-  if (!(await isAdmin())) redirect("/admin/login");
+  await requirePerm("orders");
   const rows = await listArtworkIssues();
 
   return (

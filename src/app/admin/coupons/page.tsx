@@ -1,5 +1,4 @@
-import { redirect } from "next/navigation";
-import { isAdmin } from "@/lib/server/admin-auth";
+import { requirePerm } from "@/lib/server/admin-auth";
 import { listCoupons } from "@/lib/server/store";
 import { PageHead } from "@/components/admin/ui";
 import { CouponManager } from "@/components/admin/CouponManager";
@@ -7,7 +6,7 @@ import { CouponManager } from "@/components/admin/CouponManager";
 export const dynamic = "force-dynamic";
 
 export default async function AdminCoupons() {
-  if (!(await isAdmin())) redirect("/admin/login");
+  await requirePerm("customers");
   const rows = await listCoupons();
   const toDay = (d: Date | null) => (d ? new Date(d.getTime() + 5.5 * 3600e3).toISOString().slice(0, 10) : null);
   return (

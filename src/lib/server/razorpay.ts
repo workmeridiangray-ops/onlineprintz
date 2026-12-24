@@ -31,7 +31,33 @@ export async function createPaymentLink(input: { amountPaise: number; descriptio
   return link as { id: string; short_url: string };
 }
 
-/** Full refund of a captured payment, for the admin's "Refund" action on an order. */
+/** Hosted payment page for an accepted quote, in the quote's own currency. Non-INR needs international payments enabled on the Razorpay account. */
+export async function createQuoteLink(input: { amountMinor: number; currency: string; description: string; name: string; email: string; phone: string; referenceId: string; callbackUrl: string; expireBy: Date }) {
+  const link = await rzp().paymentLink.create({
+    amount: input.amountMinor,
+    currency: input.currency,
+    description: input.description,
+    customer: { name: input.name, email: input.email, contact: input.phone },
+    notify: { sms: false, email: false }, // the customer is already on the quote page
+    reference_id: input.referenceId,
+    callback_url: input.callbackUrl,
+    callback_method: "get",
+    // Razorpay rejects expiry less than 15 minutes away.
+    expire_by: Math.max(Math.floor(input.expireBy.getTime() / 1000), Math.floor(Date.now() / 1000) + 20 * 60),
+  });
+  return link as { id: string; short_url: string };
+}
+
+export const cancelPaymentLink = (id: string) => rzp().paymentLink.cancel(id);
+
+/** Signature Razorpay appends when it sends the customer back from a Payment Link. */
+export function verifyLinkSignature(p: { linkId: string; referenceId: string; status: string; paymentId: string; signature: string }) {
+  if (!keySecret) return false;
+  const expected = crypto.createHmac("sha256", keySecret).update(`${p.linkId}|${p.referenceId}|${p.status}|${p.paymentId}`).digest("hex");
+  return safeEqual(expected, p.signature);
+}
+
+/** Refund of a captured payment (minor units of the payment's own currency; omit for a full refund). */
 export async function refundPayment(paymentId: string, amountPaise?: number) {
   return rzp().payments.refund(paymentId, amountPaise ? { amount: amountPaise } : {});
 }

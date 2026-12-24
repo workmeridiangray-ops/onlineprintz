@@ -1,11 +1,12 @@
 import "server-only";
-import { and, asc, gte, inArray, lt, sql } from "drizzle-orm";
+import { and, asc, eq, gte, inArray, isNotNull, lt, sql } from "drizzle-orm";
 import { db, ready } from "./db";
-import { orderItems, orders } from "./schema";
+import { creditNotes, orderItems, orders } from "./schema";
 import { stateName } from "@/lib/checkout-schema";
 import { loadCatalog } from "./store";
 
-const PAID = ["file_check", "paid", "printing", "dispatched", "delivered"] as const;
+// Every issued invoice counts in its own month, whatever happened to the order later. Refunds are
+// separate credit notes in the month they were made, so a filed month never changes afterwards.
 
 /** Month boundaries in IST, as Dates. */
 function monthRange(month: string) {
@@ -21,12 +22,19 @@ async function paidOrdersIn(month: string) {
   return db
     .select()
     .from(orders)
-    .where(and(gte(orders.paidAt, start), lt(orders.paidAt, end), inArray(orders.status, [...PAID])))
+    .where(and(gte(orders.paidAt, start), lt(orders.paidAt, end), isNotNull(orders.invoiceNumber)))
     .orderBy(asc(orders.paidAt));
+}
+
+async function creditNotesIn(month: string) {
+  await ready();
+  const { start, end } = monthRange(month);
+  return db.select({ cn: creditNotes, order: orders }).from(creditNotes).innerJoin(orders, eq(creditNotes.orderId, orders.id)).where(and(gte(creditNotes.createdAt, start), lt(creditNotes.createdAt, end))).orderBy(asc(creditNotes.id));
 }
 
 export async function monthReport(month: string) {
   const rows = await paidOrdersIn(month);
+  const credits = await creditNotesIn(month);
   const sum = (f: (o: (typeof rows)[number]) => number) => Math.round(rows.reduce((s, o) => s + f(o), 0) * 100) / 100;
   const tax = (prefix: string) => sum((o) => (JSON.parse(o.taxJson) as { label: string; amount: number }[]).filter((t) => t.label.startsWith(prefix)).reduce((s, t) => s + t.amount, 0));
   const ids = rows.map((r) => r.id);
@@ -62,6 +70,10 @@ export async function monthReport(month: string) {
     sgst: tax("SGST"),
     igst: tax("IGST"),
     aov: rows.length ? Math.round(sum((o) => o.total) / rows.length) : 0,
+    refunds: Math.round(credits.reduce((s, c) => s + c.cn.total, 0) * 100) / 100,
+    refundTax: Math.round(credits.reduce((s, c) => s + (c.cn.total - c.cn.taxable), 0) * 100) / 100,
+    refundCount: credits.length,
+    exports: rows.filter((o) => o.country !== "India").length,
     b2b: rows.filter((o) => o.gstin).length,
     top,
     byState: [...byState].map(([code, v]) => ({ state: stateName(code), ...v })).sort((a, b) => b.total - a.total),
@@ -124,21 +136,39 @@ export async function marginReport(month: string) {
 
 const csvCell = (v: unknown) => {
   const s = v === null || v === undefined ? "" : String(v);
+  // Customer-typed text must not run as a spreadsheet formula.
+  if (typeof v === "string" && /^[=+@-]/.test(s)) return `"'${s.replace(/"/g, '""')}"`;
   return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 };
 
 /** Invoice-wise GST register — the format accountants import into Tally / GSTR-1 tools. */
 export async function gstReportCsv(month: string) {
   const rows = await paidOrdersIn(month);
-  const head = ["Invoice No", "Invoice Date", "Order No", "Customer", "Buyer GSTIN", "Type", "Place of Supply", "Taxable Value", "CGST", "SGST", "IGST", "Invoice Total", "Discount", "Coupon", "Payment ID"];
+  const head = ["Invoice No", "Invoice Date", "Order No", "Customer", "Buyer GSTIN", "Type", "Place of Supply", "Taxable Value", "CGST", "SGST", "IGST", "Invoice Total", "Discount", "Coupon", "Payment ID", "Country", "Currency", "Foreign Value", "Exchange Rate"];
   const lines = rows.map((o) => {
     const taxes = JSON.parse(o.taxJson) as { label: string; amount: number }[];
     const t = (p: string) => taxes.filter((x) => x.label.startsWith(p)).reduce((s, x) => s + x.amount, 0).toFixed(2);
     const d = new Date(o.paidAt!.getTime() + 5.5 * 3600e3).toISOString().slice(0, 10);
     return [
-      o.invoiceNumber, d, o.number, o.company || o.name, o.gstin ?? "", o.gstin ? "B2B" : "B2C", `${o.state}-${stateName(o.state)}`,
+      o.invoiceNumber, d, o.number, o.company || o.name, o.gstin ?? "", o.country !== "India" ? "EXPORT" : o.gstin ? "B2B" : "B2C", o.country !== "India" ? "96-Other Country" : `${o.state}-${stateName(o.state)}`,
       (o.subtotal - o.discount + o.shipping).toFixed(2), t("CGST"), t("SGST"), t("IGST"), o.total.toFixed(2), o.discount.toFixed(2), o.couponCode ?? "", o.razorpayPaymentId ?? "",
+      o.country, o.currency, o.foreignTotal?.toFixed(2) ?? "", o.foreignTotal ? o.fxRate : "",
     ].map(csvCell).join(",");
   });
   return "﻿" + [head.join(","), ...lines].join("\n");
+}
+
+/** Credit notes issued in the month (GSTR-1 tables 9B / 7 need these alongside the invoices). */
+export async function creditNoteCsv(month: string) {
+  const rows = await creditNotesIn(month);
+  const head = ["Credit Note No", "Credit Note Date", "Against Invoice", "Order No", "Customer", "Buyer GSTIN", "Type", "Taxable Value", "CGST", "SGST", "IGST", "Total", "Reason", "Refund ID"];
+  const lines = rows.map(({ cn, order: o }) => {
+    const taxes = JSON.parse(cn.taxJson) as { label: string; amount: number }[];
+    const t = (p: string) => taxes.filter((x) => x.label.startsWith(p)).reduce((s, x) => s + x.amount, 0).toFixed(2);
+    return [
+      cn.number, new Date(cn.createdAt.getTime() + 5.5 * 3600e3).toISOString().slice(0, 10), o.invoiceNumber, o.number, o.company || o.name, o.gstin ?? "",
+      o.country !== "India" ? "EXPORT" : o.gstin ? "B2B" : "B2C", cn.taxable.toFixed(2), t("CGST"), t("SGST"), t("IGST"), cn.total.toFixed(2), cn.reason ?? "", cn.refundId ?? "",
+    ].map(csvCell).join(",");
+  });
+  return "\uFEFF" + [head.join(","), ...lines].join("\n");
 }

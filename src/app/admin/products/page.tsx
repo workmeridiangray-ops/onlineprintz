@@ -1,6 +1,5 @@
 import Link from "next/link";
-import { redirect } from "next/navigation";
-import { isAdmin } from "@/lib/server/admin-auth";
+import { requirePerm } from "@/lib/server/admin-auth";
 import { loadCatalog, readRateSheet } from "@/lib/server/store";
 import { BulkPriceTools } from "@/components/admin/BulkPriceTools";
 import { inr } from "@/lib/pricing";
@@ -11,7 +10,7 @@ import { CategoryEditor } from "@/components/admin/CategoryEditor";
 export const dynamic = "force-dynamic";
 
 export default async function AdminProducts() {
-  if (!(await isAdmin())) redirect("/admin/login");
+  await requirePerm("catalog");
   const { products, categories, summaries } = await loadCatalog();
   const sheetCount = readRateSheet()?.products.length ?? null;
   const from = new Map(summaries.map((x) => [x.slug, x]));

@@ -62,6 +62,15 @@ export const orders = sqliteTable(
     weightKg: real("weight_kg").notNull(),
     couponCode: text("coupon_code"),
     discount: real("discount").notNull().default(0),
+    /** Overseas orders (created from a paid quote): amounts above are INR, converted at fxRate. */
+    country: text("country").notNull().default("India"),
+    currency: text("currency").notNull().default("INR"),
+    fxRate: real("fx_rate").notNull().default(1),
+    foreignTotal: real("foreign_total"),
+    lutNumber: text("lut_number"),
+    quoteNumber: text("quote_number"),
+    refundedAmount: real("refunded_amount").notNull().default(0), // INR
+    whatsappOptIn: integer("whatsapp_opt_in", { mode: "boolean" }).notNull().default(false),
     razorpayOrderId: text("razorpay_order_id"),
     razorpayPaymentId: text("razorpay_payment_id"),
     invoiceNumber: text("invoice_number"),
@@ -109,6 +118,62 @@ export const orderEvents = sqliteTable("order_events", {
   message: text("message").notNull(),
   actor: text("actor").notNull(), // customer | admin | system
   createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
+});
+
+/** One per refund. A refunded sale keeps its invoice; the credit note is what reduces GST. Amounts in INR. */
+export const creditNotes = sqliteTable("credit_notes", {
+  id: integer("id").primaryKey({ autoIncrement: true }),
+  orderId: integer("order_id").notNull(),
+  number: text("number").notNull().unique(),
+  taxable: real("taxable").notNull(),
+  taxJson: text("tax_json").notNull(),
+  total: real("total").notNull(),
+  reason: text("reason"),
+  refundId: text("refund_id"), // Razorpay refund id, null when refunded outside Razorpay
+  createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
+});
+
+export const staff = sqliteTable("staff", {
+  id: integer("id").primaryKey({ autoIncrement: true }),
+  email: text("email").notNull().unique(),
+  name: text("name").notNull(),
+  role: text("role").notNull(),
+  passwordHash: text("password_hash").notNull(),
+  /** Bumped on password / role / access changes: signs that person out everywhere. */
+  sessionVersion: integer("session_version").notNull().default(1),
+  active: integer("active", { mode: "boolean" }).notNull().default(true),
+  createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
+  lastLoginAt: integer("last_login_at", { mode: "timestamp" }),
+});
+
+export const QUOTE_STATUSES = ["draft", "sent", "accepted", "paid", "cancelled"] as const;
+export type QuoteStatus = (typeof QUOTE_STATUSES)[number];
+export const quotes = sqliteTable("quotes", {
+  id: integer("id").primaryKey({ autoIncrement: true }),
+  number: text("number").notNull().unique(),
+  accessToken: text("access_token").notNull(),
+  enquiryId: integer("enquiry_id"),
+  status: text("status").$type<QuoteStatus>().notNull(),
+  name: text("name").notNull(),
+  email: text("email").notNull(),
+  phone: text("phone").notNull(),
+  company: text("company"),
+  country: text("country").notNull(),
+  currency: text("currency").notNull(),
+  fxRate: real("fx_rate").notNull(), // INR per 1 unit of currency
+  itemsJson: text("items_json").notNull(),
+  shipping: real("shipping").notNull(),
+  weightKg: real("weight_kg").notNull(),
+  notes: text("notes"), // shown to the customer
+  validUntil: integer("valid_until", { mode: "timestamp" }).notNull(),
+  addressJson: text("address_json"), // filled in by the customer on acceptance
+  paymentLinkId: text("payment_link_id"),
+  paymentLinkUrl: text("payment_link_url"),
+  orderNumber: text("order_number"),
+  createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
+  sentAt: integer("sent_at", { mode: "timestamp" }),
+  acceptedAt: integer("accepted_at", { mode: "timestamp" }),
+  paidAt: integer("paid_at", { mode: "timestamp" }),
 });
 
 export const settings = sqliteTable("settings", {
@@ -285,4 +350,63 @@ export const MIGRATIONS = [
   "CREATE INDEX IF NOT EXISTS product_reviews_slug_idx ON product_reviews (slug)",
   "ALTER TABLE enquiries ADD COLUMN extra_files TEXT",
   "ALTER TABLE order_items ADD COLUMN color_pages INTEGER",
+  "ALTER TABLE orders ADD COLUMN country TEXT NOT NULL DEFAULT 'India'",
+  "ALTER TABLE orders ADD COLUMN currency TEXT NOT NULL DEFAULT 'INR'",
+  "ALTER TABLE orders ADD COLUMN fx_rate REAL NOT NULL DEFAULT 1",
+  "ALTER TABLE orders ADD COLUMN foreign_total REAL",
+  "ALTER TABLE orders ADD COLUMN lut_number TEXT",
+  "ALTER TABLE orders ADD COLUMN quote_number TEXT",
+  "ALTER TABLE orders ADD COLUMN refunded_amount REAL NOT NULL DEFAULT 0",
+  "ALTER TABLE orders ADD COLUMN whatsapp_opt_in INTEGER NOT NULL DEFAULT 0",
+  `CREATE TABLE IF NOT EXISTS credit_notes (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    order_id INTEGER NOT NULL,
+    number TEXT NOT NULL UNIQUE,
+    taxable REAL NOT NULL,
+    tax_json TEXT NOT NULL,
+    total REAL NOT NULL,
+    reason TEXT,
+    refund_id TEXT,
+    created_at INTEGER NOT NULL
+  )`,
+  "CREATE INDEX IF NOT EXISTS credit_notes_order_idx ON credit_notes (order_id)",
+  `CREATE TABLE IF NOT EXISTS staff (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    email TEXT NOT NULL UNIQUE,
+    name TEXT NOT NULL,
+    role TEXT NOT NULL,
+    password_hash TEXT NOT NULL,
+    session_version INTEGER NOT NULL DEFAULT 1,
+    active INTEGER NOT NULL DEFAULT 1,
+    created_at INTEGER NOT NULL,
+    last_login_at INTEGER
+  )`,
+  `CREATE TABLE IF NOT EXISTS quotes (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    number TEXT NOT NULL UNIQUE,
+    access_token TEXT NOT NULL,
+    enquiry_id INTEGER,
+    status TEXT NOT NULL,
+    name TEXT NOT NULL,
+    email TEXT NOT NULL,
+    phone TEXT NOT NULL,
+    company TEXT,
+    country TEXT NOT NULL,
+    currency TEXT NOT NULL,
+    fx_rate REAL NOT NULL,
+    items_json TEXT NOT NULL,
+    shipping REAL NOT NULL,
+    weight_kg REAL NOT NULL,
+    notes TEXT,
+    valid_until INTEGER NOT NULL,
+    address_json TEXT,
+    payment_link_id TEXT,
+    payment_link_url TEXT,
+    order_number TEXT,
+    created_at INTEGER NOT NULL,
+    sent_at INTEGER,
+    accepted_at INTEGER,
+    paid_at INTEGER
+  )`,
+  "CREATE INDEX IF NOT EXISTS quotes_link_idx ON quotes (payment_link_id)",
 ];

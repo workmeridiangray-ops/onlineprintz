@@ -1,12 +1,11 @@
-import { redirect } from "next/navigation";
-import { isAdmin } from "@/lib/server/admin-auth";
+import { requirePerm } from "@/lib/server/admin-auth";
 import { listCustomers } from "@/lib/server/orders";
 import { inr } from "@/lib/pricing";
 
 export const dynamic = "force-dynamic";
 
 export default async function CustomersPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
-  if (!(await isAdmin())) redirect("/admin/login");
+  await requirePerm("customers");
   const { q } = await searchParams;
   const rows = await listCustomers({ q });
 

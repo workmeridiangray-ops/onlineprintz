@@ -31,6 +31,10 @@ export type BusinessSettings = {
   freeShippingAbove: number;
   flatShipping: number;
   invoicePrefix: string;
+  /** Letter of Undertaking (ARN) — needed to export without charging IGST once GST-registered. */
+  lutNumber: string;
+  /** Shown to quote customers who pay by bank transfer. */
+  bankDetails: string;
   /** Days after an order is delivered/cancelled before its artwork moves to Google Drive. */
   archiveAfterDays: number;
 };
@@ -48,6 +52,8 @@ export const DEFAULT_SETTINGS: BusinessSettings = {
   freeShippingAbove: 999,
   flatShipping: 79,
   invoicePrefix: "OPZ",
+  lutNumber: "",
+  bankDetails: "",
   archiveAfterDays: 30,
 };
 

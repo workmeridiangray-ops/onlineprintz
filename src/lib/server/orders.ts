@@ -2,23 +2,39 @@ import "server-only";
 import crypto from "crypto";
 import { and, desc, eq, inArray, like, or, sql } from "drizzle-orm";
 import { db, nextCounter, ready } from "./db";
-import { coupons, customers, orderEvents, orderItems, orders, type FileStatus, type OrderStatus, STATUS_LABEL } from "./schema";
+import { coupons, creditNotes, customers, orderEvents, orderItems, orders, type FileStatus, type OrderStatus, STATUS_LABEL } from "./schema";
 import { getSettings } from "./store";
 import type { Product } from "@/lib/types";
 import type { Customer } from "@/lib/checkout-schema";
 import type { CartLine, OrderTotals } from "@/lib/order";
 import { describeSelection } from "@/lib/catalog";
-import { sendOrderEmail } from "./email";
+import { sendOrderEmail, SITE_URL, type OrderMessage } from "./email";
+import { sendOrderWhatsApp } from "./whatsapp";
+import { currentStaff } from "./admin-auth";
 
 export type OrderRow = typeof orders.$inferSelect;
 export type ItemRow = typeof orderItems.$inferSelect;
 export type EventRow = typeof orderEvents.$inferSelect;
-export type FullOrder = OrderRow & { items: ItemRow[]; events: EventRow[] };
+export type CreditNoteRow = typeof creditNotes.$inferSelect;
+export type FullOrder = OrderRow & { items: ItemRow[]; events: EventRow[]; creditNotes: CreditNoteRow[] };
 
 const now = () => new Date();
 
 export async function logEvent(orderId: number, type: string, message: string, actor: "customer" | "admin" | "system") {
-  await db.insert(orderEvents).values({ orderId, type, message, actor, createdAt: now() });
+  // Staff actions are logged under the person's own name.
+  const who = actor === "admin" ? ((await currentStaff().catch(() => null))?.name ?? "admin") : actor;
+  await db.insert(orderEvents).values({ orderId, type, message, actor: who, createdAt: now() });
+}
+
+/** Email + WhatsApp (if opted in). A failed message never blocks the order; it is logged for staff instead. */
+async function tell(kind: OrderMessage, o: FullOrder, extra?: Record<string, string>) {
+  const results = await Promise.allSettled([sendOrderEmail(kind, o, extra), sendOrderWhatsApp(kind, o, extra)]);
+  for (const [i, r] of results.entries())
+    if (r.status === "rejected") {
+      const channel = i ? "WhatsApp update" : "Email";
+      console.error(`${channel} failed`, o.number, r.reason);
+      await logEvent(o.id, "note", `${channel} (${kind.replace("_", " ")}) didn't reach the customer`, "system");
+    }
 }
 
 export async function createOrder(input: {
@@ -62,6 +78,7 @@ export async function createOrder(input: {
       weightKg: input.totals.weightKg,
       couponCode: input.totals.couponCode,
       discount: input.totals.discount,
+      whatsappOptIn: Boolean(c.whatsapp),
       razorpayOrderId: input.razorpayOrderId ?? null,
       createdAt: now(),
     })
@@ -99,8 +116,11 @@ function financialYear(d: Date) {
   return `${y}-${String((y + 1) % 100).padStart(2, "0")}`;
 }
 
+/** GST caps invoice and credit note numbers at 16 characters, so the year is short (26-27) and the prefix at most 4. */
+const docNumber = (prefix: string, fy: string, seq: number) => `${prefix.slice(0, 4)}/${fy.slice(2)}/${String(seq).padStart(5, "0")}`;
+
 /** Idempotent: safe to call from both the checkout verify step and the Razorpay webhook. */
-export async function markPaid(where: { number?: string; razorpayOrderId?: string }, paymentId: string | null) {
+export async function markPaid(where: { number?: string; razorpayOrderId?: string }, paymentId: string | null, how?: string) {
   await ready();
   const cond = where.number ? eq(orders.number, where.number) : eq(orders.razorpayOrderId, where.razorpayOrderId!);
   const [o] = await db.select().from(orders).where(cond);
@@ -110,7 +130,7 @@ export async function markPaid(where: { number?: string; razorpayOrderId?: strin
   const fy = financialYear(now());
   const seq = await nextCounter(`invoice-${fy}`);
   const prefix = (await getSettings()).invoicePrefix || "OPZ";
-  const invoiceNumber = `${prefix}/${fy}/${String(seq).padStart(5, "0")}`;
+  const invoiceNumber = docNumber(prefix, fy, seq);
   const [updated] = await db
     .update(orders)
     .set({ status: "file_check", paidAt: now(), razorpayPaymentId: paymentId, invoiceNumber })
@@ -119,10 +139,10 @@ export async function markPaid(where: { number?: string; razorpayOrderId?: strin
   if (!updated) return o; // lost a race with the webhook — the other call did the work
 
   if (o.couponCode) await db.update(coupons).set({ usedCount: sql`${coupons.usedCount} + 1` }).where(eq(coupons.code, o.couponCode));
-  await logEvent(o.id, "payment", paymentId ? `Payment received (${paymentId})` : "Payment received (demo mode)", "system");
+  await logEvent(o.id, "payment", paymentId ? `Payment received (${paymentId})` : how ? `Payment received (${how})` : "Payment received (demo mode)", "system");
   await logEvent(o.id, "status", "Moved to file check", "system");
   const full = await getOrder(o.number);
-  if (full) await sendOrderEmail("confirmed", full).catch((e) => console.error("email failed", e));
+  if (full) await tell("confirmed", full);
   return updated;
 }
 
@@ -132,7 +152,8 @@ export async function getOrder(number: string): Promise<FullOrder | null> {
   if (!o) return null;
   const items = await db.select().from(orderItems).where(eq(orderItems.orderId, o.id)).orderBy(orderItems.id);
   const events = await db.select().from(orderEvents).where(eq(orderEvents.orderId, o.id)).orderBy(desc(orderEvents.id));
-  return { ...o, items, events };
+  const notes = await db.select().from(creditNotes).where(eq(creditNotes.orderId, o.id)).orderBy(creditNotes.id);
+  return { ...o, items, events, creditNotes: notes };
 }
 
 /** Constant-time token check for customer links. */
@@ -184,7 +205,7 @@ export async function listCustomers(opts: { q?: string; limit?: number } = {}) {
       email: orders.email,
       orderCount: sql<number>`count(*)`,
       paidCount: sql<number>`sum(case when ${orders.status} != 'pending_payment' then 1 else 0 end)`,
-      totalSpend: sql<number>`coalesce(sum(case when ${orders.status} != 'pending_payment' then ${orders.total} else 0 end),0)`,
+      totalSpend: sql<number>`coalesce(sum(case when ${orders.status} != 'pending_payment' then ${orders.total} - ${orders.refundedAmount} else 0 end),0)`,
       lastOrderAt: sql<number>`max(${orders.createdAt})`,
     })
     .from(orders)
@@ -228,22 +249,67 @@ export async function productionSheet() {
   return [...groups.values()];
 }
 
-// ── Refund — marks the order refunded and logs who/why. Does not itself call
-// Razorpay (do that from the Razorpay dashboard or add a server action once a
-// refund-automation need is confirmed) — this records the business decision. ──
-export async function refundOrder(number: string, note: string, actor: "admin" | "system" = "admin") {
+// ── Refunds — full or partial. Each one issues a GST credit note; the original invoice stays on the books. ──
+const cents = (n: number) => Math.round(n * 100) / 100;
+
+/**
+ * `pay` moves the money (Razorpay) and returns the refund id; pass null when it was already refunded elsewhere.
+ * The amount is reserved first, so two clicks can never refund more than the order total.
+ */
+export async function refundOrder(number: string, amountRaw: number, reason: string, pay: ((o: OrderRow, amountInr: number, everything: boolean) => Promise<string | null>) | null) {
   const o = await getOrder(number);
   if (!o) throw new Error("Order not found");
-  if (o.status === "refunded") return o;
-  await db.update(orders).set({ status: "refunded", closedAt: now() }).where(eq(orders.id, o.id));
-  await logEvent(o.id, "refund", note ? `Refunded — ${note}` : "Refunded", actor);
-  return getOrder(number);
+  if (o.status === "pending_payment" || !o.paidAt) throw new Error("Order was never paid, so there's nothing to refund");
+  const amount = cents(amountRaw);
+  const left = cents(o.total - o.refundedAmount);
+  if (!(amount > 0)) throw new Error("Enter the amount to refund");
+  if (amount > left) throw new Error(`Only ₹${left.toFixed(2)} is left to refund on this order`);
+
+  const [held] = await db
+    .update(orders)
+    .set({ refundedAmount: cents(o.refundedAmount + amount) })
+    .where(and(eq(orders.id, o.id), eq(orders.refundedAmount, o.refundedAmount)))
+    .returning();
+  if (!held) throw new Error("Another refund was just made on this order. Refresh and check before trying again.");
+  let refundId: string | null = null;
+  try {
+    if (pay) refundId = await pay(o, amount, o.refundedAmount === 0 && amount === left);
+  } catch (e) {
+    await db.update(orders).set({ refundedAmount: sql`round(${orders.refundedAmount} - ${amount}, 2)` }).where(eq(orders.id, o.id));
+    throw e;
+  }
+
+  const share = amount / o.total;
+  const taxes = (JSON.parse(o.taxJson) as { label: string; amount: number }[]).map((t) => ({ label: t.label, amount: cents(t.amount * share) }));
+  const fy = financialYear(now());
+  const prefix = (await getSettings()).invoicePrefix || "OPZ";
+  const [note] = await db
+    .insert(creditNotes)
+    .values({
+      orderId: o.id,
+      number: docNumber(`C${prefix.slice(0, 3)}`, fy, await nextCounter(`credit-${fy}`)),
+      taxable: cents(amount - taxes.reduce((s, t) => s + t.amount, 0)),
+      taxJson: JSON.stringify(taxes),
+      total: amount,
+      reason: reason || null,
+      refundId,
+      createdAt: now(),
+    })
+    .returning();
+
+  const all = amount === left;
+  if (all) await db.update(orders).set({ status: "refunded", closedAt: o.closedAt ?? now() }).where(eq(orders.id, o.id));
+  await logEvent(o.id, "refund", `${all ? "Refunded" : "Part refund"} ₹${amount.toFixed(2)}${refundId ? " via Razorpay" : ""}, credit note ${note.number}`, "admin");
+  if (reason) await logEvent(o.id, "note", `Refund reason: ${reason}`, "admin");
+  const full = (await getOrder(number))!;
+  await tell("refunded", full, { amount: `₹${amount.toFixed(2)}`, creditNoteUrl: `${SITE_URL}/api/orders/${o.number}/invoice?t=${o.accessToken}&credit=${note.id}` });
+  return full;
 }
 
 export async function dashboardStats() {
   await ready();
   const r = await db
-    .select({ status: orders.status, n: sql<number>`count(*)`, sum: sql<number>`coalesce(sum(${orders.total}),0)` })
+    .select({ status: orders.status, n: sql<number>`count(*)`, sum: sql<number>`coalesce(sum(${orders.total} - ${orders.refundedAmount}),0)` })
     .from(orders)
     .groupBy(orders.status);
   const by = Object.fromEntries(r.map((x) => [x.status, x]));
@@ -266,7 +332,7 @@ export async function setStatus(number: string, status: OrderStatus, actor: "adm
   await logEvent(o.id, "status", `${STATUS_LABEL[o.status]} → ${STATUS_LABEL[status]}${note ? ` — ${note}` : ""}`, actor);
   const full = (await getOrder(number))!;
   if (["printing", "dispatched", "delivered", "cancelled"].includes(status))
-    await sendOrderEmail(status as "printing" | "dispatched" | "delivered" | "cancelled", full).catch((e) => console.error("email failed", e));
+    await tell(status as "printing" | "dispatched" | "delivered" | "cancelled", full);
   return full;
 }
 
@@ -283,7 +349,7 @@ export async function setItemFile(number: string, itemId: number, patch: { fileK
         : `Artwork rejected for ${item.name}${patch.fileNote ? ` — ${patch.fileNote}` : ""}`;
   await logEvent(o.id, "file", msg, actor);
   const full = (await getOrder(number))!;
-  if (patch.fileStatus === "rejected") await sendOrderEmail("file_rejected", full, { item: item.name, note: patch.fileNote ?? "" }).catch((e) => console.error(e));
+  if (patch.fileStatus === "rejected") await tell("file_rejected", full, { item: item.name, note: patch.fileNote ?? "" });
   return full;
 }
 

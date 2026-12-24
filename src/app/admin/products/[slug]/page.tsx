@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { notFound, redirect } from "next/navigation";
-import { isAdmin } from "@/lib/server/admin-auth";
+import { notFound } from "next/navigation";
+import { requirePerm } from "@/lib/server/admin-auth";
 import { loadCatalog } from "@/lib/server/store";
 import { ProductEditor } from "@/components/admin/ProductEditor";
 import type { Product } from "@/lib/types";
@@ -64,7 +64,7 @@ function template(model: "unit" | "book", category: string): Product {
 }
 
 export default async function EditProduct({ params, searchParams }: { params: Promise<{ slug: string }>; searchParams: Promise<{ model?: string }> }) {
-  if (!(await isAdmin())) redirect("/admin/login");
+  await requirePerm("catalog");
   const { slug } = await params;
   const { model } = await searchParams;
   const { products, categories } = await loadCatalog();

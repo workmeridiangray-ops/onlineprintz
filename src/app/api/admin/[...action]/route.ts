@@ -1,10 +1,12 @@
 import fs from "fs";
 import { NextResponse } from "next/server";
-import { checkPassword, endSession, isAdmin, startSession } from "@/lib/server/admin-auth";
+import { can, currentStaff, endSession, saveStaff, signIn } from "@/lib/server/admin-auth";
 import { addNote, createOrder, customerUsedCoupon, getOrder, markPaid, refundOrder, setItemFile, setShipment, setStatus } from "@/lib/server/orders";
 import { priceOrder } from "@/lib/order";
 import { sanitizeCart, validateCustomer, type Customer } from "@/lib/checkout-schema";
 import { razorpayEnabled, refundPayment } from "@/lib/server/razorpay";
+import { cancelQuote, markQuotePaidByBank, saveQuote, sendQuote, type QuoteInput } from "@/lib/server/quotes";
+import type { Perm } from "@/lib/roles";
 import { ORDER_STATUSES, type OrderStatus } from "@/lib/server/schema";
 import { downloadUrl, localPath, newKey, uploadUrl, validateImage } from "@/lib/server/storage";
 import { applyRateSheet, findUsableCoupon, loadCatalog, readRateSheet, saveCategories, saveProduct, saveSettings, toPublic, DEFAULT_SETTINGS, type BusinessSettings } from "@/lib/server/store";
@@ -14,7 +16,7 @@ import { addMessage, getEnquiry, saveCoupon, setCouponActive, updateEnquiry } fr
 import { remindCartNow } from "@/lib/server/abandoned-carts";
 import { deleteReview, setReviewApproved } from "@/lib/server/reviews";
 import { sendPlain } from "@/lib/server/email";
-import { gstReportCsv } from "@/lib/server/reports";
+import { creditNoteCsv, gstReportCsv } from "@/lib/server/reports";
 import { runArchive } from "@/lib/server/archive";
 import { disconnect as disconnectDrive, driveStatus } from "@/lib/server/drive";
 import { GST_STATE_CODES, INDIAN_STATES } from "@/lib/gst";
@@ -25,23 +27,55 @@ import { stateName } from "@/lib/checkout-schema";
 // All admin actions in one router: /api/admin/login, /logout, /orders/:number/{file,status,shipment,note}, /files/:number/:itemId
 const bad = (error: string, status = 400) => NextResponse.json({ error }, { status });
 
+/** Permission each action needs. Anything not listed is refused. */
+const NEEDS: [prefix: string, perm: Perm][] = [
+  ["media/", "catalog"], ["products/", "catalog"], ["materials/", "catalog"], ["categories/", "catalog"],
+  ["settings/", "settings"], ["archive/", "settings"], ["drive/", "settings"], ["staff/", "staff"],
+  ["coupons/", "customers"], ["abandoned-carts/", "customers"], ["reviews/", "customers"],
+  ["enquiries/", "enquiries"], ["quotes/", "enquiries"], ["enquiry-file/", "enquiries"],
+  ["orders/create-manual", "create_orders"], ["orders/", "orders"], ["files/", "orders"], ["reports/", "reports"],
+];
+async function denied(path: string) {
+  if (!(await currentStaff())) return bad("Not signed in", 401);
+  const perm = /^orders\/[^/]+\/refund$/.test(path) || path === "quotes/bank-paid" ? "refunds" : NEEDS.find(([p]) => path.startsWith(p))?.[1];
+  return perm && (await can(perm)) ? null : bad("Your login doesn't have access to this. Ask the owner.", 403);
+}
+
 export async function POST(req: Request, { params }: { params: Promise<{ action: string[] }> }) {
   const parts = (await params).action;
   const body = await req.json().catch(() => ({}));
 
   if (parts[0] === "login") {
-    if (!checkPassword(String(body.password ?? ""))) return bad("Wrong password", 401);
-    await startSession();
+    try {
+      await signIn(String(body.email ?? ""), String(body.password ?? ""), req.headers.get("x-forwarded-for")?.split(",")[0].trim() || "local");
+    } catch (e) {
+      return bad(e instanceof Error ? e.message : "Sign-in failed", 401);
+    }
     return NextResponse.json({ ok: true });
   }
-  if (!(await isAdmin())) return bad("Not signed in", 401);
   if (parts[0] === "logout") {
     await endSession();
     return NextResponse.json({ ok: true });
   }
 
+  const no = await denied(parts.join("/"));
+  if (no) return no;
+
   try {
     switch (parts.join("/")) {
+      case "staff/save":
+        await saveStaff(body);
+        return NextResponse.json({ ok: true });
+      case "quotes/save":
+        return NextResponse.json({ ok: true, number: await saveQuote(body.quote as QuoteInput) });
+      case "quotes/send":
+        await sendQuote(String(body.number));
+        return NextResponse.json({ ok: true });
+      case "quotes/cancel":
+        await cancelQuote(String(body.number));
+        return NextResponse.json({ ok: true });
+      case "quotes/bank-paid":
+        return NextResponse.json({ ok: true, order: await markQuotePaidByBank(String(body.number), String(body.reference ?? "")) });
       case "media/sign": {
         const name = String(body.name ?? "");
         const err = validateImage(name, Number(body.size));
@@ -126,7 +160,9 @@ export async function POST(req: Request, { params }: { params: Promise<{ action:
         s.freeShippingAbove = Math.max(0, Number(s.freeShippingAbove) || 0);
         s.flatShipping = Math.max(0, Number(s.flatShipping) || 0);
         s.archiveAfterDays = Math.min(365, Math.max(1, Math.round(Number(s.archiveAfterDays) || 30)));
-        s.invoicePrefix = String(s.invoicePrefix || "OPZ").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 6) || "OPZ";
+        s.invoicePrefix = String(s.invoicePrefix || "OPZ").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 4) || "OPZ";
+        s.lutNumber = String(s.lutNumber ?? "").trim().toUpperCase().slice(0, 40);
+        s.bankDetails = String(s.bankDetails ?? "").trim().slice(0, 1000);
         await saveSettings(s);
         return NextResponse.json({ ok: true });
       }
@@ -220,7 +256,8 @@ export async function POST(req: Request, { params }: { params: Promise<{ action:
       }
       case "status": {
         const status = String(body.status) as OrderStatus;
-        if (!ORDER_STATUSES.includes(status) || status === "pending_payment") return bad("Invalid status");
+        if (!ORDER_STATUSES.includes(status) || ["pending_payment", "refunded"].includes(status)) return bad("Invalid status");
+        if (o.status === "refunded" || o.status === "pending_payment") return bad("This order can't change status");
         if (status === "printing" && o.items.some((i) => i.fileStatus !== "approved")) return bad("Approve every file before printing");
         if (status === "dispatched" && !o.awb) return bad("Add the AWB / tracking number before marking dispatched");
         await setStatus(number, status, "admin", body.note ? String(body.note).slice(0, 300) : undefined);
@@ -228,6 +265,7 @@ export async function POST(req: Request, { params }: { params: Promise<{ action:
       }
       case "shipment": {
         if (body.mode === "shiprocket") {
+          if (o.country !== "India") return bad("Shiprocket booking here covers Indian addresses only. Book the export courier separately and add its tracking number.");
           if (!shiprocketEnabled) return bad("Shiprocket isn't connected yet — add the AWB manually");
           const created = (await createShipment({
             orderId: o.number,
@@ -259,17 +297,27 @@ export async function POST(req: Request, { params }: { params: Promise<{ action:
         return NextResponse.json({ ok: true, url });
       }
       case "refund": {
-        if (o.status === "pending_payment") return bad("Order was never paid — nothing to refund");
-        if (o.status === "refunded") return bad("Already refunded");
-        const note = String(body.note ?? "").trim().slice(0, 300);
-        if (o.razorpayPaymentId && razorpayEnabled) {
-          try {
-            await refundPayment(o.razorpayPaymentId);
-          } catch (e) {
-            return bad(`Razorpay refund failed: ${e instanceof Error ? e.message : "unknown error"} — nothing was changed`);
-          }
-        }
-        await refundOrder(number, note || (o.razorpayPaymentId ? "Refunded via Razorpay" : "Refunded (no online payment on file)"));
+        const outside = Boolean(body.outside); // money already returned another way; only record it
+        if (!outside && !o.razorpayPaymentId) return bad("This order wasn't paid through Razorpay. Return the money yourself, then tick the box to record it.");
+        if (!outside && !razorpayEnabled) return bad("Razorpay isn't connected, so no refund was made");
+        await refundOrder(
+          number,
+          Number(body.amount),
+          String(body.note ?? "").trim().slice(0, 300),
+          outside
+            ? null
+            : async (row, inr, everything) => {
+                // Overseas payments are refunded in the currency the customer paid in.
+                const minor = Math.round((row.foreignTotal ? (row.foreignTotal * inr) / row.total : inr) * 100);
+                try {
+                  const r = await refundPayment(row.razorpayPaymentId!, everything ? undefined : minor);
+                  return r.id;
+                } catch (e) {
+                  const d = (e as { error?: { description?: string } })?.error?.description ?? (e instanceof Error ? e.message : "unknown error");
+                  throw new Error(`Razorpay refund failed: ${d}. Nothing was changed.`);
+                }
+              },
+        );
         return NextResponse.json({ ok: true });
       }
       case "note": {
@@ -287,12 +335,14 @@ export async function POST(req: Request, { params }: { params: Promise<{ action:
 
 export async function GET(_req: Request, { params }: { params: Promise<{ action: string[] }> }) {
   const parts = (await params).action;
-  if (!(await isAdmin())) return bad("Not signed in", 401);
-  if (parts[0] === "reports" && parts[1] === "gst.csv") {
+  const no = await denied(parts.join("/"));
+  if (no) return no;
+  if (parts[0] === "reports" && (parts[1] === "gst.csv" || parts[1] === "credit-notes.csv")) {
     const month = new URL(_req.url).searchParams.get("month") ?? new Date().toISOString().slice(0, 7);
     if (!/^\d{4}-\d{2}$/.test(month)) return bad("Bad month");
-    const csv = await gstReportCsv(month);
-    return new NextResponse(csv, { headers: { "Content-Type": "text/csv; charset=utf-8", "Content-Disposition": `attachment; filename="gst-register-${month}.csv"` } });
+    const credit = parts[1] === "credit-notes.csv";
+    const csv = credit ? await creditNoteCsv(month) : await gstReportCsv(month);
+    return new NextResponse(csv, { headers: { "Content-Type": "text/csv; charset=utf-8", "Content-Disposition": `attachment; filename="${credit ? "credit-notes" : "gst-register"}-${month}.csv"` } });
   }
   if (parts[0] === "enquiry-file" && parts[1]) {
     const { getEnquiry } = await import("@/lib/server/admin-data");

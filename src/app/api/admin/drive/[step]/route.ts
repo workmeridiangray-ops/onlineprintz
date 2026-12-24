@@ -1,13 +1,13 @@
 import crypto from "crypto";
 import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
-import { isAdmin } from "@/lib/server/admin-auth";
+import { can } from "@/lib/server/admin-auth";
 import { authUrl, connectWithCode } from "@/lib/server/drive";
 import { SITE_URL } from "@/lib/server/email";
 
 // /api/admin/drive/connect → Google consent → /api/admin/drive/callback
 export async function GET(req: Request, { params }: { params: Promise<{ step: string }> }) {
-  if (!(await isAdmin())) return NextResponse.redirect(`${SITE_URL}/admin/login`);
+  if (!(await can("settings"))) return NextResponse.redirect(`${SITE_URL}/admin/login`);
   const { step } = await params;
   const jar = await cookies();
   if (step === "connect") {

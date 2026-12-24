@@ -161,6 +161,10 @@ export default function CheckoutPage() {
               <label className="block"><span className="label">Mobile</span><input className="input" inputMode="tel" value={c.phone} onChange={set("phone")} autoComplete="tel" placeholder="10-digit mobile" /></label>
               <label className="block"><span className="label">Company (optional)</span><input className="input" value={c.company} onChange={set("company")} autoComplete="organization" /></label>
               <label className="block"><span className="label">GSTIN (optional)</span><input className="input uppercase" value={c.gstin} onChange={set("gstin")} placeholder="If you have one" /></label>
+              <label className="flex items-start gap-2.5 text-sm sm:col-span-2">
+                <input type="checkbox" className="mt-1" checked={Boolean(c.whatsapp)} onChange={(e) => setC((v) => ({ ...v, whatsapp: e.target.checked }))} />
+                <span>Send me order updates on WhatsApp at this number</span>
+              </label>
             </div>
           </section>
 

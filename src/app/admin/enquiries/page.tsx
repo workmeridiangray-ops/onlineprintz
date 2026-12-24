@@ -1,6 +1,5 @@
 import Link from "next/link";
-import { redirect } from "next/navigation";
-import { isAdmin } from "@/lib/server/admin-auth";
+import { requirePerm } from "@/lib/server/admin-auth";
 import { listEnquiries, listMessages } from "@/lib/server/admin-data";
 import { PageHead } from "@/components/admin/ui";
 import { EnquiryCard } from "@/components/admin/EnquiryCard";
@@ -11,7 +10,7 @@ const TABS = [["new", "New"], ["quoted", "Quoted"], ["won", "Won"], ["closed", "
 const TYPES = [["all", "All types"], ["quote", "Quotes"], ["contact", "Messages"], ["vendor", "Vendor applications"]] as const;
 
 export default async function AdminEnquiries({ searchParams }: { searchParams: Promise<{ tab?: string; type?: string }> }) {
-  if (!(await isAdmin())) redirect("/admin/login");
+  await requirePerm("enquiries");
   const { tab = "new", type = "all" } = await searchParams;
   const rows = await listEnquiries(tab, type);
   const threads = await Promise.all(rows.map((e) => listMessages(e.id)));

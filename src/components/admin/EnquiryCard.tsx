@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { adminPost, useAdminAction } from "./ui";
 
@@ -29,7 +30,9 @@ export function EnquiryCard({ e, messages = [] }: { e: E; messages?: Msg[] }) {
   const [notes, setNotes] = useState(e.notes ?? "");
   const [reply, setReply] = useState("");
   const { busy, err, run } = useAdminAction();
-  const wa = `https://wa.me/91${e.phone.replace(/\D/g, "").slice(-10)}`;
+  const abroad = /^Country: /.test(e.message);
+  const digits = e.phone.replace(/\D/g, "").replace(/^0+/, "");
+  const wa = `https://wa.me/${abroad ? digits : `91${digits.slice(-10)}`}`;
   return (
     <div className="card p-5">
       <div className="flex flex-wrap items-start justify-between gap-4">
@@ -44,6 +47,7 @@ export function EnquiryCard({ e, messages = [] }: { e: E; messages?: Msg[] }) {
           </div>
         </div>
         <div className="text-right">
+          {e.type !== "vendor" && <Link href={`/admin/quotes/new?enquiry=${e.id}`} className="btn-primary mr-2 !px-3 !py-1.5 text-xs">Create quote</Link>}
           <select
             className="input !w-32 !py-1.5 text-sm capitalize"
             value={e.status}

@@ -1,12 +1,11 @@
-import { redirect } from "next/navigation";
-import { isAdmin } from "@/lib/server/admin-auth";
+import { requirePerm } from "@/lib/server/admin-auth";
 import { listReviews } from "@/lib/server/reviews";
 import { ReviewActions } from "@/components/admin/ReviewActions";
 
 export const dynamic = "force-dynamic";
 
 export default async function ReviewsPage() {
-  if (!(await isAdmin())) redirect("/admin/login");
+  await requirePerm("customers");
   const rows = await listReviews();
   const pending = rows.filter((r) => !r.approved);
   const approved = rows.filter((r) => r.approved);
