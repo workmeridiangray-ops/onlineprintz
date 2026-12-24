@@ -334,7 +334,8 @@ export function Configurator({ product }: { product: Product }) {
 
 type QtyOption = { qty: number; total: number | null; unit: number | null; save: number };
 
-function QuantityPicker(props: {
+export function QuantityPicker(props: {
+  hint?: string;
   options: QtyOption[];
   value: number;
   unitWord: string;
@@ -383,7 +384,7 @@ function QuantityPicker(props: {
             value={props.customText}
             onChange={(e) => props.onCustom(e.target.value)}
           />
-          <span className="text-xs text-muted">Minimum {props.min.toLocaleString("en-IN")} {unitWord}. Larger quantities get the better rate automatically.</span>
+          <span className="text-xs text-muted">{props.hint ?? `Minimum ${props.min.toLocaleString("en-IN")} ${unitWord}. Larger quantities get the better rate automatically.`}</span>
         </div>
       ) : (
         props.allowCustom && (

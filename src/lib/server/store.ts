@@ -14,7 +14,7 @@ import { smoothGrid } from "@/lib/grid-smooth";
 import { CATEGORY_ASSIGNMENTS, NEW_TOP_CATEGORIES } from "./seed/category-taxonomy";
 import { putObject, newKey } from "./storage";
 import { guideFrom, quote } from "@/lib/pricing";
-import { QUOTE_CATEGORIES, quoteProducts } from "./seed/quote-products";
+import { QUOTE_CATEGORIES, quoteProducts, MISREAD_TYPES } from "./seed/quote-products";
 import { DEFAULT_STORE_STATE } from "@/lib/gst";
 import type { Category, Coupon, Product, ProductSummary, PublicSettings } from "@/lib/types";
 
@@ -308,6 +308,29 @@ async function draftQuoteProductsOnce() {
   await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: now.toISOString() }) }).onConflictDoNothing();
 }
 
+/**
+ * One-time: gives made-to-order products the questions customers answer before they see a price, and drops types
+ * whose features were misread from the source sheet. Questions already written in admin are kept.
+ */
+async function addQuoteQuestionsOnce() {
+  const KEY = "migration:quote-questions-v1";
+  const [done] = await db.select().from(settings).where(eq(settings.key, KEY));
+  if (done) return;
+  const now = new Date();
+  for (const seed of quoteProducts()) {
+    const [row] = await db.select().from(products).where(eq(products.slug, seed.slug));
+    if (!row || seed.pricing.model !== "guide") continue;
+    const cur = JSON.parse(row.data) as Product;
+    if (cur.pricing.model !== "guide" || cur.options.length) continue;
+    const dropped = new Set(MISREAD_TYPES[seed.slug] ?? []);
+    const types = cur.pricing.types.filter((t) => !dropped.has(t.name));
+    if (!types.length) continue;
+    const tagline = /^\d+ types · made to order$/.test(cur.tagline) ? seed.tagline : cur.tagline;
+    await db.update(products).set({ data: JSON.stringify({ ...cur, tagline, options: seed.options, qtyPresets: seed.qtyPresets, notePrompt: seed.notePrompt, pricing: { model: "guide", types } }), updatedAt: now }).where(eq(products.slug, seed.slug));
+  }
+  await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: now.toISOString() }) }).onConflictDoNothing();
+}
+
 /** One-time: bigger quantities never cost more per piece than smaller ones (owner-approved Dec 2026). */
 async function smoothGridPricesOnce() {
   const KEY = "migration:monotonic-unit-price-v1";
@@ -394,6 +417,7 @@ export async function loadCatalog(): Promise<CatalogData> {
   await addQuoteProductsOnce();
   await priceOnRequestTypesOnce();
   await draftQuoteProductsOnce();
+  await addQuoteQuestionsOnce();
   const [prows, crows, s] = await Promise.all([
     db.select().from(products).orderBy(asc(products.sortOrder), asc(products.slug)),
     db.select().from(categories).orderBy(asc(categories.sortOrder)),

@@ -1,0 +1,45 @@
+import type { GuideType } from "./types";
+
+/**
+ * Made-to-order products are priced per type, and a type's name lists what it is made of ("Backpack, cotton, black").
+ * This turns those names into questions (style, material, colour…). Each question only offers answers that lead to a
+ * type with a price, so whatever the customer picks always matches exactly one type.
+ */
+type Dim = { id: string; label: string; none: string; words: string };
+
+const DIMS: Dim[] = [
+  { id: "style", label: "Style", none: "Standard", words: "" }, // anything not listed below
+  { id: "for", label: "Made for", none: "General use", words: "men|women|unisex|wedding and event|thank you|save the date|food|shipping|school|medical|travel|sports|real estate|desk|wall|floor|glass window|vehicle|fridge|apparel|gadget|bottle|prescription|kitchen and dining|personal care|home decor|safety|hanging" },
+  { id: "ply", label: "Board thickness", none: "Standard", words: "3 ply|5 ply|7 ply" },
+  { id: "material", label: "Material", none: "Standard", words: "recycled|metal|kraft|wood|plastic|acrylic|fabric|corrugated|faux leather|cotton|paperboard|pearl paper|art paper|sugarcane|rubber|vinyl|jute|glass|ceramic|polyester|mesh|foam|non-woven|flex|uncoated|non-tearable|greaseproof" },
+  { id: "colour", label: "Colour", none: "Standard", words: "brown|white|black|silver or gold|transparent|coloured|full colour|single colour" },
+  { id: "shape", label: "Shape", none: "Standard", words: "round|square|rectangle|oval|heart|hexagon|star|custom shape|die-cut|scallop|rounded corners|flat|feather|large|slim|pocket|oversized" },
+  { id: "finish", label: "Finish", none: "No special finish", words: "foil|matt|glossy|laminated|glitter|textured|holographic|embossed|engraved|embroidered|velvet|spot uv|3d dome|sublimation|coloured edges|stitched edge|glow in the dark|white ink|dtf|bubble lined|premium" },
+  { id: "print", label: "Printing", none: "Standard", words: "printed|unprinted|photo|qr or nfc|barcode|date and number|numbered|single sided|double sided" },
+  { id: "extra", label: "Extra feature", none: "No extras", words: "window|magnetic|zip|insulated|waterproof|reflective|with light|led|with pen drive|foldable|removable|perforated|self-adhesive|tamper-proof|magic|handle|flat handle|twisted handle|rope handle|gusset|drawer|charger|speaker|stylus|ruled" },
+];
+const DIM_OF = new Map(DIMS.flatMap((d) => (d.words ? d.words.split("|").map((w) => [w, d.id] as const) : [])));
+const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+const parts = (name: string) => name.split(",").map((s) => s.trim()).filter(Boolean);
+
+/** Answers a type gives, by question: { style: "Backpack", material: "Cotton" }. Unanswered questions are left out. */
+export function typeAnswers(name: string): Record<string, string> {
+  const by: Record<string, string[]> = {};
+  for (const w of parts(name)) if (w.toLowerCase() !== "standard") (by[DIM_OF.get(w.toLowerCase()) ?? "style"] ??= []).push(w);
+  return Object.fromEntries(Object.entries(by).map(([k, v]) => [k, cap(v.map((w, i) => (i && /^.[a-z]/.test(w) ? w.charAt(0).toLowerCase() + w.slice(1) : w)).join(" + "))]));
+}
+
+export type TypeQuestion = { id: string; label: string; choices: { value: string; label: string }[]; value: string };
+
+/** The questions to show for the answers so far, and the one type they lead to. Later answers that no longer fit move to the first that does. */
+export function askTypes(types: GuideType[], answers: Record<string, string>): { questions: TypeQuestion[]; type: GuideType } {
+  let left = types.map((t) => ({ t, a: typeAnswers(t.name) }));
+  const questions: TypeQuestion[] = [];
+  for (const d of DIMS) {
+    const values = [...new Set(left.map((x) => x.a[d.id] ?? ""))]; // types run from most to least common
+    const value = values.includes(answers[d.id]) ? answers[d.id] : values[0];
+    if (values.length > 1 || values[0]) questions.push({ id: d.id, label: d.label, value, choices: values.map((v) => ({ value: v, label: v || d.none })) });
+    left = left.filter((x) => (x.a[d.id] ?? "") === value);
+  }
+  return { questions, type: left[0].t };
+}
