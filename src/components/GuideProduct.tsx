@@ -7,13 +7,34 @@ import { EnquiryForm } from "./EnquiryForm";
 import { ProductCard } from "./ProductCard";
 import { ProductGallery } from "./ProductGallery";
 
+/** Types visible before "Show all". */
+const SHOWN = 14;
+
+function TypeTable({ types }: { types: GuideType[] }) {
+  return (
+    <table className="mt-3 w-full overflow-hidden rounded-xl border border-line text-left text-sm">
+      <thead className="bg-ice text-muted"><tr><th className="px-4 py-2.5 font-semibold">Type</th><th className="px-4 py-2.5 text-right font-semibold">Price, each</th></tr></thead>
+      <tbody className="divide-y divide-line/70 bg-white">
+        {types.map((t) => (
+          <tr key={t.name}>
+            <td className="px-4 py-2.5 font-medium">{t.name}</td>
+            <td className="px-4 py-2.5 text-right">
+              {t.price != null ? <><b className="tabular-nums">{inr(t.price)}</b><span className="block text-xs text-muted">{t.bulk ? "100 to 1,000 pieces" : "small quantity"}</span></> : "On request"}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  );
+}
+
 /** Product page for made-to-order items: prices by type, then a quote request. */
 export function GuideProduct({ product: p, types, category: cat, gst, related }: { product: Product; types: GuideType[]; category?: Category; gst: boolean; related: ProductSummary[] }) {
   const from = guideFrom(types);
   const named = types.map((t) => t.name).filter((n) => n !== "Standard");
   const faqs = [
     { q: `How much do ${p.name} cost?`, a: `${from != null ? `Prices start at ${inr(from)} each${gst ? " before GST" : ""}, depending on the type. ` : ""}Shipping${gst ? ", GST" : ""} and any special size or printing are added in your quote, which we send within one working day.` },
-    ...(named.length > 1 ? [{ q: `Which types of ${p.name} can I ask for?`, a: `${named.join("; ")}. If you need something else, describe it in your request.` }] : []),
+    ...(named.length > 1 ? [{ q: `Which types of ${p.name} can I ask for?`, a: `${named.slice(0, 15).join("; ")}${named.length > 15 ? `, and ${named.length - 15} more listed on this page` : ""}. If you need something else, describe it in your request.` }] : []),
     { q: "How do I order?", a: "Send a quote request with the type, size and quantity. When the quote arrives by email you can accept it, pay and upload your artwork online." },
     { q: "Can you ship outside India?", a: "Yes. Choose your country in the request and the quote will include shipping. Import duties and taxes are paid by the receiver unless the quote says otherwise." },
   ];
@@ -46,19 +67,13 @@ export function GuideProduct({ product: p, types, category: cat, gst, related }:
           <p className="mt-3 leading-relaxed text-muted">{p.description}</p>
 
           <h2 className="mt-8 text-lg font-bold">Types and prices</h2>
-          <table className="mt-3 w-full overflow-hidden rounded-xl border border-line text-left text-sm">
-            <thead className="bg-ice text-muted"><tr><th className="px-4 py-2.5 font-semibold">Type</th><th className="px-4 py-2.5 text-right font-semibold">Price, each</th></tr></thead>
-            <tbody className="divide-y divide-line/70 bg-white">
-              {types.map((t) => (
-                <tr key={t.name}>
-                  <td className="px-4 py-2.5 font-medium">{t.name}</td>
-                  <td className="px-4 py-2.5 text-right">
-                    {t.price != null ? <><b className="tabular-nums">{inr(t.price)}</b><span className="block text-xs text-muted">{t.bulk ? "100 to 1,000 pieces" : "small quantity"}</span></> : "On request"}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+          <TypeTable types={types.slice(0, SHOWN)} />
+          {types.length > SHOWN && (
+            <details className="group mt-3">
+              <summary className="cursor-pointer text-sm font-semibold text-electric"><span className="group-open:hidden">Show all {types.length} types</span><span className="hidden group-open:inline">Show fewer types</span></summary>
+              <TypeTable types={types.slice(SHOWN)} />
+            </details>
+          )}
           <p className="mt-3 text-xs leading-relaxed text-muted">Prices are per piece{gst ? ", before GST" : ""}. Shipping and any special size or printing are added in your quote.</p>
         </div>
         <div className="lg:sticky lg:top-32 lg:self-start">

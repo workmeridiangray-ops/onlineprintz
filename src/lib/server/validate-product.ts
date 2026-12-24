@@ -14,7 +14,7 @@ export function validateProduct(p: Product, categories: Category[]): string | nu
   if (!categories.some((c) => c.id === p.category)) return "Pick a category";
   if (p.pricing?.model === "guide") {
     const types = p.pricing.types;
-    if (!Array.isArray(types) || !types.length || types.length > 60) return "Add between 1 and 60 types";
+    if (!Array.isArray(types) || !types.length || types.length > 200) return "Add between 1 and 200 types";
     if (types.some((t) => typeof t.name !== "string" || !t.name.trim() || t.name.length > 80)) return "Every type needs a name";
     if (types.some((t) => t.price !== null && !(num(t.price) && t.price > 0))) return "Prices must be greater than 0, or empty for price on request";
     if (new Set(types.map((t) => t.name.trim().toLowerCase())).size !== types.length) return "Two types have the same name";

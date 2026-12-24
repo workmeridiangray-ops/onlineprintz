@@ -97,7 +97,7 @@ Official logo, favicon and mark (`public/brand/`), domain onlineprintz.com.
 | Area | Where |
 | --- | --- |
 | **Quotes** for bulk and overseas buyers: price an enquiry in 13 currencies, email it, customer accepts with a delivery address and pays by Razorpay link or bank transfer; a paid quote becomes an order | `/admin/quotes`, `/quotes/[number]?t=…`, `src/lib/server/quotes.ts` |
-| **Quote-only products**: 98 made-to-order items with a price per type, ordered through a quote; edit in `/admin/products` | `src/components/GuideProduct.tsx`, `src/lib/server/seed/quote-products.json` |
+| **Quote-only products**: 107 made-to-order items with a price per type, ordered through a quote; edit in `/admin/products` | `src/components/GuideProduct.tsx`, `src/lib/server/seed/quote-products.json` |
 | **Export invoices**: INR value with the quoted currency and rate, LUT declaration, no GST | `src/lib/server/invoice.ts` |
 | **Staff logins** with roles (owner, manager, sales, production, accounts); actions logged by name; sign-in throttling | `/admin/staff`, `src/lib/roles.ts` |
 | **Full and part refunds** with GST credit notes (PDF + monthly CSV). Invoices stay in the month they were issued | order page, `/admin/reports` |
