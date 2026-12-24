@@ -3,7 +3,7 @@ import Link from "next/link";
 import { permanentRedirect } from "next/navigation";
 import { allPosts, industries, markets, topics } from "@/lib/blog";
 import { SITE_URL } from "@/lib/server/email";
-import { ld, ORG_ID, SITE_NAME } from "@/lib/seo";
+import { fitTitle, ld, ogImage, ORG_ID, SITE_NAME } from "@/lib/seo";
 
 // Old filter URLs (/blog?industry=x, /blog?topic=x) now live on their own hub pages.
 const OLD_TOPICS: Record<string, string> = { "stickers-and-labels": "labels-and-stickers", international: "sourcing-from-india" };
@@ -13,12 +13,13 @@ type SP = Promise<{ industry?: string; topic?: string; page?: string }>;
 
 export async function generateMetadata({ searchParams }: { searchParams: SP }): Promise<Metadata> {
   const { page } = await searchParams;
-  const label = "Print guides for businesses: packaging, labels, India vs Europe";
+  const label = "Printing and packaging guides for businesses";
   const n = Number(page) || 1;
   return {
-    title: n > 1 ? `${label} (page ${n})` : label,
+    title: fitTitle(n > 1 ? `${label} (page ${n})` : label),
     description: `${allPosts().length} practical guides on printing and packaging for every industry: India vs Europe rules, cost comparisons, materials and ordering print from India.`,
     alternates: { canonical: n > 1 ? `/blog?page=${n}` : "/blog", types: { "application/rss+xml": `${SITE_URL}/blog/rss.xml` } },
+    openGraph: { type: "website", siteName: SITE_NAME, title: label, url: "/blog", images: [{ url: ogImage(label), width: 1200, height: 630 }] },
   };
 }
 

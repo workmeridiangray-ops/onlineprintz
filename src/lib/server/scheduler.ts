@@ -2,6 +2,7 @@ import "server-only";
 import { rawClient, ready } from "./db";
 import { sendAbandonedCartReminders } from "./abandoned-carts";
 import { runArchive } from "./archive";
+import { submitChangedPages } from "./indexnow";
 import { driveStatus } from "./drive";
 
 // Built-in replacement for an external cron on hosts that run one long-lived Node process (Hostinger).
@@ -21,6 +22,7 @@ async function claim(job: string, slot: string) {
 export async function tick(now = new Date()) {
   const ist = new Date(now.getTime() + 5.5 * 3600e3).toISOString(); // slots follow Indian time
   if (await claim("abandoned-carts", ist.slice(0, 13))) await sendAbandonedCartReminders();
+  if (await claim("indexnow", ist.slice(0, 10))) await submitChangedPages().catch((e) => console.error("[cron] indexnow", e));
   if (Number(ist.slice(11, 13)) >= 2 && (await driveStatus()).connected && (await claim("archive", ist.slice(0, 10)))) await runArchive({ limit: 40 });
 }
 

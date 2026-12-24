@@ -1,9 +1,14 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { LegalPage, POLICY_UPDATED } from "@/components/LegalPage";
 import { storeCatalog } from "@/lib/server/store";
 
-export const metadata: Metadata = { title: "Terms & Conditions" };
+export const metadata: Metadata = pageMeta({
+  title: "Terms and conditions",
+  description: "The terms for ordering from Online Printz: prices, payment, artwork responsibility, proofs, production and delivery.",
+  path: "/terms",
+});
 
 export default async function TermsPage() {
   const { settings: s } = await storeCatalog();

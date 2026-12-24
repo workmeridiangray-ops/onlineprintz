@@ -1,10 +1,20 @@
+import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
+import { faqPage, ld, pageMeta } from "@/lib/seo";
 import { storeCatalog } from "@/lib/server/store";
 import { ProductCard } from "@/components/ProductCard";
 import { ProductVisual } from "@/components/ProductVisual";
 import { mediaUrl } from "@/lib/media";
 import { IconFileCheck, IconReceipt, IconShield, IconTruck } from "@/components/Icons";
 import type { ProductSummary } from "@/lib/types";
+
+export const metadata: Metadata = pageMeta({
+  title: "Online Printing in India: Stickers, Boxes, Cards | Online Printz",
+  description: "Order stickers, labels, packaging, business cards, flyers and books online. See the exact price instantly, get every file checked, and delivery across India.",
+  path: "/",
+  absoluteTitle: true,
+});
 
 const faqs = [
   ["What file formats do you accept?", "Print-ready PDF is best. We also accept AI, CDR, PSD, EPS, TIFF, PNG and JPG at 300 DPI with 3 mm bleed. Every file is checked by our team before printing — if anything needs fixing, we tell you exactly what."],
@@ -31,6 +41,7 @@ export default async function Home() {
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={ld(faqPage(faqs.map(([q, a]) => ({ q, a }))))} />
       {/* Hero */}
       <section className="grain relative overflow-hidden bg-navy text-white">
         <div className="pointer-events-none absolute -right-40 -top-48 h-[560px] w-[560px] rounded-full bg-electric/35 blur-[130px]" />
@@ -68,7 +79,7 @@ export default async function Home() {
                 className={`group relative overflow-hidden rounded-2xl bg-white shadow-2xl ring-1 ring-white/10 ${i % 2 === 1 ? "translate-y-8" : ""}`}
               >
                 <div className="aspect-[4/5] overflow-hidden">
-                  <ProductVisual product={p} priority={i < 2} className="transition duration-500 group-hover:scale-105" />
+                  <ProductVisual product={p} sizes="250px" priority={i < 2} className="transition duration-500 group-hover:scale-105" />
                 </div>
                 <span className="absolute inset-x-2 bottom-2 rounded-lg bg-navy/80 px-2.5 py-1.5 text-[12px] font-semibold text-white backdrop-blur">{p.name}</span>
               </Link>
@@ -117,10 +128,9 @@ export default async function Home() {
                 <div className="relative aspect-square w-full overflow-hidden rounded-2xl bg-electric/[0.07] ring-1 ring-electric/10 transition group-hover:bg-electric/[0.12] group-hover:ring-electric/25">
                   <div className="absolute inset-[14%] overflow-hidden rounded-xl">
                     {c.image ? (
-                      // eslint-disable-next-line @next/next/no-img-element
-                      <img src={mediaUrl(c.image)} alt={c.name} className="h-full w-full rounded-xl object-cover transition duration-500 group-hover:scale-[1.05]" />
+                      <Image src={mediaUrl(c.image)} alt={c.name} width={400} height={400} sizes="200px" className="h-full w-full rounded-xl object-cover transition duration-500 group-hover:scale-[1.05]" />
                     ) : p ? (
-                      <ProductVisual product={p} className="rounded-xl transition duration-500 group-hover:scale-[1.05]" />
+                      <ProductVisual product={p} sizes="200px" className="rounded-xl transition duration-500 group-hover:scale-[1.05]" />
                     ) : null}
                   </div>
                 </div>

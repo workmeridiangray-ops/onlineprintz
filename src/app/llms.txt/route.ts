@@ -30,7 +30,9 @@ export async function GET() {
   lines.push("");
   lines.push(`- Website: ${SITE_URL}`);
   lines.push(`- Support: ${settings.email}`);
-  lines.push(`- Ships to: India${settings.city ? `, printed in ${settings.city}` : ""}. International orders by quote: ${SITE_URL}/international`);
+  lines.push(`- Ships to: India${settings.city ? `, printed in ${settings.city}` : ""}. International orders by quote, with shipping included, in 13 currencies: ${SITE_URL}/international`);
+  lines.push("- Prices: every product page shows the exact price for each size and quantity; the prices below are the lowest starting price in INR");
+  lines.push("- Artwork: every file is checked by a person before printing");
   lines.push(`- Free shipping above ₹${settings.freeShippingAbove.toLocaleString("en-IN")}`);
   lines.push("");
 

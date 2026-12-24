@@ -1,23 +1,28 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { abs, breadcrumbs, ld } from "@/lib/seo";
+import { abs, breadcrumbs, ld, pageMeta } from "@/lib/seo";
 import { storeCatalog } from "@/lib/server/store";
+import { inr } from "@/lib/pricing";
 import { ProductCard } from "@/components/ProductCard";
 import { ProductListControls } from "@/components/ProductListControls";
 
 export async function generateMetadata({ searchParams }: { searchParams: Promise<{ category?: string; subcategory?: string; q?: string }> }): Promise<Metadata> {
   const { category, subcategory, q } = await searchParams;
-  if (q && q.trim()) return { title: `Search: ${q.trim().slice(0, 60)}`, robots: { index: false } };
+  if (q && q.trim()) return { title: `Search: ${q.trim().slice(0, 60)}`, robots: { index: false, follow: true } };
   const { categories, summaries } = await storeCatalog();
   const active = categories.find((c) => c.id === category);
-  if (!active) return { title: "All products", alternates: { canonical: "/products" } };
-  const count = summaries.filter((p) => p.category === active.id && (!subcategory || p.subcategory === subcategory)).length;
-  const name = subcategory ? `${subcategory} — ${active.name}` : active.name;
-  return {
-    title: `${name} — ${count} products, bulk pricing`,
-    description: `${active.blurb ?? ""} See the exact price for every size and quantity, with bulk discounts applied automatically.`.trim(),
-    alternates: { canonical: subcategory ? `/products?category=${active.id}&subcategory=${encodeURIComponent(subcategory)}` : `/products?category=${active.id}` },
-  };
+  if (!active) return pageMeta({ title: `All products: ${summaries.length} print and packaging items`, description: `Browse ${summaries.length} products across ${categories.length} ranges: ${categories.map((c) => c.name).join(", ")}. See the exact price for every size and quantity.`, path: "/products" });
+  const items = summaries.filter((p) => p.category === active.id && (!subcategory || p.subcategory === subcategory));
+  // An unknown filter shows the whole category, so it must not become a page of its own.
+  const sub = subcategory && items.length ? subcategory : undefined;
+  const listed = sub ? items : summaries.filter((p) => p.category === active.id);
+  const prices = listed.map((p) => p.fromPrice).filter((n): n is number => n != null);
+  const name = sub ?? active.name;
+  return pageMeta({
+    title: `${name}: ${listed.length} products, bulk prices`,
+    description: `${prices.length ? `${name} from ${inr(Math.min(...prices))}. ` : ""}${listed.slice(0, 4).map((p) => p.name).join(", ")} and more. Exact prices for every size, with bulk discounts applied.`,
+    path: `/products?category=${active.id}${sub ? `&subcategory=${encodeURIComponent(sub)}` : ""}`,
+  });
 }
 
 export default async function ProductsPage({ searchParams }: { searchParams: Promise<{ category?: string; subcategory?: string; q?: string }> }) {

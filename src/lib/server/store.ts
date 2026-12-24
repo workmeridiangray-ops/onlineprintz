@@ -82,7 +82,7 @@ export const toPublic = (s: BusinessSettings): PublicSettings => ({
 });
 
 // ── Catalog (products + categories) ─────────────────────────────────
-type CatalogData = { products: Product[]; categories: Category[]; settings: BusinessSettings; summaries: ProductSummary[] };
+type CatalogData = { products: Product[]; categories: Category[]; settings: BusinessSettings; summaries: ProductSummary[]; /** slug -> yyyy-mm-dd of the last edit, for sitemaps */ updated: Record<string, string> };
 const g = globalThis as unknown as { __opCatalog?: { at: number; data: CatalogData } };
 const TTL = 30_000; // other server instances pick up admin edits within 30 s
 
@@ -347,6 +347,7 @@ export async function loadCatalog(): Promise<CatalogData> {
     categories: crows.map((c) => ({ id: c.id, name: c.name, blurb: c.blurb, image: c.image ?? undefined })),
     settings: s,
     summaries: all.map(summarize),
+    updated: Object.fromEntries(prows.map((r) => [r.slug, r.updatedAt.toISOString().slice(0, 10)])),
   };
   g.__opCatalog = { at: Date.now(), data };
   return data;
@@ -362,6 +363,7 @@ export async function storeCatalog() {
     summaries: c.summaries.filter((s) => live.has(s.slug)),
     categories: c.categories.filter((cat) => products.some((p) => p.category === cat.id)),
     settings: toPublic(c.settings),
+    updated: c.updated,
   };
 }
 

@@ -13,7 +13,7 @@ import { mediaUrl } from "@/lib/media";
 import { SITE_URL } from "@/lib/server/email";
 import { approvedReviews } from "@/lib/server/reviews";
 import { postsForProduct } from "@/lib/blog";
-import { abs, breadcrumbs, faqPage, ld, ogImage, ORG_ID, SITE_NAME } from "@/lib/seo";
+import { abs, breadcrumbs, faqPage, ld, ogImage, ORG_ID, pageMeta, SITE_NAME } from "@/lib/seo";
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
@@ -40,26 +40,18 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         const min = Math.min(...prices);
         return min > 0 ? `${label} ${inr(min)}/copy` : `${label} included`;
       }).filter(Boolean);
-      return {
-        title: `Book Printing — Soft Binding, Perfect Binding, Spiral & More${priceBit}`,
-        description: `Self-publish single copies or bulk runs. Binding charge only — printing is separate: ${perBinding.join(" · ")}. ${p.tagline}`,
-        alternates: { canonical: `/products/${p.slug}` },
-      };
+      return pageMeta({ title: `Book Printing — Soft Binding, Perfect Binding, Spiral & More${priceBit}`, description: `Self-publish single copies or bulk runs. Binding charge only — printing is separate: ${perBinding.join(" · ")}. ${p.tagline}`, path: `/products/${p.slug}`, image: p.images?.[0] ? mediaUrl(p.images[0]) : undefined });
     }
   }
 
-  return {
+  const from = s?.fromPrice != null ? `${p.name} from ${inr(s.fromPrice)} for ${s.fromQty.toLocaleString("en-IN")} ${s.unitWord}. ` : "";
+  return pageMeta({
     title: `${p.name}${priceBit}`,
-    description: `${p.tagline}${priceBit ? ` — pricing starts at ${inr(s!.fromPrice!)}.` : ""} ${p.description}`.trim(),
-    alternates: { canonical: `/products/${p.slug}` },
-    openGraph: {
-      type: "website",
-      title: `${p.name}${priceBit}`,
-      description: p.tagline,
-      images: p.images?.[0] ? [{ url: mediaUrl(p.images[0]) }] : [{ url: ogImage(p.name, priceBit ? `From ${inr(s!.fromPrice!)}` : SITE_NAME), width: 1200, height: 630 }],
-    },
-    twitter: { card: "summary_large_image", title: `${p.name}${priceBit}`, description: p.tagline },
-  };
+    description: `${from}${p.description}`,
+    path: `/products/${p.slug}`,
+    kicker: s?.fromPrice != null ? `From ${inr(s.fromPrice)}` : undefined,
+    image: p.images?.[0] ? mediaUrl(p.images[0]) : undefined,
+  });
 }
 
 export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -83,6 +75,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     { q: `Can I order ${product.name} from outside India?`, a: "Yes. Online checkout delivers within India, and buyers in Europe and other countries can order through the international quote form. The quote includes printing and shipping to your country; import duties and taxes are paid by the receiver unless agreed otherwise." },
   ];
 
+  const days = product.dispatchDays.match(/\d+/g)?.map(Number).slice(0, 2);
   const productJsonLd = {
     "@context": "https://schema.org",
     "@type": "Product",
@@ -122,6 +115,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             shippingDetails: {
               "@type": "OfferShippingDetails",
               shippingDestination: { "@type": "DefinedRegion", addressCountry: "IN" },
+              ...(days?.length === 2 ? { deliveryTime: { "@type": "ShippingDeliveryTime", handlingTime: { "@type": "QuantitativeValue", minValue: days[0], maxValue: days[1], unitCode: "DAY" }, transitTime: { "@type": "QuantitativeValue", minValue: 2, maxValue: 7, unitCode: "DAY" } } } : {}),
               shippingRate: { "@type": "MonetaryAmount", value: summary.fromPrice >= settings.freeShippingAbove ? 0 : settings.flatShipping, currency: "INR" },
             },
             hasMerchantReturnPolicy: {

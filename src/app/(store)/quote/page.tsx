@@ -1,8 +1,13 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { EnquiryForm } from "@/components/EnquiryForm";
 import { IconChat, IconFileCheck, IconSpark } from "@/components/Icons";
 
-export const metadata: Metadata = { title: "Bulk & custom quotes" };
+export const metadata: Metadata = pageMeta({
+  title: "Bulk and custom printing quotes",
+  description: "Get a price for large print runs, special sizes, premium finishes and custom packaging. Send your brief and a print specialist replies within one working day.",
+  path: "/quote",
+});
 
 export default function QuotePage() {
   return (

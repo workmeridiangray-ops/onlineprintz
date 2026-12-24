@@ -1,6 +1,7 @@
 import { indexXml, xmlHeaders } from "@/lib/sitemaps";
 
-export const revalidate = 3600;
-export function GET() {
-  return new Response(indexXml(), { headers: xmlHeaders });
+// Built per request: a sitemap frozen at build time would miss products added in admin.
+export const dynamic = "force-dynamic";
+export async function GET() {
+  return new Response(await indexXml(), { headers: xmlHeaders });
 }

@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/server/email";
 
-const PRIVATE = ["/admin", "/admin/*", "/account", "/cart", "/checkout", "/api/*", "/order/success", "/quotes/*", "/products?q=*"];
+const PRIVATE = ["/admin", "/admin/*", "/account", "/checkout", "/api/*", "/order/success", "/quotes/*", "/products?q=*"];
 
 // Search and AI answer engines we want to read and cite the catalogue and guides.
 const AI_BOTS = [

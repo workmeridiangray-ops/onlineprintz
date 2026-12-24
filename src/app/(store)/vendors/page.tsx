@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { VendorForm } from "@/components/VendorForm";
 import { IconShield, IconSpark, IconTruck } from "@/components/Icons";
 
-export const metadata: Metadata = {
-  title: "Become a vendor",
-  description: "Printers, manufacturers and packaging makers — list your products on Online Printz and reach businesses across India.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Become a print vendor",
+  description: "Printers, manufacturers and packaging makers: apply to list your products on Online Printz and reach businesses across India.",
+  path: "/vendors",
+});
 
 export default function VendorsPage() {
   return (
