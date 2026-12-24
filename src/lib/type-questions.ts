@@ -15,7 +15,7 @@ const DIMS: Dim[] = [
   { id: "colour", label: "Colour", none: "Standard", words: "brown|white|black|silver or gold|transparent|coloured|full colour|single colour" },
   { id: "shape", label: "Shape", none: "Standard", words: "round|square|rectangle|oval|heart|hexagon|star|custom shape|die-cut|scallop|rounded corners|flat|feather|large|slim|pocket|oversized" },
   { id: "finish", label: "Finish", none: "No special finish", words: "foil|matt|glossy|laminated|glitter|textured|holographic|embossed|engraved|embroidered|velvet|spot uv|3d dome|sublimation|coloured edges|stitched edge|glow in the dark|white ink|dtf|bubble lined|premium" },
-  { id: "print", label: "Printing", none: "Standard", words: "printed|unprinted|photo|qr or nfc|barcode|date and number|numbered|single sided|double sided" },
+  { id: "print", label: "Printing", none: "Standard", words: "printed|unprinted|photo|qr or nfc|qr code|barcode|date and number|numbered|single sided|double sided" },
   { id: "extra", label: "Extra feature", none: "No extras", words: "window|magnetic|zip|insulated|waterproof|reflective|with light|led|with pen drive|foldable|removable|perforated|self-adhesive|tamper-proof|magic|handle|flat handle|twisted handle|rope handle|gusset|drawer|charger|speaker|stylus|ruled" },
 ];
 const DIM_OF = new Map(DIMS.flatMap((d) => (d.words ? d.words.split("|").map((w) => [w, d.id] as const) : [])));

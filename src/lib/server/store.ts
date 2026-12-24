@@ -15,6 +15,7 @@ import { CATEGORY_ASSIGNMENTS, NEW_TOP_CATEGORIES } from "./seed/category-taxono
 import { putObject, newKey } from "./storage";
 import { guideFrom, quote } from "@/lib/pricing";
 import { QUOTE_CATEGORIES, quoteProducts, MISREAD_TYPES } from "./seed/quote-products";
+import quotePriceFixes from "./seed/quote-price-fixes.json";
 import { DEFAULT_STORE_STATE } from "@/lib/gst";
 import type { Category, Coupon, Product, ProductSummary, PublicSettings } from "@/lib/types";
 
@@ -332,6 +333,85 @@ async function addQuoteQuestionsOnce() {
   await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: now.toISOString() }) }).onConflictDoNothing();
 }
 
+type PriceFix = { s: string; t: string; was?: number; price?: number; bulk?: boolean; name?: string; drop?: boolean };
+
+/**
+ * One-time (Dec 2026 price audit): replaces draft prices that mixed one-piece and bulk rates in the source sheet, and
+ * drops types that belonged to other products. A price already changed in admin no longer matches `was`, so it is kept.
+ */
+async function fixQuotePricesOnce() {
+  const KEY = "migration:quote-price-audit-v1";
+  const [done] = await db.select().from(settings).where(eq(settings.key, KEY));
+  if (done) return;
+  const now = new Date();
+  const bySlug = new Map<string, PriceFix[]>();
+  for (const f of quotePriceFixes as PriceFix[]) bySlug.set(f.s, [...(bySlug.get(f.s) ?? []), f]);
+  for (const [slug, fixes] of bySlug) {
+    const [row] = await db.select().from(products).where(eq(products.slug, slug));
+    if (!row) continue;
+    const cur = JSON.parse(row.data) as Product;
+    if (cur.pricing.model !== "guide") continue;
+    const by = new Map(fixes.map((f) => [f.t, f]));
+    const types = cur.pricing.types.flatMap((t) => {
+      const f = by.get(t.name);
+      if (!f) return [t];
+      if (f.drop) return [];
+      const priced = f.price != null && t.price === f.was ? { ...t, price: f.price, bulk: f.bulk ?? t.bulk } : t;
+      return [f.name ? { ...priced, name: f.name } : priced];
+    });
+    if (!types.length) continue;
+    const tagline = /^\d+ types · made to order$/.test(cur.tagline) ? `${types.length} types · made to order` : cur.tagline;
+    await db.update(products).set({ data: JSON.stringify({ ...cur, tagline, pricing: { model: "guide", types } }), updatedAt: now }).where(eq(products.slug, slug));
+  }
+  await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: now.toISOString() }) }).onConflictDoNothing();
+}
+
+/** Sizes the source sheet priced below a smaller size of the same product: [product, bigger size, smaller size]. */
+const SIZE_FLOORS: [string, string, string][] = [
+  ["candle-box", "3_3_3_inch", "2_5_2_5_2_5_inch"],
+  ["retro-reflective-stickers", "6in_x_2in", "3in_x_3in"],
+  ["tuck-top-box", "4_5_x_2_5_x_2_inches", "4_4_x_2_7_x_1_1_inches"],
+  ["corrugated-mailer-box-not-printed", "12in_x_8_65in_x_2_75in", "7in_x_7in_x_3_5in"],
+];
+
+/** Paper cartons and boxes (HSN 4819 10 / 4819 20) and T-shirts up to ₹2,500 a piece (6109). Owner to confirm with a CA. */
+const GST_5 = new Set(["custom-agarbatti-incense-stick-box", "custom-cosmetic-boxes", "candle-box", "custom-collapsible-rigid-box", "corrugated-mailer-box-not-printed", "paper-box-monocarton-bulk", "custom-paper-boxes", "box-with-handle", "kraft-paper-product-box", "full-print-corrugated-mailer-box", "custom-medicine-and-pharma-box", "custom-perfume-attar-boxes", "popcorn-box", "corrugated-mailer-box-single-color", "soap-boxes", "tuck-top-box", "round-neck-t-shirt-not-printed"]);
+
+/**
+ * One-time (Dec 2026 price audit): ordering more never costs less in total, a bigger size never undercuts a smaller
+ * one, and paper cartons and T-shirts carry 5% GST (rates from 22 Sept 2025). A GST rate changed in admin is kept.
+ */
+async function fixGridAuditOnce() {
+  const KEY = "migration:grid-price-audit-v1";
+  const [done] = await db.select().from(settings).where(eq(settings.key, KEY));
+  if (done) return;
+  const now = new Date();
+  for (const row of await db.select().from(products)) {
+    const cur = JSON.parse(row.data) as Product;
+    let changed = false;
+    if (cur.pricing.model === "grid") {
+      const totals = structuredClone(cur.pricing.totals);
+      for (const [slug, big, small] of SIZE_FLOORS)
+        if (slug === row.slug && totals[big] && totals[small])
+          for (const [k, prices] of Object.entries(totals[big]))
+            prices.forEach((v, i) => {
+              const floor = totals[small][k]?.[i];
+              if (v != null && floor != null && v < floor) { prices[i] = floor; changed = true; }
+            });
+      for (const bySize of Object.values(totals))
+        for (const prices of Object.values(bySize))
+          for (let i = prices.length - 2; i >= 0; i--) {
+            const a = prices[i], b = prices[i + 1];
+            if (a != null && b != null && a > b) { prices[i] = b; changed = true; }
+          }
+      if (changed) cur.pricing = { ...cur.pricing, totals };
+    }
+    if (GST_5.has(row.slug) && cur.gstRate === 18) { cur.gstRate = 5; changed = true; }
+    if (changed) await db.update(products).set({ data: JSON.stringify(cur), updatedAt: now }).where(eq(products.slug, row.slug));
+  }
+  await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: now.toISOString() }) }).onConflictDoNothing();
+}
+
 /** One-time: bigger quantities never cost more per piece than smaller ones (owner-approved Dec 2026). */
 async function smoothGridPricesOnce() {
   const KEY = "migration:monotonic-unit-price-v1";
@@ -419,6 +499,8 @@ export async function loadCatalog(): Promise<CatalogData> {
   await priceOnRequestTypesOnce();
   await draftQuoteProductsOnce();
   await addQuoteQuestionsOnce();
+  await fixQuotePricesOnce();
+  await fixGridAuditOnce();
   const [prows, crows, s] = await Promise.all([
     db.select().from(products).orderBy(asc(products.sortOrder), asc(products.slug)),
     db.select().from(categories).orderBy(asc(categories.sortOrder)),

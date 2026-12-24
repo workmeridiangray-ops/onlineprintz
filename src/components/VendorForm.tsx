@@ -75,7 +75,7 @@ export function VendorForm() {
 
   return (
     <form
-      className="card space-y-5 p-7"
+      className="card min-w-0 space-y-5 p-5 sm:p-7"
       onSubmit={async (e) => {
         e.preventDefault();
         if (!catalogue) return setErr("Please upload your product catalogue");
