@@ -16,11 +16,11 @@ export async function generateMetadata({ searchParams }: { searchParams: Promise
   // An unknown filter shows the whole category, so it must not become a page of its own.
   const sub = subcategory && items.length ? subcategory : undefined;
   const listed = sub ? items : summaries.filter((p) => p.category === active.id);
-  const prices = listed.map((p) => p.fromPrice).filter((n): n is number => n != null);
+  const prices = listed.filter((p) => !p.guide).map((p) => p.fromPrice).filter((n): n is number => n != null);
   const name = sub ?? active.name;
   return pageMeta({
-    title: `${name}: ${listed.length} products, bulk prices`,
-    description: `${prices.length ? `${name} from ${inr(Math.min(...prices))}. ` : ""}${listed.slice(0, 4).map((p) => p.name).join(", ")} and more. Exact prices for every size, with bulk discounts applied.`,
+    title: `${name}: ${listed.length} products, ${prices.length ? "bulk prices" : "guide prices"}`,
+    description: `${prices.length ? `${name} from ${inr(Math.min(...prices))}. ` : `${name}: `}${listed.slice(0, 4).map((p) => p.name).join(", ")} and more. ${prices.length ? "Exact prices for every size, with bulk discounts applied." : "Compare guide prices and get a quote within one working day."}`,
     path: `/products?category=${active.id}${sub ? `&subcategory=${encodeURIComponent(sub)}` : ""}`,
   });
 }

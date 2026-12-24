@@ -12,6 +12,14 @@ export function validateProduct(p: Product, categories: Category[]): string | nu
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(p.slug ?? "") || p.slug.length > 80) return "URL may only use lowercase letters, numbers and dashes";
   if (!p.name?.trim()) return "Name is required";
   if (!categories.some((c) => c.id === p.category)) return "Pick a category";
+  if (p.pricing?.model === "guide") {
+    const types = p.pricing.types;
+    if (!Array.isArray(types) || !types.length || types.length > 60) return "Add between 1 and 60 types";
+    if (types.some((t) => typeof t.name !== "string" || !t.name.trim() || t.name.length > 80)) return "Every type needs a name";
+    if (types.some((t) => t.price !== null && !(num(t.price) && t.price > 0))) return "Prices must be greater than 0, or empty for price on request";
+    if (new Set(types.map((t) => t.name.trim().toLowerCase())).size !== types.length) return "Two types have the same name";
+    return null;
+  }
   if (!/^\d{4,8}$/.test(p.hsn ?? "")) return "HSN code must be 4–8 digits";
   if (![0, 5, 12, 18, 28].includes(p.gstRate)) return "GST rate must be 0, 5, 12, 18 or 28%";
   if (!Number.isInteger(p.moq) || p.moq < 1) return "Minimum order must be at least 1";

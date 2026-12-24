@@ -23,7 +23,8 @@ export async function GET() {
       const s = summaries.find((x) => x.slug === p.slug)!;
       out.push(`### ${p.name}`, "");
       out.push(`URL: ${SITE_URL}/products/${p.slug}`);
-      if (s.fromPrice != null) out.push(`Price: from ${inr(s.fromPrice)} for ${s.fromQty.toLocaleString("en-IN")} ${s.unitWord} (live price on the page)`);
+      if (s.guide) out.push(s.fromPrice != null ? `Price: made to order, guide price from ${inr(s.fromPrice)} each, confirmed by quote` : "Price: made to order, by quote");
+      else if (s.fromPrice != null) out.push(`Price: from ${inr(s.fromPrice)} for ${s.fromQty.toLocaleString("en-IN")} ${s.unitWord} (live price on the page)`);
       out.push(`Minimum order: ${p.moq.toLocaleString("en-IN")}. Dispatch: ${p.dispatchDays}.`);
       out.push("", `${p.tagline}. ${p.description}`, "");
     }

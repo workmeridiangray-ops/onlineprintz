@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { storeCatalog } from "@/lib/server/store";
+import { GuideProduct } from "@/components/GuideProduct";
 import { Configurator } from "@/components/Configurator";
 import { ProductCard } from "@/components/ProductCard";
 import { ProductGallery } from "@/components/ProductGallery";
@@ -21,6 +22,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const p = products.find((x) => x.slug === slug);
   if (!p) return {};
   const s = summaries.find((x) => x.slug === slug);
+  if (p.pricing.model === "guide") {
+    const names = p.pricing.types.map((t) => t.name).filter((n) => n !== "Standard").slice(0, 5).join(", ").toLowerCase();
+    return pageMeta({
+      title: `${p.name}: types and guide prices`,
+      description: `${p.description}${names ? ` Types: ${names}.` : ""}${s?.fromPrice != null ? ` Guide price from ${inr(s.fromPrice)} each.` : ""}`,
+      path: `/products/${p.slug}`,
+      image: p.images?.[0] ? mediaUrl(p.images[0]) : undefined,
+    });
+  }
   const priceBit = s?.fromPrice != null ? ` — from ${inr(s.fromPrice)}` : "";
 
   // Soft binding, perfect binding etc. are options *inside* this one product, so a search for
@@ -60,6 +70,8 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   const product = products.find((p) => p.slug === slug);
   if (!product) notFound();
   const cat = categories.find((c) => c.id === product.category);
+  if (product.pricing.model === "guide")
+    return <GuideProduct product={product} types={product.pricing.types} category={cat} gst={settings.gstRegistered} related={summaries.filter((p) => p.subcategory === product.subcategory && p.category === product.category && p.slug !== product.slug).slice(0, 3)} />;
   const related = summaries.filter((p) => p.category === product.category && p.slug !== product.slug).slice(0, 3);
   const summary = summaries.find((s) => s.slug === product.slug);
 

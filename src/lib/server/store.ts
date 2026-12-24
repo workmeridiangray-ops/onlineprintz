@@ -13,7 +13,8 @@ import { SEED_IMAGES } from "./seed/images-map";
 import { smoothGrid } from "@/lib/grid-smooth";
 import { CATEGORY_ASSIGNMENTS, NEW_TOP_CATEGORIES } from "./seed/category-taxonomy";
 import { putObject, newKey } from "./storage";
-import { quote } from "@/lib/pricing";
+import { guideFrom, quote } from "@/lib/pricing";
+import { QUOTE_CATEGORIES, quoteProducts } from "./seed/quote-products";
 import { DEFAULT_STORE_STATE } from "@/lib/gst";
 import type { Category, Coupon, Product, ProductSummary, PublicSettings } from "@/lib/types";
 
@@ -255,6 +256,22 @@ async function dedupeCosmeticBoxOnce() {
   await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: new Date().toISOString() }) }).onConflictDoNothing();
 }
 
+/** One-time: made-to-order products and types from the Dec 2026 market comparison, sold by quote with guide prices. */
+async function addQuoteProductsOnce() {
+  const KEY = "migration:quote-products-v1";
+  const [done] = await db.select().from(settings).where(eq(settings.key, KEY));
+  if (done) return;
+  const now = new Date();
+  await db.insert(categories).values(QUOTE_CATEGORIES.map((c, i) => ({ id: c.id, name: c.name, blurb: c.blurb, image: null, sortOrder: 120 + i }))).onConflictDoNothing();
+  const list = quoteProducts();
+  for (let i = 0; i < list.length; i += 20)
+    await db
+      .insert(products)
+      .values(list.slice(i, i + 20).map((p, j) => ({ slug: p.slug, category: p.category, data: JSON.stringify(p), active: p.active !== false, sortOrder: 5000 + i + j, updatedAt: now })))
+      .onConflictDoNothing();
+  await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: now.toISOString(), count: list.length }) }).onConflictDoNothing();
+}
+
 /** One-time: bigger quantities never cost more per piece than smaller ones (owner-approved Dec 2026). */
 async function smoothGridPricesOnce() {
   const KEY = "migration:monotonic-unit-price-v1";
@@ -307,6 +324,8 @@ export async function applyRateSheet(sheet: RateSheet) {
 export { adjustPrices } from "@/lib/adjust-prices";
 
 function summarize(p: Product): ProductSummary {
+  if (p.pricing.model === "guide")
+    return { slug: p.slug, name: p.name, category: p.category, subcategory: p.subcategory, tagline: p.tagline, art: p.art, images: p.images, featured: p.featured, moq: p.moq, fromPrice: guideFrom(p.pricing.types), fromQty: 1, unitWord: "pc", guide: true };
   const sel = defaultSelection(p);
   const q = quote(p, sel);
   return {
@@ -336,6 +355,7 @@ export async function loadCatalog(): Promise<CatalogData> {
   await applyCategoryTaxonomyOnce();
   await dedupeCosmeticBoxOnce();
   await smoothGridPricesOnce();
+  await addQuoteProductsOnce();
   const [prows, crows, s] = await Promise.all([
     db.select().from(products).orderBy(asc(products.sortOrder), asc(products.slug)),
     db.select().from(categories).orderBy(asc(categories.sortOrder)),

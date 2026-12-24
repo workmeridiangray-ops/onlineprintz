@@ -53,7 +53,7 @@ export default async function Home() {
               Print that makes your brand look <span className="text-gradient">sharp.</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/70">
-              Stickers, labels, packaging, business cards and more — {products.length}+ products. Choose your options, see the exact price instantly, and we&apos;ll print and deliver it anywhere in India.
+              Stickers, labels, packaging, business cards and more — {products.length} products. See the exact price instantly on most of them, or get a quote for made-to-order items, delivered anywhere in India.
             </p>
             <div className="mt-10 flex flex-wrap gap-3">
               <Link href="/products" className="btn-primary !px-7 !py-3.5 !text-base">Start an order</Link>

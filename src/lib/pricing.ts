@@ -159,11 +159,18 @@ export function gridLadder(product: Product, options: Record<string, string>) {
 
 /** Single source of truth — used by the configurator AND re-run on the server at checkout. */
 export function quote(product: Product, sel: Selection): Quote {
+  if (product.pricing.model === "guide") return { ok: false, error: "This product is made to order. Request a quote instead." };
   const err = validate(product, sel);
   if (err) return { ok: false, error: err };
   if (product.pricing.model === "grid") return quoteGrid(product, product.pricing, sel);
   return product.pricing.model === "book" ? quoteBook(product.pricing, sel) : quoteUnit(product.pricing, sel, product);
 }
+
+/** Lowest guide price of a quote-only product. */
+export const guideFrom = (types: { price: number | null }[]) => {
+  const p = types.map((t) => t.price).filter((n): n is number => n != null);
+  return p.length ? Math.min(...p) : null;
+};
 
 export const inr = (n: number) =>
   "₹" + n.toLocaleString("en-IN", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });

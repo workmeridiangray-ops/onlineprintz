@@ -22,7 +22,7 @@ export default async function AboutPage() {
           week, such as packaging, labels, business cards and flyers, as well as the projects that need more care, like books, catalogues and premium boxes.
         </p>
         <p>
-          Every one of our {summaries.length}+ products has its price built in: choose the size, material, finish and quantity, and you see the exact amount before you
+          {summaries.filter((p) => !p.guide).length} of our {summaries.length} products have their price built in: choose the size, material, finish and quantity, and you see the exact amount before you
           pay, with bulk discounts applied automatically. Every file is checked by a person before it prints, and every order comes with an invoice.
         </p>
         <p>

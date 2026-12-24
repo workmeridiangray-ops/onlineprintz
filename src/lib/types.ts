@@ -87,6 +87,19 @@ export type GridPricing = {
   setupFee?: number;
 };
 
+/**
+ * GUIDE model — made-to-order products sold by quote. Each type carries a guide price per piece so buyers can
+ * compare, but it can't be added to the cart: size, HSN, GST and weight are settled in the quote.
+ */
+export type GuideType = {
+  name: string;
+  /** Rupees per piece before GST; null = price on request. */
+  price: number | null;
+  /** True when the price is for runs of 100 to 1,000 pieces, false for small quantities. */
+  bulk?: boolean;
+};
+export type GuidePricing = { model: "guide"; types: GuideType[] };
+
 export type Product = {
   slug: string;
   name: string;
@@ -104,7 +117,7 @@ export type Product = {
   qtyPresets: number[];
   dispatchDays: string;
   options: OptionGroup[];
-  pricing: UnitPricing | BookPricing | GridPricing;
+  pricing: UnitPricing | BookPricing | GridPricing | GuidePricing;
   /** Pre-selected choice per option group (defaults to the first choice). */
   defaults?: Record<string, string>;
   /** Shows a free-text box on the product (e.g. foil colour, T-shirt size split). */
@@ -171,4 +184,6 @@ export type ProductSummary = Pick<Product, "slug" | "name" | "category" | "subca
   fromPrice: number | null;
   fromQty: number;
   unitWord: string;
+  /** Sold by quote; fromPrice is a per-piece guide price, not an order total. */
+  guide?: boolean;
 };
