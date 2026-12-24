@@ -12,7 +12,7 @@ export const metadata: Metadata = pageMeta({
 export default function VendorsPage() {
   return (
     <div className="mx-auto grid max-w-6xl gap-12 px-5 py-16 lg:grid-cols-[0.9fr_1.1fr]">
-      <div>
+      <div className="min-w-0">
         <p className="eyebrow">Partner with us</p>
         <h1 className="mt-3 text-4xl font-extrabold tracking-tight md:text-5xl">Become a vendor</h1>
         <p className="mt-4 text-lg leading-relaxed text-muted">
