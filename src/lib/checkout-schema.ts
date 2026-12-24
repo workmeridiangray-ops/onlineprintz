@@ -11,7 +11,12 @@ export type Customer = {
   city: string;
   state: string; // state code, e.g. "MH"
   pincode: string;
+  /** Customer ticked "send me updates on WhatsApp". */
+  whatsapp?: boolean;
 };
+
+/** State code stored on orders delivered outside India. */
+export const OVERSEAS = "EX";
 
 export function validateCustomer(c: Partial<Customer>): string | null {
   if (!c.name || c.name.trim().length < 2) return "Enter your full name";
@@ -40,4 +45,4 @@ export function sanitizeCart(raw: unknown): CartLine[] | null {
   }));
 }
 
-export const stateName = (code: string) => INDIAN_STATES.find((s) => s.code === code)?.name ?? code;
+export const stateName = (code: string) => code === OVERSEAS ? "Outside India" : INDIAN_STATES.find((s) => s.code === code)?.name ?? code;

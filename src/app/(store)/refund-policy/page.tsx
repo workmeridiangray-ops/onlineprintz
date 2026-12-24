@@ -1,8 +1,13 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { LegalPage, POLICY_UPDATED } from "@/components/LegalPage";
 import { storeCatalog } from "@/lib/server/store";
 
-export const metadata: Metadata = { title: "Cancellation & Refund Policy" };
+export const metadata: Metadata = pageMeta({
+  title: "Cancellation and refund policy",
+  description: "When you can cancel an Online Printz order, what happens if something is printed wrong, and how to report a problem within 7 days of delivery.",
+  path: "/refund-policy",
+});
 
 export default async function RefundPolicyPage() {
   const { settings: s } = await storeCatalog();

@@ -41,8 +41,15 @@ export function SettingsForm({ initial }: { initial: BusinessSettings }) {
         <div className="grid gap-4 md:grid-cols-3">
           <Field label="Free shipping above (₹)"><input className="input" type="number" min="0" {...f("freeShippingAbove")} /></Field>
           <Field label="Flat shipping fee (₹)"><input className="input" type="number" min="0" {...f("flatShipping")} /></Field>
-          <Field label="Invoice prefix" hint="e.g. OPZ → OPZ/2026-27/00001"><input className="input uppercase" maxLength={6} {...f("invoicePrefix")} /></Field>
+          <Field label="Invoice prefix" hint="e.g. OPZ → OPZ/26-27/00001 (GST allows 16 characters)"><input className="input uppercase" maxLength={4} {...f("invoicePrefix")} /></Field>
           <Field label="Move order files to Drive after (days)" hint="Counted from delivery or cancellation"><input className="input" type="number" min="1" max="365" {...f("archiveAfterDays")} /></Field>
+        </div>
+      </div>
+      <div>
+        <h2 className="mb-4 font-bold">Quotes & exports</h2>
+        <div className="grid gap-4 md:grid-cols-2">
+          <Field label="LUT number (ARN)" hint="Letter of Undertaking for this financial year. Needed for overseas quotes once you have a GSTIN; it prints on export invoices."><input className="input uppercase" maxLength={40} {...f("lutNumber")} /></Field>
+          <Field label="Bank details for transfers" hint="Shown on quotes. Include SWIFT for overseas buyers."><textarea className="input min-h-[96px]" maxLength={1000} {...f("bankDetails")} placeholder={"Account name\nBank and branch\nAccount number\nIFSC / SWIFT"} /></Field>
         </div>
       </div>
       <div className="flex items-center gap-3">

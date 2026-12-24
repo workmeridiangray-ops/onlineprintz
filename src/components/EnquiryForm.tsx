@@ -5,9 +5,10 @@ import { useStore } from "@/lib/store-context";
 import { uploadArtwork } from "@/lib/upload-client";
 import { COUNTRIES } from "@/lib/countries";
 
-export function EnquiryForm({ type, defaultCountry = "India" }: { type: "quote" | "contact"; defaultCountry?: string }) {
+export function EnquiryForm({ type, defaultCountry = "India", fixedProduct, types }: { type: "quote" | "contact"; defaultCountry?: string; /** Quote for this product only, with its types to pick from. */ fixedProduct?: string; types?: string[] }) {
   const { products } = useStore();
-  const [f, setF] = useState({ name: "", email: "", phone: "", company: "", product: "", quantity: "", message: "", website: "", country: defaultCountry });
+  const [f, setF] = useState({ name: "", email: "", phone: "", company: "", product: fixedProduct ?? "", quantity: "", message: "", website: "", country: defaultCountry });
+  const [kind, setKind] = useState("");
   const [file, setFile] = useState<{ key: string; name: string } | null>(null);
   const [pct, setPct] = useState<number | null>(null);
   const [err, setErr] = useState<string | null>(null);
@@ -31,7 +32,7 @@ export function EnquiryForm({ type, defaultCountry = "India" }: { type: "quote" 
         e.preventDefault();
         setBusy(true);
         setErr(null);
-        const r = await fetch("/api/enquiries", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...f, type, fileKey: file?.key, fileName: file?.name }) });
+        const r = await fetch("/api/enquiries", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...f, product: kind ? `${f.product}: ${kind}` : f.product, type, fileKey: file?.key, fileName: file?.name }) });
         const d = await r.json();
         setBusy(false);
         if (!r.ok) return setErr(d.error);
@@ -56,10 +57,17 @@ export function EnquiryForm({ type, defaultCountry = "India" }: { type: "quote" 
           <>
             <label className="block">
               <span className="label">Product</span>
+              {fixedProduct ? (
+                <select className="input" value={kind} onChange={(e) => setKind(e.target.value)} aria-label={`Type of ${fixedProduct}`}>
+                  <option value="">{fixedProduct}: not sure yet</option>
+                  {types?.map((t) => <option key={t}>{t}</option>)}
+                </select>
+              ) : (
               <select className="input" value={f.product} onChange={set("product")}>
                 <option value="">Something custom</option>
                 {products.map((p) => <option key={p.slug} value={p.name}>{p.name}</option>)}
               </select>
+              )}
             </label>
             <label className="block"><span className="label">Quantity</span><input className="input" value={f.quantity} onChange={set("quantity")} placeholder="e.g. 5,000" /></label>
           </>

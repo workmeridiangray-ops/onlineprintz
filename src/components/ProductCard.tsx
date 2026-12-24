@@ -23,8 +23,8 @@ export function ProductCard({ product }: { product: ProductSummary }) {
         <p className="mt-1 line-clamp-2 text-[13px] leading-relaxed text-muted">{product.tagline}</p>
         <div className="mt-auto flex items-end justify-between border-t border-line/70 pt-4">
           <div>
-            <div className="text-[10.5px] font-medium uppercase tracking-wider text-muted">{product.fromQty.toLocaleString("en-IN")} {product.unitWord} from</div>
-            <div className="text-lg font-extrabold tracking-tight text-navy">{from !== null ? inr(from) : "—"}</div>
+            <div className="text-[10.5px] font-medium uppercase tracking-wider text-muted">{product.guide ? "From" : `${product.fromQty.toLocaleString("en-IN")} ${product.unitWord} from`}</div>
+            <div className="text-lg font-extrabold tracking-tight text-navy">{from !== null ? inr(from) : product.guide ? "On request" : "—"}{product.guide && from !== null && <span className="text-xs font-semibold text-muted"> each</span>}</div>
           </div>
           <span className="grid h-9 w-9 place-items-center rounded-full border border-line text-electric transition group-hover:border-electric group-hover:bg-electric group-hover:text-white">→</span>
         </div>

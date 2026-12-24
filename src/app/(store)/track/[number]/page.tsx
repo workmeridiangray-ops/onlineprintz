@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { getOrder, tokenMatches } from "@/lib/server/orders";
 import { STATUS_LABEL } from "@/lib/server/schema";
+import { fmtMoney } from "@/lib/quote";
 import { inr } from "@/lib/pricing";
 import { StatusSteps } from "@/components/StatusSteps";
 import { ArtworkUploader } from "@/components/ArtworkUploader";
@@ -38,13 +39,16 @@ export default async function TrackOrder({ params, searchParams }: { params: Pro
         <div>
           <p className="text-sm text-muted">Order</p>
           <h1 className="text-3xl font-extrabold tracking-tight">{o.number}</h1>
-          <p className="mt-1 text-sm text-muted">Placed {o.createdAt.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" })} · {inr(o.total)}</p>
+          <p className="mt-1 text-sm text-muted">Placed {o.createdAt.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" })} · {o.foreignTotal ? fmtMoney(o.foreignTotal, o.currency) : inr(o.total)}</p>
         </div>
         {o.invoiceNumber && (
           <a href={`/api/orders/${o.number}/invoice?t=${t}`} target="_blank" className="btn-ghost">
             Download invoice
           </a>
         )}
+        {o.creditNotes.map((c) => (
+          <a key={c.id} href={`/api/orders/${o.number}/invoice?t=${t}&credit=${c.id}`} target="_blank" className="btn-ghost">Credit note, {inr(c.total)}</a>
+        ))}
       </div>
 
       <div className="card mt-8 p-6">
@@ -75,7 +79,7 @@ export default async function TrackOrder({ params, searchParams }: { params: Pro
                 {i.fileStatus === "rejected" && i.fileNote && <p className="mt-2 rounded-lg bg-red-50 px-3 py-2 text-sm text-red-700">{i.fileNote}</p>}
               </div>
               <div className="text-right">
-                <div className="font-semibold">{inr(i.subtotal)}</div>
+                <div className="font-semibold">{o.foreignTotal ? fmtMoney(i.subtotal / o.fxRate, o.currency) : inr(i.subtotal)}</div>
                 {canUpload && (i.fileStatus === "missing" || i.fileStatus === "rejected" || i.fileStatus === "uploaded") && (
                   <div className="mt-2">
                     <ArtworkUploader number={o.number} token={t!} itemId={i.id} label={i.fileStatus === "uploaded" ? "Replace file" : "Upload artwork"} />
@@ -90,7 +94,7 @@ export default async function TrackOrder({ params, searchParams }: { params: Pro
       <div className="mt-6 grid gap-6 md:grid-cols-2">
         <div className="card p-6 text-sm">
           <h3 className="font-bold">Delivering to</h3>
-          <p className="mt-2 text-muted">{o.name}<br />{o.address}<br />{o.city} {o.pincode}<br />{o.phone}</p>
+          <p className="mt-2 text-muted">{o.name}<br />{o.address}<br />{o.city} {o.pincode}{o.country !== "India" && `, ${o.country}`}<br />{o.phone}</p>
         </div>
         <div className="card p-6 text-sm">
           <h3 className="font-bold">Activity</h3>

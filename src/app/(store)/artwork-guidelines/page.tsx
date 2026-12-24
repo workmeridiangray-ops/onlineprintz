@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 
-export const metadata: Metadata = {
-  title: "Artwork guidelines — file formats, bleed, resolution and colour",
+export const metadata: Metadata = pageMeta({
+  title: "Artwork guidelines: file formats, bleed and DPI",
   description: "How to prepare print-ready files: accepted formats, 300 DPI resolution, 3 mm bleed, safe zone, CMYK colour, fonts and packaging dielines.",
-  alternates: { canonical: "/artwork-guidelines" },
-};
+  path: "/artwork-guidelines",
+});
 
 const rules: [string, string][] = [
   ["File format", "A print-ready PDF is best. We also accept AI, CDR, PSD, EPS, TIFF, PNG and JPG. Files up to 200 MB can be uploaded on the product page or after ordering."],

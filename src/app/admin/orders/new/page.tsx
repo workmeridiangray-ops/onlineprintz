@@ -1,11 +1,10 @@
-import { redirect } from "next/navigation";
-import { isAdmin } from "@/lib/server/admin-auth";
+import { requirePerm } from "@/lib/server/admin-auth";
 import { ManualOrderForm } from "@/components/admin/ManualOrderForm";
 
 export const dynamic = "force-dynamic";
 
 export default async function NewOrderPage() {
-  if (!(await isAdmin())) redirect("/admin/login");
+  await requirePerm("create_orders");
   return (
     <>
       <ManualOrderForm />

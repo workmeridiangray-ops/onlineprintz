@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
-import { isAdmin } from "@/lib/server/admin-auth";
+import { currentStaff } from "@/lib/server/admin-auth";
 import { dashboardStats, listOrders } from "@/lib/server/orders";
 import { STATUS_LABEL } from "@/lib/server/schema";
+import { roleCan } from "@/lib/roles";
 import { inr } from "@/lib/pricing";
 import { STATUS_CLS } from "@/components/admin/status";
 
@@ -18,20 +19,23 @@ const TABS = [
 ] as const;
 
 
-export default async function AdminHome({ searchParams }: { searchParams: Promise<{ tab?: string; q?: string }> }) {
-  if (!(await isAdmin())) redirect("/admin/login");
-  const { tab = "needs_action", q } = await searchParams;
+export default async function AdminHome({ searchParams }: { searchParams: Promise<{ tab?: string; q?: string; denied?: string }> }) {
+  const me = await currentStaff();
+  if (!me) redirect("/admin/login");
+  const { tab = "needs_action", q, denied } = await searchParams;
+  const money = roleCan(me.role, "reports");
   const [stats, rows] = await Promise.all([dashboardStats(), listOrders({ status: tab, q })]);
 
   return (
     <>
       <div className="mx-auto max-w-7xl px-5 py-8">
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {denied && <p className="mb-5 rounded-xl bg-amber-50 px-4 py-3 text-sm text-amber-900">Your login doesn&apos;t include that page. Ask the owner if you need it.</p>}
+        <div className={`grid gap-4 sm:grid-cols-2 ${money ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
           {[
             ["Needs action", stats.needsAction, "Paid orders waiting for file check"],
             ["On the press", stats.printing, "Approved and printing"],
             ["In transit", stats.dispatched, "Shipped, not yet delivered"],
-            ["Paid revenue", inr(Math.round(stats.revenue)), `${stats.orders} paid orders, incl. GST`],
+            ...(money ? [["Paid revenue", inr(Math.round(stats.revenue)), `${stats.orders} paid orders, incl. GST, after refunds`]] : []),
           ].map(([k, v, d]) => (
             <div key={String(k)} className="card p-5">
               <div className="text-xs font-semibold uppercase tracking-wider text-muted">{k}</div>
@@ -86,7 +90,7 @@ export default async function AdminHome({ searchParams }: { searchParams: Promis
                     </td>
                     <td className="px-5 py-3.5">
                       <div className="font-medium">{o.name}</div>
-                      <div className="text-xs text-muted">{o.city} · {o.phone}</div>
+                      <div className="text-xs text-muted">{o.city}{o.country !== "India" ? `, ${o.country}` : ""} · {o.phone}</div>
                     </td>
                     <td className="px-5 py-3.5 text-muted">{o.items.map((i) => `${i.name} ×${i.quantity}`).join(", ")}</td>
                     <td className="px-5 py-3.5 text-xs">

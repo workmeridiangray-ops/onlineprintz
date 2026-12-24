@@ -1,6 +1,5 @@
 import Link from "next/link";
-import { redirect } from "next/navigation";
-import { isAdmin } from "@/lib/server/admin-auth";
+import { requirePerm } from "@/lib/server/admin-auth";
 import { marginReport, monthReport } from "@/lib/server/reports";
 import { inr } from "@/lib/pricing";
 import { PageHead } from "@/components/admin/ui";
@@ -14,7 +13,7 @@ function shift(month: string, d: number) {
 }
 
 export default async function Reports({ searchParams }: { searchParams: Promise<{ month?: string }> }) {
-  if (!(await isAdmin())) redirect("/admin/login");
+  await requirePerm("reports");
   const now = new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 7);
   let { month = now } = await searchParams;
   if (!/^\d{4}-\d{2}$/.test(month)) month = now;
@@ -28,25 +27,27 @@ export default async function Reports({ searchParams }: { searchParams: Promise<
   return (
     <>
       <div className="mx-auto max-w-7xl px-5 py-8">
-        <PageHead title="Reports" sub="Paid orders only, by payment date (IST)">
-          <div className="flex items-center gap-2">
+        <PageHead title="Reports" sub="Invoices by payment date, refunds by refund date (IST)">
+          <div className="flex flex-wrap items-center gap-2">
             <Link href={`/admin/reports?month=${shift(month, -1)}`} className="btn-ghost !px-3 !py-2">←</Link>
             <span className="w-36 text-center font-semibold">{label}</span>
             <Link href={`/admin/reports?month=${shift(month, 1)}`} className="btn-ghost !px-3 !py-2">→</Link>
+            <a href={`/api/admin/reports/credit-notes.csv?month=${month}`} className="btn-ghost !py-2.5">Credit notes (CSV)</a>
             <a href={`/api/admin/reports/gst.csv?month=${month}`} className="btn-primary !py-2.5">Download GST register (CSV)</a>
           </div>
         </PageHead>
 
-        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
           {[
             ["Gross sales", inr(r.gross), `${r.orders} orders · incl. GST`],
             ["Taxable value", inr(r.taxable), `after ${inr(r.discount)} discounts`],
-            ["GST collected", inr(r.cgst + r.sgst + r.igst), `CGST ${inr(r.cgst)} · SGST ${inr(r.sgst)} · IGST ${inr(r.igst)}`],
-            ["Average order", inr(r.aov), `${r.b2b} B2B orders with GSTIN`],
+            ["GST invoiced", inr(r.cgst + r.sgst + r.igst), `CGST ${inr(r.cgst)} · SGST ${inr(r.sgst)} · IGST ${inr(r.igst)}`],
+            ["Refunded", inr(r.refunds), `${r.refundCount} credit notes · incl. GST ${inr(r.refundTax)}`],
+            ["Average order", inr(r.aov), `${r.b2b} B2B with GSTIN · ${r.exports} exports`],
           ].map(([k, v, d]) => (
             <div key={k} className="card p-5">
               <div className="text-xs font-semibold uppercase tracking-wider text-muted">{k}</div>
-              <div className="mt-1 text-2xl font-extrabold">{v}</div>
+              <div className="mt-1 text-xl font-extrabold tabular-nums">{v}</div>
               <div className="mt-1 text-xs text-muted">{d}</div>
             </div>
           ))}
@@ -92,7 +93,7 @@ export default async function Reports({ searchParams }: { searchParams: Promise<
           </div>
         </div>
 
-        <div className="card mt-6 overflow-hidden">
+        <div className="card mt-6 overflow-x-auto">
           <div className="flex flex-wrap items-center justify-between gap-2 px-5 pt-5">
             <div>
               <h2 className="font-bold">Margin report</h2>

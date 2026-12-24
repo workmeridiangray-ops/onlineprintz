@@ -22,7 +22,7 @@ export function ProductEditor({ initial, categories, isNew }: Props) {
   const [saving, setSaving] = useState(false);
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
   const [uploading, setUploading] = useState<number | null>(null);
-  const model = p.pricing.model;
+  const model = p.pricing.model as "unit" | "book" | "grid"; // quote-only products use GuideEditor
 
   const edit = (fn: (d: Product) => void) =>
     setP((cur) => {
@@ -140,7 +140,7 @@ export function ProductEditor({ initial, categories, isNew }: Props) {
   const tiers: QtyTier[] = model === "unit" ? unit.qtyTiers : model === "book" ? book.copyTiers : [];
   const setTiers = (fn: (t: QtyTier[]) => void) =>
     edit((d) => {
-      if (d.pricing.model === "grid") return;
+      if (d.pricing.model === "grid" || d.pricing.model === "guide") return;
       const t = d.pricing.model === "unit" ? d.pricing.qtyTiers : d.pricing.copyTiers;
       fn(t);
       t.sort((a, b) => a.minQty - b.minQty);

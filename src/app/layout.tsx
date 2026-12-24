@@ -14,7 +14,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: `${SITE_NAME} — Premium Printing. Made Easy.`, template: `%s · ${SITE_NAME}` },
   description: SITE_DESCRIPTION,
-  alternates: { canonical: "/", types: { "application/rss+xml": `${SITE_URL}/blog/rss.xml` } },
+  // No canonical here: child pages would inherit it and tell search engines they are the home page.
+  alternates: { types: { "application/rss+xml": `${SITE_URL}/blog/rss.xml` } },
   robots: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
   applicationName: SITE_NAME,
   formatDetection: { telephone: false, email: false, address: false },
@@ -28,7 +29,6 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     title: `${SITE_NAME} — Premium Printing. Made Easy.`,
     description: SITE_DESCRIPTION,
-    url: SITE_URL,
     locale: "en_IN",
     images: [{ url: `/og?title=${encodeURIComponent("Premium printing. Made easy.")}&kicker=Online%20Printz`, width: 1200, height: 630 }],
   },

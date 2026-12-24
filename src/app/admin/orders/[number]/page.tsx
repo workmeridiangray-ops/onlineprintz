@@ -1,13 +1,15 @@
 import Link from "next/link";
-import { notFound, redirect } from "next/navigation";
-import { isAdmin } from "@/lib/server/admin-auth";
+import { notFound } from "next/navigation";
+import { requirePerm } from "@/lib/server/admin-auth";
 import { getOrder } from "@/lib/server/orders";
 import { STATUS_LABEL } from "@/lib/server/schema";
 import { shiprocketEnabled } from "@/lib/server/shiprocket";
 import { stateName } from "@/lib/checkout-schema";
+import { roleCan } from "@/lib/roles";
+import { fmtMoney } from "@/lib/quote";
 import { inr } from "@/lib/pricing";
 import { STATUS_CLS } from "@/components/admin/status";
-import { FileReview, NoteForm, ShipmentForm, StatusActions } from "@/components/admin/OrderActions";
+import { FileReview, NoteForm, RefundForm, ShipmentForm, StatusActions } from "@/components/admin/OrderActions";
 
 export const dynamic = "force-dynamic";
 
@@ -19,11 +21,12 @@ const FILE_CLS: Record<string, string> = {
 };
 
 export default async function AdminOrder({ params }: { params: Promise<{ number: string }> }) {
-  if (!(await isAdmin())) redirect("/admin/login");
+  const me = await requirePerm("orders");
   const o = await getOrder((await params).number);
   if (!o) notFound();
   const taxes: { label: string; amount: number }[] = JSON.parse(o.taxJson);
   const canPrint = o.items.every((i) => i.fileStatus === "approved");
+  const left = o.paidAt ? Math.round((o.total - o.refundedAmount) * 100) / 100 : 0;
   const reviewable = ["paid", "file_check"].includes(o.status);
 
   return (
@@ -36,6 +39,8 @@ export default async function AdminOrder({ params }: { params: Promise<{ number:
           {o.invoiceNumber && (
             <a className="text-sm font-semibold text-electric" href={`/api/orders/${o.number}/invoice`} target="_blank">Invoice {o.invoiceNumber} ↗</a>
           )}
+          {o.creditNotes.map((c) => <a key={c.id} className="text-sm font-semibold text-electric" href={`/api/orders/${o.number}/invoice?credit=${c.id}`} target="_blank">Credit note {c.number} ↗</a>)}
+          {o.quoteNumber && <span className="text-sm text-muted">From quote {o.quoteNumber}</span>}
         </div>
 
         <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_340px]">
@@ -73,6 +78,8 @@ export default async function AdminOrder({ params }: { params: Promise<{ number:
                   <div key={t.label} className="flex justify-between"><span className="text-muted">{t.label}</span><span>{inr(t.amount)}</span></div>
                 ))}
                 <div className="flex justify-between border-t border-line pt-2 font-bold"><span>Total</span><span>{inr(o.total)}</span></div>
+                {o.foreignTotal && <div className="flex justify-between text-muted"><span>Charged as (1 {o.currency} = ₹{o.fxRate})</span><span>{fmtMoney(o.foreignTotal, o.currency)}</span></div>}
+                {o.refundedAmount > 0 && <div className="flex justify-between font-semibold text-red-700"><span>Refunded</span><span>− {inr(o.refundedAmount)}</span></div>}
                 {o.razorpayPaymentId && <div className="pt-1 text-xs text-muted">Razorpay payment {o.razorpayPaymentId}</div>}
               </div>
             </section>
@@ -96,11 +103,12 @@ export default async function AdminOrder({ params }: { params: Promise<{ number:
             <section className="card p-5">
               <h2 className="mb-4 font-bold">Next step</h2>
               <StatusActions number={o.number} status={o.status} canPrint={canPrint} hasAwb={Boolean(o.awb)} />
+              {left > 0 && roleCan(me.role, "refunds") && <div className="mt-3"><RefundForm key={left} number={o.number} left={left} online={Boolean(o.razorpayPaymentId)} /></div>}
             </section>
             {["printing", "dispatched"].includes(o.status) && (
               <section className="card p-5">
                 <h2 className="mb-4 font-bold">Shipment</h2>
-                <ShipmentForm number={o.number} shiprocket={shiprocketEnabled} awb={o.awb} courier={o.courier} trackingUrl={o.trackingUrl} hasShiprocketShipment={!!o.shiprocketShipmentId} />
+                <ShipmentForm number={o.number} shiprocket={shiprocketEnabled && o.country === "India"} awb={o.awb} courier={o.courier} trackingUrl={o.trackingUrl} hasShiprocketShipment={!!o.shiprocketShipmentId} />
               </section>
             )}
             <section className="card p-5 text-sm">
@@ -112,7 +120,8 @@ export default async function AdminOrder({ params }: { params: Promise<{ number:
                 {o.gstin && <><br />GSTIN {o.gstin}</>}
               </p>
               <h3 className="mt-4 font-bold">Ship to</h3>
-              <p className="mt-1 text-muted">{o.address}<br />{o.city}, {stateName(o.state)} {o.pincode}</p>
+              <p className="mt-1 text-muted">{o.address}<br />{o.city}, {o.country === "India" ? stateName(o.state) : ""} {o.pincode}{o.country !== "India" && <><br />{o.country}</>}</p>
+              <p className="mt-2 text-xs text-muted">WhatsApp updates: {o.whatsappOptIn ? "yes" : "not opted in"}</p>
               <p className="mt-2 text-xs text-muted">Weight ~{o.weightKg} kg</p>
             </section>
           </aside>

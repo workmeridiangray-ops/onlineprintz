@@ -2,8 +2,8 @@ import "server-only";
 import fs from "fs";
 import path from "path";
 import { PDFDocument, StandardFonts, rgb, type PDFFont, type PDFPage } from "pdf-lib";
-import type { FullOrder } from "./orders";
-import { stateName } from "@/lib/checkout-schema";
+import type { CreditNoteRow, FullOrder } from "./orders";
+import { OVERSEAS, stateName } from "@/lib/checkout-schema";
 
 import { getSettings } from "./store";
 
@@ -31,7 +31,9 @@ function wrap(text: string, font: PDFFont, size: number, width: number) {
   return lines;
 }
 
-export async function renderInvoice(o: FullOrder) {
+/** The tax invoice, or a credit note against it when `cn` is given. */
+export async function renderInvoice(o: FullOrder, cn?: CreditNoteRow) {
+  const overseas = o.state === OVERSEAS;
   // Seller details come from admin Settings so the invoice matches the GST registration exactly.
   const st = await getSettings();
   const SELLER = {
@@ -42,13 +44,13 @@ export async function renderInvoice(o: FullOrder) {
     state: st.state,
   };
   const pdf = await PDFDocument.create();
-  pdf.setTitle(`Tax Invoice ${o.invoiceNumber}`);
+  pdf.setTitle(cn ? `Credit Note ${cn.number}` : `Tax Invoice ${o.invoiceNumber}`);
   const page: PDFPage = pdf.addPage([595.28, 841.89]); // A4
   const font = await pdf.embedFont(StandardFonts.Helvetica);
   const bold = await pdf.embedFont(StandardFonts.HelveticaBold);
   const W = 595.28;
   const M = 40;
-  const taxInvoice = taxesOf(o).length > 0;
+  const taxInvoice = taxesOf(o).length > 0 || Boolean(overseas && o.lutNumber);
   const text = (s: string, x: number, y: number, size = 9, f = font, color = NAVY) => page.drawText(clean(s), { x, y, size, font: f, color });
   const right = (s: string, xr: number, y: number, size = 9, f = font, color = NAVY) => text(s, xr - f.widthOfTextAtSize(clean(s), size), y, size, f, color);
 
@@ -61,22 +63,24 @@ export async function renderInvoice(o: FullOrder) {
   }
   text("Online Printz", M + 56, 841.89 - 46, 18, bold, rgb(1, 1, 1));
   text("PREMIUM PRINTING. MADE EASY.", M + 56, 841.89 - 61, 7, font, rgb(0.75, 0.82, 0.92));
-  right(taxInvoice ? "TAX INVOICE" : "INVOICE", W - M, 841.89 - 46, 16, bold, rgb(1, 1, 1));
+  right(cn ? "CREDIT NOTE" : taxInvoice ? "TAX INVOICE" : "INVOICE", W - M, 841.89 - 46, 16, bold, rgb(1, 1, 1));
   right(`Original for recipient`, W - M, 841.89 - 61, 8, font, rgb(0.75, 0.82, 0.92));
 
   let y = 841.89 - 120;
   // Seller / invoice meta
   text("SOLD BY", M, y, 7, bold, MUTED);
-  text("INVOICE DETAILS", 340, y, 7, bold, MUTED);
+  text(cn ? "CREDIT NOTE DETAILS" : "INVOICE DETAILS", 340, y, 7, bold, MUTED);
   y -= 14;
   text(SELLER.name, M, y, 10, bold);
   const paid = o.paidAt ?? o.createdAt;
+  const date = (d: Date) => d.toLocaleDateString("en-IN", { day: "2-digit", month: "short", year: "numeric", timeZone: "Asia/Kolkata" });
   const meta = [
-    ["Invoice no.", o.invoiceNumber ?? "-"],
-    ["Invoice date", paid.toLocaleDateString("en-IN", { day: "2-digit", month: "short", year: "numeric" })],
+    ...(cn ? [["Credit note no.", cn.number], ["Credit note date", date(cn.createdAt)], ["Against invoice", o.invoiceNumber ?? "-"]] : [["Invoice no.", o.invoiceNumber ?? "-"]]),
+    ["Invoice date", date(paid)],
     ["Order no.", o.number],
-    ["Place of supply", `${stateName(o.state)} (${o.state})`],
-    ["Payment", o.razorpayPaymentId ? `Razorpay ${o.razorpayPaymentId}` : "Prepaid"],
+    ["Place of supply", overseas ? o.country : `${stateName(o.state)} (${o.state})`],
+    ...(cn ? (cn.refundId ? [["Refund", `Razorpay ${cn.refundId}`]] : []) : [["Payment", o.razorpayPaymentId ? `Razorpay ${o.razorpayPaymentId}` : "Prepaid"]]),
+    ...(o.foreignTotal && !cn ? [["Invoice value", `${o.currency} ${o.foreignTotal.toFixed(2)}`], ["Exchange rate", `1 ${o.currency} = Rs. ${o.fxRate}`]] : []),
   ];
   let my = y;
   for (const [k, v] of meta) {
@@ -100,7 +104,7 @@ export async function renderInvoice(o: FullOrder) {
   y -= 18;
   text(o.company ? `${o.company} (${o.name})` : o.name, M, y, 10, bold);
   y -= 12;
-  for (const l of wrap(`${o.address}, ${o.city}, ${stateName(o.state)} - ${o.pincode}`, font, 8.5, 360)) {
+  for (const l of wrap(`${o.address}, ${o.city}, ${overseas ? `${o.pincode}, ${o.country}` : `${stateName(o.state)} - ${o.pincode}`}`, font, 8.5, 360)) {
     text(l, M, y, 8.5);
     y -= 11;
   }
@@ -122,7 +126,18 @@ export async function renderInvoice(o: FullOrder) {
   right("Rate", cols.rate + 40, y, 8, bold, MUTED);
   right(taxInvoice ? "Taxable value" : "Amount", cols.amt, y, 8, bold, MUTED);
   y -= 22;
-  o.items.forEach((it, idx) => {
+  if (cn) {
+    text("1", cols.n + 4, y, 8.5);
+    text(`Refund against invoice ${o.invoiceNumber ?? o.number}`, cols.desc, y, 8.5, bold);
+    text([...new Set(o.items.map((i) => i.hsn))].slice(0, 1).join(""), cols.hsn, y, 8.5);
+    right(money(cn.taxable), cols.amt, y, 8.5);
+    y -= 11;
+    for (const l of wrap(o.items.map((i) => `${i.name} x ${i.quantity}`).join(", "), font, 7.5, cols.hsn - cols.desc - 10)) {
+      text(l, cols.desc, y, 7.5, font, MUTED);
+      y -= 9.5;
+    }
+    y -= 14;
+  } else o.items.forEach((it, idx) => {
     text(String(idx + 1), cols.n + 4, y, 8.5);
     text(it.name, cols.desc, y, 8.5, bold);
     text(it.hsn, cols.hsn, y, 8.5);
@@ -140,7 +155,7 @@ export async function renderInvoice(o: FullOrder) {
     y = dy - 14;
     page.drawLine({ start: { x: M, y: y + 10 }, end: { x: W - M, y: y + 10 }, thickness: 0.5, color: LINE });
   });
-  if (o.shipping) {
+  if (o.shipping && !cn) {
     text(String(o.items.length + 1), cols.n + 4, y - 4, 8.5);
     text("Shipping & handling", cols.desc, y - 4, 8.5, bold);
     text("996812", cols.hsn, y - 4, 8.5);
@@ -150,12 +165,12 @@ export async function renderInvoice(o: FullOrder) {
 
   // Totals
   y -= 6;
-  const taxes: { label: string; amount: number }[] = JSON.parse(o.taxJson);
+  const taxes: { label: string; amount: number }[] = JSON.parse(cn ? cn.taxJson : o.taxJson);
   const rows: [string, string, boolean][] = [
-    ...(o.discount ? ([["Item total", money(o.subtotal), false], [`Discount${o.couponCode ? ` (${o.couponCode})` : ""}`, `- ${money(o.discount)}`, false]] as [string, string, boolean][]) : []),
-    [taxInvoice ? "Taxable value" : "Subtotal", money(o.subtotal - o.discount + o.shipping), false],
+    ...(o.discount && !cn ? ([["Item total", money(o.subtotal), false], [`Discount${o.couponCode ? ` (${o.couponCode})` : ""}`, `- ${money(o.discount)}`, false]] as [string, string, boolean][]) : []),
+    [taxInvoice ? "Taxable value" : "Subtotal", money(cn ? cn.taxable : o.subtotal - o.discount + o.shipping), false],
     ...taxes.map((t) => [t.label, money(t.amount), false] as [string, string, boolean]),
-    [taxInvoice ? "Total (incl. GST)" : "Total", money(o.total), true],
+    [cn ? "Total credited" : taxInvoice && !overseas ? "Total (incl. GST)" : "Total", money(cn ? cn.total : o.total), true],
   ];
   for (const [k, v, strong] of rows) {
     if (strong) {
@@ -169,7 +184,10 @@ export async function renderInvoice(o: FullOrder) {
     }
     y -= strong ? 26 : 15;
   }
-  if (taxInvoice) {
+  if (overseas && o.lutNumber) {
+    for (const [k, l] of wrap("SUPPLY MEANT FOR EXPORT UNDER BOND OR LETTER OF UNDERTAKING WITHOUT PAYMENT OF INTEGRATED TAX", bold, 7.5, 270).entries()) text(l, M, y + 40 - k * 10, 7.5, bold);
+    text(`LUT ARN: ${o.lutNumber}`, M, y + 12, 8, font, MUTED);
+  } else if (taxInvoice) {
     text(`Tax type: ${o.state === SELLER.state ? "Intra-state (CGST + SGST)" : "Inter-state (IGST)"}`, M, y + 40, 8, font, MUTED);
     text(`Reverse charge: No`, M, y + 28, 8, font, MUTED);
   } else text("No GST charged — supplier not registered under GST.", M, y + 40, 8, font, MUTED);

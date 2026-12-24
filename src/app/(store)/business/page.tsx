@@ -1,15 +1,15 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { storeCatalog } from "@/lib/server/store";
 import { ProductCard } from "@/components/ProductCard";
 import { IconChat, IconFileCheck, IconReceipt, IconSpark, IconTruck, IconShield } from "@/components/Icons";
 
-export const metadata: Metadata = {
-  title: "Printing for businesses — bulk pricing, GST invoices, repeat orders",
-  description:
-    "Bulk printing and packaging for brands, agencies, restaurants, clinics and publishers. Quantity discounts built into every price, GST tax invoices, reorders in one click and tailored quotes within one working day.",
-  alternates: { canonical: "/business" },
-};
+export const metadata: Metadata = pageMeta({
+  title: "Bulk printing for businesses, with GST invoices",
+  description: "Bulk printing and packaging for brands, agencies, restaurants, clinics and publishers. Quantity discounts, invoices, one-click reorders and quotes in a day.",
+  path: "/business",
+});
 
 const perks: [typeof IconSpark, string, string][] = [
   [IconSpark, "Bulk pricing built in", "Every product page shows the price for each quantity break, so you can see exactly where the per-piece cost drops before you order."],

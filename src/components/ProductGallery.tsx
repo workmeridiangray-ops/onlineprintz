@@ -11,7 +11,7 @@ export function ProductGallery({ product }: { product: Product }) {
     <div>
       <div className="card overflow-hidden p-2">
         <div className="aspect-square overflow-hidden rounded-xl">
-          <ProductVisual product={product} index={i} priority />
+          <ProductVisual product={product} index={i} priority sizes="(max-width: 1024px) 100vw, 400px" />
         </div>
       </div>
       {count > 1 && (
@@ -23,7 +23,7 @@ export function ProductGallery({ product }: { product: Product }) {
               className={`aspect-square overflow-hidden rounded-lg border-2 transition ${idx === i ? "border-electric" : "border-transparent opacity-70 hover:opacity-100"}`}
               aria-label={`Image ${idx + 1}`}
             >
-              <ProductVisual product={product} index={idx} />
+              <ProductVisual product={product} index={idx} sizes="96px" />
             </button>
           ))}
         </div>

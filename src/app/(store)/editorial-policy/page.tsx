@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { storeCatalog } from "@/lib/server/store";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "How we write and check our guides",
   description: "How Online Printz writes its printing and packaging guides, where the regulatory facts come from, what we never state as fact, and how to report a correction.",
-  alternates: { canonical: "/editorial-policy" },
-};
+  path: "/editorial-policy",
+});
 
 export default async function EditorialPolicyPage() {
   const { settings } = await storeCatalog();

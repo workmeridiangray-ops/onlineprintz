@@ -8,7 +8,8 @@ const FROM_EMAIL = process.env.MAIL_FROM_EMAIL || "orders@onlineprintz.com";
 const FROM_NAME = process.env.MAIL_FROM_NAME || "Online Printz";
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, "");
 
-type Kind = "confirmed" | "file_rejected" | "printing" | "dispatched" | "delivered" | "cancelled";
+export type OrderMessage = "confirmed" | "file_rejected" | "printing" | "dispatched" | "delivered" | "cancelled" | "refunded";
+type Kind = OrderMessage;
 
 const inr = (n: number) => "₹" + n.toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
@@ -29,7 +30,7 @@ function itemsTable(o: FullOrder) {
   const rows = o.items
     .map((i) => `<tr><td style="padding:8px 0;border-bottom:1px solid #E3E9F1"><b>${i.name}</b> × ${i.quantity}<br><span style="color:#5B6B82;font-size:12px">${i.summary}</span></td><td align="right" style="padding:8px 0;border-bottom:1px solid #E3E9F1">${inr(i.subtotal)}</td></tr>`)
     .join("");
-  return `<table width="100%" style="font-size:14px;margin-top:12px">${rows}<tr><td style="padding-top:10px"><b>Total paid</b></td><td align="right" style="padding-top:10px"><b>${inr(o.total)}</b></td></tr></table>`;
+  return `<table width="100%" style="font-size:14px;margin-top:12px">${rows}<tr><td style="padding-top:10px"><b>Total paid</b></td><td align="right" style="padding-top:10px"><b>${o.foreignTotal ? `${o.currency} ${o.foreignTotal.toFixed(2)} (${inr(o.total)})` : inr(o.total)}</b></td></tr></table>`;
 }
 
 function build(kind: Kind, o: FullOrder, extra?: Record<string, string>) {
@@ -68,6 +69,11 @@ function build(kind: Kind, o: FullOrder, extra?: Record<string, string>) {
       };
     case "delivered":
       return { subject: `${o.number} delivered`, html: layout("Delivered!", "<p>Your order has been delivered. If anything isn't right with the print, reply within 7 days with a photo and we'll make it right.</p>", o) };
+    case "refunded":
+      return {
+        subject: `Refund for ${o.number}`,
+        html: layout("Your refund is on its way", `<p>We've refunded <b>${extra?.amount}</b> for order ${o.number}. It usually reaches your account in 5–7 working days, depending on your bank.</p>${extra?.creditNoteUrl ? `<p style="font-size:13px;color:#5B6B82">Credit note: <a href="${extra.creditNoteUrl}">download PDF</a></p>` : ""}`, o),
+      };
     case "cancelled":
       return { subject: `${o.number} cancelled`, html: layout("Your order was cancelled", "<p>If you've been charged, the refund is processed to your original payment method within 5–7 working days.</p>", o) };
   }

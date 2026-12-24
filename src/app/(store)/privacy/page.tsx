@@ -1,8 +1,13 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { LegalPage, POLICY_UPDATED } from "@/components/LegalPage";
 import { storeCatalog } from "@/lib/server/store";
 
-export const metadata: Metadata = { title: "Privacy Policy" };
+export const metadata: Metadata = pageMeta({
+  title: "Privacy policy",
+  description: "What personal details and artwork Online Printz collects, why we need them, who we share them with and how to ask for them to be deleted.",
+  path: "/privacy",
+});
 
 export default async function PrivacyPage() {
   const { settings: s } = await storeCatalog();

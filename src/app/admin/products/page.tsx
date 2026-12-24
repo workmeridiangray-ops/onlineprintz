@@ -1,6 +1,5 @@
 import Link from "next/link";
-import { redirect } from "next/navigation";
-import { isAdmin } from "@/lib/server/admin-auth";
+import { requirePerm } from "@/lib/server/admin-auth";
 import { loadCatalog, readRateSheet } from "@/lib/server/store";
 import { BulkPriceTools } from "@/components/admin/BulkPriceTools";
 import { inr } from "@/lib/pricing";
@@ -11,7 +10,7 @@ import { CategoryEditor } from "@/components/admin/CategoryEditor";
 export const dynamic = "force-dynamic";
 
 export default async function AdminProducts() {
-  if (!(await isAdmin())) redirect("/admin/login");
+  await requirePerm("catalog");
   const { products, categories, summaries } = await loadCatalog();
   const sheetCount = readRateSheet()?.products.length ?? null;
   const from = new Map(summaries.map((x) => [x.slug, x]));
@@ -22,6 +21,7 @@ export default async function AdminProducts() {
         <PageHead title="Products & pricing" sub={`${products.length} products · edit options, rate tables, bulk discounts and photos`}>
           <div className="flex gap-2">
             <Link href="/admin/products/new?model=unit" className="btn-primary !py-2.5">+ Per-piece product</Link>
+            <Link href="/admin/products/new?model=guide" className="btn-ghost !py-2.5">+ Quote-only product</Link>
             <Link href="/admin/products/new?model=book" className="btn-ghost !py-2.5">+ Per-page product</Link>
           </div>
         </PageHead>
@@ -40,7 +40,7 @@ export default async function AdminProducts() {
                     const sm = from.get(p.slug);
                     return (
                       <Link key={p.slug} href={`/admin/products/${p.slug}`} className="flex items-center gap-4 px-4 py-3 transition hover:bg-ice/70">
-                        <div className="h-14 w-14 shrink-0 overflow-hidden rounded-lg"><ProductVisual product={p} /></div>
+                        <div className="h-14 w-14 shrink-0 overflow-hidden rounded-lg"><ProductVisual product={p} sizes="96px" /></div>
                         <div className="min-w-0 flex-1">
                           <div className="flex items-center gap-2">
                             <span className="font-semibold">{p.name}</span>
@@ -48,11 +48,11 @@ export default async function AdminProducts() {
                             {p.featured && <span className="rounded bg-electric/10 px-1.5 py-0.5 text-[10px] font-semibold text-electric">Bestseller</span>}
                           </div>
                           <div className="truncate text-xs text-muted">
-                            {p.pricing.model === "book" ? "Per page" : p.pricing.model === "grid" ? `Rate sheet · ${p.pricing.breaks.length} qty breaks` : "Per piece"} · MOQ {p.moq} · HSN {p.hsn} · GST {p.gstRate}% · {p.images?.length ?? 0} photos
+                            {p.pricing.model === "guide" ? `By quote · ${p.pricing.types.length} types` : p.pricing.model === "book" ? "Per page" : p.pricing.model === "grid" ? `Rate sheet · ${p.pricing.breaks.length} qty breaks` : "Per piece"} · MOQ {p.moq} · HSN {p.hsn} · GST {p.gstRate}% · {p.images?.length ?? 0} photos
                           </div>
                         </div>
                         <div className="text-right">
-                          <div className="text-sm font-bold">{sm?.fromPrice != null ? inr(sm.fromPrice) : <span className="text-red-600">Pricing error</span>}</div>
+                          <div className="text-sm font-bold">{sm?.fromPrice != null ? <>{inr(sm.fromPrice)}{sm.guide && <span className="font-normal text-muted"> each</span>}</> : sm?.guide ? "On request" : <span className="text-red-600">Pricing error</span>}</div>
                           <div className="text-[11px] text-muted">{sm?.fromQty.toLocaleString("en-IN")} {sm?.unitWord}</div>
                         </div>
                       </Link>

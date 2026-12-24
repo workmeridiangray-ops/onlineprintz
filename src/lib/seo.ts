@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { SITE_URL } from "@/lib/server/email";
 
 /** Shared search / answer-engine helpers. Every absolute URL comes from NEXT_PUBLIC_SITE_URL, so moving to
@@ -36,3 +37,27 @@ export const ogImage = (title: string, kicker?: string) =>
 
 /** Markdown-ish to plain text, for schema answers and llms-full.txt. */
 export const plain = (s: string) => s.replace(/\*\*([^*]+)\*\*/g, "$1").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\s+/g, " ").trim();
+
+/** Adds " · Online Printz" only when the whole title still fits in a search result. */
+export const fitTitle = (t: string): Metadata["title"] => (t.length + SITE_NAME.length + 3 <= 60 ? t : { absolute: t });
+
+/** Trims a description to search-snippet length at a word boundary. */
+export function clampDesc(s: string, max = 158) {
+  const t = s.replace(/\s+/g, " ").trim();
+  if (t.length <= max) return t;
+  const cut = t.slice(0, max - 1);
+  return `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[\s,;:.–—-]+$/, "")}…`;
+}
+
+/** Title, description, canonical and social tags for one page. Every indexable page must set its own canonical. */
+export function pageMeta({ title, description, path, image, kicker, absoluteTitle }: { title: string; description: string; path: string; image?: string; kicker?: string; absoluteTitle?: boolean }): Metadata {
+  const desc = clampDesc(description);
+  const img = image ?? ogImage(title, kicker ?? SITE_NAME);
+  return {
+    title: absoluteTitle ? { absolute: title } : fitTitle(title),
+    description: desc,
+    alternates: { canonical: path },
+    openGraph: { type: "website", siteName: SITE_NAME, locale: "en_IN", title, description: desc, url: path, images: [image ? { url: img } : { url: img, width: 1200, height: 630 }] },
+    twitter: { card: "summary_large_image", title, description: desc, images: [img] },
+  };
+}

@@ -87,27 +87,57 @@ export function StatusActions({ number, status, canPrint, hasAwb }: { number: st
           className="w-full rounded-xl border border-red-200 bg-white px-4 py-2.5 text-sm font-semibold text-red-700 hover:bg-red-50"
           disabled={busy}
           onClick={() => {
-            const reason = prompt("Reason for cancelling (shown in the order log). Refund the payment from the Razorpay dashboard.");
+            const reason = prompt("Reason for cancelling (shown in the order log). To return the money, use Refund afterwards.");
             if (reason) run(() => post(number, "status", { status: "cancelled", note: reason }));
           }}
         >
           Cancel order
         </button>
       )}
-      {!["pending_payment", "refunded"].includes(status) && (
-        <button
-          className="w-full rounded-xl border border-red-200 bg-white px-4 py-2.5 text-sm font-semibold text-red-700 hover:bg-red-50"
-          disabled={busy}
-          onClick={() => {
-            const reason = prompt("Reason for the refund (shown in the order log). This refunds the full payment via Razorpay if one is on file.");
-            if (reason !== null) run(() => post(number, "refund", { note: reason }));
-          }}
-        >
-          Refund order
-        </button>
-      )}
       {err && <p className="text-sm text-red-600">{err}</p>}
     </div>
+  );
+}
+
+export function RefundForm({ number, left, online }: { number: string; left: number; online: boolean }) {
+  const { busy, err, run } = useAction();
+  const [open, setOpen] = useState(false);
+  const [amount, setAmount] = useState(String(left));
+  const [note, setNote] = useState("");
+  const [outside, setOutside] = useState(!online);
+  if (!open)
+    return (
+      <button className="w-full rounded-xl border border-red-200 bg-white px-4 py-2.5 text-sm font-semibold text-red-700 hover:bg-red-50" onClick={() => { setAmount(String(left)); setOpen(true); }}>
+        Refund
+      </button>
+    );
+  return (
+    <form
+      className="space-y-3"
+      onSubmit={(e) => {
+        e.preventDefault();
+        run(async () => {
+          await post(number, "refund", { amount: Number(amount), note, outside });
+          setOpen(false);
+        });
+      }}
+    >
+      <label className="block">
+        <span className="label">Amount (₹, incl. GST)</span>
+        <input className="input !py-2" type="number" step="0.01" min="0.01" max={left} value={amount} onChange={(e) => setAmount(e.target.value)} />
+        <span className="mt-1 block text-xs text-muted">Up to ₹{left.toLocaleString("en-IN")}. Lower it for a part refund.</span>
+      </label>
+      <input className="input !py-2" placeholder="Reason (staff only)" value={note} onChange={(e) => setNote(e.target.value)} />
+      <label className="flex gap-2 text-sm">
+        <input type="checkbox" checked={outside} onChange={(e) => setOutside(e.target.checked)} className="mt-1" />
+        <span>I&apos;ve already returned this money outside this site. Only record it.</span>
+      </label>
+      <button className="w-full rounded-xl bg-red-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-red-700 disabled:opacity-50" disabled={busy || !(Number(amount) > 0)}>
+        {busy ? "Working…" : outside ? "Record refund and issue credit note" : `Refund ₹${Number(amount).toLocaleString("en-IN")} now`}
+      </button>
+      <button type="button" className="w-full text-sm font-semibold text-muted" disabled={busy} onClick={() => setOpen(false)}>Cancel</button>
+      {err && <p className="text-sm text-red-600">{err}</p>}
+    </form>
   );
 }
 

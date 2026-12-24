@@ -1,5 +1,4 @@
-import { redirect } from "next/navigation";
-import { isAdmin } from "@/lib/server/admin-auth";
+import { requirePerm } from "@/lib/server/admin-auth";
 import { loadCatalog } from "@/lib/server/store";
 import { optionDisplay } from "@/lib/catalog";
 import { PageHead } from "@/components/admin/ui";
@@ -8,7 +7,7 @@ import { MaterialLibrary } from "@/components/admin/MaterialLibrary";
 export const dynamic = "force-dynamic";
 
 export default async function Materials() {
-  if (!(await isAdmin())) redirect("/admin/login");
+  await requirePerm("catalog");
   const { products } = await loadCatalog();
   const map = new Map<string, { label: string; products: number; image?: string; withPhoto: number }>();
   for (const p of products)

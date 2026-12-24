@@ -1,5 +1,4 @@
-import { redirect } from "next/navigation";
-import { isAdmin } from "@/lib/server/admin-auth";
+import { requirePerm } from "@/lib/server/admin-auth";
 import { listAbandonedCarts } from "@/lib/server/abandoned-carts";
 import { loadCatalog } from "@/lib/server/store";
 import { describeSelection } from "@/lib/catalog";
@@ -13,7 +12,7 @@ export const dynamic = "force-dynamic";
 // /api/cron/abandoned-carts) emails a one-time reminder; this is also where
 // to resend one by hand, e.g. while the cron isn't yet scheduled on hosting.
 export default async function AbandonedCartsPage() {
-  if (!(await isAdmin())) redirect("/admin/login");
+  await requirePerm("customers");
   const [rows, catalog] = await Promise.all([listAbandonedCarts(), loadCatalog()]);
 
   return (

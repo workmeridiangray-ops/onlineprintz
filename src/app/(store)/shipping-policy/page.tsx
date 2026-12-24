@@ -1,10 +1,15 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import { LegalPage, POLICY_UPDATED } from "@/components/LegalPage";
 import { storeCatalog } from "@/lib/server/store";
 import { inr } from "@/lib/pricing";
 
-export const metadata: Metadata = { title: "Shipping Policy" };
+export const metadata: Metadata = pageMeta({
+  title: "Shipping policy",
+  description: "Dispatch times, delivery times, shipping charges and tracking for Online Printz orders delivered across India.",
+  path: "/shipping-policy",
+});
 
 export default async function ShippingPolicyPage() {
   const { settings: s } = await storeCatalog();

@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { allPosts, getPost, marketHub, postParts, productLinks, slugify } from "@/lib/blog";
+import { officialSources } from "@/lib/sources";
 import { BlogBody } from "@/components/BlogBody";
 import { ProductCard } from "@/components/ProductCard";
 import { storeCatalog } from "@/lib/server/store";
 import { SITE_URL } from "@/lib/server/email";
-import { abs, breadcrumbs, faqPage, ld, LOGO_URL, ogImage, ORG_ID, plain, SITE_NAME } from "@/lib/seo";
+import { abs, breadcrumbs, clampDesc, faqPage, fitTitle, ld, LOGO_URL, ogImage, ORG_ID, plain, SITE_NAME } from "@/lib/seo";
 
 export function generateStaticParams() {
   return allPosts().map((p) => ({ slug: p.slug }));
@@ -18,8 +19,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!post) return {};
   const image = ogImage(post.title, post.industry !== "General" ? post.industry : post.category);
   return {
-    title: post.title,
-    description: post.description,
+    title: fitTitle(post.title),
+    description: clampDesc(post.description),
     alternates: { canonical: `/blog/${post.slug}` },
     authors: [{ name: `${SITE_NAME} guides team`, url: `${SITE_URL}/editorial-policy` }],
     keywords: [post.industry !== "General" ? post.industry : null, post.category, post.market, "printing", "packaging"].filter((x): x is string => Boolean(x)),
@@ -44,6 +45,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const post = getPost(slug);
   if (!post) notFound();
   const { lead, main, faqs, headings, words, minutes } = postParts(post);
+  const sources = officialSources(`${post.title}\n${post.body}`);
   const { summaries } = await storeCatalog();
   const mentioned = productLinks(post).map((s) => summaries.find((p) => p.slug === s)).filter((p): p is (typeof summaries)[number] => Boolean(p)).slice(0, 3);
 
@@ -80,6 +82,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     publisher: { "@type": "Organization", "@id": ORG_ID, name: SITE_NAME, logo: { "@type": "ImageObject", url: LOGO_URL } },
     speakable: { "@type": "SpeakableSpecification", cssSelector: ["#quick-answer", "h1"] },
     ...(mentioned.length ? { mentions: mentioned.map((p) => ({ "@type": "Product", name: p.name, url: abs(`/products/${p.slug}`) })) } : {}),
+    ...(sources.length ? { citation: sources.map((x) => ({ "@type": "CreativeWork", name: x.name, url: x.url })) } : {}),
     potentialAction: { "@type": "ReadAction", target: url },
     sourceOrganization: { "@id": ORG_ID },
     isAccessibleForFree: true,
@@ -163,6 +166,15 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <Link href={market === "India" ? "/quote" : "/international"} className="btn-primary">Get a quote</Link>
         </div>
       </div>
+
+      {sources.length > 0 && (
+        <section className="mt-14">
+          <h2 id="official-sources" className="text-xl font-bold">Check the official rules</h2>
+          <ul className="mt-4 list-disc space-y-2 pl-6 text-[15px]">
+            {sources.map((x) => <li key={x.url}><a href={x.url} target="_blank" rel="noopener" className="font-semibold text-electric hover:underline">{x.name}</a></li>)}
+          </ul>
+        </section>
+      )}
 
       <aside className="mt-10 rounded-2xl bg-ice/60 p-6 text-sm text-muted">
         <p className="font-semibold text-navy">About this guide</p>

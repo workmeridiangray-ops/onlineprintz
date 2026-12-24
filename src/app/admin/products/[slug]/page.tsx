@@ -1,13 +1,16 @@
 import Link from "next/link";
-import { notFound, redirect } from "next/navigation";
-import { isAdmin } from "@/lib/server/admin-auth";
+import { notFound } from "next/navigation";
+import { requirePerm } from "@/lib/server/admin-auth";
 import { loadCatalog } from "@/lib/server/store";
+import { GuideEditor } from "@/components/admin/GuideEditor";
 import { ProductEditor } from "@/components/admin/ProductEditor";
 import type { Product } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
 
-function template(model: "unit" | "book", category: string): Product {
+function template(model: "unit" | "book" | "guide", category: string): Product {
+  if (model === "guide")
+    return { slug: "", name: "", category, tagline: "Made to order", description: "", hsn: "", gstRate: 18, moq: 1, qtyPresets: [1], dispatchDays: "", options: [], pricing: { model: "guide", types: [{ name: "Standard", price: null }] }, weightPerUnitG: 0, art: "box", active: false, images: [] };
   const base = {
     slug: "",
     name: "",
@@ -64,20 +67,20 @@ function template(model: "unit" | "book", category: string): Product {
 }
 
 export default async function EditProduct({ params, searchParams }: { params: Promise<{ slug: string }>; searchParams: Promise<{ model?: string }> }) {
-  if (!(await isAdmin())) redirect("/admin/login");
+  await requirePerm("catalog");
   const { slug } = await params;
   const { model } = await searchParams;
   const { products, categories } = await loadCatalog();
   const isNew = slug === "new";
-  const product = isNew ? template(model === "book" ? "book" : "unit", categories[0]?.id ?? "") : products.find((p) => p.slug === slug);
+  const product = isNew ? template(model === "book" || model === "guide" ? model : "unit", categories[0]?.id ?? "") : products.find((p) => p.slug === slug);
   if (!product) notFound();
 
   return (
     <>
       <div className="mx-auto max-w-7xl px-5 py-8">
         <Link href="/admin/products" className="text-sm font-semibold text-electric">← All products</Link>
-        <h1 className="mb-6 mt-2 text-2xl font-extrabold tracking-tight">{isNew ? `New ${model === "book" ? "per-page" : "per-piece"} product` : product.name}</h1>
-        <ProductEditor initial={product} categories={categories} isNew={isNew} />
+        <h1 className="mb-6 mt-2 text-2xl font-extrabold tracking-tight">{isNew ? `New ${model === "book" ? "per-page" : model === "guide" ? "quote-only" : "per-piece"} product` : product.name}</h1>
+        {product.pricing.model === "guide" ? <GuideEditor initial={product} categories={categories} isNew={isNew} /> : <ProductEditor initial={product} categories={categories} isNew={isNew} />}
       </div>
     </>
   );

@@ -17,6 +17,16 @@ const nextConfig: NextConfig = {
       { source: "/sitemap_index.xml", destination: "/sitemap.xml", permanent: true },
     ];
   },
+  poweredByHeader: false,
+  // Send titles, descriptions and canonicals in <head> to every visitor. By default Next.js streams them
+  // after the page body for any crawler it doesn't recognise, which includes GPTBot, ClaudeBot and PerplexityBot.
+  htmlLimitedBots: /.*/,
+  images: {
+    minimumCacheTTL: 31536000, // media keys never change content
+    deviceSizes: [640, 828, 1200],
+    imageSizes: [96, 256, 384],
+    remotePatterns: process.env.NEXT_PUBLIC_MEDIA_BASE ? [new URL(`${process.env.NEXT_PUBLIC_MEDIA_BASE.replace(/\/$/, "")}/**`)] : [],
+  },
   experimental: {
     cpus: 1,
     workerThreads: false,

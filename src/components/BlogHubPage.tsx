@@ -6,7 +6,7 @@ import { slugify } from "@/lib/blog";
 import { storeCatalog } from "@/lib/server/store";
 import { ProductCard } from "@/components/ProductCard";
 import { SITE_URL } from "@/lib/server/email";
-import { abs, breadcrumbs, ld, ogImage } from "@/lib/seo";
+import { abs, breadcrumbs, clampDesc, fitTitle, ld, ogImage } from "@/lib/seo";
 
 const KIND_LABEL: Record<HubKind, string> = { industry: "Industries", topic: "Topics", market: "Markets" };
 
@@ -15,8 +15,8 @@ export function hubMetadata(kind: HubKind, slug: string): Metadata {
   if (!hub) return {};
   const image = ogImage(hub.title, `${hub.posts.length} guides`);
   return {
-    title: hub.title,
-    description: hub.description,
+    title: fitTitle(hub.title),
+    description: clampDesc(hub.description),
     alternates: { canonical: `/blog/${kind}/${hub.slug}` },
     openGraph: { type: "website", title: hub.title, description: hub.description, url: `/blog/${kind}/${hub.slug}`, images: [{ url: image, width: 1200, height: 630 }] },
     twitter: { card: "summary_large_image", title: hub.title, description: hub.description, images: [image] },

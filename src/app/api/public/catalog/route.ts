@@ -8,7 +8,7 @@ import { loadCatalog } from "@/lib/server/store";
 export async function GET() {
   const cat = await loadCatalog();
   const products = cat.products
-    .filter((p) => p.active !== false)
+    .filter((p) => p.active !== false && p.pricing.model !== "guide")
     .map((p) => ({
       slug: p.slug,
       name: p.name,

@@ -6,7 +6,8 @@ export function adjustPrices(p: Product, pct: number): Product {
   const r = (n: number) => Math.round(n * f * 100) / 100;
   const d = structuredClone(p);
   const pr = d.pricing;
-  if (pr.model === "grid") for (const sz of Object.values(pr.totals)) for (const row of Object.values(sz)) row.forEach((v, i) => (row[i] = v == null ? null : r(v)));
+  if (pr.model === "guide") pr.types.forEach((t) => (t.price = t.price == null ? null : r(t.price)));
+  else if (pr.model === "grid") for (const sz of Object.values(pr.totals)) for (const row of Object.values(sz)) row.forEach((v, i) => (row[i] = v == null ? null : r(v)));
   else if (pr.model === "unit") {
     for (const row of Object.values(pr.base)) for (const k of Object.keys(row)) row[k] = r(row[k]);
     for (const m of Object.values(pr.addons ?? {})) for (const k of Object.keys(m)) m[k] = r(m[k]);

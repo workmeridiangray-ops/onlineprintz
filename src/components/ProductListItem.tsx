@@ -27,8 +27,8 @@ export function ProductListItem({ product }: { product: ProductSummary }) {
         </div>
         <div className="flex shrink-0 items-center justify-between gap-4 sm:flex-col sm:items-end sm:justify-center sm:gap-0.5">
           <div className="text-right">
-            <div className="text-[10.5px] font-medium uppercase tracking-wider text-muted">{product.fromQty.toLocaleString("en-IN")} {product.unitWord} from</div>
-            <div className="text-lg font-extrabold tracking-tight text-navy">{from !== null ? inr(from) : "—"}</div>
+            <div className="text-[10.5px] font-medium uppercase tracking-wider text-muted">{product.guide ? "From" : `${product.fromQty.toLocaleString("en-IN")} ${product.unitWord} from`}</div>
+            <div className="text-lg font-extrabold tracking-tight text-navy">{from !== null ? inr(from) : product.guide ? "On request" : "—"}{product.guide && from !== null && <span className="text-xs font-semibold text-muted"> each</span>}</div>
           </div>
           <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full border border-line text-electric transition group-hover:border-electric group-hover:bg-electric group-hover:text-white">→</span>
         </div>

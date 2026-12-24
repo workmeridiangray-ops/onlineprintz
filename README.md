@@ -42,7 +42,7 @@ Prices are always recomputed on the server — the browser's price is display-on
 | Artwork upload straight to Cloudflare R2 (up to 200 MB, progress bar), at configure time or after ordering | `src/lib/server/storage.ts`, `src/lib/upload-client.ts` |
 | Customer tracking page: status, upload/replace files, see rejection reasons, download invoice | `/track`, `/track/[number]?t=…` |
 | Admin: `/admin` — orders by stage, search, file download, approve/reject with reason, print → AWB → dispatch → delivered, internal notes, cancel | `src/app/admin`, `src/app/api/admin` |
-| GST tax invoice PDF (invoice no. `OPZ/2026-27/00001`, HSN, CGST/SGST or IGST, buyer GSTIN) | `src/lib/server/invoice.ts` |
+| GST tax invoice PDF (invoice no. `OPZ/26-27/00001`, HSN, CGST/SGST or IGST, buyer GSTIN) | `src/lib/server/invoice.ts` |
 | Emails via Brevo: confirmed (with invoice), file rejected, printing, shipped, delivered, cancelled | `src/lib/server/email.ts` |
 | Shiprocket: one-click booking + AWB assignment from the admin order page | `src/lib/server/shiprocket.ts` |
 
@@ -92,12 +92,30 @@ then **Admin › Settings › Connect Google Drive**. Uses your own Google accou
 ### Brand
 Official logo, favicon and mark (`public/brand/`), domain onlineprintz.com.
 
+## Phase 5 — quotes, staff, refunds, WhatsApp (built)
+
+| Area | Where |
+| --- | --- |
+| **Quotes** for bulk and overseas buyers: price an enquiry in 13 currencies, email it, customer accepts with a delivery address and pays by Razorpay link or bank transfer; a paid quote becomes an order | `/admin/quotes`, `/quotes/[number]?t=…`, `src/lib/server/quotes.ts` |
+| **Quote-only products**: 107 made-to-order items with a price per type, ordered through a quote; edit in `/admin/products` | `src/components/GuideProduct.tsx`, `src/lib/server/seed/quote-products.json` |
+| **Export invoices**: INR value with the quoted currency and rate, LUT declaration, no GST | `src/lib/server/invoice.ts` |
+| **Staff logins** with roles (owner, manager, sales, production, accounts); actions logged by name; sign-in throttling | `/admin/staff`, `src/lib/roles.ts` |
+| **Full and part refunds** with GST credit notes (PDF + monthly CSV). Invoices stay in the month they were issued | order page, `/admin/reports` |
+| **WhatsApp order updates** for customers who opt in | `src/lib/server/whatsapp.ts`, `docs/whatsapp-templates.md` |
+| **Scheduled jobs** without an external cron (`INTERNAL_CRON=1`) | `src/lib/server/scheduler.ts` |
+| Blog (490+ guides), hubs, sitemaps, llms.txt | `src/content/blog`, `/blog` |
+
+### Turning it on
+1. Razorpay webhook: add the `payment_link.paid` event. Non-INR quotes also need international payments enabled on the Razorpay account; until then customers can use bank transfer.
+2. Settings: bank details, and the LUT number once GST-registered.
+3. WhatsApp: get the templates approved (`docs/whatsapp-templates.md`), then set the two `WHATSAPP_*` keys.
+4. `INTERNAL_CRON=1` starts abandoned-cart emails (hourly) and the Drive archive (nightly).
+
+Invoice numbers are now `OPZ/26-27/00001`: GST allows at most 16 characters and the earlier `OPZ/2026-27/00001` was 17. The running count continues.
+
 ## Next
-- Real product photos (upload from the product editor)
-- WhatsApp order updates (reuse the existing bot)
-- Staff logins with roles; refunds from admin via Razorpay
-- Blog / SEO pages, sitemap
+- Photos for the products that still show an illustration
 
 ## Deploy (₹0 to start)
 
-Push to GitHub → import in Vercel → add the env vars. Free tier covers launch traffic.
+Push to GitHub → deploy as a Node.js app (Hostinger) → add the env vars from `.env.example`. Set `DATA_DIR` outside the app folder so orders survive redeploys.
