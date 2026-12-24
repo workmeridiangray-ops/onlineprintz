@@ -294,6 +294,20 @@ async function priceOnRequestTypesOnce() {
   await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: now.toISOString() }) }).onConflictDoNothing();
 }
 
+/** One-time: takes the made-to-order products off the storefront, as drafts the owner publishes from admin. */
+async function draftQuoteProductsOnce() {
+  const KEY = "migration:quote-products-draft-v1";
+  const [done] = await db.select().from(settings).where(eq(settings.key, KEY));
+  if (done) return;
+  const now = new Date();
+  for (const { slug } of quoteProducts()) {
+    const [row] = await db.select().from(products).where(eq(products.slug, slug));
+    if (!row?.active) continue;
+    await db.update(products).set({ active: false, data: JSON.stringify({ ...(JSON.parse(row.data) as Product), active: false }), updatedAt: now }).where(eq(products.slug, slug));
+  }
+  await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: now.toISOString() }) }).onConflictDoNothing();
+}
+
 /** One-time: bigger quantities never cost more per piece than smaller ones (owner-approved Dec 2026). */
 async function smoothGridPricesOnce() {
   const KEY = "migration:monotonic-unit-price-v1";
@@ -379,6 +393,7 @@ export async function loadCatalog(): Promise<CatalogData> {
   await smoothGridPricesOnce();
   await addQuoteProductsOnce();
   await priceOnRequestTypesOnce();
+  await draftQuoteProductsOnce();
   const [prows, crows, s] = await Promise.all([
     db.select().from(products).orderBy(asc(products.sortOrder), asc(products.slug)),
     db.select().from(categories).orderBy(asc(categories.sortOrder)),

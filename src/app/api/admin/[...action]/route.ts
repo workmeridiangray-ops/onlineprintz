@@ -102,6 +102,18 @@ export async function POST(req: Request, { params }: { params: Promise<{ action:
         await saveProduct(prod, { isNew: !!body.isNew });
         return NextResponse.json({ ok: true });
       }
+      case "products/publish": {
+        const slugs = new Set(Array.isArray(body.slugs) ? body.slugs.map(String) : []);
+        const cat = await loadCatalog();
+        const targets = cat.products.filter((p) => slugs.has(p.slug) && p.active === false);
+        if (!targets.length) return bad("Pick at least one draft");
+        for (const p of targets) {
+          const err = validateProduct(p, cat.categories);
+          if (err) return bad(`${p.name}: ${err}`);
+        }
+        for (const p of targets) await saveProduct({ ...p, active: true }, { isNew: false });
+        return NextResponse.json({ ok: true, count: targets.length });
+      }
       case "products/apply-sheet": {
         const sheet = readRateSheet();
         if (!sheet) return bad("No rate sheet file found in this deployment");

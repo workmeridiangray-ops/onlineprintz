@@ -7,7 +7,7 @@ export const QUOTE_CATEGORIES: Category[] = [
   { id: "gifts-office", name: "Gifts & Office", blurb: "Mugs, bottles, pens, ID cards, awards, photo gifts and welcome kits" },
 ];
 
-type Row = { slug: string; name: string; category: string; subcategory: string; art: string; description: string; types: GuideType[]; active: boolean };
+type Row = { slug: string; name: string; category: string; subcategory: string; art: string; description: string; types: GuideType[] };
 
 export const quoteProducts = (): Product[] =>
   (data as Row[]).map((r) => ({
@@ -27,6 +27,7 @@ export const quoteProducts = (): Product[] =>
     pricing: { model: "guide", types: r.types },
     weightPerUnitG: 0,
     art: r.art as Product["art"],
-    active: r.active,
+    // Drafts: the owner publishes them from Admin → Products.
+    active: false,
     images: [],
   }));
