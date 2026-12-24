@@ -1,11 +1,11 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import { optionDisplay } from "@/lib/catalog";
 import { COUNTRIES } from "@/lib/countries";
 import { inr } from "@/lib/pricing";
 import { useStore } from "@/lib/store-context";
-import { askTypes } from "@/lib/type-questions";
+import { askOptions, askTypes, isLastQuestion, mainTypeQuestions, type TypeQuestion } from "@/lib/type-questions";
 import type { GuideType, Product } from "@/lib/types";
 import { uploadArtwork } from "@/lib/upload-client";
 import { QuantityPicker } from "./Configurator";
@@ -57,17 +57,26 @@ export function GuideConfigurator({ product: p, types }: { product: Product; typ
   const nameRef = useRef<HTMLInputElement>(null);
 
   const { questions, type } = askTypes(types, answers);
+  const main = useMemo(() => mainTypeQuestions(types), [types]);
+  const asked = askOptions(p.options, type.name);
+  const late = asked.filter(isLastQuestion);
+  const early = asked.filter((g) => !isLastQuestion(g));
+  const shown = questions.filter((q) => main.includes(q.id));
+  const more = questions.filter((q) => !main.includes(q.id));
+  const style = shown.filter((q) => q.id === "style");
   const quantity = parseInt(qtyText || "0", 10) || 0;
   const total = type.price != null && quantity > 0 ? Math.round(type.price * quantity * 100) / 100 : null;
   const choiceOf = (g: Product["options"][number]) => g.choices.find((c) => c.id === picked[g.id]) ?? g.choices[0];
+  const typeQuestion = (q: TypeQuestion) => <Question key={q.id} id={q.id} label={q.label} choices={q.choices} value={q.value} dropdown={q.choices.length > 6} onPick={(v) => setAnswers({ ...Object.fromEntries(questions.map((x) => [x.id, x.value])), [q.id]: v })} />;
+  const ownQuestion = (g: Product["options"][number]) => <Question key={g.id} id={g.id} label={g.label} choices={g.choices.map((c) => ({ value: c.id, label: c.label }))} value={choiceOf(g).id} dropdown={optionDisplay(g) === "dropdown"} onPick={(v) => setPicked({ ...picked, [g.id]: v })} />;
   const set = (k: keyof typeof f) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) => setF({ ...f, [k]: e.target.value });
 
   async function send() {
     setBusy(true);
     setErr(null);
     const lines = [
-      ...questions.map((q) => `${q.label}: ${q.choices.find((c) => c.value === q.value)!.label}`),
-      ...p.options.map((g) => `${g.label}: ${choiceOf(g).label}`),
+      ...questions.filter((q) => q.value || main.includes(q.id)).map((q) => `${q.label}: ${q.choices.find((c) => c.value === q.value)!.label}`),
+      ...asked.map((g) => `${g.label}: ${choiceOf(g).label}`),
       ...(note.trim() ? [`Notes: ${note.trim()}`] : []),
       `Estimate shown: ${total != null ? `${inr(total)} for ${quantity.toLocaleString("en-IN")} (${inr(type.price!)} each)` : "on request"}`,
     ];
@@ -94,8 +103,17 @@ export function GuideConfigurator({ product: p, types }: { product: Product; typ
   return (
     <div className="grid gap-8 lg:grid-cols-[1fr_360px]">
       <div className="space-y-7">
-        {questions.map((q) => <Question key={q.id} id={q.id} label={q.label} choices={q.choices} value={q.value} dropdown={q.choices.length > 6} onPick={(v) => setAnswers({ ...Object.fromEntries(questions.map((x) => [x.id, x.value])), [q.id]: v })} />)}
-        {p.options.map((g) => <Question key={g.id} id={g.id} label={g.label} choices={g.choices.map((c) => ({ value: c.id, label: c.label }))} value={choiceOf(g).id} dropdown={optionDisplay(g) === "dropdown"} onPick={(v) => setPicked({ ...picked, [g.id]: v })} />)}
+        {style.map(typeQuestion)}
+        {early.slice(0, 1).map(ownQuestion)}
+        {shown.filter((q) => q.id !== "style").map(typeQuestion)}
+        {early.slice(1).map(ownQuestion)}
+
+        {more.length > 0 && (
+          <details className="card px-5 py-4">
+            <summary className="cursor-pointer text-sm font-semibold">More options: {more.map((q) => (q.value ? `${q.label.toLowerCase()} (${q.value.toLowerCase()})` : q.label.toLowerCase())).join(", ")}</summary>
+            <div className="mt-5 space-y-6">{more.map(typeQuestion)}</div>
+          </details>
+        )}
 
         <QuantityPicker
           options={presets.map((n) => ({ qty: n, total: type.price != null ? Math.round(type.price * n * 100) / 100 : null, unit: type.price, save: 0 }))}
@@ -108,6 +126,8 @@ export function GuideConfigurator({ product: p, types }: { product: Product; typ
           onPick={(n) => setQtyText(String(n))}
           onCustom={setQtyText}
         />
+
+        {late.map(ownQuestion)}
 
         <label className="block">
           <span className="label">Anything else we should know?</span>

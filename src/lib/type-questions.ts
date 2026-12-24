@@ -1,4 +1,4 @@
-import type { GuideType } from "./types";
+import type { GuideType, OptionGroup } from "./types";
 
 /**
  * Made-to-order products are priced per type, and a type's name lists what it is made of ("Backpack, cotton, black").
@@ -43,3 +43,35 @@ export function askTypes(types: GuideType[], answers: Record<string, string>): {
   }
   return { questions, type: left[0].t };
 }
+
+/** The three type questions most types actually answer. The rest sit under "More options" so the form stays short. */
+export function mainTypeQuestions(types: GuideType[]): string[] {
+  const share = new Map<string, number>();
+  for (const t of types) for (const id of Object.keys(typeAnswers(t.name))) share.set(id, (share.get(id) ?? 0) + 1);
+  return [...share].sort((a, b) => b[1] - a[1]).slice(0, 3).map(([id]) => id);
+}
+
+/** Questions the chosen type has already answered ("Embroidered" settles the printing method), by question label. */
+const SETTLED: [label: RegExp, words: RegExp][] = [
+  [/printing method|logo go on/i, /embroidered|engraved|sublimation|dtf|embossed/i],
+  [/lamination/i, /\bmatt\b|glossy|laminated|velvet/i],
+  [/^product colour/i, /\b(black|white|brown|coloured|transparent|silver or gold)\b/i],
+  [/corners/i, /\bround\b|rounded|oval|custom shape|heart|die-cut|hexagon|star/i],
+  [/special printing/i, /foil|spot uv|embossed/i],
+  [/how should it open/i, /magnetic|drawer/i],
+  [/print colours|print area|printing on the bag|^printing$/i, /unprinted|full colour|single colour/i],
+];
+
+/** The product's own questions that still matter for the chosen type. A printed type can't be ordered with "No printing". */
+export function askOptions(options: OptionGroup[], typeName: string): OptionGroup[] {
+  const printed = /(^|, )printed/i.test(typeName);
+  return options
+    .filter((g) => !SETTLED.some(([label, words]) => label.test(g.label) && words.test(typeName)))
+    .map((g) => {
+      const choices = printed ? g.choices.filter((c) => c.label !== "No printing") : g.choices;
+      return choices.length && choices.length < g.choices.length ? { ...g, choices } : g;
+    });
+}
+
+/** Design and delivery come last, after quantity, as on other print sites. */
+export const isLastQuestion = (g: { label: string }) => /^(your design|when do you need it)/i.test(g.label);
