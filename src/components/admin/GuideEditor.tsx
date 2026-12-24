@@ -16,6 +16,18 @@ export function GuideEditor({ initial, categories, isNew }: { initial: Product; 
   const setTypes = (t: GuidePricing["types"]) => setP({ ...p, pricing: { model: "guide", types: t } });
   const patch = (n: number, x: Partial<GuidePricing["types"][number]>) => setTypes(types.map((t, i) => (i === n ? { ...t, ...x } : t)));
 
+  const [qty, setQty] = useState(initial.qtyPresets.join(", "));
+  const patchQ = (n: number, x: Partial<Product["options"][number]>) => setP({ ...p, options: p.options.map((g, i) => (i === n ? { ...g, ...x } : g)) });
+  /** Blank answers go, and long lists become a dropdown. */
+  const cleaned = (): Product => ({
+    ...p,
+    qtyPresets: [...new Set(qty.split(/[,\s]+/).map(Number).filter((n) => Number.isInteger(n) && n > 0))].sort((a, b) => a - b),
+    options: p.options.map((g) => {
+      const choices = g.choices.filter((c) => c.label.trim());
+      return { ...g, choices, display: choices.length > 6 ? "dropdown" : "tiles" };
+    }),
+  });
+
   async function addPhotos(files: FileList | null) {
     const keys: string[] = [];
     for (const f of Array.from(files ?? [])) {
@@ -34,7 +46,7 @@ export function GuideEditor({ initial, categories, isNew }: { initial: Product; 
         e.preventDefault();
         const slug = p.slug || p.name.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 80);
         run(async () => {
-          await adminPost("products/save", { product: { ...p, slug }, isNew });
+          await adminPost("products/save", { product: { ...cleaned(), slug }, isNew });
           if (isNew) router.push(`/admin/products/${slug}`);
         }, "Saved");
       }}
@@ -62,6 +74,27 @@ export function GuideEditor({ initial, categories, isNew }: { initial: Product; 
           ))}
         </div>
         <button type="button" className="btn-ghost mt-4 !py-2 text-sm" onClick={() => setTypes([...types, { name: "", price: null, bulk: true }])}>Add type</button>
+      </section>
+
+      <section className="card p-6">
+        <h2 className="font-bold">Questions for the customer</h2>
+        <p className="mt-1 text-xs text-muted">Style, material, colour and finish questions come from the type names above and set the price. These extra questions are sent to you with the request; they don&apos;t change the price shown.</p>
+        <div className="mt-4 grid gap-4 md:grid-cols-2">
+          {p.options.map((g, n) => (
+            <div key={g.id} className="rounded-xl border border-line p-4">
+              <div className="flex items-center gap-2">
+                <input className="input min-w-0 flex-1 !py-1.5 font-semibold" aria-label={`Question ${n + 1}`} placeholder="Question, e.g. Size" value={g.label} onChange={(e) => patchQ(n, { label: e.target.value })} />
+                <button type="button" className="min-h-11 text-sm font-semibold text-red-700" onClick={() => setP({ ...p, options: p.options.filter((_, i) => i !== n) })}>Remove</button>
+              </div>
+              <textarea className="input mt-2 min-h-[110px] !py-2 text-sm" aria-label={`Answers for question ${n + 1}, one per line`} placeholder="One answer per line" value={g.choices.map((c) => c.label).join("\n")} onChange={(e) => patchQ(n, { choices: e.target.value.split("\n").map((label, i) => ({ id: g.choices[i]?.label === label ? g.choices[i].id : `c${i}-${label.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`, label })) })} />
+            </div>
+          ))}
+        </div>
+        <button type="button" className="btn-ghost mt-4 !py-2 text-sm" onClick={() => setP({ ...p, options: [...p.options, { id: `ask-${Date.now().toString(36)}`, label: "", choices: [] }] })}>Add question</button>
+        <div className="mt-5 grid gap-4 md:grid-cols-2">
+          <Field label="Quantities to offer, separated by commas"><input className="input" value={qty} onChange={(e) => setQty(e.target.value)} /></Field>
+          <Field label="Hint under the notes box"><input className="input" value={p.notePrompt ?? ""} onChange={(e) => setP({ ...p, notePrompt: e.target.value || undefined })} /></Field>
+        </div>
       </section>
 
       <section className="card p-6">

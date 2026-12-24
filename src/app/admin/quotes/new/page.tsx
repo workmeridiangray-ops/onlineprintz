@@ -17,12 +17,13 @@ export default async function NewQuote({ searchParams }: { searchParams: Promise
   const [asked, type] = (e?.product ?? "").split(": ");
   const listed = (await loadCatalog()).products.find((p) => p.name === asked && p.pricing.model === "guide")?.pricing;
   const each = listed?.model === "guide" ? listed.types.find((t) => t.name === type)?.price : null;
+  const answers = (e?.message ?? "").split("\n").filter((l) => l.trim() && !/^(Country|Estimate shown): /.test(l)).join("; ").slice(0, 500);
   const amount = each && quantity && country === "India" ? String(Math.round(each * Number(quantity) * 100) / 100) : "";
   const initial: QuoteDraft = {
     enquiryId: e?.id ?? null,
     name: e?.name ?? "", email: e?.email ?? "", phone: e?.phone ?? "", company: e?.company ?? "",
     country, currency: country === "India" ? "INR" : "USD", fxRate: country === "India" ? "1" : "",
-    items: [{ name: e?.product ?? "", details: "", quantity, amount, hsn: "", gstRate: "18" }],
+    items: [{ name: e?.product ?? "", details: listed ? answers : "", quantity, amount, hsn: "", gstRate: "18" }],
     shipping: "0", weightKg: "", notes: "",
     validUntil: new Date(Date.now() + 14 * 864e5).toISOString().slice(0, 10),
   };

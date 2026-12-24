@@ -74,7 +74,7 @@ export async function POST(req: Request) {
     email,
     phone: phone.slice(0, 20),
     company: String(b?.company ?? "").trim().slice(0, 100) || null,
-    product: String(b?.product ?? "").trim().slice(0, 100) || null,
+    product: String(b?.product ?? "").trim().slice(0, 200) || null,
     quantity: String(b?.quantity ?? "").trim().slice(0, 40) || null,
     message: message.slice(0, 4000),
     fileKey,

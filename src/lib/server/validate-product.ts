@@ -6,6 +6,16 @@ import type { Category, Product } from "@/lib/types";
 const REQUIRED = { unit: ["size", "paper"], book: ["size", "color", "paper", "binding"], grid: ["size"] } as const;
 const num = (v: unknown) => typeof v === "number" && Number.isFinite(v) && v >= 0;
 
+function checkOptions(options: Product["options"]): string | null {
+  for (const g of options) {
+    if (!g.label?.trim()) return "Every question or option group needs a name";
+    if (!g.choices?.length) return `"${g.label}" needs at least one choice`;
+    if (g.choices.some((c) => !c.label?.trim())) return `Every choice in "${g.label}" needs a name`;
+    if (new Set(g.choices.map((c) => c.id)).size !== g.choices.length) return `Duplicate choices in "${g.label}"`;
+  }
+  return new Set(options.map((g) => g.id)).size === options.length ? null : "Two questions share the same id";
+}
+
 /** Rejects malformed products before they reach the store (bad prices must never go live). */
 export function validateProduct(p: Product, categories: Category[]): string | null {
   if (!p || typeof p !== "object") return "Invalid product";
@@ -18,7 +28,9 @@ export function validateProduct(p: Product, categories: Category[]): string | nu
     if (types.some((t) => typeof t.name !== "string" || !t.name.trim() || t.name.length > 80)) return "Every type needs a name";
     if (types.some((t) => t.price !== null && !(num(t.price) && t.price > 0))) return "Prices must be greater than 0, or empty for price on request";
     if (new Set(types.map((t) => t.name.trim().toLowerCase())).size !== types.length) return "Two types have the same name";
-    return null;
+    if (!Array.isArray(p.qtyPresets) || !p.qtyPresets.length || !p.qtyPresets.every((n) => Number.isInteger(n) && n > 0)) return "Add at least one quantity";
+    if (!Array.isArray(p.options) || p.options.length > 20) return "Use up to 20 questions";
+    return checkOptions(p.options);
   }
   if (!/^\d{4,8}$/.test(p.hsn ?? "")) return "HSN code must be 4–8 digits";
   if (![0, 5, 12, 18, 28].includes(p.gstRate)) return "GST rate must be 0, 5, 12, 18 or 28%";
@@ -35,12 +47,8 @@ export function validateProduct(p: Product, categories: Category[]): string | nu
         for (const tiers of Object.values(bySize))
           if (!Array.isArray(tiers) || !tiers.length || tiers.some((t) => !Number.isInteger(t.minQty) || t.minQty < 1 || !num(t.price))) return "Copy-based binding and cover prices must be numbers";
   }
-  for (const g of p.options) {
-    if (!g.label?.trim()) return "Every option group needs a name";
-    if (!g.choices.length) return `"${g.label}" needs at least one choice`;
-    if (g.choices.some((c) => !c.label?.trim())) return `Every choice in "${g.label}" needs a name`;
-    if (new Set(g.choices.map((c) => c.id)).size !== g.choices.length) return `Duplicate choices in "${g.label}"`;
-  }
+  const optErr = checkOptions(p.options);
+  if (optErr) return optErr;
   if (p.pricing.model === "grid") {
     const g = p.pricing;
     if (!g.breaks.length || g.breaks.some((b, i) => !Number.isInteger(b) || b < 1 || (i && b <= g.breaks[i - 1]))) return "Quantity breaks must be whole numbers in increasing order";
