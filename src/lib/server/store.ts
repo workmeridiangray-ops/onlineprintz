@@ -313,7 +313,7 @@ async function draftQuoteProductsOnce() {
  * whose features were misread from the source sheet. Questions already written in admin are kept.
  */
 async function addQuoteQuestionsOnce() {
-  const KEY = "migration:quote-questions-v1";
+  const KEY = "migration:quote-questions-v2";
   const [done] = await db.select().from(settings).where(eq(settings.key, KEY));
   if (done) return;
   const now = new Date();
@@ -321,7 +321,8 @@ async function addQuoteQuestionsOnce() {
     const [row] = await db.select().from(products).where(eq(products.slug, seed.slug));
     if (!row || seed.pricing.model !== "guide") continue;
     const cur = JSON.parse(row.data) as Product;
-    if (cur.pricing.model !== "guide" || cur.options.length) continue;
+    // Answers typed in admin get ids like "c0-…"; leave those products as they are.
+    if (cur.pricing.model !== "guide" || cur.options.some((g) => g.id !== `ask-${g.label.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}` || g.choices.some((c) => /^c\d+-/.test(c.id)))) continue;
     const dropped = new Set(MISREAD_TYPES[seed.slug] ?? []);
     const types = cur.pricing.types.filter((t) => !dropped.has(t.name));
     if (!types.length) continue;
