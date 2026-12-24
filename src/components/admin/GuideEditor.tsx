@@ -7,7 +7,7 @@ import { mediaUrl } from "@/lib/media";
 import type { Category, GuidePricing, Product } from "@/lib/types";
 import { Field, NumCell, adminPost, useAdminAction } from "./ui";
 
-/** Editor for quote-only products: details, photos and a guide price per type. */
+/** Editor for quote-only products: details, photos and a price per type. */
 export function GuideEditor({ initial, categories, isNew }: { initial: Product; categories: Category[]; isNew: boolean }) {
   const router = useRouter();
   const [p, setP] = useState(initial);
@@ -49,8 +49,8 @@ export function GuideEditor({ initial, categories, isNew }: { initial: Product; 
       </section>
 
       <section className="card p-6">
-        <h2 className="font-bold">Types and guide prices</h2>
-        <p className="mt-1 text-xs text-muted">Rupees per piece, before GST. Leave a price empty to show &quot;On request&quot;. Customers always get their final price in a quote.</p>
+        <h2 className="font-bold">Types and prices</h2>
+        <p className="mt-1 text-xs text-muted">Rupees per piece, before GST. Leave a price empty to show &quot;On request&quot;. Quotes made from a customer request fill in this price for you.</p>
         <div className="mt-4 space-y-2">
           {types.map((t, n) => (
             <div key={n} className="flex flex-wrap items-center gap-2">

@@ -19,8 +19,8 @@ export async function generateMetadata({ searchParams }: { searchParams: Promise
   const prices = listed.filter((p) => !p.guide).map((p) => p.fromPrice).filter((n): n is number => n != null);
   const name = sub ?? active.name;
   return pageMeta({
-    title: `${name}: ${listed.length} products, ${prices.length ? "bulk prices" : "guide prices"}`,
-    description: `${prices.length ? `${name} from ${inr(Math.min(...prices))}. ` : `${name}: `}${listed.slice(0, 4).map((p) => p.name).join(", ")} and more. ${prices.length ? "Exact prices for every size, with bulk discounts applied." : "Compare guide prices and get a quote within one working day."}`,
+    title: `${name}: ${listed.length} products, ${prices.length ? "bulk prices" : "prices by type"}`,
+    description: `${prices.length ? `${name} from ${inr(Math.min(...prices))}. ` : `${name}: `}${listed.slice(0, 4).map((p) => p.name).join(", ")} and more. ${prices.length ? "Exact prices for every size, with bulk discounts applied." : "Compare prices and get a quote within one working day."}`,
     path: `/products?category=${active.id}${sub ? `&subcategory=${encodeURIComponent(sub)}` : ""}`,
   });
 }

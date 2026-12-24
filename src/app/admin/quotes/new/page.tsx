@@ -1,6 +1,6 @@
 import { requirePerm } from "@/lib/server/admin-auth";
 import { getEnquiry } from "@/lib/server/admin-data";
-import { getSettings } from "@/lib/server/store";
+import { getSettings, loadCatalog } from "@/lib/server/store";
 import { PageHead } from "@/components/admin/ui";
 import { QuoteEditor, type QuoteDraft } from "@/components/admin/QuoteEditor";
 
@@ -12,11 +12,17 @@ export default async function NewQuote({ searchParams }: { searchParams: Promise
   const [e, s] = await Promise.all([enquiry ? getEnquiry(Number(enquiry)) : null, getSettings()]);
   // Overseas requests carry "Country: X" on the first line of the message.
   const country = e?.message.match(/^Country: (.+)/)?.[1].trim() ?? "India";
+  // Requests from quote-only product pages name the product and type, so the listed price can be filled in.
+  const quantity = e?.quantity?.replace(/\D/g, "") ?? "";
+  const [asked, type] = (e?.product ?? "").split(": ");
+  const listed = (await loadCatalog()).products.find((p) => p.name === asked && p.pricing.model === "guide")?.pricing;
+  const each = listed?.model === "guide" ? listed.types.find((t) => t.name === type)?.price : null;
+  const amount = each && quantity && country === "India" ? String(Math.round(each * Number(quantity) * 100) / 100) : "";
   const initial: QuoteDraft = {
     enquiryId: e?.id ?? null,
     name: e?.name ?? "", email: e?.email ?? "", phone: e?.phone ?? "", company: e?.company ?? "",
     country, currency: country === "India" ? "INR" : "USD", fxRate: country === "India" ? "1" : "",
-    items: [{ name: e?.product ?? "", details: "", quantity: e?.quantity?.replace(/\D/g, "") ?? "", amount: "", hsn: "", gstRate: "18" }],
+    items: [{ name: e?.product ?? "", details: "", quantity, amount, hsn: "", gstRate: "18" }],
     shipping: "0", weightKg: "", notes: "",
     validUntil: new Date(Date.now() + 14 * 864e5).toISOString().slice(0, 10),
   };

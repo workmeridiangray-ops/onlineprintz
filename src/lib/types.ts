@@ -88,7 +88,7 @@ export type GridPricing = {
 };
 
 /**
- * GUIDE model — made-to-order products sold by quote. Each type carries a guide price per piece so buyers can
+ * GUIDE model — made-to-order products sold by quote. Each type carries a price per piece so buyers can
  * compare, but it can't be added to the cart: size, HSN, GST and weight are settled in the quote.
  */
 export type GuideType = {
@@ -184,6 +184,6 @@ export type ProductSummary = Pick<Product, "slug" | "name" | "category" | "subca
   fromPrice: number | null;
   fromQty: number;
   unitWord: string;
-  /** Sold by quote; fromPrice is a per-piece guide price, not an order total. */
+  /** Sold by quote; fromPrice is a per-piece price, not an order total. */
   guide?: boolean;
 };

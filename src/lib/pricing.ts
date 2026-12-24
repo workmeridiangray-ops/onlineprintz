@@ -166,7 +166,7 @@ export function quote(product: Product, sel: Selection): Quote {
   return product.pricing.model === "book" ? quoteBook(product.pricing, sel) : quoteUnit(product.pricing, sel, product);
 }
 
-/** Lowest guide price of a quote-only product. */
+/** Lowest price of a quote-only product. */
 export const guideFrom = (types: { price: number | null }[]) => {
   const p = types.map((t) => t.price).filter((n): n is number => n != null);
   return p.length ? Math.min(...p) : null;

@@ -256,7 +256,7 @@ async function dedupeCosmeticBoxOnce() {
   await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: new Date().toISOString() }) }).onConflictDoNothing();
 }
 
-/** One-time: made-to-order products and types from the Dec 2026 market comparison, sold by quote with guide prices. */
+/** One-time: made-to-order products and types from the Dec 2026 market comparison, sold by quote. */
 async function addQuoteProductsOnce() {
   const KEY = "migration:quote-products-v1";
   const [done] = await db.select().from(settings).where(eq(settings.key, KEY));

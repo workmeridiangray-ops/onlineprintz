@@ -52,7 +52,7 @@ export default async function AdminProducts() {
                           </div>
                         </div>
                         <div className="text-right">
-                          <div className="text-sm font-bold">{sm?.fromPrice != null ? <>{inr(sm.fromPrice)}{sm.guide && <span className="font-normal text-muted"> guide</span>}</> : sm?.guide ? "On request" : <span className="text-red-600">Pricing error</span>}</div>
+                          <div className="text-sm font-bold">{sm?.fromPrice != null ? <>{inr(sm.fromPrice)}{sm.guide && <span className="font-normal text-muted"> each</span>}</> : sm?.guide ? "On request" : <span className="text-red-600">Pricing error</span>}</div>
                           <div className="text-[11px] text-muted">{sm?.fromQty.toLocaleString("en-IN")} {sm?.unitWord}</div>
                         </div>
                       </Link>

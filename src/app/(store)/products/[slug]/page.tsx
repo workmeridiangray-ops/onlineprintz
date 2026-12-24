@@ -25,8 +25,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (p.pricing.model === "guide") {
     const names = p.pricing.types.map((t) => t.name).filter((n) => n !== "Standard").slice(0, 5).join(", ").toLowerCase();
     return pageMeta({
-      title: `${p.name}: types and guide prices`,
-      description: `${p.description}${names ? ` Types: ${names}.` : ""}${s?.fromPrice != null ? ` Guide price from ${inr(s.fromPrice)} each.` : ""}`,
+      title: `${p.name}: types and prices`,
+      description: `${p.description}${names ? ` Types: ${names}.` : ""}${s?.fromPrice != null ? ` From ${inr(s.fromPrice)} each.` : ""}`,
       path: `/products/${p.slug}`,
       image: p.images?.[0] ? mediaUrl(p.images[0]) : undefined,
     });

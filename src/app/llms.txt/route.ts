@@ -31,7 +31,7 @@ export async function GET() {
   lines.push(`- Website: ${SITE_URL}`);
   lines.push(`- Support: ${settings.email}`);
   lines.push(`- Ships to: India${settings.city ? `, printed in ${settings.city}` : ""}. International orders by quote, with shipping included, in 13 currencies: ${SITE_URL}/international`);
-  lines.push("- Prices: most product pages show the exact price for each size and quantity; the prices below are the lowest starting price in INR. Products marked made to order are sold by quote, and their guide price per piece is confirmed in the quote");
+  lines.push("- Prices: most product pages show the exact price for each size and quantity; the prices below are the lowest starting price in INR. Products marked made to order are sold by quote, with shipping added in the quote; their price is per piece");
   lines.push("- Artwork: every file is checked by a person before printing");
   lines.push(`- Free shipping above ₹${settings.freeShippingAbove.toLocaleString("en-IN")}`);
   lines.push("");
@@ -42,7 +42,7 @@ export async function GET() {
     lines.push(`## ${cat.name}`);
     lines.push("");
     for (const p of items) {
-      const price = p.guide ? (p.fromPrice != null ? ` — made to order, guide price from ${inr(p.fromPrice)} each` : " — made to order, price on request") : p.fromPrice != null ? ` — from ${inr(p.fromPrice)} (${p.fromQty.toLocaleString("en-IN")} ${p.unitWord})` : "";
+      const price = p.guide ? (p.fromPrice != null ? ` — made to order, from ${inr(p.fromPrice)} each` : " — made to order, price on request") : p.fromPrice != null ? ` — from ${inr(p.fromPrice)} (${p.fromQty.toLocaleString("en-IN")} ${p.unitWord})` : "";
       lines.push(`- [${p.name}](${SITE_URL}/products/${p.slug})${price}: ${p.tagline}`);
     }
     lines.push("");

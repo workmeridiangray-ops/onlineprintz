@@ -7,12 +7,12 @@ import { EnquiryForm } from "./EnquiryForm";
 import { ProductCard } from "./ProductCard";
 import { ProductGallery } from "./ProductGallery";
 
-/** Product page for made-to-order items: guide prices by type, then a quote request. */
+/** Product page for made-to-order items: prices by type, then a quote request. */
 export function GuideProduct({ product: p, types, category: cat, gst, related }: { product: Product; types: GuideType[]; category?: Category; gst: boolean; related: ProductSummary[] }) {
   const from = guideFrom(types);
   const named = types.map((t) => t.name).filter((n) => n !== "Standard");
   const faqs = [
-    { q: `How much do ${p.name} cost?`, a: `${from != null ? `Guide prices start at ${inr(from)} each${gst ? " before GST" : ""}. ` : ""}Your exact price depends on the type, size, quantity and printing, and we confirm it in a quote within one working day.` },
+    { q: `How much do ${p.name} cost?`, a: `${from != null ? `Prices start at ${inr(from)} each${gst ? " before GST" : ""}, depending on the type. ` : ""}Shipping${gst ? ", GST" : ""} and any special size or printing are added in your quote, which we send within one working day.` },
     ...(named.length > 1 ? [{ q: `Which types of ${p.name} can I ask for?`, a: `${named.join("; ")}. If you need something else, describe it in your request.` }] : []),
     { q: "How do I order?", a: "Send a quote request with the type, size and quantity. When the quote arrives by email you can accept it, pay and upload your artwork online." },
     { q: "Can you ship outside India?", a: "Yes. Choose your country in the request and the quote will include shipping. Import duties and taxes are paid by the receiver unless the quote says otherwise." },
@@ -45,9 +45,9 @@ export function GuideProduct({ product: p, types, category: cat, gst, related }:
           <h1 className="mt-7 text-3xl font-extrabold tracking-tight">{p.name}</h1>
           <p className="mt-3 leading-relaxed text-muted">{p.description}</p>
 
-          <h2 className="mt-8 text-lg font-bold">Types and guide prices</h2>
+          <h2 className="mt-8 text-lg font-bold">Types and prices</h2>
           <table className="mt-3 w-full overflow-hidden rounded-xl border border-line text-left text-sm">
-            <thead className="bg-ice text-muted"><tr><th className="px-4 py-2.5 font-semibold">Type</th><th className="px-4 py-2.5 text-right font-semibold">Guide price, each</th></tr></thead>
+            <thead className="bg-ice text-muted"><tr><th className="px-4 py-2.5 font-semibold">Type</th><th className="px-4 py-2.5 text-right font-semibold">Price, each</th></tr></thead>
             <tbody className="divide-y divide-line/70 bg-white">
               {types.map((t) => (
                 <tr key={t.name}>
@@ -59,10 +59,10 @@ export function GuideProduct({ product: p, types, category: cat, gst, related }:
               ))}
             </tbody>
           </table>
-          <p className="mt-3 text-xs leading-relaxed text-muted">Guide prices {gst ? "are before GST and " : ""}help you compare. Your exact price depends on size, quantity and printing, and is confirmed in your quote.</p>
+          <p className="mt-3 text-xs leading-relaxed text-muted">Prices are per piece{gst ? ", before GST" : ""}. Shipping and any special size or printing are added in your quote.</p>
         </div>
         <div className="lg:sticky lg:top-32 lg:self-start">
-          <h2 className="mb-4 text-xl font-bold">Get your exact price</h2>
+          <h2 className="mb-4 text-xl font-bold">Request a quote</h2>
           <EnquiryForm type="quote" fixedProduct={p.name} types={types.map((t) => t.name)} />
         </div>
       </div>
