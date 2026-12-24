@@ -272,6 +272,28 @@ async function addQuoteProductsOnce() {
   await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: now.toISOString(), count: list.length }) }).onConflictDoNothing();
 }
 
+/**
+ * One-time: gives every "On request" type a price on stores that already have these products, and drops the few
+ * unpriced types that were misread from the source sheet. Prices or types edited in admin are left alone.
+ */
+async function priceOnRequestTypesOnce() {
+  const KEY = "migration:quote-products-prices-v2";
+  const [done] = await db.select().from(settings).where(eq(settings.key, KEY));
+  if (done) return;
+  const now = new Date();
+  for (const seed of quoteProducts()) {
+    const [row] = await db.select().from(products).where(eq(products.slug, seed.slug));
+    if (!row || seed.pricing.model !== "guide") continue;
+    const cur = JSON.parse(row.data) as Product;
+    if (cur.pricing.model !== "guide" || !cur.pricing.types.some((t) => t.price == null)) continue;
+    const prices = new Map(seed.pricing.types.map((t) => [t.name, t.price]));
+    const types = cur.pricing.types.filter((t) => t.price != null || prices.has(t.name)).map((t) => (t.price == null ? { ...t, price: prices.get(t.name)! } : t));
+    const tagline = /^\d+ types · made to order$/.test(cur.tagline) ? `${types.length} types · made to order` : cur.tagline;
+    await db.update(products).set({ data: JSON.stringify({ ...cur, tagline, pricing: { model: "guide", types } }), updatedAt: now }).where(eq(products.slug, seed.slug));
+  }
+  await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: now.toISOString() }) }).onConflictDoNothing();
+}
+
 /** One-time: bigger quantities never cost more per piece than smaller ones (owner-approved Dec 2026). */
 async function smoothGridPricesOnce() {
   const KEY = "migration:monotonic-unit-price-v1";
@@ -356,6 +378,7 @@ export async function loadCatalog(): Promise<CatalogData> {
   await dedupeCosmeticBoxOnce();
   await smoothGridPricesOnce();
   await addQuoteProductsOnce();
+  await priceOnRequestTypesOnce();
   const [prows, crows, s] = await Promise.all([
     db.select().from(products).orderBy(asc(products.sortOrder), asc(products.slug)),
     db.select().from(categories).orderBy(asc(categories.sortOrder)),
