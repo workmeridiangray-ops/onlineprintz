@@ -11,13 +11,16 @@ export function DraftList({ drafts }: { drafts: Draft[] }) {
   const [picked, setPicked] = useState<string[]>([]);
   const { busy, err, ok, run } = useAdminAction();
   const sel = picked.filter((s) => drafts.some((d) => d.slug === s));
-  const all = sel.length === drafts.length;
+  const [find, setFind] = useState("");
+  const shown = drafts.filter((d) => `${d.name} ${d.category}`.toLowerCase().includes(find.trim().toLowerCase()));
+  const all = shown.length > 0 && shown.every((d) => sel.includes(d.slug));
   if (!drafts.length) return ok ? <p className="mt-6 text-sm text-emerald-700">{ok}</p> : null;
   return (
     <details className="card mt-6 p-5">
       <summary className="cursor-pointer text-sm font-bold">Drafts · {drafts.length} products customers can&apos;t see yet</summary>
       <div className="mt-4 flex flex-wrap items-center gap-3">
-        <button type="button" className="btn-ghost !py-2 text-xs" onClick={() => setPicked(all ? [] : drafts.map((d) => d.slug))}>{all ? "Clear all" : "Select all"}</button>
+        <input className="input !w-full !py-2 text-sm sm:!w-64" type="search" aria-label="Find a draft" placeholder="Find by name or category" value={find} onChange={(e) => setFind(e.target.value)} />
+        <button type="button" className="btn-ghost !py-2 text-xs" onClick={() => setPicked(all ? sel.filter((s) => !shown.some((d) => d.slug === s)) : [...new Set([...sel, ...shown.map((d) => d.slug)])])}>{all ? "Clear these" : `Select ${find.trim() ? "these" : "all"}`}</button>
         <button
           type="button"
           className="btn-primary !py-2 text-xs"
@@ -32,7 +35,7 @@ export function DraftList({ drafts }: { drafts: Draft[] }) {
         {(ok || err) && <span className={`text-sm ${err ? "text-red-600" : "text-emerald-700"}`}>{err ?? ok}</span>}
       </div>
       <ul className="mt-3 grid gap-x-6 sm:grid-cols-2 lg:grid-cols-3">
-        {drafts.map((d) => (
+        {shown.map((d) => (
           <li key={d.slug} className="flex items-center gap-3 border-b border-line/70 py-1 text-sm">
             <label className="flex min-h-11 min-w-0 flex-1 cursor-pointer items-center gap-3">
               <input type="checkbox" className="h-4 w-4 shrink-0 accent-electric" checked={sel.includes(d.slug)} onChange={(e) => setPicked(e.target.checked ? [...sel, d.slug] : sel.filter((s) => s !== d.slug))} />

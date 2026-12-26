@@ -31,14 +31,36 @@ export function typeAnswers(name: string): Record<string, string> {
 
 export type TypeQuestion = { id: string; label: string; choices: { value: string; label: string }[]; value: string };
 
+/** Questions with the same answer on every type ("Backpack" on the Backpacks page): the page name already says it. */
+function settledDims(types: GuideType[]): Set<string> {
+  const all = types.map((t) => typeAnswers(t.name));
+  return new Set(DIMS.map((d) => d.id).filter((id) => new Set(all.map((a) => a[id] ?? "")).size === 1));
+}
+
+/** An answer without the words every type shares, so the Hoodies page offers "Standard" and "Tank top", not "Hoodie" and "Hoodie + tank top". */
+function shortLabels(types: GuideType[]): (id: string, value: string, none: string) => string {
+  const words = (v: string) => v.split(" + ").filter(Boolean);
+  const all = types.map((t) => typeAnswers(t.name));
+  return (id, value, none) => {
+    const left = words(value).filter((w) => !all.every((a) => words(a[id] ?? "").some((x) => x.toLowerCase() === w.toLowerCase())));
+    return left.length ? cap(left.join(" + ")) : none;
+  };
+}
+
 /** The questions to show for the answers so far, and the one type they lead to. Later answers that no longer fit move to the first that does. */
-export function askTypes(types: GuideType[], answers: Record<string, string>): { questions: TypeQuestion[]; type: GuideType } {
+export function askTypes(types: GuideType[], answers: Record<string, string>, productName = ""): { questions: TypeQuestion[]; type: GuideType } {
   let left = types.map((t) => ({ t, a: typeAnswers(t.name) }));
+  const settled = settledDims(types);
+  const short = shortLabels(types);
   const questions: TypeQuestion[] = [];
+  const title = productName.toLowerCase();
+  const inTitle = (v: string) => v !== "" && v.toLowerCase().split(" + ").every((w) => title.includes(w));
   for (const d of DIMS) {
     const values = [...new Set(left.map((x) => x.a[d.id] ?? ""))]; // types run from most to least common
     const value = values.includes(answers[d.id]) ? answers[d.id] : values[0];
-    if (values.length > 1 || values[0]) questions.push({ id: d.id, label: d.label, value, choices: values.map((v) => ({ value: v, label: v || d.none })) });
+    // "Standard" material on Metal Business Cards would mislead, so that answer asks us to suggest one instead.
+    const none = d.id !== "style" && d.id !== "for" && values.some(inTitle) ? "Not sure, suggest one" : d.none;
+    if ((values.length > 1 || values[0]) && !settled.has(d.id)) questions.push({ id: d.id, label: d.label, value, choices: values.map((v) => ({ value: v, label: short(d.id, v, none) })) });
     left = left.filter((x) => (x.a[d.id] ?? "") === value);
   }
   return { questions, type: left[0].t };
@@ -48,7 +70,8 @@ export function askTypes(types: GuideType[], answers: Record<string, string>): {
 export function mainTypeQuestions(types: GuideType[]): string[] {
   const share = new Map<string, number>();
   for (const t of types) for (const id of Object.keys(typeAnswers(t.name))) share.set(id, (share.get(id) ?? 0) + 1);
-  return [...share].sort((a, b) => b[1] - a[1]).slice(0, 3).map(([id]) => id);
+  const settled = settledDims(types);
+  return [...share].filter(([id]) => !settled.has(id)).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([id]) => id);
 }
 
 /** Questions the chosen type has already answered ("Embroidered" settles the printing method), by question label. */

@@ -16,6 +16,7 @@ import { putObject, newKey } from "./storage";
 import { guideFrom, quote } from "@/lib/pricing";
 import { QUOTE_CATEGORIES, quoteProducts, MISREAD_TYPES } from "./seed/quote-products";
 import quotePriceFixes from "./seed/quote-price-fixes.json";
+import { pageQuestions, QUOTE_PAGES, type QuotePage } from "./seed/quote-split";
 import { DEFAULT_STORE_STATE } from "@/lib/gst";
 import type { Category, Coupon, Product, ProductSummary, PublicSettings } from "@/lib/types";
 
@@ -412,6 +413,52 @@ async function fixGridAuditOnce() {
   await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: now.toISOString() }) }).onConflictDoNothing();
 }
 
+/**
+ * One-time: turns each grouped draft into one page per product. Prices and questions edited in admin carry over, and
+ * types added in admin go to the group's general page. Groups already published or given photos are left as they are.
+ */
+async function splitQuoteProductsOnce() {
+  const KEY = "migration:quote-pages-v1";
+  const [done] = await db.select().from(settings).where(eq(settings.key, KEY));
+  if (done) return;
+  const now = new Date();
+  const groups = new Map<string, QuotePage[]>();
+  for (const p of QUOTE_PAGES) groups.set(p.from, [...(groups.get(p.from) ?? []), p]);
+  for (const [from, pages] of groups) {
+    const [row] = await db.select().from(products).where(eq(products.slug, from));
+    if (!row || row.active) continue;
+    const cur = JSON.parse(row.data) as Product;
+    if (cur.pricing.model !== "guide" || cur.images?.length) continue;
+    const listed = new Set(pages.flatMap((p) => p.types));
+    const all = cur.pricing.types;
+    let reused = false;
+    for (const [i, page] of pages.entries()) {
+      const last = i === pages.length - 1;
+      const types = all.filter((t) => page.types.includes(t.name) || (last && !listed.has(t.name)));
+      const at = (n: string) => (page.types.includes(n) ? page.types.indexOf(n) : page.types.length);
+      types.sort((a, b) => at(a.name) - at(b.name)); // the plainest type is the starting choice
+      if (!types.length) continue;
+      const data: Product = {
+        ...cur,
+        slug: page.slug,
+        name: page.name,
+        description: page.description,
+        art: page.art,
+        tagline: types.length > 1 ? `${types.length} types · made to order` : "Made to order",
+        options: pageQuestions(cur.options, page.ask),
+        pricing: { model: "guide", types },
+      };
+      const values = { slug: page.slug, category: row.category, active: false, sortOrder: row.sortOrder, data: JSON.stringify(data), updatedAt: now };
+      if (page.slug === from) {
+        await db.update(products).set(values).where(eq(products.slug, from));
+        reused = true;
+      } else await db.insert(products).values(values).onConflictDoNothing();
+    }
+    if (!reused) await db.delete(products).where(eq(products.slug, from));
+  }
+  await db.insert(settings).values({ key: KEY, value: JSON.stringify({ at: now.toISOString() }) }).onConflictDoNothing();
+}
+
 /** One-time: bigger quantities never cost more per piece than smaller ones (owner-approved Dec 2026). */
 async function smoothGridPricesOnce() {
   const KEY = "migration:monotonic-unit-price-v1";
@@ -501,6 +548,7 @@ export async function loadCatalog(): Promise<CatalogData> {
   await addQuoteQuestionsOnce();
   await fixQuotePricesOnce();
   await fixGridAuditOnce();
+  await splitQuoteProductsOnce();
   const [prows, crows, s] = await Promise.all([
     db.select().from(products).orderBy(asc(products.sortOrder), asc(products.slug)),
     db.select().from(categories).orderBy(asc(categories.sortOrder)),

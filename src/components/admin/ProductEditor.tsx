@@ -1,5 +1,6 @@
 "use client";
 
+import { EXTRA_ART, type ExtraArt } from "@/lib/art-extra";
 import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
 import { defaultSelection, optionDisplay } from "@/lib/catalog";
@@ -12,7 +13,7 @@ import { ProductVisual } from "@/components/ProductVisual";
 import { Field, NumCell, adminPost, slugify } from "./ui";
 
 const REQUIRED: Record<"unit" | "book" | "grid", string[]> = { unit: ["size", "paper"], book: ["size", "color", "paper", "binding"], grid: ["size"] };
-const ART = ["card", "sticker", "flyer", "book", "box", "banner", "letter"] as const;
+const ART = ["card", "sticker", "flyer", "book", "box", "banner", "letter", "calendar", ...(Object.keys(EXTRA_ART) as ExtraArt[])] as const;
 
 type Props = { initial: Product; categories: Category[]; isNew: boolean };
 
