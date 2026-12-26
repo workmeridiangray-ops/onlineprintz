@@ -1,3 +1,4 @@
+import { EXTRA_ART, extraArt, type ExtraArt } from "@/lib/art-extra";
 import type { Product } from "@/lib/types";
 
 // Brand-styled product illustrations so the catalog looks finished before real photography exists.
@@ -27,6 +28,13 @@ const Mark = ({ x, y, s, fill }: { x: number; y: number; s: number; fill: string
 export function ProductArt({ art, slug, className = "" }: { art: Product["art"]; slug: string; className?: string }) {
   const gid = `g-${slug}`;
   const common = { className: `w-full h-full ${className}`, viewBox: "0 0 320 220", role: "img" as const, "aria-hidden": true };
+  if (art in EXTRA_ART)
+    return (
+      <svg {...common}>
+        <G id={gid} />
+        <g dangerouslySetInnerHTML={{ __html: extraArt(art as ExtraArt, gid) }} />
+      </svg>
+    );
   switch (art) {
     case "card":
       return (

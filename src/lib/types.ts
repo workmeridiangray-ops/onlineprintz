@@ -1,3 +1,4 @@
+import type { ExtraArt } from "./art-extra";
 // Core catalog + pricing types.
 // One pricing model per product, all rules in one place (no parallel pricing tables).
 
@@ -129,7 +130,7 @@ export type Product = {
   /** What this unit costs you to produce (material + ink + labor), in rupees — not shown to customers. Used to compute the Margin Report. */
   costPerUnit?: number;
   /** Visual style key for the generated product art. */
-  art: "card" | "sticker" | "flyer" | "book" | "box" | "banner" | "letter" | "calendar";
+  art: "card" | "sticker" | "flyer" | "book" | "box" | "banner" | "letter" | "calendar" | ExtraArt;
   featured?: boolean;
   /** Hidden from the store when false. */
   active?: boolean;

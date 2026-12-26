@@ -56,7 +56,7 @@ export function GuideConfigurator({ product: p, types }: { product: Product; typ
   const [done, setDone] = useState(false);
   const nameRef = useRef<HTMLInputElement>(null);
 
-  const { questions, type } = askTypes(types, answers);
+  const { questions, type } = askTypes(types, answers, p.name);
   const main = useMemo(() => mainTypeQuestions(types), [types]);
   const asked = askOptions(p.options, type.name);
   const late = asked.filter(isLastQuestion);
